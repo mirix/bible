@@ -74,6 +74,6 @@ Save each translated chapter to `output_translation/<Book_Name>/Chapter_<XX>.md`
 
 ### B. Querying `raw_sources/morphologyLXX.sqlite` for Deep Lexical & Alternate-Text Checks
 - Use `02_lxx_septuagint_md/` for normal chapter reading.
-- When resolving difficult Greek Septuagint terms, ambiguous syntax, or alternate LXX streams (`Joshua A`, `Judges A`, `Tobit S`, `Daniel/Bel/Susanna` Theodotion), query `lexicon_db/morphologyLXX.sqlite` directly via `sqlite3` or Python:
+- When resolving difficult Greek Septuagint terms, ambiguous syntax, or alternate LXX streams (`Joshua A`, `Judges A`, `Tobit S`, `Daniel/Bel/Susanna` Theodotion), query `lexicon_db/morphologyLXX.sqlite` (compressed, expand first) directly via `sqlite3` or Python:
   - Main columns of interest: `Source` (`'main'` or `'alternate'`), `BookName`, `Chapter`, `Verse`, `FormattedWord`, `Lexeme`, `Morphology`, `LSJContextSpecific`, `BDAGContextSpecific`.
 
