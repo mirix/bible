@@ -1,0 +1,14 @@
+# Python virtual environment & cache
+.bible/
+__pycache__/
+*.py[cod]
+
+# Cloned third-party repos & temp files
+raw_sources/
+*.tmp
+/tmp/
+
+# Large binary files (uncomment below if PDFs or SQLite exceed GitHub's 100 MB limit)
+# 00_zohrab_1805_scans/*.pdf
+# *.sqlite
+# *.sqlite.zip
