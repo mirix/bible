@@ -74,6 +74,16 @@ Save each translated chapter to `output_translation/<Book_Name>/Chapter_<XX>.md`
 
 ### B. Querying `raw_sources/morphologyLXX.sqlite` for Deep Lexical & Alternate-Text Checks
 - Use `02_lxx_septuagint_md/` for normal chapter reading.
-- When resolving difficult Greek Septuagint terms, ambiguous syntax, or alternate LXX streams (`Joshua A`, `Judges A`, `Tobit S`, `Daniel/Bel/Susanna` Theodotion), query `lexicon_db/morphologyLXX.sqlite` (compressed, expand first) directly via `sqlite3` or Python:
+- When resolving difficult Greek Septuagint terms, ambiguous syntax, or alternate LXX streams (`Joshua A`, `Judges A`, `Tobit S`, `Daniel/Bel/Susanna` Theodotion), query `lexicon_db/morphologyLXX.sqlite` directly via `sqlite3` or Python:
   - Main columns of interest: `Source` (`'main'` or `'alternate'`), `BookName`, `Chapter`, `Verse`, `FormattedWord`, `Lexeme`, `Morphology`, `LSJContextSpecific`, `BDAGContextSpecific`.
+
+### Note on `01_zohrab_grabar_md/` File Pairing
+- Because of how the source EPUB was structured, most biblical books in `01_zohrab_grabar_md/` span **two consecutive numbered files**:
+  1. An opening title / Chapter 1 file bearing the Armenian book title (e.g., `05_ԾՆՈՒՆԴՔ_1.md` for Genesis, `83_ԱՒԵՏԱՐԱՆ_ԸՍՏ_ՄԱՏԹԷՈՍԻ_3.md` for Matthew).
+  2. The immediately following `XX_Book_XX.md` file containing the remaining chapters of that book (e.g., `06_Book_06.md` for Genesis 2–50, `84_Book_84.md` for Matthew 2–28).
+- Always check both the titled file and its following `Book_XX.md` companion when reading a book.
+
+### Note on `lexicon_db/morphologyLXX.sqlite.7z`
+- The SQLite database is stored compressed at `lexicon_db/morphologyLXX.sqlite.7z`.
+- Before running any `sqlite3` or Python lexical queries, unpack it once locally via `7z x lexicon_db/morphologyLXX.sqlite.7z -olexicon_db/` (the extracted `.sqlite` file is git-ignored so it will not bloat commits).
 

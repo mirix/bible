@@ -12,3 +12,4 @@ raw_sources/
 # 00_zohrab_1805_scans/*.pdf
 # *.sqlite
 # *.sqlite.zip
+*.sqlite
