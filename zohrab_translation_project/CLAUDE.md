@@ -76,6 +76,15 @@ Save each translated chapter to `output_translation/<Book_Name>/Chapter_<XX>.md`
 - Use `02_lxx_septuagint_md/` for normal chapter reading.
 - When resolving difficult Greek Septuagint terms, ambiguous syntax, or alternate LXX streams (`Joshua A`, `Judges A`, `Tobit S`, `Daniel/Bel/Susanna` Theodotion), query `lexicon_db/morphologyLXX.sqlite` directly via `sqlite3` or Python:
   - Main columns of interest: `Source` (`'main'` or `'alternate'`), `BookName`, `Chapter`, `Verse`, `FormattedWord`, `Lexeme`, `Morphology`, `LSJContextSpecific`, `BDAGContextSpecific`.
+  
+--- 
+  
+## 8. Book-by-Book Session Pacing & Terminology Consistency
+- **Chapter-by-Chapter Execution:** Never attempt to translate or output more than **1–2 chapters in a single turn**. For long books (e.g., Genesis, Psalms, Isaiah, Gospels, Acts, Romans), process and write chapters sequentially (`Chapter_01.md`, `Chapter_02.md`, ...) one or two at a time until the entire book is saved in `output_translation/<Book_Name>/`.
+- **Book-Level Glossary Log (`output_translation/<Book_Name>/_glossary_notes.md`):** While working through a multi-chapter book, maintain a short `_glossary_notes.md` file in that book's output folder recording recurring proper names, key *Grabar* theological/institutional renderings, and notable *Arm1*/*Arm2* textual decisions so later chapters stay 100% consistent with Chapter 1.
+- **Session Reset Hygiene:** Each session covers **one book**. Once all chapters of a book are saved and verified, summarize any major textual findings briefly so the user can commit the book and run `/clear` before starting the next book.
+
+--- 
 
 ### Note on `01_zohrab_grabar_md/` File Pairing
 - Because of how the source EPUB was structured, most biblical books in `01_zohrab_grabar_md/` span **two consecutive numbered files**:
