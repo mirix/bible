@@ -1,7 +1,7 @@
 Read CLAUDE.md carefully and follow all textual, linguistic, and file-handling rules.
 
-We are translating <BOOK_NAME> in this session.
-1. Locate the corresponding source files for <BOOK_NAME> across 01_zohrab_grabar_md/ (checking both the titled file and its companion Book_XX.md file), the relevant Greek folder (02_lxx_septuagint_md/ for OT or 03_sblgnt_alexandrian_md/ + 05_byzantine_nt_md/ for NT), and 04_peshitta_syriac_md/.
+We are translating 01_ՑՈՒՑԱԿ_ԳՐՈՑ_ԱՍՏՈՒԱԾԱՇՈՒՆՉ_ՄԱՏԵՆԻՍ_Ըստ_կա.md in this session.
+1. Locate the corresponding source files for 01_ՑՈՒՑԱԿ_ԳՐՈՑ_ԱՍՏՈՒԱԾԱՇՈՒՆՉ_ՄԱՏԵՆԻՍ_Ըստ_կա.md> across 01_zohrab_grabar_md/ (checking both the titled file and its companion Book_XX.md file), the relevant Greek folder (02_lxx_septuagint_md/ for OT or 03_sblgnt_alexandrian_md/ + 05_byzantine_nt_md/ for NT), and 04_peshitta_syriac_md/.
 2. If lexicon_db/morphologyLXX.sqlite.7z has not been unpacked yet and you need lexical checks, unpack it to lexicon_db/ first.
 3. Begin by translating Chapter 1 (and Chapter 2 if short), applying the full multi-witness comparison, checking the 1805 PDF scans visually if any major divergence requires footnote verification, and saving the output to output_translation/<BOOK_NAME>/Chapter_01.md (plus initializing _glossary_notes.md).
 4. After saving Chapter 1, briefly report any notable textual divergences or footnote findings and ask me to confirm before proceeding to the next chapter(s).

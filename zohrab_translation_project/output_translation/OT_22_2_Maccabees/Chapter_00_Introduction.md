@@ -1,0 +1,50 @@
+# 2 Maccabees: the Armenian introduction
+
+*This preface and the list of chapters are later than the biblical text and are not evidence for it.*
+
+## Translation
+
+### Preface to Second Maccabees
+
+Many of the Jews went down to Egypt, not only of those who were left when Nebuchadnezzar carried them captive, but also after the return, a long time later. Before they were scattered from the face of Antiochus the Illustrious, Ptolemy son of Lagus by deceit brought down to Egypt many of the Jews, to whom they write this from Judea. As for the times which it marks after the beginning of the writing, it seems that they are the same reckoning of the Greeks which the First book too uses; or else that here it means that of the Egyptians, which begins ten years earlier, after the death of Alexander. But Demetrius reigned over the Syrians after Antiochus Epiphanes and his son. And Jason, the brother of Onias, under Antiochus Epiphanes wrested the priesthood from Onias, which it tells later in its own place. For the times which it sets here at the beginning are to be understood not of the happening of the things, but of the writing of the letters; wherefore, writing after a time, it marks briefly the things that had happened before.
+
+And Aristobulus, a Jew and a philosopher, was the teacher of Ptolemy Philometor, king of the Egyptians, who lived under the Antiochi and the Demetrii, kings of the Syrians, and longer still; and there were those with Aristobulus, to whom they write this from Judea. First they recall in brief the afflictions which Antiochus Epiphanes brought, robbing and defiling the temple, which the First book too told, and which this book is going to tell in its place. But when it says that they killed those who had entered the temple, the leader with his troop, this is not Antiochus, but some other of his men. And after Antiochus had defiled the temple, after three years of desolation, when Antiochus had set out for Persia, from where he did not return, Judas, when he had overcome his troops, cleansed the temple; this it mentions here briefly near the beginning of the writing, and it is going to tell it again in its own place, according to the First book. And when it mentions here at the beginning the circumstances of the kindling of the fire of the altar, it means that which happened after the return of the captivity, before the building of the temple, when only an altar had been set up: the fire was kindled with water, as under Moses and Solomon.
+
+And the Nehemiah of whom it speaks here is another Nehemiah; or else it means Jeshua son of Jozadak, who perhaps had two names; or rather one should think of Ezra, of whom it says that he gathered all the books of the prophets and the histories into one place. In the same way Judas Maccabee too afterwards, when he had cleansed the temple, gathered the writings, of which this historian says he gives a copy to the Jews in Egypt; for they expected the scattered Jews to be gathered.
+
+Having brought the history so far, this historian now promises to write of Judas Maccabee and his brothers. A Jason, not the one spoken of here, comprised their history in five books; and he promises to shorten it here into one book, for ease of approach. He makes his beginning from the time of Onias the high priest and of Seleucus king of the Syrians, who reigned eleven years before Antiochus Epiphanes. For by these eleven years this history begins earlier than the First of the books of the Maccabees, that is, with the times of Seleucus. From there he brings the tale down to Antiochus Epiphanes; and some things he tells in agreement with the First book, and some things besides, as those of Eleazar the priest, and of the seven sons of Shamuni, and other brave deeds of Judas, down to the killing of Nicanor in the battle which Judas waged, where also he ends this book; for he does not bring the history down to Jonathan and to Simon, who ruled after Judas.
+
+### Chapters of the Second Book of the Maccabees
+
+1. The prayers of the Judeans for the Jews who are in Egypt.
+2. That in the days of Demetrius they wrote concerning the evils of Jason, who lived under Antiochus, and the defiling of the temple; which they cleansed, and kept the feast, that those also should keep the feast on the twenty-fifth of the month Kaslev.
+3. Concerning the fire which they hid at the time of the captivity, and the ark; and how it was found and kindled on the altar after the return; and that Cyrus fenced the place.
+4. That here he gathers into one book the five books of Jason concerning the Maccabees.
+5. That at first Seleucus the king honoured the temple; but at the slander of the lawless Simon, by the counsel of Apollonius, they send Heliodorus to plunder the temple; and what sufferings from God passed over Heliodorus. And that Simon was still against Onias the righteous, until he was shut up in the fortress Daphne.
+6. The lawless Antiochus reigned; from him Jason, the brother of Onias, received the lordship of a priesthood that was none, and himself trained the Jews in heathen laws; which the First book also tells.
+7. When Antiochus returned after overcoming Philometor Ptolemy, he took the priesthood from Jason and gave it to Menelaus the brother of Simon; and Jason fell away as a fugitive to the Ammonites.
+8. The lawless Menelaus bribed Andronicus, and he killed Onias; but when many cried out over it to Antiochus, they cut off the head of Andronicus.
+9. That by the hand of Lysimachus Menelaus worked very great evils; and meanwhile Jason, made bold by a false report of Antiochus, came to battle with Menelaus, and they became the causes of very great evils to the Jews; wherein Jason also, a fugitive, perished in Egypt.
+10. The very great evils which Antiochus brought upon the Jews and the temple, by killing and by selling, and by a slaughter on the sabbath day.
+11. Judas Maccabee becomes a fugitive in the wilderness; and Antiochus forced the nation into idolatry.
+12. The martyrdom of Eleazar, and of the seven sons of Shamuni.
+13. Judas gathered troops and struck the enemies, with Timothy and Gorgias; and giving battle to Nicanor he overcame him; whence Nicanor, become a fugitive, told how God helps the troops of the Jews.
+14. Antiochus, brought low, turned back from Persia threatening the Jews; and from the anger of God, struck with a disease of breeding worms, he writes entreaties to the Hebrews; and he himself perishes by a bitter death.
+15. Judas cleansed the temple after the three years of its defilement, keeping a feast of eight days according to the days of tabernacles.
+16. Antiochus son of Antiochus reigned; and Maccabee struck the Edomites and tore down their fortresses. And drawn up in battle against the men of Timothy, he overcame with heavenly allies, and seized Timothy and killed him.
+17. Lysias comes with eighty thousand upon Jerusalem; and thereupon an angel arrived, and the Maccabees grew strong. Lysias escaped by a hair as a fugitive; he became mediator of reconciliation with the king, and the cause of letters of peace to the Jews; for which the Romans too, who were passing to Antiochus, took care.
+18. The rulers of Antiochus did not let the Jews rest; and the men of Joppa by treachery drowned in the sea the Jews who were with them. When Judas learned it, he burned the harbour of the men of Joppa, and the men of Jamnia.
+19. Judas hastened against Timothy; he made peace with the Arabs whom he met, and destroyed badly a city named Dekasp; and when he had struck the troops of Timothy, he took Timothy prisoner. He promised to do good to the Jews and escaped; and false to the covenant, he repaid evil for good.
+20. Judas strikes the city Ephron, in which was Lysias; and he spares Scythopolis, as grateful to the Jews.
+21. When Judas made war with Gorgias, there were many losses; and in burying the dead of the Jews they found on the slain amulets, beads and other charms of the heathen; and in the hope of the resurrection he gave sacrifices in Jerusalem for those sins.
+22. Antiochus arrived in Judea; he smothers Simon the Jew in ashes, and himself wished to wipe out the Jews. Judas withstood him mightily, until Antiochus heard of the rebellion of Philip, was reconciled with the Jews, honoured the temple and Judas, and turned back again.
+23. King Demetrius hastened against Antioch. Alcimus, who had been put out of the priesthood, spoke evil of Judas to him; and he sends Nicanor to seize Judas and to hold the land. Nicanor, defeated by Judas, made him his son-in-law, to seize him by treachery; and when he could not, he harassed the priests and threatened the temple; wherein also Razis, from zeal for the temple, went forward of his own will. But Judas gave battle and overcame; Nicanor was killed, and his hand was hung from the tower of the temple.
+
+## Textual & Philological Apparatus
+
+- **Names:** in this preface and list the familiar forms are used; the translation of the book itself keeps the Armenian spellings.
+- **"Not the one spoken of here":** literally "not this Jason", that is, not the brother of Onias. "Of a priesthood that was none" (section 6) is one word, *ch'k'ahanayut'iwn*, "un-priesthood".
+- **Chapters:** the numbers 1–23 are the old Armenian sections. They stand as large letters in the margin of the text and do not agree with the fifteen modern chapters.
+- **Section 8 and 22:** the list says that they "cut off the head" of Andronicus, and that it was "Simon the Jew" who died in the ashes. In the text the first agrees with the Armenian of 4:38; the second is Menelaus the brother of Simon (13:3–8).
+- **Section 23, "his son-in-law":** a misreading of 14:24–25, where Nicanor only urges Judas to marry. "Went forward of his own will" is a cautious rendering of *ziwrovi ch'ogaw*: Razis took his own life (14:41–46).
+- **Scan:** pages 362 (right column) and 363 (left column) of the printed edition were read. In section 1 the page has *veray*, "for, over"; the digital text has *viray*, a slip. No other difference was found.

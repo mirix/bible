@@ -80,9 +80,9 @@ Save each translated chapter to `output_translation/<Book_Name>/Chapter_<XX>.md`
 --- 
   
 ## 8. Book-by-Book Session Pacing & Terminology Consistency
-- **Chapter-by-Chapter Execution:** Never attempt to translate or output more than **1–2 chapters in a single turn**. For long books (e.g., Genesis, Psalms, Isaiah, Gospels, Acts, Romans), process and write chapters sequentially (`Chapter_01.md`, `Chapter_02.md`, ...) one or two at a time until the entire book is saved in `output_translation/<Book_Name>/`.
+- **Pacing (changed by the user, December 2026):** the 1–2 chapter limit and the `/clear` between books are lifted; work straight through the whole Bible. Still load every chapter fresh from disk before translating it, and never translate from memory or from a summary. For long books (e.g., Genesis, Psalms, Isaiah, Gospels, Acts, Romans), process and write chapters sequentially (`Chapter_01.md`, `Chapter_02.md`, ...) one or two at a time until the entire book is saved in `output_translation/<Book_Name>/`.
 - **Book-Level Glossary Log (`output_translation/<Book_Name>/_glossary_notes.md`):** While working through a multi-chapter book, maintain a short `_glossary_notes.md` file in that book's output folder recording recurring proper names, key *Grabar* theological/institutional renderings, and notable *Arm1*/*Arm2* textual decisions so later chapters stay 100% consistent with Chapter 1.
-- **Session Reset Hygiene:** Each session covers **one book**. Once all chapters of a book are saved and verified, summarize any major textual findings briefly so the user can commit the book and run `/clear` before starting the next book.
+- **At the end of each book:** check that every chapter and verse is present (`python3 tools/check.py Genesis` lists gaps in verse numbers, Zohrab notes not cited, and missing Scan lines), bring `_glossary_notes.md` up to date, and go on to the next book. Commit only when the user asks.
 
 --- 
 
@@ -96,3 +96,39 @@ Save each translated chapter to `output_translation/<Book_Name>/Chapter_<XX>.md`
 - The SQLite database is stored compressed at `lexicon_db/morphologyLXX.sqlite.7z`.
 - Before running any `sqlite3` or Python lexical queries, unpack it once locally via `7z x lexicon_db/morphologyLXX.sqlite.7z -olexicon_db/` (the extracted `.sqlite` file is git-ignored so it will not bloat commits).
 
+### Note on tooling
+- There is a Python environment ../.bible in the parent directory that can be freely used to install any new modules required.
+- If system-wide tools are required, do not hesitate to ask.
+
+---
+
+## 9. Additions of December 2026 (these take precedence over older wording above)
+
+### A. Loading a chapter
+- `python3 tools/load.py Genesis 4` prints the Armenian chapter, Zohrab's footnotes to it, and every Greek and Syriac witness. `python3 tools/load.py Genesis intro` prints the Armenian introduction. `tools/books.py` holds the book names, order and output folders (`output_translation/OT_01_Genesis/`, `NT_01_Matthew/`, `AP_01_Sirach/`).
+- Introductions go in `Chapter_00_Introduction.md` of the book. They are later than the biblical text and are not evidence for it.
+
+### B. Zohrab's footnotes and signs
+- His footnotes are already in the digital text as `[1]`–`[13116]`. Use them for every chapter. *Ոմանք* = some copies, *Այլք* = others, *Բազումք* = many, *Յօրինակին* = in the base manuscript, *Ոսկան* = Oskan's 1666 edition.
+- A note's marker can sit on the wrong verse: note 21 is attached to Gen 3:12 but the printed page keys it to 3:21. If a note's words do not occur in its verse, find the verse where they do, and check the scan if doubt remains.
+- `※` is Origen's asterisk (Zohrab explains it in his preface): words added to the Greek from the Hebrew. Report it wherever it appears. Agreement with the Syriac under an asterisk is **not** *Arm1* evidence.
+- Agreement with the Syriac against Rahlfs can also come from other Greek manuscripts, which this project does not have. Say "agrees with the Syriac"; call it *Arm1* only when the wording itself is Syriac-like.
+
+### C. Scans
+- **Read the printed page of every chapter, without exception** (user's instruction). The digital texts contain transcription errors. `python3 tools/scan.py <scratch folder> 5 6` renders printed pages 5 and 6 (appendix: `a13`); look at them, compare them with the digital text, and follow the page where they differ. Check numbers, names, signs (`※`), verse numbers and footnotes with special care. The digital text sometimes puts the reading of a footnote into the text itself (4 Kingdoms 23:7, 23:8, 23:11): whenever a note repeats the words of its verse exactly, enlarge that place on the page. End each chapter's notes with a **Scan** line that says which pages were read and what differed. Never write that a page was read when it was not. This replaces the "only when a verse diverges" rule in §3 and §7A; OCR stays forbidden.
+- The Greek and Syriac files have no scans here. If a Greek or Syriac reading looks odd, say so instead of building on it.
+- Use `Zohrab_1805_OneVolume_1/2/3` first: they are the printing behind the digital text. PDF page = printed page + 16 (part 1), − 392 (part 2), − 648 (part 3, NT), + 188 (part 3, appendix). Opening pages of all books are in `output_translation/00_Front_Matter/_glossary_notes.md`.
+
+### D. Added witnesses
+- Greek second forms: `06a_Joshua_A`, `07a_Judges_A`, `27a_Daniel_Theodotion`, `73a_Bel_Theodotion`, `75a_Susanna_Theodotion`, `88a_Tobit_S`. Main Greek files now carry Rahlfs verse labels (letters included).
+- Syriac `OT_40`–`OT_58`: the books outside the Hebrew canon.
+- Syriac `NT_23`–`NT_27` (2 Peter, 2–3 John, Jude, Revelation) are a later version, not the original Peshitta. **Never** *Arm1* evidence.
+- `raw_sources/supplementary/`: Old Syriac Gospels (scans), Latin 4 Ezra, Euthaliana, Greek Acts of John.
+- `raw_sources/critical_editions/` (not in git): the large Cambridge Septuagint (Brooke–McLean, Genesis to Tobit), Field's Hexapla, Holmes–Parsons 3–5, Ceriani's facsimiles of the Peshitta codex 7a1 (whole Old Testament, 703 pages) and of the Syro-Hexapla (550 pages, the later books: Psalms to the Prophets; its margins carry Aquila, Symmachus and Theodotion). Read the pages as pictures. **Check the Cambridge apparatus before calling a reading Syriac or "not in the Greek".** 𝔄 = Armenian (𝔄-ed = Zohrab's text, 𝔄-codd = his notes); b, o, c₂, e₂ = "Lucianic"; A, c, x = often Hexaplaric (words added from the Hebrew); α′ σ′ θ′ = Aquila, Symmachus, Theodotion. Text page = PDF page + 646 (1_4), − 16 (2_1 Samuel), + 188 (2_2 Kings). Render: `pdftoppm -png -singlefile -gray -r 165 -x 120 -y 130 -W 1130 -H 1430 -f N -l N <pdf> <out>`.
+- `raw_sources/critical_editions/CATSS_lxxvar/` (not in git; non-commercial, never commit): Greek variants as text. `0-Explan.htm` and `0-betacode.txt` explain the format. Use it above all where the Cambridge edition stops: Job, Psalms (`3Poetic/`), Minor Prophets, Baruch, Lamentations, Letter of Jeremiah, part of Isaiah (`4Prophets/`), 1–2 Maccabees, Wisdom, Judith, Tobit (`5Apocrypha/`), 3–4 Maccabees (`new/`), 1 Esdras (`old/1esd.953`). Not covered: Chronicles, Proverbs, Ecclesiastes, Song, Jeremiah, Ezekiel, Daniel, Sirach.
+- The Dead Sea Scrolls are for comparison only and never decide a reading (user's instruction). The Syriac is not automatically the older witness either (see Deut 32:8).
+- What could not be obtained: `output_translation/00_Front_Matter/_sources_not_available.md`.
+- 3 Corinthians: the papyrus itself (Bodmer X) is in `raw_sources/Corinthians 3/` (scans) and `raw_sources/supplementary/3_Corinthians_Bodmer_X_transcription_from_scans.md` (transcription read from them, with the page order). Use these as the Greek witness. `3_Corinthians_Bodmer_X_UNVERIFIED.txt` does not reproduce the papyrus: never cite it.
+
+### E. Material Zohrab doubted
+- Everything he considered suspicious goes at the end of the appendix (`AP_*`) with a flag at the top of the file: `> **Flag:** ...reason...`. The user will decide later whether to keep it. This includes Revelation (his place for it: after Philemon) and Sirach.
