@@ -1,5 +1,5 @@
 Adapted from multiple sources, chiefly Zohrabian, Hovhannes, ed. Astuacašunčʿ matean hin ew nor ktakaranacʿ [Scriptures of the Old and New Testaments]. 4 vols. Venice: Press of San Lazzaro, 1805. 
-Modified by Adalamar Maganmann Noviocomgabala and Anthropic Claude Opus 5.6: translation into English. 
+Modified by Adalamar Maganmann Noviocomgabala (Adalamar.Maganmann@proton.me) and Anthropic Claude Opus 5.6: translation into English. 
 Distributed under CC BY-SA 4.0 (or a compatible license).
 
 Attribution-ShareAlike 4.0 International
