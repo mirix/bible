@@ -49,13 +49,13 @@ def parse(path, psalm=False):
         v = re.match(r"\*\*(\d+:\d+\w?)\*\*\s*(.*)$", l)
         if v:
             t = clean(v[2])
-            if psalm: t = re.sub(r"^((?:\*\([^)]*\)\*\s*)?\*[^*]*?)\s*\d+\.\*", r"\1*", t)
+            if psalm: t = re.sub(r"^((?:\*\([^)]*\)\*\s*)?\*[^*]*?)(?:\s*(?<=\. )Psalm)?\s*\d+\.\*", r"\1*", t)
             out.append(("v", v[1], t)); continue
         l = clean(re.sub(r"^\*\[[\d, –]+\]\*", "", l))
         if out and out[-1][0] == "v" and not l.startswith("*") and near:
             out[-1] = ("v", out[-1][1], out[-1][2] + "\n" + l)
         elif l:
-            if psalm: l = re.sub(r"\s*\d+\.\*$", "*", l)
+            if psalm: l = re.sub(r"(?:\s*(?<=\. )Psalm)?\s*\d+\.\*$", "*", l)
             out.append(("p", l))
     return out
 
@@ -81,8 +81,9 @@ def esther(ch):
 
 def book(k):
     d = f"{SRC}/{BOOKS[k]['out']}"; ch = []
-    for f in sorted(glob.glob(d + "/Chapter_*.md")):
-        n = int(re.search(r"Chapter_(\d+)", f)[1])
+    num = lambda f: int(re.search(r"Chapter_(\d+)", f)[1])
+    for f in sorted(glob.glob(d + "/Chapter_*.md"), key=lambda f: (num(f), f)):
+        n = num(f)
         if n: ch.append((n, parse(f, k == "Psalms")))
     if k == "Daniel": ch = [c for c in ch if c[0] == 13] + [c for c in ch if c[0] != 13]
     if k == "Esther": ch = esther(ch)

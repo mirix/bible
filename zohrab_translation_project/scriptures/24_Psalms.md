@@ -18,7 +18,7 @@
 
 ## Psalm 2
 
-*In the books of the Hebrews these two are under one number. Psalm*
+*In the books of the Hebrews these two are under one number.*
 
 **1** Why were the heathen in turmoil, and the peoples thought on vain things?
 
@@ -90,7 +90,7 @@
 
 ## Psalm 5
 
-**1** *To the end, for those allotted. Psalm*
+**1** *To the end, for those allotted.*
 
 **2** Put an ear to my words, Lord, and take my cry to mind.
 
@@ -202,7 +202,7 @@
 
 ## Psalm 9
 
-**1** *To the end, for the secrets of the son. Psalm*
+**1** *To the end, for the secrets of the son.*
 
 **2** I will thank you, Lord, with all my heart; I will tell all your wonders.
 
@@ -298,590 +298,6 @@
 
 **8** The Lord is righteous, he loves righteousness; his face sees uprightness.
 
-## Psalm 100
-
-**1** *Psalm to David.* In mercy and in justice I will praise you, Lord; I will say a psalm
-
-**2** and will take it to heart. A spotless way: until he comes to me. For I went in the spotlessness of my heart within my house.
-
-**3** I did not set before my eyes things of injustice; those who did apostasy I hated. He did not come near me
-
-**4** who was crooked in heart; the fool turned aside from me, and I took no care at all of him.
-
-**5** Whoever spoke in secret of his companion, him I drove far away. Whoever was proud with his eyes and greedy in heart, with him I did not even eat bread.
-
-**6** My eyes are on the faithful of the earth, that they may sit with me. Whoever went in a spotless way, he served me.
-
-**7** He did not dwell within my house who did pride; whoever spoke lawlessness did not prosper before my eyes.
-
-**8** Every morning I killed all the sinners of the earth; I will slay in the city of the Lord all who do lawlessness.
-
-## Psalm 101
-
-**1** *Prayer of the poor man. When he is weary, he pours out his requests before the Lord.*
-
-**2** Lord, hear my prayers; let my cry come to you.
-
-**3** Do not turn away your face from me. On the day of my affliction bend down your ear to me; on the day when I call to you, hear me quickly.
-
-**4** My days were spent like smoke, and my bones dried up like brushwood.
-
-**5** My heart was scorched like grass and withered; I forgot to eat my bread
-
-**6** at the voice of my groaning. My bone clung to my flesh;
-
-**7** I became like the pelican in the desert. I was like an owl in a ruin;
-
-**8** I watched, and I was like a sparrow alone on the roof.
-
-**9** Enemies reproached me every day, and those who praised me swore by me.
-
-**10** I ate ashes like bread, and mixed my drink with tears,
-
-**11** because of the wrath of your fury; for you raised me high and brought me low.
-
-**12** My days passed like a shadow, and I dried up like grass.
-
-**13** You, Lord, stand for ever, and your memory from generation to generation.
-
-**14** You shall rise and have pity on Zion; it is time to pity it, the hour has arrived.
-
-**15** Your servants were pleased with its stones, and they shall have pity on its dust.
-
-**16** The heathen shall fear your name, and all the kings of the earth your glory.
-
-**17** The Lord builds Zion, and he shall appear in his glory in it.
-
-**18** He looked upon the prayers of the lowly, and did not despise their requests.
-
-**19** Let this be written for another generation; the people which he has acquired shall praise the Lord.
-
-**20** He looked from the heights, from his holy place; the Lord looked from the heavens to the earth,
-
-**21** to hear the groaning of the prisoners, and to set free the sons of those condemned to death,
-
-**22** to tell in Zion the name of the Lord, and his praises in Jerusalem,
-
-**23** when the peoples gather together, and the kings, to serve the Lord.
-
-**24** He answered him in the way of his power: Tell me the fewness of my days,
-
-**25** and do not take me away in the half of my days; for from generation to generation are your years.
-
-**26** From the beginning, Lord, you established the foundations of the earth, and the heavens are the works of your hands.
-
-**27** They pass away, and you stand and remain for ever. All shall wear out like garments; like a cloak you shall change them, and they shall be changed.
-
-**28** But you are the very same, and your years do not pass.
-
-**29** The sons of your servants shall dwell in it, and their seed shall prosper for ever.
-
-## Psalm 102
-
-**1** *Psalm to David.* Praise the Lord, my soul, and all my bones, his holy name.
-
-**2** Praise the Lord, my soul, and do not forget all his gifts:
-
-**3** who atones for your sins, heals all your sicknesses;
-
-**4** who redeems your life from corruption, crowns you with mercy and pity;
-
-**5** who fills your desire with goodness: your youth shall be made new like the eagle's.
-
-**6** The Lord does mercies, and justice for all who are wronged.
-
-**7** The Lord showed his ways to Moses, and to the sons of Israel his will.
-
-**8** Pitying, merciful is the Lord, long-minded and of much mercy.
-
-**9** The Lord is not angry to the end, and does not keep a grudge for ever.
-
-**10** He did not do to us according to our sins, and did not repay us according to our lawlessness.
-
-**11** But as the heavens are high above the earth, so the Lord made strong his mercy over those who fear him.
-
-**12** As far as the east is from the west, so far has he put our lawlessnesses from us.
-
-**13** As a father pities his sons, so shall the Lord pity those who fear him.
-
-**14** For he knew what we were formed of, and he remembered that we are earth.
-
-**15** The days of man are like those of grass; like a flower of the field, so he flowers.
-
-**16** A wind breathes on him, and he is not, and his place appears no more.
-
-**17** But the mercy of the Lord is for ever and ever over those who fear him, and his righteousness is from sons to sons.
-
-**18** Those who keep his covenant remember his commandments and do them.
-
-**19** The Lord prepared the heavens as his throne; his kingdom rules over all.
-
-**20** Praise the Lord, all his angels, mighty in power, who do his word; hear the voice of his sayings.
-
-**21** Praise the Lord, all his powers, servants and doers of his will.
-
-**22** Praise the Lord, all his works; in every place is his lordship. Praise the Lord, my soul.
-
-## Psalm 103
-
-**1** *Psalm to David. On the creatures that make up the world.* Praise the Lord, my soul. Lord my God, you became very great. You put on thanksgiving and great splendour;
-
-**2** you threw light about you like a cloak; you stretched out the heavens like a tent,
-
-**3** and you roofed its upper rooms over with waters. Who sets his goings upon the clouds, and he walks upon the wings of the winds;
-
-**4** who made his angels spirits, and his servants a burning fire;
-
-**5** who made the earth firm upon its firmness, that it may not be shaken for ever.
-
-**6** The depths are its covering, like a garment; the waters shall stand upon the mountains.
-
-**7** At your rebuke they shall flee, and at the voice of your thunder they shall tremble.
-
-**8** They go up mountain-high and go down plain-low, to the place where you made them firm.
-
-**9** You set a boundary and they do not pass, and they turn no more to cover the earth.
-
-**10** You sent the springs through the ravines; the waters shall go between the mountains,
-
-**11** to give drink to all the beasts of the field; the wild asses shall be filled in their thirst.
-
-**12** There the birds of heaven shall make their nests, and from among the rocks shall give their voices.
-
-**13** He gives the mountains drink from his storehouses; the earth shall be filled with the fruit of his works.
-
-**14** You made grass sprout on the mountains, greenery for the service of men; you bring out bread from the earth;
-
-**15** wine makes glad, oil makes cheerful, and bread makes firm the heart of man.
-
-**16** The trees of the Lord shall be filled, and the cedars of Lebanon which you planted.
-
-**17** There the birds of heaven shall hatch their young, and the nest of the stork is their refuge.
-
-**18** The mountains are heights for the deer, and the rocks a refuge for the hares.
-
-**19** You made the moon for the times; the sun knew the hour of its setting.
-
-**20** You made darkness, and it became night; in it all the beasts of the forest go about.
-
-**21** The lion cubs roar and seize, and seek their food from God.
-
-**22** When the sun rises they gather, and lie down in their dens.
-
-**23** Man goes out to his works, and to the labours of his hands until evening.
-
-**24** How great are your works, Lord! You made everything with wisdom, and the earth was filled with your creatures.
-
-**25** This sea is great and wide; in it are creeping things without number, great beasts and small;
-
-**26** in it also ships go; the dragon which you formed, to play with it.
-
-**27** All wait for you, and you give them food in its time.
-
-**28** You give to them and they are fed; you open your hand, you feed all by your will.
-
-**29** You turn away your face from them, and they are troubled; you take the breath out of them, they fail and turn to earth.
-
-**30** You send your breath and create them, and you make new the face of the earth.
-
-**31** Let the glory of the Lord be for ever; the Lord shall be glad in his creatures.
-
-**32** He looks upon the earth and makes it tremble; he touches the mountains, and they shall smoke.
-
-**33** I will praise the Lord in my life, I will say a psalm to my God while I am.
-
-**34** May my praise be sweet to him, and I will be glad in the Lord.
-
-**35** Let sinners fail from the earth; let the ungodly be found in it no more. Praise the Lord, my soul.
-
-## Psalm 104
-
-**1** *Alleluia.* Give praise to the Lord and call on his name; tell his works among the heathen.
-
-**2** Praise him and say psalms to him; tell all his wonders,
-
-**3** and boast in his holy name. The hearts of those who seek the Lord shall be glad;
-
-**4** seek the Lord and be mighty; seek his face at every time.
-
-**5** Remember his wonders which he did, his marvels and the judgments of his mouth.
-
-**6** The seed of Abraham are his servants, the sons of Jacob his chosen ones.
-
-**7** He himself is the Lord our God; in all the earth are his judgments.
-
-**8** He remembered from eternity his covenant, and the word which he commanded for a thousand years,
-
-**9** the covenant which he set with Abraham, and his oath with Isaac.
-
-**10** He established to Jacob his command, and to Israel his covenant from eternity.
-
-**11** He says: To you I will give the land of Canaan, the portion of your inheritance.
-
-**12** For they were few in number, least and sojourners in it.
-
-**13** They passed from nation to nation, from a kingdom to another people.
-
-**14** He did not allow men to sin against them; he reproved kings because of them:
-
-**15** Do not come near my anointed ones, he says, and do not sin against my prophets.
-
-**16** He called a famine to their land; he broke all the strength of bread.
-
-**17** He sent a man before them; Joseph was sold into slavery.
-
-**18** They made his feet low in bonds, and his soul passed through irons,
-
-**19** until his word should come; and the word of the Lord tried him.
-
-**20** The king sent and loosed him; the ruler of the people let him go.
-
-**21** He set him as lord of his house, ruler over all his possessions,
-
-**22** to instruct their rulers like himself; and he shall make their old men wise.
-
-**23** Israel entered Egypt; Jacob sojourned in the land of Ham.
-
-**24** He made his people grow greatly, and made them stronger than his enemies.
-
-**25** He turned their hearts to hate his people, and to deal deceitfully with his servants.
-
-**26** He sent Moses his servant, and Aaron his chosen one.
-
-**27** He gave them the word of his signs, and his marvels in the land of Ham.
-
-**28** He sent darkness and made them dark, for they made his word bitter.
-
-**29** He turned their rivers into blood, and killed all their fish.
-
-**30** Frogs swarmed in their land, in the storerooms of their kings.
-
-**31** He spoke, and the dog-fly came, and gnats through all their borders.
-
-**32** He turned their rains into hail, and fire blazed in their land.
-
-**33** He struck their vines and their fig trees, and shattered all the trees of their borders.
-
-**34** He spoke, and the locust came, and the caterpillar, which had no number.
-
-**35** It ate all the grass of their land; it used up all the fruit of their fields.
-
-**36** He struck all the firstborn of the Egyptians, the beginning of all their labour.
-
-**37** He brought them out with gold and silver, and there was no sick man in their nation.
-
-**38** Egypt was glad at their going out, for the fear of the Lord fell upon them.
-
-**39** He spread a cloud to make a shade for them by day, and with fire he gave them light by night.
-
-**40** They asked, and quail came; and he filled them with the bread of heaven.
-
-**41** He struck the rock, and waters gushed out, and rivers went through waterless places.
-
-**42** He remembered his holy word, which was with Abraham his servant.
-
-**43** He brought out his people with exultation, and his chosen ones with gladness.
-
-**44** He gave them the lands of the heathen; he made them inherit the labours of the peoples,
-
-**45** that they may keep his testimonies and seek his laws.
-
-## Psalm 105
-
-**1** *Alleluia.* Give praise to the Lord, for he is sweet, for his mercy is for ever.
-
-**2** Who shall speak the powers of the Lord, who shall make all his praises heard?
-
-**3** Blessed are those who keep justice and do righteousness at every time.
-
-**4** Remember us, Lord, in your good pleasure for your people, and visit us with your salvation.
-
-**5** Let us see the sweetness of your chosen ones, let us be glad in the gladness of your nation, and let us boast in your inheritance.
-
-**6** We sinned with our fathers, we acted lawlessly and transgressed.
-
-**7** Our fathers in Egypt did not understand your wonders, and did not remember your many mercies. They angered you as they passed through the Red Sea.
-
-**8** He redeemed them for his name's sake, that they might know his powers.
-
-**9** He rebuked the Red Sea, and it dried up; he led them through the abysses as through a desert.
-
-**10** He gave them life from the hands of those who hated them, and redeemed them from the hands of their enemies.
-
-**11** The sea covered those who afflicted them, and not one of them survived.
-
-**12** They believed in his word, and sang his praise.
-
-**13** They made haste and forgot his works, and did not listen to his counsel.
-
-**14** They desired a desire in the desert, and tested God in the waterless place.
-
-**15** He gave them their requests; he sent fullness into their souls.
-
-**16** They angered Moses in the camp, and Aaron, the holy one of the Lord.
-
-**17** The earth opened and swallowed Dathan, and covered the camp of Abiron.
-
-**18** Fire was kindled in their gatherings, and a flame consumed the sinners.
-
-**19** They made a calf at Horeb and worshipped an image,
-
-**20** and exchanged their glory for the likeness of a calf that eats grass.
-
-**21** They forgot God who gave them life, who did great things in Egypt,
-
-**22** his wonders in the land of Ham, and his terror upon the Red Sea.
-
-**23** He said that he would slay them, if Moses the chosen one had not stood before him. He turned to the Lord and made his wrath pass, that they might not be slain.
-
-**24** They dishonoured the desired land, and did not believe his word.
-
-**25** They murmured in their camps, and did not hear the voice of the Lord.
-
-**26** He raised his hand over them, to strike them in the desert,
-
-**27** to scatter their seed among the heathen, to scatter their seed through the lands.
-
-**28** They were defiled with Beelphegor; they ate what was sacrificed and what was dead.
-
-**29** They angered him with their works; he multiplied the breaking upon them.
-
-**30** Then Phinehas stood in the midst, he atoned, and the death was stopped;
-
-**31** it was counted to him for righteousness, from generation to generation, for ever.
-
-**32** They angered him at the waters of Contradiction; Moses was tormented because of them,
-
-**33** for they made his spirit bitter. He gave command with his lips,
-
-**34** and they did not slay the nations of which the Lord had told them.
-
-**35** They mingled with the heathen and learned their works;
-
-**36** they served their idols, and it became a stumbling-block to them.
-
-**37** They sacrificed their sons and daughters to demons,
-
-**38** and shed spotless blood, the blood of their sons and daughters, whom they sacrificed to the idols of Canaan.
-
-**39** The earth was drenched with their blood and was defiled by their works, for they were unchaste in their goings.
-
-**40** The Lord was angry with fury at his people, and he greatly loathed his inheritance.
-
-**41** He gave them over into the hands of the heathen; those who hated them ruled them,
-
-**42** and their enemies afflicted them, and they were made low under their hands.
-
-**43** Many times he redeemed them, and they made him bitter with their counsels, and were bent down by their lawlessness.
-
-**44** The Lord looked upon their afflictions, when he heard the voice of their prayers.
-
-**45** He remembered his covenant, and repented according to his great mercy;
-
-**46** he gave them over to pity before all their captors.
-
-**47** The Lord our God redeemed us and gathered us from the heathen. We will give praise to your holy name, and boast in your praises.
-
-**48** Blessed is the Lord God of Israel for ever and ever; and all the people shall say: So be it, so be it.
-
-## Psalm 106
-
-**1** *Alleluia.* Give praise to the Lord, for he is sweet, for his mercy is for ever.
-
-**2** Let the redeemed of the Lord say it, whom he redeemed from the hands of the enemy. From all the lands he gathered them,
-
-**3** from the east and from the west, from the north and from the sea.
-
-**4** They went astray in the desert, on a waterless way; they did not find a city to dwell in.
-
-**5** They were hungry and thirsty, and their souls grew faint in them.
-
-**6** They cried to the Lord in their affliction; from their distresses he redeemed them.
-
-**7** He led them on a straight way, that they might go to the city of their dwelling.
-
-**8** Let the sons of men give praise to the Lord for his mercies, for his wonders.
-
-**9** For he filled hungry souls, and satisfied needy souls with good.
-
-**10** Those who sat in darkness and in the shadows of death were bound by poverty as in irons,
-
-**11** for they made the word of God bitter, and angered the counsel of the Most High.
-
-**12** Their hearts were made low by pains; they grew weak, and there was no one who helped them.
-
-**13** They cried to the Lord in their affliction; from their distresses he brought them out.
-
-**14** He redeemed them from darkness and from the shadows of death, and tore apart their bonds.
-
-**15** Let the sons of men give praise to the Lord for his mercies, for his wonders.
-
-**16** For he shattered the gates of bronze, and broke to pieces the bars of iron.
-
-**17** He helped them on the way of lawlessnesses, for because of their sins they were made very low.
-
-**18** Their hearts loathed all food; they came near to the gates of death.
-
-**19** They cried to the Lord in their affliction; from their distresses he saved them.
-
-**20** He sent his word and healed them, and redeemed them from their corruption.
-
-**21** Let the sons of men give praise to the Lord for his mercies, for his wonders.
-
-**22** Let them offer him the offering of praise, and tell his works with exultation.
-
-**23** Those who went down to the sea in ships, and did works in many waters,
-
-**24** they saw the works of the Lord, and his wonders in the depths of the abysses.
-
-**25** He spoke, and wind and storm arose, and its waves were lifted high.
-
-**26** They went up to the heavens and went down to the abysses, and their souls wasted away in them.
-
-**27** They were troubled, they were shaken like drunken men, and all their wisdom sank.
-
-**28** They cried to the Lord in their affliction; from their distresses he gave them life.
-
-**29** He turned the storm into air, and its waves ceased;
-
-**30** they were glad that they ceased, and he led them to the harbour of their will.
-
-**31** Let the sons of men give praise to the Lord for his mercies, for his wonders.
-
-**32** Let them make him high in the gatherings of the peoples, and praise him on the seats of the old men.
-
-**33** For he turned rivers into dry land, and the courses of waters into thirsty land.
-
-**34** He made the fruitful land into salt marshes, because of the evil of those who dwell in it.
-
-**35** He made the desert into pools of water, and the thirsty land into courses of waters.
-
-**36** He made the hungry dwell in it, and they built a city to dwell in.
-
-**37** They ploughed fields and planted vineyards, and made fruit of their harvest.
-
-**38** He blessed them, and they grew very many; and their beasts did not grow few.
-
-**39** They themselves grew few and were tormented, by the affliction of evils and by distress.
-
-**40** Dishonour came upon their rulers; he made them go astray in a desert, and not on a way.
-
-**41** He helped the needy in their poverty; he led their nation like sheep.
-
-**42** The upright shall see and be glad, and all lawlessness shall shut its mouth.
-
-**43** Who is wise, to keep this, and to take to heart the mercies of the Lord?
-
-## Psalm 107
-
-**1** *Praise of psalms, to David.*
-
-**2** My heart is ready, God, my heart is ready, to praise and to say psalms to you with my glory.
-
-**3** Awake, my glory, awake with psalms and with praise, and I will awake at dawn.
-
-**4** I will give you praise among the peoples, Lord, and I will say a psalm to you among the nations.
-
-**5** Great up to the heavens became your mercy; up to the clouds is your truth.
-
-**6** Be high up to the heavens, God; in all the earth is your glory.
-
-**7** As your beloved ones were saved, give life with your right hand, and hear us.
-
-**8** God spoke from his holiness: I will be high, I will divide Shechem, and I will measure out the valleys of the Tents.
-
-**9** Mine is Gilead, and mine is Manasseh; Ephraim is the strengthener of my head. Judah is my king,
-
-**10** and Moab the basin of my hope. To Edom I will direct my goings, and to me the foreigners became obedient.
-
-**11** Who shall take me to the fortified city, or who shall lead me as far as Edom?
-
-**12** Is it not you, God, who rejected us? And you did not go out, God, with our armies.
-
-**13** Give us help in affliction, for vain is the salvation of man.
-
-**14** By God we shall do acts of power, and he shall put our enemies to shame.
-
-## Psalm 108
-
-**1** *To the end. Psalm to David.*
-
-**2** God of my praise, do not be silent, for the mouth of the sinner, the mouth of the deceitful, has opened over me. They spoke of me with deceitful tongues,
-
-**3** and with words of hatred they besieged me. They fought with me without cause;
-
-**4** in exchange for my love they betrayed me, but I stood in prayer.
-
-**5** They repaid me evil in exchange for good, hatred in exchange for my love.
-
-**6** Set a sinner over him; Satan shall stand at his right hand.
-
-**7** From his judgment he shall come out condemned, and his prayers shall turn to sin.
-
-**8** His days shall be few, and another shall take his office of overseer.
-
-**9** His sons shall be orphans, and his wife a widow.
-
-**10** They shall slip and be moved from place to place; his sons shall be beggars, and shall go out from their dwelling.
-
-**11** The lender shall search all that he has; strangers shall seize his labours.
-
-**12** Let no helper be found for him, and let no one have mercy on his orphans.
-
-**13** His sons shall come to destruction, and his name shall be wiped out from the generation.
-
-**14** The sins of his father shall be remembered before the Lord, and the sins of his mother shall not be wiped out,
-
-**15** and they shall be before the Lord at every time.
-
-**16** His memory shall be destroyed from the earth, because he did not remember to do mercy.
-
-**17** He pursued a poor man and needy, to kill one who is lowly in heart.
-
-**18** He loved curses, and they shall come to him; he did not want blessing, and it shall be far from him. He put on curses like a garment; they shall enter like water into his belly, like oil into his bones.
-
-**19** They shall be to him like the garment that he puts on, like the belt that he always wears about his waist.
-
-**20** This is the work of those who spoke evil of me before the Lord, and who spoke evil things about my soul.
-
-**21** But you, Lord, Lord, deal with me according to your name, for your mercy is sweet. Redeem me,
-
-**22** for I am poor and needy. My heart was troubled within me,
-
-**23** and I failed like a shadow as I slipped away, and was shaken off like the locust.
-
-**24** My knees grew weak from fasting, and my flesh was changed by oil.
-
-**25** I became a reproach to them; they saw me and shook their heads.
-
-**26** Help me, Lord my God, and redeem me according to your mercy.
-
-**27** They shall know that this is your hand, and that you, Lord, did this.
-
-**28** They curse, and you shall bless. Those who have risen against me shall bear shame, but your servant shall be glad in you.
-
-**29** They shall put on shame who spoke evil of my soul, and they shall throw their shame about them like a double cloak.
-
-**30** But I will greatly give praise to the Lord with my mouth; in the midst of many I will praise you,
-
-**31** for he stood at the right hand of the needy, to redeem me from those who pursue my soul.
-
-## Psalm 109
-
-**1** *To the end. Psalm to David.* The Lord said to my Lord: Sit at my right hand, until I set your enemies as a footstool of your feet.
-
-**2** The Lord shall send you a rod of power from Zion, and you shall rule in the midst of your enemies.
-
-**3** With you is for me the beginning of the days of power; in the splendour of your saints, from the womb, before the morning star, I begot you.
-
-**4** The Lord swore, and will not repent: You are a priest for ever, according to the order of Melchizedek;
-
-**5** and the Lord is at your right hand. He shall break kings to pieces on the day of wrath;
-
-**6** he judges the heathen and makes the blows many, and he shall break to pieces the heads of many on the earth.
-
-**7** He shall give brooks to drink on the way; therefore he shall also raise heads high.
-
 ## Psalm 11
 
 **1** *To the end, over the Eighth. Psalm to David.*
@@ -902,600 +318,6 @@
 
 **9** Round about the ungodly go; according to your height you shall make great the sons of men.
 
-## Psalm 110
-
-**1** *Alleluia.* I will give praise to you, Lord, with my whole heart. In the counsels of the upright, among the peoples,
-
-**2** great are the works of the Lord, and in everything his will is searched out.
-
-**3** Thanksgiving and splendour are his works; his righteousness remains for ever and ever.
-
-**4** He made a memory of his wonders for the upright; merciful, pitying is the Lord;
-
-**5** he gives food to those who fear him. He remembered from eternity his covenant,
-
-**6** the power of his works he commanded to his people,
-
-**7** to give them the inheritance of the heathen; and the works of his hands are righteousness and justice.
-
-**8** Faithful in everything are his commandments, made firm for ever and ever, made with truth and uprightness.
-
-**9** The Lord sent redemption to his people; he commanded from eternity his covenant; holy and terrible is his name.
-
-**10** The beginning of prudence is the fear of the Lord; good is the wisdom of all who do it, and his praise remains for ever and ever.
-
-## Psalm 111
-
-**1** *Alleluia. On repentance. Of Haggai and Zechariah.* Blessed is the man who fears the Lord, for he greatly loves his commandments.
-
-**2** Mighty on the earth shall be his seed, and the generation of the upright shall be blessed.
-
-**3** Glory and greatness are in his house; his righteousness remains for ever and ever.
-
-**4** Light has dawned in the darkness for the upright; merciful, pitying and righteous is the Lord.
-
-**5** The sweet man has mercy and lends; he orders his word in judgment,
-
-**6** for he shall not be shaken for ever.
-
-**7** The righteous shall be an eternal memory; he shall not fear an evil report. His heart is ready to hope in God.
-
-**8** His heart is made firm, and he shall not fear, until he looks upon his enemies.
-
-**9** He scattered and gave to the poor; his righteousness remains for ever and ever, and his horn shall be high with glory.
-
-**10** The sinner shall see and be angry; he shall gnash his teeth and melt, and the desire of the sinners shall perish.
-
-## Psalm 112
-
-**1** *Alleluia.* Praise the Lord, you children, and praise the name of the Lord.
-
-**2** Let the name of the Lord be blessed from now on and for ever.
-
-**3** From the east to the setting of the sun the name of the Lord is blessed.
-
-**4** The Lord is high over all the nations, and in the heavens is his glory.
-
-**5** Who is like the Lord our God, who dwells in the heights,
-
-**6** and sees the lowly from the heavens to the earth?
-
-**7** He raises the poor from the earth, and makes high the wretched from the dunghills.
-
-**8** He seats them as rulers with the rulers of his people.
-
-**9** He makes the barren woman dwell in the house glad of heart, like a mother rejoicing in sons.
-
-## Psalm 113
-
-**1** *Alleluia.* In the going out of Israel from Egypt, of the house of Jacob from the people of the foreigners:
-
-**2** Judea became his holy place, and Israel his dominion.
-
-**3** The sea saw and fled, and the Jordan turned back.
-
-**4** The mountains exulted like rams, and the hills like lambs of the ewes.
-
-**5** What is it to you, sea? What did you see, and fled? Or you, Jordan, why did you turn back?
-
-**6** Mountains, exult like rams, and hills, like lambs of the ewes!
-
-**7** Before the Lord the earth was shaken, before the God of Jacob,
-
-**8** who turned the rock into streams of water, and the flint into springs.
-
-**9** Not to us, Lord, not to us, but to your name give glory, for your mercy and your truth.
-
-**10** Let them never say among the heathen: Where is their God?
-
-**11** Our God is in the heavens and on the earth; everything that he willed he also did.
-
-**12** The idols of the heathen are gold and silver, the handiwork of the sons of men.
-
-**13** They have a mouth and do not speak; they have eyes and do not see.
-
-**14** They have ears and do not hear; they have nostrils and do not smell.
-
-**15** They have hands and do not touch; they have feet and do not go; and there is no sound in their throats.
-
-**16** Like them shall be those who made them, all who have hoped in them.
-
-**17** The house of Israel hoped in the Lord; he is their helper, their receiver.
-
-**18** The house of Aaron hoped in the Lord; he is their helper, their companion.
-
-**19** Those who fear the Lord hoped in the Lord; he is their helper and redeemer.
-
-**20** The Lord remembered us and blessed us; the Lord blessed the house of Israel; the Lord blessed the house of Aaron.
-
-**21** The Lord blessed those who fear him, the small and the great.
-
-**22** The Lord shall add to you, to you and to your sons.
-
-**23** You are blessed by the Lord, who made the heavens and the earth.
-
-**24** The heavens of heavens are the Lord's, and this earth he gave to the sons of men.
-
-**25** It is not the dead who shall praise you, nor all those who go down to Hades;
-
-**26** but we, the living, will praise the Lord, from now on and for ever.
-
-## Psalm 114
-
-**1** *Alleluia.* I loved, for the Lord shall hear the voice of my prayers.
-
-**2** He bent down his ear to me, and I in my days called to him.
-
-**3** The pangs of death went around me, and the distresses of Hades found me. I found affliction and anguish,
-
-**4** and I called the name of the Lord: O Lord, redeem my soul!
-
-**5** Merciful and righteous is the Lord our God; he has mercy
-
-**6** and keeps the children, the Lord. I was made low, and the Lord gave me life.
-
-**7** Turn back, my soul, to your rest, for the Lord helped you.
-
-**8** He redeemed my soul from death, my eyes from tears, my feet from stumbling;
-
-**9** I will be pleasing before the Lord in the land of the living.
-
-## Psalm 115
-
-**10** *Alleluia.* I believed, wherefore I also spoke, and I was made very low.
-
-**11** I said in my amazement: Every man is false.
-
-**12** What shall I give in repayment to the Lord for everything that he gave me?
-
-**13** I will receive the cup of salvation, and I will call the name of the Lord.
-
-**14** I will give my prayers to the Lord before all his people.
-
-**15** Precious before the Lord is the death of his saints.
-
-**16** O Lord, I am your servant, a servant and the son of your maidservant.
-
-**17** You cut my bonds; to you I will offer the offering of praise, and I will call the name of the Lord.
-
-**18** I will give my prayers to the Lord before all his people,
-
-**19** in the courts of the house of the Lord, and in the midst of you, Jerusalem.
-
-## Psalm 116
-
-**1** *Alleluia.* Praise the Lord, all you nations; boast of him, all you peoples.
-
-**2** His mercy shall be strong over us; the truth of the Lord shall remain for ever.
-
-## Psalm 117
-
-**1** *Alleluia.* Give praise to the Lord, for he is good, for his mercy is for ever.
-
-**2** Let the house of Israel say that he is good, for his mercy is for ever.
-
-**3** Let the house of Aaron say that his mercy is for ever.
-
-**4** Let those who fear the Lord say that he is good, for his mercy is for ever.
-
-**5** In affliction I called to the Lord, and he heard me in a wide room.
-
-**6** The Lord is my helper, and I shall not fear; what shall man do to me?
-
-**7** The Lord is my helper, and I shall look upon my enemies.
-
-**8** It is good to hope in the Lord rather than to hope in men;
-
-**9** it is good to hope in the Lord rather than to hope in rulers.
-
-**10** All the nations went around me, and by the name of the Lord I overcame them.
-
-**11** Going around they went around me, they besieged me together, and by the name of the Lord I defeated them.
-
-**12** They went around me like bees; they were kindled, they blazed like thorns in the fire, and by the name of the Lord I drove them away.
-
-**13** When I was pushed I staggered and came near to falling; and my Lord received me.
-
-**14** The Lord is my power and my help, and he became salvation to me.
-
-**15** The voice of exultation, of salvation, is in the dwellings of the righteous.
-
-**16** The right hand of the Lord did power; the right hand of the Lord made me high; the right hand of the Lord did power.
-
-**17** I shall not die, but I shall live, and I will tell the works of the Lord.
-
-**18** The Lord instructed me with instruction, and did not give me over to death.
-
-**19** Open to me the gates of righteousness, that I may enter by them and give praise to the Lord.
-
-**20** This is the gate of the Lord, and the righteous enter by it.
-
-**21** I will give praise to you, Lord, for you heard me, and you became salvation to me.
-
-**22** The stone which the builders dishonoured, this became the head of the corner.
-
-**23** This came from the Lord, and it is wonderful before our eyes.
-
-**24** Today is the day which the Lord made; come, let us exult and be glad in it.
-
-**25** O Lord, redeem! O Lord, lead!
-
-**26** Blessed are you who come in the name of the Lord; and we blessed you from the name of the Lord.
-
-**27** The Lord our God appeared to us; make feasts of gladness early, up to the corners of the altar.
-
-**28** You are my God, I will give praise to you; you are my God, and I will make you high. I will give praise to you, Lord, for you heard me, and you became salvation to me.
-
-**29** Give praise to the Lord, for he is good, for his mercy is for ever.
-
-## Psalm 118
-
-**1** *Alleluia.* Blessed are the spotless on the way, and those who go in the laws of the Lord.
-
-**2** Blessed are those who search out his testimony; with their whole heart they shall seek him.
-
-**3** It is not those who do lawlessness who shall go in his ways.
-
-**4** You commanded your commandments, for me to keep greatly.
-
-**5** Oh that my ways were made to prosper, for me to keep your righteous ordinances!
-
-**6** Then I would not be ashamed, when I take heed to your commandments.
-
-**7** I will give praise to you, Lord, in uprightness of my heart, as I learn the judgments of your righteousness.
-
-**8** I kept your judgments; do not leave me to the uttermost.
-
-**9** By what shall a young man make his ways straight, but by keeping your words?
-
-**10** With my whole heart I sought you; do not drive me away from your commandments.
-
-**11** In my heart I hid your words, so that I may not sin against you.
-
-**12** Blessed are you, Lord; teach me your righteous ordinances.
-
-**13** With my lips I will tell all the judgments of your mouth.
-
-**14** In the ways of your testimonies I was cheerful, as in all greatness.
-
-**15** I took thought for your commandments, and I took heed to your ways.
-
-**16** I spoke of your judgments, and did not forget your words.
-
-**17** Repay your servant, that I may live and keep your words.
-
-**18** Awaken my eyes, and I will look upon the wonders of your laws.
-
-**19** I am a stranger on the earth; do not hide your commandments from me.
-
-**20** My soul longed, as I desired your judgments at every time.
-
-**21** You rebuked the proud; cursed are those who turned aside from your commandments.
-
-**22** Put away from me reproach and scorn, for I sought your testimonies.
-
-**23** For rulers sat and spoke evil of me; but your servant was thinking on your judgments.
-
-**24** For your testimonies were my talk, and my counsels your righteousness.
-
-**25** My soul came near to the dust; Lord, make me live according to your word.
-
-**26** I will tell you my ways, and you heard me; teach me your righteous ordinances.
-
-**27** In the ways of your righteous ordinances make me wise, and I will search out your wonders.
-
-**28** My soul was sleepless from weariness; make me firm in your words.
-
-**29** Put the ways of sins away from me, and in your laws have mercy on me.
-
-**30** I chose the ways of your truth, and I did not forget your judgments.
-
-**31** I came near to your testimonies; Lord, do not put me to shame.
-
-**32** I ran on the ways of your commandments, for you made a wide room for my heart.
-
-**33** Make me one who knows the law, Lord, in the ways of your judgments, and I will seek it at every time.
-
-**34** Make me wise, and I will search out your laws, and keep them with my whole heart.
-
-**35** Lead me in the paths of your commandments, for in them I took pleasure.
-
-**36** Bend down my heart to your testimonies, and not to greed.
-
-**37** Turn my eyes, that I may not see vanity; in your ways make me live.
-
-**38** Make your word firm to your servant, in the fear of you.
-
-**39** Take from me the reproach which I also supposed, for your judgments are sweet.
-
-**40** Behold, I desired your commandments; in your righteousness make me live.
-
-**41** Let your mercy come upon me, Lord, and your salvation according to your word.
-
-**42** I will give an answer to those who reproach me with words, for I hoped in your words.
-
-**43** Do not take away from my mouth the word of truth altogether, for I hoped in your judgments.
-
-**44** I kept your laws at every time, for ever and ever.
-
-**45** I went in a wide room, for I sought your commandments.
-
-**46** I spoke your testimonies before kings, and was not ashamed.
-
-**47** I thought on your commandments, which I loved.
-
-**48** I lifted up my hands to your commandments, which I loved, and I thought on your righteousness.
-
-**49** Remember the word of your servant, in which you also made me hope.
-
-**50** This shall comfort me in my lowliness, for your word made me live.
-
-**51** The proud did injustice to me exceedingly, but I did not turn aside from your laws.
-
-**52** I remembered your judgments from of old, Lord, and was comforted.
-
-**53** Sadness took hold of me from the sinners, and those who left your laws.
-
-**54** Worthy of praise are your judgments to me, in the place of my sojourning.
-
-**55** I remembered your name in the night, Lord, and kept your laws.
-
-**56** This became for me a way into life, for I sought your righteous ordinances.
-
-**57** You are my portion, Lord; I said that I would keep your laws.
-
-**58** I entreated your face with my whole heart; have mercy on me according to your word.
-
-**59** I thought on my ways, and turned my feet to your testimonies.
-
-**60** I made ready and was not troubled, for I kept your commandments.
-
-**61** The cords of sins were wrapped about me, but I did not forget your laws.
-
-**62** In the middle of the night I rose to give praise to you, Lord, because of your judgments and righteousness.
-
-**63** I was a partaker with all who fear you, who have kept your commandments.
-
-**64** With your mercy, Lord, the earth was filled; teach me your righteous ordinances.
-
-**65** You did sweetness with your servant, Lord, according to your word.
-
-**66** Teach me sweetness, instruction and knowledge, for I believed in your commandments.
-
-**67** Before I was made low I sinned; because of this I kept your words greatly.
-
-**68** You are sweet, Lord, and by your sweetness teach me your righteous ordinances.
-
-**69** The injustices of the proud grew many against me; but I searched out your commandments with my whole heart.
-
-**70** Their hearts curdled like milk, but I spoke of your laws.
-
-**71** It is good for me that you made me low, that I might learn your righteous ordinances.
-
-**72** Good to me are the laws of your mouth, more than thousands of gold and silver.
-
-**73** Your hands made me and formed me; make me wise, and I will learn your commandments.
-
-**74** Those who fear you shall see me and be glad, for I hoped in your words.
-
-**75** I knew, Lord, that your judgments are in righteousness; justly you made me low.
-
-**76** Let there be mercy to comfort me, your servant, according to your word.
-
-**77** Let your pities come to me and I shall live, for your laws were my talk.
-
-**78** Let the proud be ashamed, who did injustice to me without cause; but I will take thought for your commandments.
-
-**79** Let those who fear you instruct me, and those who know your testimonies.
-
-**80** Let my heart be spotless in your righteousness, that I may not be ashamed.
-
-**81** My soul yearned for your salvation, for I hoped in your words.
-
-**82** My eyes waited for your word; I said: When shall he comfort me?
-
-**83** I became like a wineskin in the frost, for I did not forget your righteous ordinances.
-
-**84** How many are the days of your servant? When will you do judgment for me on my pursuers?
-
-**85** The lawless told me counsels, but not such as your laws.
-
-**86** All your commandments are true; in vain they pursued me; help me.
-
-**87** A little more, and they would have destroyed me from the earth; but I did not leave your commandments.
-
-**88** According to your mercy make me live, and I will keep the testimonies of your mouth.
-
-**89** For ever, Lord, your word stands in the heavens;
-
-**90** from generation to generation is your truth. You made the earth firm; it stands and remains.
-
-**91** By your command the day remains, for everything is your servant.
-
-**92** If your laws had not been my talk, I would surely long ago have been lost in my lowliness.
-
-**93** I did not ever forget your righteous ordinances, for by them you made me live.
-
-**94** I am yours, and make me live, for I sought your righteous ordinances.
-
-**95** Sinners waited for me, to destroy; for I took your testimonies to mind.
-
-**96** Of every completion I saw the end; your commandments are a very wide room to me.
-
-**97** How I loved your laws! Daily they were my talk.
-
-**98** You made me wiser than my enemies in your commandments, for they were mine for ever.
-
-**99** I became wiser than every teacher of mine, for your testimonies were my talk.
-
-**100** I became wiser than my elders, for I searched out your commandments.
-
-**101** I held back my feet from all ways of the evil, so that I may keep your words.
-
-**102** I did not turn aside from your judgments, for you made me one who knows the law.
-
-**103** How sweet to my palate are your words, more than honey to my mouth!
-
-**104** Having understood by your commandments, I hated every way of the evil, for you made me one who knows the law.
-
-**105** A lamp is your word to my feet, and it gives light to my paths.
-
-**106** I swore and made it firm, that I will keep all the judgments of your righteousness.
-
-**107** I was made exceedingly low; Lord, make me live according to your word.
-
-**108** Be pleased, Lord, with the will of my mouth, and teach me your judgments.
-
-**109** My soul is in your hands at every time, and I did not forget your laws.
-
-**110** Sinners set a snare for me; I did not stray from your commandments.
-
-**111** I inherited your testimonies for ever, for it is the exultation of my heart.
-
-**112** I bent down my heart to do your righteous ordinances for ever, for the sake of recompense.
-
-**113** I hated the lawless, and I loved your laws.
-
-**114** You are my helper and redeemer, and I hoped in your words.
-
-**115** Be away from me, you evil ones, and I will search out the commandments of my God.
-
-**116** Help me according to your word and make me live, and do not put me to shame in my hope.
-
-**117** Help me and save me, and I will think on your judgments at every time.
-
-**118** You dishonoured all who became rebels to your righteous ordinances, for their counsels are in injustice.
-
-**119** I counted as transgressors all the sinners of the earth; because of this I loved your commandments.
-
-**120** Nail my body with the fear of you, for I shall be greatly afraid of your judgments.
-
-**121** I did judgment and righteousness; do not give me over into the hands of those who afflict me.
-
-**122** Receive your servant for good, that the proud may not weary me.
-
-**123** My eyes waited for your salvation, Lord, and for the words of your righteousness.
-
-**124** Do with your servant according to your mercy; teach me your righteous ordinances.
-
-**125** I am your servant; make me wise, and I will know your testimonies.
-
-**126** It is time to serve the Lord; they made your laws void.
-
-**127** Because of this I loved your commandments more than all gold and topaz.
-
-**128** All your commandments went well for me, for I hated the ways of the evil.
-
-**129** Wonderful are your testimonies; because of that my soul searched them out.
-
-**130** The revealing of your words is full of light, and makes children wise.
-
-**131** I opened my mouth and took in breath; my soul longed for your commandments.
-
-**132** Look upon me and have mercy on me, according to the judgment of those who love your name.
-
-**133** Make my ways straight for me according to your word, and let not all sins rule over me.
-
-**134** Redeem me from the slander of men; I will keep your commandments.
-
-**135** Make your face appear to your servant, and teach me your righteous ordinances.
-
-**136** Streams of water came down from my eyes, for they did not keep your laws.
-
-**137** You are righteous, Lord, and your judgments are upright.
-
-**138** You commanded the righteousness of your testimonies, and they are very true.
-
-**139** Zeal for you wore me out, for my enemies forgot your words.
-
-**140** Your words are very choice, and your servant loved them.
-
-**141** I am a child, scorned, and I did not forget your righteous ordinances.
-
-**142** Your righteousness is a righteousness for ever, and your laws are true.
-
-**143** Affliction and distresses found me, and your commandments were my talk.
-
-**144** Your testimonies are in righteousness for ever; make me wise and make me live.
-
-**145** I called to you with my whole heart; hear me, Lord, for I sought your righteous ordinances.
-
-**146** I cried to you; and redeem me, and I will keep your testimonies.
-
-**147** I rose early, before the time, and cried; and I hoped in your words.
-
-**148** My eyes were early in the morning, for me to speak your words.
-
-**149** Hear my voice, Lord, according to your mercy; Lord, in your judgments make me live.
-
-**150** My pursuers brought lawlessness near to me, for they went far from your judgments.
-
-**151** You are near, Lord, and all your commandments are true.
-
-**152** From the beginning I knew it from your testimonies, that you made them firm for ever.
-
-**153** See my lowliness and redeem me, for I did not forget your laws.
-
-**154** Judge my judgment and redeem me, and according to your word make me live.
-
-**155** Salvation is far from sinners, for they did not keep your judgments.
-
-**156** Your pities are many, Lord, and according to your judgments make me live.
-
-**157** Many are those who pursue and afflict me; I did not turn aside from your testimonies.
-
-**158** I looked upon the merciless and wasted away, for they did not keep your commandments.
-
-**159** See that I loved your commandments; Lord, by your mercy make me live.
-
-**160** The beginning of your words is truth; for ever are all the judgments of your righteousness.
-
-**161** Rulers pursued me in vain, and my heart was afraid of your words.
-
-**162** I exulted in your words, like one who finds much spoil.
-
-**163** I hated sins and dishonoured them, and I loved your laws.
-
-**164** Seven times in the day I will praise you, because of your judgments and your righteousness.
-
-**165** Great peace is to those who love your laws, and there is no stumbling in them.
-
-**166** I waited for your salvation, Lord, and I loved your commandments.
-
-**167** My soul kept your testimonies, and loved them greatly.
-
-**168** I kept your commandments and your testimonies, for all my ways are before you.
-
-**169** Let my requests come near before you, Lord; according to your word make me wise.
-
-**170** Let my prayers enter before you, Lord, and by your word redeem me.
-
-**171** My lips shall pour out your praises, when you teach me your righteous ordinances.
-
-**172** My tongue shall speak your words, for all your commandments are in righteousness.
-
-**173** Let your hand be there to make me live, for I chose your commandments.
-
-**174** I desired your salvation, Lord, and your laws were my talk.
-
-**175** My soul shall live, and I will praise you, and your judgments shall help me.
-
-**176** I went astray like a lost sheep; seek your servant, for I did not forget your commandments.
-
-## Psalm 119
-
-**1** *Praises of the steps.* In my affliction I called to the Lord, and he heard me.
-
-**2** The Lord redeemed my soul from the lips of the deceitful and from the evil tongue.
-
-**3** What shall be given to you, or what shall be added to you, deceitful tongue?
-
-**4** As the arrows of a mighty man, when they are dipped in burning coals of oak.
-
-**5** Woe is me, for my sojourning became long; I dwelt in the tents of Kedar. Many times my soul dwelt
-
-**6** with those who hated peace. I was a peacemaker; when I spoke, they fought with me.
-
 ## Psalm 12
 
 **1** *To the end. Psalm to David.* Until when, Lord, do you forget me, to the uttermost? Until when do you turn away your face from me?
@@ -1509,160 +331,6 @@
 **5** Let my enemy not say: I overcame him, or let my afflicters exult because I was shaken.
 
 **6** I, Lord, hoped in your mercies; my heart exulted in your salvation. I will bless the Lord, my benefactor.
-
-## Psalm 120
-
-**1** *Praises of the steps.* I lifted up my eyes to the mountains, from where help shall come to me.
-
-**2** Help shall come to me from the Lord, who made the heavens and the earth.
-
-**3** Do not give your foot to shaking, and let your keeper not slumber,
-
-**4** as he neither slumbers nor goes to sleep, the keeper of Israel.
-
-**5** The Lord shall keep you, and the Lord shall receive you with his right hand.
-
-**6** The sun shall not harm you by day, nor the moon by night.
-
-**7** The Lord shall keep you from all evil; the Lord shall keep your soul.
-
-**8** The Lord shall keep your coming in and your going out, from now on and for ever.
-
-## Psalm 121
-
-**1** *Praises of the steps.* I was glad at those who said to me: Let us go to the house of the Lord.
-
-**2** Our feet had come and stood at your gates, Jerusalem.
-
-**3** Jerusalem, built as a city, and its dwelling round about it.
-
-**4** There the tribes went up, the tribes of the Lord, the testimonies of Israel, to give praise to the name of the Lord.
-
-**5** There the thrones of judgment are set, thrones set in the house of David.
-
-**6** Ask for the peace of Jerusalem, for its building up, you who love it.
-
-**7** Let there be peace in your power, building up in your strong towers.
-
-**8** For the sake of my brothers and my companions I spoke peace; for your sake
-
-**9** and for the sake of the house of the Lord our God we sought good for you.
-
-## Psalm 122
-
-**1** *Praises of the steps.* To you, Lord, I lifted up my eyes, who dwell in the heavens.
-
-**2** As the eyes of servants are on the hands of their lords, as the eyes of a maidservant on the hands of her lady, so are our eyes on you, Lord our God, until you have mercy upon us.
-
-**3** Have mercy on us, Lord, have mercy on us, for we were greatly filled with scorn.
-
-**4** Still more our souls were filled with the reproaches of those who reproach us, with the scorn of the proud.
-
-## Psalm 123
-
-**1** *Praises of the steps.* If the Lord had not been with us, said Israel,
-
-**2** if the Lord had not been with us, when men rose up against us,
-
-**3** they wanted to swallow us alive. When they were angry with fury against us,
-
-**4** then surely even the waters would have drowned us.
-
-**5** Our souls passed through torrents; our souls passed through unceasing waters.
-
-**6** Blessed is the Lord, who did not give us as a prey to their teeth.
-
-**7** Our souls were saved like a sparrow from the snare of the hunters. Their snares were shattered, and we were saved.
-
-**8** Help is to us from the name of the Lord, who made the heavens and the earth.
-
-## Psalm 124
-
-**1** *Praises of the steps.* Whoever hopes in the Lord is like Mount Zion; he who dwells in Jerusalem shall not be shaken for ever.
-
-**2** Mountains are round about it, and the Lord is round about his people, from now on and for ever.
-
-**3** The Lord does not leave the rod of sinners on the lots of the righteous, and the righteous shall not stretch out their hands to lawlessness.
-
-**4** The Lord does good to the good, and to those who are upright in heart.
-
-**5** But those who are crooked with plunder the Lord leads away with those who do lawlessness. Peace upon Israel.
-
-## Psalm 125
-
-**1** *Praises of the steps.* When the Lord turned back the captivity of Zion, we too became comforted.
-
-**2** Then our mouths were filled with joy, and our tongues with exultation. Then they shall say among the heathen: The Lord did great things with them.
-
-**3** The Lord did great things in his dealing with us, and we became joyful.
-
-**4** Turn back our captivity, Lord, like the torrents from the south.
-
-**5** Those who ploughed with tears shall reap with exultation.
-
-**6** Going they went and wept, who took up and carried their seeds. Coming they shall come and exult, who take up and bring their sheaves.
-
-## Psalm 126
-
-**1** *Praises of the steps.* If the Lord does not build the house, its builders laboured in vain. If the Lord does not keep the city, its keepers are sleepless for nothing.
-
-**2** It is in vain for you to rise early. Rise now, before you have fallen asleep, you who eat the bread of pains.
-
-**3** At the time when he gives sleep to his beloved ones: sons are the inheritance of a man; they are his reward, that is, the fruit of his belly.
-
-**4** Like arrows in the hands of a mighty man, so are the sons of those who were shaken off.
-
-**5** Blessed is he who filled his desire from them; and they shall not be ashamed when their enemies speak with them at the gate.
-
-## Psalm 127
-
-**1** *Praises of the steps.* Blessed are all who fear the Lord and go in his ways.
-
-**2** You shall eat the labours of your hands; blessed are you, and it shall be well.
-
-**3** Your wife is like a beautiful vine in the corners of your house; your sons are like young olive plants round about your table.
-
-**4** So shall every man be blessed who fears the Lord.
-
-**5** The Lord shall bless you from Zion. And you shall see the good in Jerusalem all the days of your life.
-
-**6** You shall see the sons of your sons. Peace upon Israel.
-
-## Psalm 128
-
-**1** *Praises of the steps.* Many times they fought with me from my childhood, said Israel;
-
-**2** many times they fought with me from my childhood, and they did not overcome me.
-
-**3** Sinners struck my back; for long they did their lawlessnesses.
-
-**4** The Lord is righteous; he breaks the neck of sinners.
-
-**5** All those who hate Zion shall be ashamed and turned back.
-
-**6** They shall be like the grass of the roofs, which dried up before it had come to hand,
-
-**7** with which the reaper did not fill his hand, nor he who gathered the sheaves his bosom.
-
-**8** And all those who passed by near them did not say: The blessing of the Lord is with you, and we blessed you from the house of the Lord.
-
-## Psalm 129
-
-**1** *Praises of the steps.* From the depths I called to you, Lord;
-
-**2** Lord, hear my voice. Let your ears be there to hear the voice of my prayers.
-
-**3** If you keep my lawlessnesses, Lord, Lord, Lord, who can stand before you?
-
-**4** For from you is expiation. For your name's sake I waited, Lord;
-
-**5** my soul waited for your word, my soul hoped in the Lord.
-
-**6** From the morning watch until evening, in the morning watch,
-
-**7** Israel hoped in the Lord. From the Lord is mercy, and great is the redemption from him,
-
-**8** and he redeems Israel from all its afflictions.
 
 ## Psalm 13
 
@@ -1680,284 +348,6 @@
 
 **7** Oh that he would give from Zion the salvation of Israel! When the Lord turns back the captivity of his people, Jacob shall exult, and Israel shall be joyful.
 
-## Psalm 130
-
-**1** *Praises of the steps.* Lord, my heart was not made high, and my eyes did not wander. I did not go with the great, nor with those who were more wonderful than I.
-
-**2** But I was made low, like a child weaned from the breast of his mother, and his turning back to the same. But if I made my soul proud, so shall the repayment be to my soul.
-
-**3** Israel hoped in the Lord, from now on and for ever.
-
-## Psalm 131
-
-**1** *Praises of the steps.* Remember, Lord, David and all his meekness,
-
-**2** as he swore to the Lord and vowed to the God of Jacob:
-
-**3** I will not enter under the roof of my house, I will not go up to the beds of my rest,
-
-**4** I will not give sleep to my eyes, or slumber to my eyelids,
-
-**5** or rest to my sides, until I find a place for a dwelling of the Lord God of Jacob.
-
-**6** Behold, we heard of it in Ephratha, and we found it in the plains of the woods.
-
-**7** Let us enter under his roof, let us worship in the place where his feet have stood.
-
-**8** Arise, Lord, to your rest, you and the covenants of your holiness.
-
-**9** Your elders shall put on righteousness, and your saints shall exult with exultation.
-
-**10** For the sake of David your beloved, do not turn away your face from your anointed.
-
-**11** The Lord swore to David in truth, and did not lie to him: From the fruit of your belly I will seat one on your throne,
-
-**12** if your sons keep my laws, and my testimonies which I will teach them. Their sons shall sit on your throne for ever and ever.
-
-**13** The Lord took pleasure in Zion, and chose to dwell in it.
-
-**14** He says: This is my rest for ever and ever; in it I dwelt, for I took pleasure in it.
-
-**15** I will bless its game with blessing, and I will fill its poor with bread.
-
-**16** I will clothe its priests with salvation, and its saints shall exult with exultation.
-
-**17** There I will make a horn dawn in David; I will make ready a lamp for my anointed.
-
-**18** I will clothe his enemies with shame, but upon him my holiness shall flower.
-
-## Psalm 132
-
-**1** *Praises of the steps.* What is good or what is lovely, but that brothers dwell together?
-
-**2** Like oil that comes down on the head and on the beard of Aaron; from the beard it comes down to the hem of his garment.
-
-**3** Like the dew that falls from Hermon upon Mount Zion. There the Lord made ready the blessing, and life for ever.
-
-## Psalm 133
-
-**1** *Praises of the steps.* Here bless the Lord, all you servants of the Lord, who stand in the house of the Lord, in the courts of our God.
-
-**2** By night lift up your hands to the holy place, and bless the Lord.
-
-**3** The Lord shall bless you from Zion, he who made the heavens and the earth.
-
-## Psalm 134
-
-**1** *Alleluia.* Bless the name of the Lord; bless the Lord, you servants of the Lord,
-
-**2** who stand in the house of the Lord, in the courts of the house of our God.
-
-**3** Bless the Lord, for he is good; say a psalm to his name, for he is sweet.
-
-**4** The Lord chose Jacob for himself, and Israel as his inheritance.
-
-**5** I knew that the Lord is great, and that the Lord is greater than all idols.
-
-**6** Everything that the Lord willed he also did, in the heavens and on the earth, in the seas and in all the depths.
-
-**7** He brings up clouds from the ends of the earth; he made his lightnings into rain, and he brings out winds from his storehouses.
-
-**8** Who struck all the firstborn of the Egyptians, from man to beast.
-
-**9** He sent his signs and wonders into your midst, Egypt, upon Pharaoh and upon all his armies.
-
-**10** Who struck many nations, and slew mighty kings:
-
-**11** Sihon king of the Amorites, Og king of Bashan, and all the kingdoms of the Canaanites.
-
-**12** He gave their land as an inheritance, an inheritance to Israel his people.
-
-**13** Lord, your name is for ever; Lord, your memory is from generation to generation.
-
-**14** The Lord judges his people, and is comforted in his servants.
-
-**15** The idols of the heathen are silver and gold, the handiwork of the sons of men.
-
-**16** There is a mouth, and they do not speak; there are eyes, and they do not see.
-
-**17** There are ears, and they do not hear; and there is no breath in their mouths.
-
-**18** Like them shall be those who made them, and all who have hoped in them.
-
-**19** House of Israel, bless the Lord; house of Aaron, bless the Lord.
-
-**20** Let the house of Levi bless the Lord; you who fear the Lord, bless the Lord.
-
-**21** Blessed is the Lord from Zion, he who dwells in Jerusalem.
-
-## Psalm 135
-
-**1** *Alleluia.* Give praise to the Lord, for he is good, for his mercy is for ever.
-
-**2** Give praise to the God of gods, for his mercy is for ever.
-
-**3** Give praise to the Lord of lords, for his mercy is for ever.
-
-**4** He alone did great wonders, for his mercy is for ever.
-
-**5** He made the heavens with his wisdom, for his mercy is for ever.
-
-**6** He made the earth firm upon the waters, for his mercy is for ever.
-
-**7** He alone made the great lights, for his mercy is for ever.
-
-**8** He made the sun as ruler of the day, for his mercy is for ever.
-
-**9** He made the moon and the stars as rulers of the night, for his mercy is for ever.
-
-**10** He struck the land of the Egyptians with its firstborn, for his mercy is for ever.
-
-**11** And he brought out Israel from its midst, for his mercy is for ever.
-
-**12** With a high hand and with his mighty arm, for his mercy is for ever.
-
-**13** He cleft the great sea and divided it into two parts, for his mercy is for ever.
-
-**14** And he made Israel pass through its midst, for his mercy is for ever.
-
-**15** He drowned Pharaoh and his armies in the Red Sea, for his mercy is for ever.
-
-**16** He brought out his people into the desert, for his mercy is for ever.
-
-**17** Who struck great kings, for his mercy is for ever.
-
-**18** And slew mighty kings, for his mercy is for ever.
-
-**19** Sihon king of the Amorites, for his mercy is for ever.
-
-**20** Og king of Bashan, for his mercy is for ever.
-
-**21** He gave their land as an inheritance, for his mercy is for ever.
-
-**22** An inheritance to Israel his servant, for his mercy is for ever.
-
-**23** The Lord remembered us in our lowliness, for his mercy is for ever.
-
-**24** And he redeemed us from the hands of our enemies, for his mercy is for ever.
-
-**25** Who gives food to all the living, for his mercy is for ever.
-
-**26** Give praise to the heavenly God, for his mercy is for ever.
-
-## Psalm 136
-
-**1** *To David. Through Jeremiah. Unmarked among the Hebrews.* By the rivers of the Babylonians, there we sat and wept, when we remembered Zion there.
-
-**2** In the midst of their willows we hung up our instruments.
-
-**3** There our captors asked us for words of praise; those who led us away pressed us and said: Sing praise to us from the praise of Zion.
-
-**4** But how shall we sing the praises of the Lord in a foreign land?
-
-**5** If I forget you, Jerusalem, let my right hand forget me.
-
-**6** Let my tongue cleave to my palate, if I do not remember you, if I do not sing first of you, Jerusalem, the beginning of my gladness.
-
-**7** Remember, Lord, the sons of Edom in the days of Jerusalem, who said: Tear down, tear down, until you bring it to the foundation!
-
-**8** Wretched daughter of the Babylonians, blessed is he who repaid you the repayment that you repaid us.
-
-**9** Blessed is he who took hold of your children and struck them against a rock.
-
-## Psalm 137
-
-**1** *Psalm to David.* I will give praise to you, Lord, with my whole heart; before the angels I will say a psalm to you. Because you heard the words of my mouth,
-
-**2** I will worship toward your holy temple, and I will give praise to your name for the sake of your mercy and truth. You made your holy name great in everything.
-
-**3** On the day when I call to you, hear me quickly, and you shall make powers many in my soul.
-
-**4** All the kings of the earth shall give praise to you, Lord, for they heard the words of your mouth,
-
-**5** and they shall praise your ways. Great is the glory of the Lord;
-
-**6** the Lord is high: he sees the low; the high he knows from afar.
-
-**7** If I go in the midst of afflictions, you shall make me live, away from the anger of the enemy. You stretched out your hand, and your right hand saved me,
-
-**8** and the Lord shall repay with me. Lord, your mercy is for ever; do not overlook the works of your hands.
-
-## Psalm 138
-
-**1** *To the end. To David, a psalm.* Lord, you tested me and knew me;
-
-**2** you knew my sitting down and my rising up.
-
-**3** You understood my thoughts from afar; my paths and my lots you searched out,
-
-**4** and all my ways you saw beforehand, for there is no deceit on my tongue.
-
-**5** Behold, you, Lord, knew my last things and my first; you formed me and laid your hand upon me.
-
-**6** The knowledge of you became too wonderful for me; it grew strong, and I cannot stand up to it.
-
-**7** Where shall I go from your spirit, and from your face where shall I flee?
-
-**8** If I go up to the heavens, you are there; and if I go down to Hades, there too you are near.
-
-**9** If I take my wings at morning and dwell at the edges of the sea,
-
-**10** yet there too your hand shall guide me, and your right hand shall receive me.
-
-**11** I said: Darkness, then, has perhaps covered me, or night, in place of the light of my delight.
-
-**12** The darkness is not dark from you, and the night shall be bright like the day; and its darkness is like its light.
-
-**13** You possessed my kidneys, and you received me from my mother's womb.
-
-**14** I will give praise to you, Lord, for you are fearful and wonderful; wonderful are your works, and my soul knew it greatly.
-
-**15** My bone was not hidden from you, which you made in secret, nor the force of my strength in the lowest parts of the earth.
-
-**16** Your eyes saw my unmade parts, and in your book all were written. By day they went astray, and there was no one to guide them.
-
-**17** Your friends became very honourable to me, God, and their rulers grew very strong.
-
-**18** I counted them, and they multiplied beyond the sand; I awoke, and now I am with you.
-
-**19** If you kill the sinners, God – men of blood, turn away from me!
-
-**20** In strife and in envy they shall take your cities in vain.
-
-**21** Did I not hate those who hate you, Lord, and waste away over your enemies?
-
-**22** With perfect hatred I hated them, and they became enemies to me.
-
-**23** Test me, God, and know my heart; search me and know my paths,
-
-**24** and see whether there are lawlessnesses in my ways, and guide me in your ways for ever.
-
-## Psalm 139
-
-**1** *To the end. Psalm to David.*
-
-**2** Deliver me, Lord, from the wicked man; from the unjust man save me.
-
-**3** They planned lawlessness in their hearts; all the day they made ready for war.
-
-**4** They sharpened their tongues like the serpent, and the venom of vipers is under their lips.
-
-**5** Keep me, Lord, from the hands of the sinner, and from the wicked man save me. They planned to stop my steps;
-
-**6** the proud hid a snare for me. They stretched cords, a snare for my feet; around my paths they set a stumbling block for me.
-
-**7** I said: Lord God, you are mine; give ear, Lord, to the voice of my prayers.
-
-**8** Lord, Lord, power of my salvation, shelter of my head on the day of war!
-
-**9** Do not hand me over, Lord, to the desire of sinners; when they plan against me, do not strike me down for nothing. Let them never be lifted up, and let their plans not be fulfilled.
-
-**10** The end of their ending, the labour of their lips, shall cover them.
-
-**11** You shall cast upon them coals of fire; you shall overthrow them; from their miseries they shall not be able to live.
-
-**12** The man of tongue shall not prosper on the earth; the sinful man his own evils shall hunt to destruction.
-
-**13** I knew that the Lord does judgment for the poor, and justice for the needy.
-
-**14** The righteous shall give thanks to your name; the upright shall dwell before your face.
-
 ## Psalm 14
 
 **1** *To the end. Psalm to David.* Lord, who shall stand in your tent, or who shall dwell on your holy mountain?
@@ -1969,264 +359,6 @@
 **4** despised before him is the evildoer. He glorifies those who fear the Lord; he swears to his neighbour and does not lie.
 
 **5** He does not give his silver for hire; he does not take a bribe over judgments. He who shall do this, let him not be shaken for ever.
-
-## Psalm 140
-
-**1** *Psalm to David.* Lord, I called to you, and hear me; look to the voice of my prayers when I call to you.
-
-**2** Let my prayers be straight like incense before you, Lord; the lifting up of my hands, an evening sacrifice.
-
-**3** Set, Lord, a guard to my mouth, and the strong door of my lips,
-
-**4** and let my heart not turn aside to words of wickedness, to plead the pleas of sins with men who work lawlessness. I did not become a partner of their chosen ones.
-
-**5** Let the righteous man instruct me with mercy, and rebuke me; let the oil of the sinner not anoint my head,
-
-**6** and my prayers are according to his will. Their judges were swallowed up near the rock;
-
-**7** they shall hear my words, for they are sweet. Like the thickness of soil that is spread upon the earth,
-
-**8** their bones were scattered near Hades. To you, Lord, Lord, are my eyes; in you I hoped; do not take the spirit out of me.
-
-**9** Keep me from the snare that was hidden for me, from the stumbling block of those who work lawlessness.
-
-**10** Sinners shall fall into his nets; I am alone, until I pass by.
-
-## Psalm 141
-
-**1** *Understanding. To David. A prayer, at the time when he was in the cave.*
-
-**2** With my voice I called to the Lord; with my voice I begged the Lord.
-
-**3** I spread out my prayers before the Lord, and I will tell my afflictions before him.
-
-**4** When my spirit fainted away from me, you, Lord, knew my paths; on the way by which I went a snare was hidden for me.
-
-**5** I looked on the right hand and saw, and there was no one who knew me; my flight was lost to me, and there was no one who sought my soul.
-
-**6** I cried to you, Lord, and said: You are my hope and my portion in the land of the living.
-
-**7** Look, Lord, upon my prayers, for I became very low; deliver me from my persecutors, for they became mightier than I.
-
-**8** Lord, bring my soul out of prison; I give thanks to your name. Your righteous wait for me until you repay me.
-
-## Psalm 142
-
-**1** *Psalm to David, at the time when Absalom his son persecuted him.* Lord, hear my prayers; give ear to my requests in your truth. Hear in your righteousness,
-
-**2** and do not come in as an accuser with your servant, for no flesh is justified before you.
-
-**3** The enemy persecuted my soul; he brought my life down to the earth;
-
-**4** he made me sit in darkness like the dead of all ages. My spirit grew weary in me, and my heart was troubled in me.
-
-**5** I remembered the first days; I pondered in all your works; on the creatures of your hands I thought,
-
-**6** and I lifted up my hands to you. My soul is thirsty for you, like the earth.
-
-**7** Hear me quickly, Lord, for my spirit has fainted away from me. Do not turn your face from me; I shall become like those who go down into the pit.
-
-**8** Make me hear your mercies in the morning, for in you, Lord, I hoped. Show me the way by which I shall go, for to you, Lord, I lifted up my soul.
-
-**9** Save me from my enemies, Lord, for I made you my refuge. Teach me to do your will, for you are my God.
-
-**10** Your good spirit shall guide me in a straight land. For your name's sake, Lord, you shall make me live in your righteousness;
-
-**11** you shall bring my soul out of affliction. In your mercy you shall destroy my enemies;
-
-**12** you shall make all those perish who afflict my soul, for I am your servant.
-
-## Psalm 143
-
-**1** *To David. Against Goliath.* Blessed is the Lord my God, who taught my hands for war, and my fingers for battle.
-
-**2** My mercy and my refuge, my helper and my Saviour; my refuge, and I hope in him, who makes the peoples obedient under me.
-
-**3** Lord, who is man, that you appeared to him, or the son of man, that you count him for anything?
-
-**4** Man became like vanity, and his days passed like a shadow.
-
-**5** Lord, make the heavens low, and come down; touch the mountains, and they shall smoke.
-
-**6** Flash your lightnings and trouble them; send your arrows and scatter them.
-
-**7** Send your hand from the heights, and save me from many waters, and from the hands of the sons of strangers,
-
-**8** whose mouths spoke vanity, and their right hand is a right hand of sins.
-
-**9** God, with a new praise I will praise you; on the ten-stringed psaltery I will say a psalm to you,
-
-**10** who gives salvation to our kings, who will save David his servant. From the evil sword save me, and deliver me,
-
-**11** and from the hands of the sons of strangers, whose mouths spoke vanity, and their right hand is a right hand of sins;
-
-**12** whose sons, like a new plant, are firm from their childhood; their daughters are adorned and decked in the likeness of a temple.
-
-**13** Their storehouses are full and pour over into one another; their flocks bear many young, and multiply in their goings,
-
-**14** and their fields are fat. There is no breach in their fence, and no outcry in their open places.
-
-**15** So I will call blessed the people for whom this is so; rather, blessed is the people whose God is the Lord.
-
-## Psalm 144
-
-**1** *Psalm of praises, to David.* (*alef*) I lift you high, my God and my King, and I bless your name for ever and for ever and ever.
-
-**2** (*beth*) Every day I will bless you, and I will extol your name for ever and for ever and ever.
-
-**3** (*gamel*) Great is the Lord, and greatly praised, and of his greatness there is no measure.
-
-**4** (*daleth*) Generations and generations shall extol your works, and tell of your powers.
-
-**5** (*he*) They shall speak of the majesty of the glory of your holiness, and tell of your wonders.
-
-**6** (*waw*) They shall say the power of your dread, and tell of your greatnesses.
-
-**7** (*zayin*) They shall pour out the memory of your great sweetness, and exult in your righteousness.
-
-**8** (*heth*) Compassionate, merciful is the Lord, longsuffering and of great mercy.
-
-**9** (*teth*) Sweet is the Lord to all, and his compassion is upon all his creatures.
-
-**10** (*yodh*) All your works shall give praise to you, Lord, and your saints shall bless you.
-
-**11** (*kaph*) They shall say the glory of your kingdom, and tell of your powers,
-
-**12** (*lamedh*) to make known to the sons of men your power, the glory, the majesty of your kingdom.
-
-**13** (*mem*) Your kingdom is a kingdom of all ages, and your lordship is from generation to generation. (*nun*) Faithful is the Lord in all his words, and righteous he is in all his works.
-
-**14** (*samekh*) The Lord makes firm all who stumble, and sets up all who are fallen.
-
-**15** (*ayin*) The eyes of all hope in you, and you give them food in season. You give to them, and they eat;
-
-**16** (*pe*) you open your hand, and fill all with sweetness by your will.
-
-**17** (*tsade*) Righteous is the Lord in all his ways, and holy he is in all his works.
-
-**18** (*qoph*) Near is the Lord to all who call to him, to all who call to him in truth.
-
-**19** (*resh*) The Lord does the will of those who fear him; he hears their prayers and makes them live.
-
-**20** (*shin*) The Lord keeps all who love him, and all sinners the Lord destroys.
-
-**21** (*taw*) My mouth shall speak the praises of the Lord; every living thing shall bless his holy name for ever and for ever and ever.
-
-## Psalm 145
-
-**1** *Alleluia. Of Haggai and Zechariah.*
-
-**2** Praise the Lord, my soul. I will praise the Lord in my life; I will say a psalm to my God as long as I am.
-
-**3** Do not hope in princes, in the sons of men, for there is no salvation in them.
-
-**4** The spirit shall go out of them, and they shall turn back again to dust, and on that day all their thoughts shall perish.
-
-**5** Blessed is he to whom the Lord God of Jacob is a helper, and his hope is in the Lord God,
-
-**6** who made the heavens and the earth, the sea and all that is in them.
-
-**7** He keeps the truth for ever, and does justice for those who are robbed. He gives bread to the hungry,
-
-**8** and the Lord looses those who are bound. The Lord opens the eyes of the blind and sets up the fallen; the Lord loves the righteous;
-
-**9** the Lord keeps the strangers. The orphans and the widows the Lord receives, and he destroys the ways of the ungodly.
-
-**10** The Lord shall reign for ever, your God, Zion, from generation to generation.
-
-## Psalm 146
-
-**1** *Alleluia. Of Haggai and Zechariah.* Praise the Lord, for he is good; with psalms let praise be sweet to our God.
-
-**2** The Lord builds Jerusalem, and gathers the scattered of Israel.
-
-**3** He heals broken hearts, and binds up all their wounds.
-
-**4** He counts the multitude of the stars, and calls them all by name.
-
-**5** Great is our Lord, and great is his power; of his wisdom there is no limit.
-
-**6** The Lord receives the meek, and makes the proud low, down to the earth.
-
-**7** Praise the Lord with thanksgiving, say a psalm to him with praise.
-
-**8** He clothed the heavens with clouds; he made his rain ready for the earth. He made grass grow on the mountains, and green things for the service of men.
-
-**9** It is he who gives the beasts their food, and the young of the ravens that call to him.
-
-**10** Not in the powers of the horse did the Lord take pleasure, and not with the thighs of the mighty man was he pleased;
-
-**11** but the Lord was pleased with those who fear him, and with those who hope in his mercy.
-
-## Psalm 147
-
-**12** *Alleluia. Of Haggai and Zechariah.* Extol the Lord, Jerusalem, and praise your God, Zion;
-
-**13** for he strengthened the bars of your gates, and blessed your sons in you;
-
-**14** who set your borders in peace, and filled you with the fatness of wheat;
-
-**15** who sends his word to the earth: swiftly run his commands.
-
-**16** He lays down snow like wool, and he scattered mist like dust.
-
-**17** He casts down ice like crumbs; before his cold who can stand?
-
-**18** He sends his word and melts them; the winds shall blow, and the waters shall go.
-
-**19** He tells his word to Jacob, his righteousness and judgments to Israel.
-
-**20** Not so did the Lord do to all the nations, and his judgments he did not make known to them.
-
-## Psalm 148
-
-**1** *Alleluia. Of Haggai and Zechariah.* Praise the Lord from the heavens, praise him from the heights.
-
-**2** Praise him, all his angels; praise him, all his powers.
-
-**3** Praise him, sun and moon; praise him, all stars and light.
-
-**4** Praise him, heavens of heavens; and you waters that are above the heavens, praise the name of the Lord.
-
-**5** For he spoke, and it came to be; he commanded, and it was made firm.
-
-**6** He set them in order for ever and ever; he gave a command, and it does not pass away.
-
-**7** Praise the Lord from the earth, dragons and all deeps,
-
-**8** fire and hail, snow and ice, wind and storm, which do his word;
-
-**9** mountains and all hills, fruit-bearing trees and all cedars;
-
-**10** wild beasts and all cattle, creeping things and all winged birds;
-
-**11** kings of the earth and their armies, princes and all judges of the earth;
-
-**12** young men and virgins, old men and children, praise the name of the Lord. His name alone was lifted high;
-
-**13** praise is his in the heavens and on the earth. The Lord makes high the horn of his people,
-
-**14** a praise for all his saints, for the sons of Israel, the people that is near to the Lord.
-
-## Psalm 149
-
-**1** *Alleluia. Of Haggai and Zechariah.* Praise the Lord with a new praise; his praise is in the assemblies of the saints.
-
-**2** Israel was glad in its Maker; the sons of Zion shall exult in their King.
-
-**3** They shall praise his name with praise; with psalms and praise they shall say a psalm to him.
-
-**4** The Lord is pleased with his holy people, and lifts the meek high in salvation.
-
-**5** The saints shall boast in glory, and exult in their rest,
-
-**6** and lift God high with their mouths. Two-edged swords are in their hands,
-
-**7** to take repayment from the heathen, a rebuke to all peoples;
-
-**8** to bind their kings with bonds, their mighty men with an iron shackle;
-
-**9** to do among them the judgment that is written. This is the glory in all his saints.
 
 ## Psalm 15
 
@@ -2249,38 +381,6 @@
 **9** Because of this my heart was joyful, and my tongue exulted; and still my body too shall dwell in hope.
 
 **10** For you will not leave my soul in Hades, and will not give your holy one to see corruption. You showed me your ways of life; you filled me with the joy of your face, from the sweetness of the beauty of your right hand, until the uttermost.
-
-## Psalm 150
-
-**1** *Alleluia.* Praise God in his holiness; praise him in the firmness of his power.
-
-**2** Praise him in his power; extol him in his great majesty.
-
-**3** Praise him with the voice of praise; praise him with psalms and praise.
-
-**4** Praise him with exultation; extol him with gladness.
-
-**5** Praise him with sweet words; praise him with a voice that is heard. Praise him with the voice of thanksgiving.
-
-**6** All spirits, praise the Lord.
-
-## Psalm 151
-
-*This psalm is by David's own hand, outside the number; at the time when he went out as champion against Goliath, before Saul.*
-
-**1** I was small among my brothers, and the youngest in my father's house; I pastured my father's sheep.
-
-**2** My hands made psalteries, and my fingers put together an instrument of praise.
-
-**3** And now, who shall tell this to my Lord? The Lord of all himself shall hear everything:
-
-**4** he who sent his angel, and took me up from the flock of my father's sheep, and anointed me with the anointing of his oil.
-
-**5** My brothers were beautiful and tall, and the Lord was not pleased with them.
-
-**6** I went out to meet the foreigner, and I cursed his idols.
-
-**7** I drew the sword from him and cut off his head, and I took away the reproach from the sons of Israel.
 
 ## Psalm 16
 
@@ -5377,3 +3477,1903 @@
 **4** Enter through his gates with thanksgiving, and with praise through his courts. Give praise to the Lord, and praise his name.
 
 **5** The Lord is sweet, his mercy is for ever; from generation to generation is his truth.
+
+## Psalm 100
+
+**1** *Psalm to David.* In mercy and in justice I will praise you, Lord; I will say a psalm
+
+**2** and will take it to heart. A spotless way: until he comes to me. For I went in the spotlessness of my heart within my house.
+
+**3** I did not set before my eyes things of injustice; those who did apostasy I hated. He did not come near me
+
+**4** who was crooked in heart; the fool turned aside from me, and I took no care at all of him.
+
+**5** Whoever spoke in secret of his companion, him I drove far away. Whoever was proud with his eyes and greedy in heart, with him I did not even eat bread.
+
+**6** My eyes are on the faithful of the earth, that they may sit with me. Whoever went in a spotless way, he served me.
+
+**7** He did not dwell within my house who did pride; whoever spoke lawlessness did not prosper before my eyes.
+
+**8** Every morning I killed all the sinners of the earth; I will slay in the city of the Lord all who do lawlessness.
+
+## Psalm 101
+
+**1** *Prayer of the poor man. When he is weary, he pours out his requests before the Lord.*
+
+**2** Lord, hear my prayers; let my cry come to you.
+
+**3** Do not turn away your face from me. On the day of my affliction bend down your ear to me; on the day when I call to you, hear me quickly.
+
+**4** My days were spent like smoke, and my bones dried up like brushwood.
+
+**5** My heart was scorched like grass and withered; I forgot to eat my bread
+
+**6** at the voice of my groaning. My bone clung to my flesh;
+
+**7** I became like the pelican in the desert. I was like an owl in a ruin;
+
+**8** I watched, and I was like a sparrow alone on the roof.
+
+**9** Enemies reproached me every day, and those who praised me swore by me.
+
+**10** I ate ashes like bread, and mixed my drink with tears,
+
+**11** because of the wrath of your fury; for you raised me high and brought me low.
+
+**12** My days passed like a shadow, and I dried up like grass.
+
+**13** You, Lord, stand for ever, and your memory from generation to generation.
+
+**14** You shall rise and have pity on Zion; it is time to pity it, the hour has arrived.
+
+**15** Your servants were pleased with its stones, and they shall have pity on its dust.
+
+**16** The heathen shall fear your name, and all the kings of the earth your glory.
+
+**17** The Lord builds Zion, and he shall appear in his glory in it.
+
+**18** He looked upon the prayers of the lowly, and did not despise their requests.
+
+**19** Let this be written for another generation; the people which he has acquired shall praise the Lord.
+
+**20** He looked from the heights, from his holy place; the Lord looked from the heavens to the earth,
+
+**21** to hear the groaning of the prisoners, and to set free the sons of those condemned to death,
+
+**22** to tell in Zion the name of the Lord, and his praises in Jerusalem,
+
+**23** when the peoples gather together, and the kings, to serve the Lord.
+
+**24** He answered him in the way of his power: Tell me the fewness of my days,
+
+**25** and do not take me away in the half of my days; for from generation to generation are your years.
+
+**26** From the beginning, Lord, you established the foundations of the earth, and the heavens are the works of your hands.
+
+**27** They pass away, and you stand and remain for ever. All shall wear out like garments; like a cloak you shall change them, and they shall be changed.
+
+**28** But you are the very same, and your years do not pass.
+
+**29** The sons of your servants shall dwell in it, and their seed shall prosper for ever.
+
+## Psalm 102
+
+**1** *Psalm to David.* Praise the Lord, my soul, and all my bones, his holy name.
+
+**2** Praise the Lord, my soul, and do not forget all his gifts:
+
+**3** who atones for your sins, heals all your sicknesses;
+
+**4** who redeems your life from corruption, crowns you with mercy and pity;
+
+**5** who fills your desire with goodness: your youth shall be made new like the eagle's.
+
+**6** The Lord does mercies, and justice for all who are wronged.
+
+**7** The Lord showed his ways to Moses, and to the sons of Israel his will.
+
+**8** Pitying, merciful is the Lord, long-minded and of much mercy.
+
+**9** The Lord is not angry to the end, and does not keep a grudge for ever.
+
+**10** He did not do to us according to our sins, and did not repay us according to our lawlessness.
+
+**11** But as the heavens are high above the earth, so the Lord made strong his mercy over those who fear him.
+
+**12** As far as the east is from the west, so far has he put our lawlessnesses from us.
+
+**13** As a father pities his sons, so shall the Lord pity those who fear him.
+
+**14** For he knew what we were formed of, and he remembered that we are earth.
+
+**15** The days of man are like those of grass; like a flower of the field, so he flowers.
+
+**16** A wind breathes on him, and he is not, and his place appears no more.
+
+**17** But the mercy of the Lord is for ever and ever over those who fear him, and his righteousness is from sons to sons.
+
+**18** Those who keep his covenant remember his commandments and do them.
+
+**19** The Lord prepared the heavens as his throne; his kingdom rules over all.
+
+**20** Praise the Lord, all his angels, mighty in power, who do his word; hear the voice of his sayings.
+
+**21** Praise the Lord, all his powers, servants and doers of his will.
+
+**22** Praise the Lord, all his works; in every place is his lordship. Praise the Lord, my soul.
+
+## Psalm 103
+
+**1** *Psalm to David. On the creatures that make up the world.* Praise the Lord, my soul. Lord my God, you became very great. You put on thanksgiving and great splendour;
+
+**2** you threw light about you like a cloak; you stretched out the heavens like a tent,
+
+**3** and you roofed its upper rooms over with waters. Who sets his goings upon the clouds, and he walks upon the wings of the winds;
+
+**4** who made his angels spirits, and his servants a burning fire;
+
+**5** who made the earth firm upon its firmness, that it may not be shaken for ever.
+
+**6** The depths are its covering, like a garment; the waters shall stand upon the mountains.
+
+**7** At your rebuke they shall flee, and at the voice of your thunder they shall tremble.
+
+**8** They go up mountain-high and go down plain-low, to the place where you made them firm.
+
+**9** You set a boundary and they do not pass, and they turn no more to cover the earth.
+
+**10** You sent the springs through the ravines; the waters shall go between the mountains,
+
+**11** to give drink to all the beasts of the field; the wild asses shall be filled in their thirst.
+
+**12** There the birds of heaven shall make their nests, and from among the rocks shall give their voices.
+
+**13** He gives the mountains drink from his storehouses; the earth shall be filled with the fruit of his works.
+
+**14** You made grass sprout on the mountains, greenery for the service of men; you bring out bread from the earth;
+
+**15** wine makes glad, oil makes cheerful, and bread makes firm the heart of man.
+
+**16** The trees of the Lord shall be filled, and the cedars of Lebanon which you planted.
+
+**17** There the birds of heaven shall hatch their young, and the nest of the stork is their refuge.
+
+**18** The mountains are heights for the deer, and the rocks a refuge for the hares.
+
+**19** You made the moon for the times; the sun knew the hour of its setting.
+
+**20** You made darkness, and it became night; in it all the beasts of the forest go about.
+
+**21** The lion cubs roar and seize, and seek their food from God.
+
+**22** When the sun rises they gather, and lie down in their dens.
+
+**23** Man goes out to his works, and to the labours of his hands until evening.
+
+**24** How great are your works, Lord! You made everything with wisdom, and the earth was filled with your creatures.
+
+**25** This sea is great and wide; in it are creeping things without number, great beasts and small;
+
+**26** in it also ships go; the dragon which you formed, to play with it.
+
+**27** All wait for you, and you give them food in its time.
+
+**28** You give to them and they are fed; you open your hand, you feed all by your will.
+
+**29** You turn away your face from them, and they are troubled; you take the breath out of them, they fail and turn to earth.
+
+**30** You send your breath and create them, and you make new the face of the earth.
+
+**31** Let the glory of the Lord be for ever; the Lord shall be glad in his creatures.
+
+**32** He looks upon the earth and makes it tremble; he touches the mountains, and they shall smoke.
+
+**33** I will praise the Lord in my life, I will say a psalm to my God while I am.
+
+**34** May my praise be sweet to him, and I will be glad in the Lord.
+
+**35** Let sinners fail from the earth; let the ungodly be found in it no more. Praise the Lord, my soul.
+
+## Psalm 104
+
+**1** *Alleluia.* Give praise to the Lord and call on his name; tell his works among the heathen.
+
+**2** Praise him and say psalms to him; tell all his wonders,
+
+**3** and boast in his holy name. The hearts of those who seek the Lord shall be glad;
+
+**4** seek the Lord and be mighty; seek his face at every time.
+
+**5** Remember his wonders which he did, his marvels and the judgments of his mouth.
+
+**6** The seed of Abraham are his servants, the sons of Jacob his chosen ones.
+
+**7** He himself is the Lord our God; in all the earth are his judgments.
+
+**8** He remembered from eternity his covenant, and the word which he commanded for a thousand years,
+
+**9** the covenant which he set with Abraham, and his oath with Isaac.
+
+**10** He established to Jacob his command, and to Israel his covenant from eternity.
+
+**11** He says: To you I will give the land of Canaan, the portion of your inheritance.
+
+**12** For they were few in number, least and sojourners in it.
+
+**13** They passed from nation to nation, from a kingdom to another people.
+
+**14** He did not allow men to sin against them; he reproved kings because of them:
+
+**15** Do not come near my anointed ones, he says, and do not sin against my prophets.
+
+**16** He called a famine to their land; he broke all the strength of bread.
+
+**17** He sent a man before them; Joseph was sold into slavery.
+
+**18** They made his feet low in bonds, and his soul passed through irons,
+
+**19** until his word should come; and the word of the Lord tried him.
+
+**20** The king sent and loosed him; the ruler of the people let him go.
+
+**21** He set him as lord of his house, ruler over all his possessions,
+
+**22** to instruct their rulers like himself; and he shall make their old men wise.
+
+**23** Israel entered Egypt; Jacob sojourned in the land of Ham.
+
+**24** He made his people grow greatly, and made them stronger than his enemies.
+
+**25** He turned their hearts to hate his people, and to deal deceitfully with his servants.
+
+**26** He sent Moses his servant, and Aaron his chosen one.
+
+**27** He gave them the word of his signs, and his marvels in the land of Ham.
+
+**28** He sent darkness and made them dark, for they made his word bitter.
+
+**29** He turned their rivers into blood, and killed all their fish.
+
+**30** Frogs swarmed in their land, in the storerooms of their kings.
+
+**31** He spoke, and the dog-fly came, and gnats through all their borders.
+
+**32** He turned their rains into hail, and fire blazed in their land.
+
+**33** He struck their vines and their fig trees, and shattered all the trees of their borders.
+
+**34** He spoke, and the locust came, and the caterpillar, which had no number.
+
+**35** It ate all the grass of their land; it used up all the fruit of their fields.
+
+**36** He struck all the firstborn of the Egyptians, the beginning of all their labour.
+
+**37** He brought them out with gold and silver, and there was no sick man in their nation.
+
+**38** Egypt was glad at their going out, for the fear of the Lord fell upon them.
+
+**39** He spread a cloud to make a shade for them by day, and with fire he gave them light by night.
+
+**40** They asked, and quail came; and he filled them with the bread of heaven.
+
+**41** He struck the rock, and waters gushed out, and rivers went through waterless places.
+
+**42** He remembered his holy word, which was with Abraham his servant.
+
+**43** He brought out his people with exultation, and his chosen ones with gladness.
+
+**44** He gave them the lands of the heathen; he made them inherit the labours of the peoples,
+
+**45** that they may keep his testimonies and seek his laws.
+
+## Psalm 105
+
+**1** *Alleluia.* Give praise to the Lord, for he is sweet, for his mercy is for ever.
+
+**2** Who shall speak the powers of the Lord, who shall make all his praises heard?
+
+**3** Blessed are those who keep justice and do righteousness at every time.
+
+**4** Remember us, Lord, in your good pleasure for your people, and visit us with your salvation.
+
+**5** Let us see the sweetness of your chosen ones, let us be glad in the gladness of your nation, and let us boast in your inheritance.
+
+**6** We sinned with our fathers, we acted lawlessly and transgressed.
+
+**7** Our fathers in Egypt did not understand your wonders, and did not remember your many mercies. They angered you as they passed through the Red Sea.
+
+**8** He redeemed them for his name's sake, that they might know his powers.
+
+**9** He rebuked the Red Sea, and it dried up; he led them through the abysses as through a desert.
+
+**10** He gave them life from the hands of those who hated them, and redeemed them from the hands of their enemies.
+
+**11** The sea covered those who afflicted them, and not one of them survived.
+
+**12** They believed in his word, and sang his praise.
+
+**13** They made haste and forgot his works, and did not listen to his counsel.
+
+**14** They desired a desire in the desert, and tested God in the waterless place.
+
+**15** He gave them their requests; he sent fullness into their souls.
+
+**16** They angered Moses in the camp, and Aaron, the holy one of the Lord.
+
+**17** The earth opened and swallowed Dathan, and covered the camp of Abiron.
+
+**18** Fire was kindled in their gatherings, and a flame consumed the sinners.
+
+**19** They made a calf at Horeb and worshipped an image,
+
+**20** and exchanged their glory for the likeness of a calf that eats grass.
+
+**21** They forgot God who gave them life, who did great things in Egypt,
+
+**22** his wonders in the land of Ham, and his terror upon the Red Sea.
+
+**23** He said that he would slay them, if Moses the chosen one had not stood before him. He turned to the Lord and made his wrath pass, that they might not be slain.
+
+**24** They dishonoured the desired land, and did not believe his word.
+
+**25** They murmured in their camps, and did not hear the voice of the Lord.
+
+**26** He raised his hand over them, to strike them in the desert,
+
+**27** to scatter their seed among the heathen, to scatter their seed through the lands.
+
+**28** They were defiled with Beelphegor; they ate what was sacrificed and what was dead.
+
+**29** They angered him with their works; he multiplied the breaking upon them.
+
+**30** Then Phinehas stood in the midst, he atoned, and the death was stopped;
+
+**31** it was counted to him for righteousness, from generation to generation, for ever.
+
+**32** They angered him at the waters of Contradiction; Moses was tormented because of them,
+
+**33** for they made his spirit bitter. He gave command with his lips,
+
+**34** and they did not slay the nations of which the Lord had told them.
+
+**35** They mingled with the heathen and learned their works;
+
+**36** they served their idols, and it became a stumbling-block to them.
+
+**37** They sacrificed their sons and daughters to demons,
+
+**38** and shed spotless blood, the blood of their sons and daughters, whom they sacrificed to the idols of Canaan.
+
+**39** The earth was drenched with their blood and was defiled by their works, for they were unchaste in their goings.
+
+**40** The Lord was angry with fury at his people, and he greatly loathed his inheritance.
+
+**41** He gave them over into the hands of the heathen; those who hated them ruled them,
+
+**42** and their enemies afflicted them, and they were made low under their hands.
+
+**43** Many times he redeemed them, and they made him bitter with their counsels, and were bent down by their lawlessness.
+
+**44** The Lord looked upon their afflictions, when he heard the voice of their prayers.
+
+**45** He remembered his covenant, and repented according to his great mercy;
+
+**46** he gave them over to pity before all their captors.
+
+**47** The Lord our God redeemed us and gathered us from the heathen. We will give praise to your holy name, and boast in your praises.
+
+**48** Blessed is the Lord God of Israel for ever and ever; and all the people shall say: So be it, so be it.
+
+## Psalm 106
+
+**1** *Alleluia.* Give praise to the Lord, for he is sweet, for his mercy is for ever.
+
+**2** Let the redeemed of the Lord say it, whom he redeemed from the hands of the enemy. From all the lands he gathered them,
+
+**3** from the east and from the west, from the north and from the sea.
+
+**4** They went astray in the desert, on a waterless way; they did not find a city to dwell in.
+
+**5** They were hungry and thirsty, and their souls grew faint in them.
+
+**6** They cried to the Lord in their affliction; from their distresses he redeemed them.
+
+**7** He led them on a straight way, that they might go to the city of their dwelling.
+
+**8** Let the sons of men give praise to the Lord for his mercies, for his wonders.
+
+**9** For he filled hungry souls, and satisfied needy souls with good.
+
+**10** Those who sat in darkness and in the shadows of death were bound by poverty as in irons,
+
+**11** for they made the word of God bitter, and angered the counsel of the Most High.
+
+**12** Their hearts were made low by pains; they grew weak, and there was no one who helped them.
+
+**13** They cried to the Lord in their affliction; from their distresses he brought them out.
+
+**14** He redeemed them from darkness and from the shadows of death, and tore apart their bonds.
+
+**15** Let the sons of men give praise to the Lord for his mercies, for his wonders.
+
+**16** For he shattered the gates of bronze, and broke to pieces the bars of iron.
+
+**17** He helped them on the way of lawlessnesses, for because of their sins they were made very low.
+
+**18** Their hearts loathed all food; they came near to the gates of death.
+
+**19** They cried to the Lord in their affliction; from their distresses he saved them.
+
+**20** He sent his word and healed them, and redeemed them from their corruption.
+
+**21** Let the sons of men give praise to the Lord for his mercies, for his wonders.
+
+**22** Let them offer him the offering of praise, and tell his works with exultation.
+
+**23** Those who went down to the sea in ships, and did works in many waters,
+
+**24** they saw the works of the Lord, and his wonders in the depths of the abysses.
+
+**25** He spoke, and wind and storm arose, and its waves were lifted high.
+
+**26** They went up to the heavens and went down to the abysses, and their souls wasted away in them.
+
+**27** They were troubled, they were shaken like drunken men, and all their wisdom sank.
+
+**28** They cried to the Lord in their affliction; from their distresses he gave them life.
+
+**29** He turned the storm into air, and its waves ceased;
+
+**30** they were glad that they ceased, and he led them to the harbour of their will.
+
+**31** Let the sons of men give praise to the Lord for his mercies, for his wonders.
+
+**32** Let them make him high in the gatherings of the peoples, and praise him on the seats of the old men.
+
+**33** For he turned rivers into dry land, and the courses of waters into thirsty land.
+
+**34** He made the fruitful land into salt marshes, because of the evil of those who dwell in it.
+
+**35** He made the desert into pools of water, and the thirsty land into courses of waters.
+
+**36** He made the hungry dwell in it, and they built a city to dwell in.
+
+**37** They ploughed fields and planted vineyards, and made fruit of their harvest.
+
+**38** He blessed them, and they grew very many; and their beasts did not grow few.
+
+**39** They themselves grew few and were tormented, by the affliction of evils and by distress.
+
+**40** Dishonour came upon their rulers; he made them go astray in a desert, and not on a way.
+
+**41** He helped the needy in their poverty; he led their nation like sheep.
+
+**42** The upright shall see and be glad, and all lawlessness shall shut its mouth.
+
+**43** Who is wise, to keep this, and to take to heart the mercies of the Lord?
+
+## Psalm 107
+
+**1** *Praise of psalms, to David.*
+
+**2** My heart is ready, God, my heart is ready, to praise and to say psalms to you with my glory.
+
+**3** Awake, my glory, awake with psalms and with praise, and I will awake at dawn.
+
+**4** I will give you praise among the peoples, Lord, and I will say a psalm to you among the nations.
+
+**5** Great up to the heavens became your mercy; up to the clouds is your truth.
+
+**6** Be high up to the heavens, God; in all the earth is your glory.
+
+**7** As your beloved ones were saved, give life with your right hand, and hear us.
+
+**8** God spoke from his holiness: I will be high, I will divide Shechem, and I will measure out the valleys of the Tents.
+
+**9** Mine is Gilead, and mine is Manasseh; Ephraim is the strengthener of my head. Judah is my king,
+
+**10** and Moab the basin of my hope. To Edom I will direct my goings, and to me the foreigners became obedient.
+
+**11** Who shall take me to the fortified city, or who shall lead me as far as Edom?
+
+**12** Is it not you, God, who rejected us? And you did not go out, God, with our armies.
+
+**13** Give us help in affliction, for vain is the salvation of man.
+
+**14** By God we shall do acts of power, and he shall put our enemies to shame.
+
+## Psalm 108
+
+**1** *To the end. Psalm to David.*
+
+**2** God of my praise, do not be silent, for the mouth of the sinner, the mouth of the deceitful, has opened over me. They spoke of me with deceitful tongues,
+
+**3** and with words of hatred they besieged me. They fought with me without cause;
+
+**4** in exchange for my love they betrayed me, but I stood in prayer.
+
+**5** They repaid me evil in exchange for good, hatred in exchange for my love.
+
+**6** Set a sinner over him; Satan shall stand at his right hand.
+
+**7** From his judgment he shall come out condemned, and his prayers shall turn to sin.
+
+**8** His days shall be few, and another shall take his office of overseer.
+
+**9** His sons shall be orphans, and his wife a widow.
+
+**10** They shall slip and be moved from place to place; his sons shall be beggars, and shall go out from their dwelling.
+
+**11** The lender shall search all that he has; strangers shall seize his labours.
+
+**12** Let no helper be found for him, and let no one have mercy on his orphans.
+
+**13** His sons shall come to destruction, and his name shall be wiped out from the generation.
+
+**14** The sins of his father shall be remembered before the Lord, and the sins of his mother shall not be wiped out,
+
+**15** and they shall be before the Lord at every time.
+
+**16** His memory shall be destroyed from the earth, because he did not remember to do mercy.
+
+**17** He pursued a poor man and needy, to kill one who is lowly in heart.
+
+**18** He loved curses, and they shall come to him; he did not want blessing, and it shall be far from him. He put on curses like a garment; they shall enter like water into his belly, like oil into his bones.
+
+**19** They shall be to him like the garment that he puts on, like the belt that he always wears about his waist.
+
+**20** This is the work of those who spoke evil of me before the Lord, and who spoke evil things about my soul.
+
+**21** But you, Lord, Lord, deal with me according to your name, for your mercy is sweet. Redeem me,
+
+**22** for I am poor and needy. My heart was troubled within me,
+
+**23** and I failed like a shadow as I slipped away, and was shaken off like the locust.
+
+**24** My knees grew weak from fasting, and my flesh was changed by oil.
+
+**25** I became a reproach to them; they saw me and shook their heads.
+
+**26** Help me, Lord my God, and redeem me according to your mercy.
+
+**27** They shall know that this is your hand, and that you, Lord, did this.
+
+**28** They curse, and you shall bless. Those who have risen against me shall bear shame, but your servant shall be glad in you.
+
+**29** They shall put on shame who spoke evil of my soul, and they shall throw their shame about them like a double cloak.
+
+**30** But I will greatly give praise to the Lord with my mouth; in the midst of many I will praise you,
+
+**31** for he stood at the right hand of the needy, to redeem me from those who pursue my soul.
+
+## Psalm 109
+
+**1** *To the end. Psalm to David.* The Lord said to my Lord: Sit at my right hand, until I set your enemies as a footstool of your feet.
+
+**2** The Lord shall send you a rod of power from Zion, and you shall rule in the midst of your enemies.
+
+**3** With you is for me the beginning of the days of power; in the splendour of your saints, from the womb, before the morning star, I begot you.
+
+**4** The Lord swore, and will not repent: You are a priest for ever, according to the order of Melchizedek;
+
+**5** and the Lord is at your right hand. He shall break kings to pieces on the day of wrath;
+
+**6** he judges the heathen and makes the blows many, and he shall break to pieces the heads of many on the earth.
+
+**7** He shall give brooks to drink on the way; therefore he shall also raise heads high.
+
+## Psalm 110
+
+**1** *Alleluia.* I will give praise to you, Lord, with my whole heart. In the counsels of the upright, among the peoples,
+
+**2** great are the works of the Lord, and in everything his will is searched out.
+
+**3** Thanksgiving and splendour are his works; his righteousness remains for ever and ever.
+
+**4** He made a memory of his wonders for the upright; merciful, pitying is the Lord;
+
+**5** he gives food to those who fear him. He remembered from eternity his covenant,
+
+**6** the power of his works he commanded to his people,
+
+**7** to give them the inheritance of the heathen; and the works of his hands are righteousness and justice.
+
+**8** Faithful in everything are his commandments, made firm for ever and ever, made with truth and uprightness.
+
+**9** The Lord sent redemption to his people; he commanded from eternity his covenant; holy and terrible is his name.
+
+**10** The beginning of prudence is the fear of the Lord; good is the wisdom of all who do it, and his praise remains for ever and ever.
+
+## Psalm 111
+
+**1** *Alleluia. On repentance. Of Haggai and Zechariah.* Blessed is the man who fears the Lord, for he greatly loves his commandments.
+
+**2** Mighty on the earth shall be his seed, and the generation of the upright shall be blessed.
+
+**3** Glory and greatness are in his house; his righteousness remains for ever and ever.
+
+**4** Light has dawned in the darkness for the upright; merciful, pitying and righteous is the Lord.
+
+**5** The sweet man has mercy and lends; he orders his word in judgment,
+
+**6** for he shall not be shaken for ever.
+
+**7** The righteous shall be an eternal memory; he shall not fear an evil report. His heart is ready to hope in God.
+
+**8** His heart is made firm, and he shall not fear, until he looks upon his enemies.
+
+**9** He scattered and gave to the poor; his righteousness remains for ever and ever, and his horn shall be high with glory.
+
+**10** The sinner shall see and be angry; he shall gnash his teeth and melt, and the desire of the sinners shall perish.
+
+## Psalm 112
+
+**1** *Alleluia.* Praise the Lord, you children, and praise the name of the Lord.
+
+**2** Let the name of the Lord be blessed from now on and for ever.
+
+**3** From the east to the setting of the sun the name of the Lord is blessed.
+
+**4** The Lord is high over all the nations, and in the heavens is his glory.
+
+**5** Who is like the Lord our God, who dwells in the heights,
+
+**6** and sees the lowly from the heavens to the earth?
+
+**7** He raises the poor from the earth, and makes high the wretched from the dunghills.
+
+**8** He seats them as rulers with the rulers of his people.
+
+**9** He makes the barren woman dwell in the house glad of heart, like a mother rejoicing in sons.
+
+## Psalm 113
+
+**1** *Alleluia.* In the going out of Israel from Egypt, of the house of Jacob from the people of the foreigners:
+
+**2** Judea became his holy place, and Israel his dominion.
+
+**3** The sea saw and fled, and the Jordan turned back.
+
+**4** The mountains exulted like rams, and the hills like lambs of the ewes.
+
+**5** What is it to you, sea? What did you see, and fled? Or you, Jordan, why did you turn back?
+
+**6** Mountains, exult like rams, and hills, like lambs of the ewes!
+
+**7** Before the Lord the earth was shaken, before the God of Jacob,
+
+**8** who turned the rock into streams of water, and the flint into springs.
+
+**9** Not to us, Lord, not to us, but to your name give glory, for your mercy and your truth.
+
+**10** Let them never say among the heathen: Where is their God?
+
+**11** Our God is in the heavens and on the earth; everything that he willed he also did.
+
+**12** The idols of the heathen are gold and silver, the handiwork of the sons of men.
+
+**13** They have a mouth and do not speak; they have eyes and do not see.
+
+**14** They have ears and do not hear; they have nostrils and do not smell.
+
+**15** They have hands and do not touch; they have feet and do not go; and there is no sound in their throats.
+
+**16** Like them shall be those who made them, all who have hoped in them.
+
+**17** The house of Israel hoped in the Lord; he is their helper, their receiver.
+
+**18** The house of Aaron hoped in the Lord; he is their helper, their companion.
+
+**19** Those who fear the Lord hoped in the Lord; he is their helper and redeemer.
+
+**20** The Lord remembered us and blessed us; the Lord blessed the house of Israel; the Lord blessed the house of Aaron.
+
+**21** The Lord blessed those who fear him, the small and the great.
+
+**22** The Lord shall add to you, to you and to your sons.
+
+**23** You are blessed by the Lord, who made the heavens and the earth.
+
+**24** The heavens of heavens are the Lord's, and this earth he gave to the sons of men.
+
+**25** It is not the dead who shall praise you, nor all those who go down to Hades;
+
+**26** but we, the living, will praise the Lord, from now on and for ever.
+
+## Psalm 114
+
+**1** *Alleluia.* I loved, for the Lord shall hear the voice of my prayers.
+
+**2** He bent down his ear to me, and I in my days called to him.
+
+**3** The pangs of death went around me, and the distresses of Hades found me. I found affliction and anguish,
+
+**4** and I called the name of the Lord: O Lord, redeem my soul!
+
+**5** Merciful and righteous is the Lord our God; he has mercy
+
+**6** and keeps the children, the Lord. I was made low, and the Lord gave me life.
+
+**7** Turn back, my soul, to your rest, for the Lord helped you.
+
+**8** He redeemed my soul from death, my eyes from tears, my feet from stumbling;
+
+**9** I will be pleasing before the Lord in the land of the living.
+
+## Psalm 115
+
+**10** *Alleluia.* I believed, wherefore I also spoke, and I was made very low.
+
+**11** I said in my amazement: Every man is false.
+
+**12** What shall I give in repayment to the Lord for everything that he gave me?
+
+**13** I will receive the cup of salvation, and I will call the name of the Lord.
+
+**14** I will give my prayers to the Lord before all his people.
+
+**15** Precious before the Lord is the death of his saints.
+
+**16** O Lord, I am your servant, a servant and the son of your maidservant.
+
+**17** You cut my bonds; to you I will offer the offering of praise, and I will call the name of the Lord.
+
+**18** I will give my prayers to the Lord before all his people,
+
+**19** in the courts of the house of the Lord, and in the midst of you, Jerusalem.
+
+## Psalm 116
+
+**1** *Alleluia.* Praise the Lord, all you nations; boast of him, all you peoples.
+
+**2** His mercy shall be strong over us; the truth of the Lord shall remain for ever.
+
+## Psalm 117
+
+**1** *Alleluia.* Give praise to the Lord, for he is good, for his mercy is for ever.
+
+**2** Let the house of Israel say that he is good, for his mercy is for ever.
+
+**3** Let the house of Aaron say that his mercy is for ever.
+
+**4** Let those who fear the Lord say that he is good, for his mercy is for ever.
+
+**5** In affliction I called to the Lord, and he heard me in a wide room.
+
+**6** The Lord is my helper, and I shall not fear; what shall man do to me?
+
+**7** The Lord is my helper, and I shall look upon my enemies.
+
+**8** It is good to hope in the Lord rather than to hope in men;
+
+**9** it is good to hope in the Lord rather than to hope in rulers.
+
+**10** All the nations went around me, and by the name of the Lord I overcame them.
+
+**11** Going around they went around me, they besieged me together, and by the name of the Lord I defeated them.
+
+**12** They went around me like bees; they were kindled, they blazed like thorns in the fire, and by the name of the Lord I drove them away.
+
+**13** When I was pushed I staggered and came near to falling; and my Lord received me.
+
+**14** The Lord is my power and my help, and he became salvation to me.
+
+**15** The voice of exultation, of salvation, is in the dwellings of the righteous.
+
+**16** The right hand of the Lord did power; the right hand of the Lord made me high; the right hand of the Lord did power.
+
+**17** I shall not die, but I shall live, and I will tell the works of the Lord.
+
+**18** The Lord instructed me with instruction, and did not give me over to death.
+
+**19** Open to me the gates of righteousness, that I may enter by them and give praise to the Lord.
+
+**20** This is the gate of the Lord, and the righteous enter by it.
+
+**21** I will give praise to you, Lord, for you heard me, and you became salvation to me.
+
+**22** The stone which the builders dishonoured, this became the head of the corner.
+
+**23** This came from the Lord, and it is wonderful before our eyes.
+
+**24** Today is the day which the Lord made; come, let us exult and be glad in it.
+
+**25** O Lord, redeem! O Lord, lead!
+
+**26** Blessed are you who come in the name of the Lord; and we blessed you from the name of the Lord.
+
+**27** The Lord our God appeared to us; make feasts of gladness early, up to the corners of the altar.
+
+**28** You are my God, I will give praise to you; you are my God, and I will make you high. I will give praise to you, Lord, for you heard me, and you became salvation to me.
+
+**29** Give praise to the Lord, for he is good, for his mercy is for ever.
+
+## Psalm 118
+
+**1** *Alleluia.* Blessed are the spotless on the way, and those who go in the laws of the Lord.
+
+**2** Blessed are those who search out his testimony; with their whole heart they shall seek him.
+
+**3** It is not those who do lawlessness who shall go in his ways.
+
+**4** You commanded your commandments, for me to keep greatly.
+
+**5** Oh that my ways were made to prosper, for me to keep your righteous ordinances!
+
+**6** Then I would not be ashamed, when I take heed to your commandments.
+
+**7** I will give praise to you, Lord, in uprightness of my heart, as I learn the judgments of your righteousness.
+
+**8** I kept your judgments; do not leave me to the uttermost.
+
+**9** By what shall a young man make his ways straight, but by keeping your words?
+
+**10** With my whole heart I sought you; do not drive me away from your commandments.
+
+**11** In my heart I hid your words, so that I may not sin against you.
+
+**12** Blessed are you, Lord; teach me your righteous ordinances.
+
+**13** With my lips I will tell all the judgments of your mouth.
+
+**14** In the ways of your testimonies I was cheerful, as in all greatness.
+
+**15** I took thought for your commandments, and I took heed to your ways.
+
+**16** I spoke of your judgments, and did not forget your words.
+
+**17** Repay your servant, that I may live and keep your words.
+
+**18** Awaken my eyes, and I will look upon the wonders of your laws.
+
+**19** I am a stranger on the earth; do not hide your commandments from me.
+
+**20** My soul longed, as I desired your judgments at every time.
+
+**21** You rebuked the proud; cursed are those who turned aside from your commandments.
+
+**22** Put away from me reproach and scorn, for I sought your testimonies.
+
+**23** For rulers sat and spoke evil of me; but your servant was thinking on your judgments.
+
+**24** For your testimonies were my talk, and my counsels your righteousness.
+
+**25** My soul came near to the dust; Lord, make me live according to your word.
+
+**26** I will tell you my ways, and you heard me; teach me your righteous ordinances.
+
+**27** In the ways of your righteous ordinances make me wise, and I will search out your wonders.
+
+**28** My soul was sleepless from weariness; make me firm in your words.
+
+**29** Put the ways of sins away from me, and in your laws have mercy on me.
+
+**30** I chose the ways of your truth, and I did not forget your judgments.
+
+**31** I came near to your testimonies; Lord, do not put me to shame.
+
+**32** I ran on the ways of your commandments, for you made a wide room for my heart.
+
+**33** Make me one who knows the law, Lord, in the ways of your judgments, and I will seek it at every time.
+
+**34** Make me wise, and I will search out your laws, and keep them with my whole heart.
+
+**35** Lead me in the paths of your commandments, for in them I took pleasure.
+
+**36** Bend down my heart to your testimonies, and not to greed.
+
+**37** Turn my eyes, that I may not see vanity; in your ways make me live.
+
+**38** Make your word firm to your servant, in the fear of you.
+
+**39** Take from me the reproach which I also supposed, for your judgments are sweet.
+
+**40** Behold, I desired your commandments; in your righteousness make me live.
+
+**41** Let your mercy come upon me, Lord, and your salvation according to your word.
+
+**42** I will give an answer to those who reproach me with words, for I hoped in your words.
+
+**43** Do not take away from my mouth the word of truth altogether, for I hoped in your judgments.
+
+**44** I kept your laws at every time, for ever and ever.
+
+**45** I went in a wide room, for I sought your commandments.
+
+**46** I spoke your testimonies before kings, and was not ashamed.
+
+**47** I thought on your commandments, which I loved.
+
+**48** I lifted up my hands to your commandments, which I loved, and I thought on your righteousness.
+
+**49** Remember the word of your servant, in which you also made me hope.
+
+**50** This shall comfort me in my lowliness, for your word made me live.
+
+**51** The proud did injustice to me exceedingly, but I did not turn aside from your laws.
+
+**52** I remembered your judgments from of old, Lord, and was comforted.
+
+**53** Sadness took hold of me from the sinners, and those who left your laws.
+
+**54** Worthy of praise are your judgments to me, in the place of my sojourning.
+
+**55** I remembered your name in the night, Lord, and kept your laws.
+
+**56** This became for me a way into life, for I sought your righteous ordinances.
+
+**57** You are my portion, Lord; I said that I would keep your laws.
+
+**58** I entreated your face with my whole heart; have mercy on me according to your word.
+
+**59** I thought on my ways, and turned my feet to your testimonies.
+
+**60** I made ready and was not troubled, for I kept your commandments.
+
+**61** The cords of sins were wrapped about me, but I did not forget your laws.
+
+**62** In the middle of the night I rose to give praise to you, Lord, because of your judgments and righteousness.
+
+**63** I was a partaker with all who fear you, who have kept your commandments.
+
+**64** With your mercy, Lord, the earth was filled; teach me your righteous ordinances.
+
+**65** You did sweetness with your servant, Lord, according to your word.
+
+**66** Teach me sweetness, instruction and knowledge, for I believed in your commandments.
+
+**67** Before I was made low I sinned; because of this I kept your words greatly.
+
+**68** You are sweet, Lord, and by your sweetness teach me your righteous ordinances.
+
+**69** The injustices of the proud grew many against me; but I searched out your commandments with my whole heart.
+
+**70** Their hearts curdled like milk, but I spoke of your laws.
+
+**71** It is good for me that you made me low, that I might learn your righteous ordinances.
+
+**72** Good to me are the laws of your mouth, more than thousands of gold and silver.
+
+**73** Your hands made me and formed me; make me wise, and I will learn your commandments.
+
+**74** Those who fear you shall see me and be glad, for I hoped in your words.
+
+**75** I knew, Lord, that your judgments are in righteousness; justly you made me low.
+
+**76** Let there be mercy to comfort me, your servant, according to your word.
+
+**77** Let your pities come to me and I shall live, for your laws were my talk.
+
+**78** Let the proud be ashamed, who did injustice to me without cause; but I will take thought for your commandments.
+
+**79** Let those who fear you instruct me, and those who know your testimonies.
+
+**80** Let my heart be spotless in your righteousness, that I may not be ashamed.
+
+**81** My soul yearned for your salvation, for I hoped in your words.
+
+**82** My eyes waited for your word; I said: When shall he comfort me?
+
+**83** I became like a wineskin in the frost, for I did not forget your righteous ordinances.
+
+**84** How many are the days of your servant? When will you do judgment for me on my pursuers?
+
+**85** The lawless told me counsels, but not such as your laws.
+
+**86** All your commandments are true; in vain they pursued me; help me.
+
+**87** A little more, and they would have destroyed me from the earth; but I did not leave your commandments.
+
+**88** According to your mercy make me live, and I will keep the testimonies of your mouth.
+
+**89** For ever, Lord, your word stands in the heavens;
+
+**90** from generation to generation is your truth. You made the earth firm; it stands and remains.
+
+**91** By your command the day remains, for everything is your servant.
+
+**92** If your laws had not been my talk, I would surely long ago have been lost in my lowliness.
+
+**93** I did not ever forget your righteous ordinances, for by them you made me live.
+
+**94** I am yours, and make me live, for I sought your righteous ordinances.
+
+**95** Sinners waited for me, to destroy; for I took your testimonies to mind.
+
+**96** Of every completion I saw the end; your commandments are a very wide room to me.
+
+**97** How I loved your laws! Daily they were my talk.
+
+**98** You made me wiser than my enemies in your commandments, for they were mine for ever.
+
+**99** I became wiser than every teacher of mine, for your testimonies were my talk.
+
+**100** I became wiser than my elders, for I searched out your commandments.
+
+**101** I held back my feet from all ways of the evil, so that I may keep your words.
+
+**102** I did not turn aside from your judgments, for you made me one who knows the law.
+
+**103** How sweet to my palate are your words, more than honey to my mouth!
+
+**104** Having understood by your commandments, I hated every way of the evil, for you made me one who knows the law.
+
+**105** A lamp is your word to my feet, and it gives light to my paths.
+
+**106** I swore and made it firm, that I will keep all the judgments of your righteousness.
+
+**107** I was made exceedingly low; Lord, make me live according to your word.
+
+**108** Be pleased, Lord, with the will of my mouth, and teach me your judgments.
+
+**109** My soul is in your hands at every time, and I did not forget your laws.
+
+**110** Sinners set a snare for me; I did not stray from your commandments.
+
+**111** I inherited your testimonies for ever, for it is the exultation of my heart.
+
+**112** I bent down my heart to do your righteous ordinances for ever, for the sake of recompense.
+
+**113** I hated the lawless, and I loved your laws.
+
+**114** You are my helper and redeemer, and I hoped in your words.
+
+**115** Be away from me, you evil ones, and I will search out the commandments of my God.
+
+**116** Help me according to your word and make me live, and do not put me to shame in my hope.
+
+**117** Help me and save me, and I will think on your judgments at every time.
+
+**118** You dishonoured all who became rebels to your righteous ordinances, for their counsels are in injustice.
+
+**119** I counted as transgressors all the sinners of the earth; because of this I loved your commandments.
+
+**120** Nail my body with the fear of you, for I shall be greatly afraid of your judgments.
+
+**121** I did judgment and righteousness; do not give me over into the hands of those who afflict me.
+
+**122** Receive your servant for good, that the proud may not weary me.
+
+**123** My eyes waited for your salvation, Lord, and for the words of your righteousness.
+
+**124** Do with your servant according to your mercy; teach me your righteous ordinances.
+
+**125** I am your servant; make me wise, and I will know your testimonies.
+
+**126** It is time to serve the Lord; they made your laws void.
+
+**127** Because of this I loved your commandments more than all gold and topaz.
+
+**128** All your commandments went well for me, for I hated the ways of the evil.
+
+**129** Wonderful are your testimonies; because of that my soul searched them out.
+
+**130** The revealing of your words is full of light, and makes children wise.
+
+**131** I opened my mouth and took in breath; my soul longed for your commandments.
+
+**132** Look upon me and have mercy on me, according to the judgment of those who love your name.
+
+**133** Make my ways straight for me according to your word, and let not all sins rule over me.
+
+**134** Redeem me from the slander of men; I will keep your commandments.
+
+**135** Make your face appear to your servant, and teach me your righteous ordinances.
+
+**136** Streams of water came down from my eyes, for they did not keep your laws.
+
+**137** You are righteous, Lord, and your judgments are upright.
+
+**138** You commanded the righteousness of your testimonies, and they are very true.
+
+**139** Zeal for you wore me out, for my enemies forgot your words.
+
+**140** Your words are very choice, and your servant loved them.
+
+**141** I am a child, scorned, and I did not forget your righteous ordinances.
+
+**142** Your righteousness is a righteousness for ever, and your laws are true.
+
+**143** Affliction and distresses found me, and your commandments were my talk.
+
+**144** Your testimonies are in righteousness for ever; make me wise and make me live.
+
+**145** I called to you with my whole heart; hear me, Lord, for I sought your righteous ordinances.
+
+**146** I cried to you; and redeem me, and I will keep your testimonies.
+
+**147** I rose early, before the time, and cried; and I hoped in your words.
+
+**148** My eyes were early in the morning, for me to speak your words.
+
+**149** Hear my voice, Lord, according to your mercy; Lord, in your judgments make me live.
+
+**150** My pursuers brought lawlessness near to me, for they went far from your judgments.
+
+**151** You are near, Lord, and all your commandments are true.
+
+**152** From the beginning I knew it from your testimonies, that you made them firm for ever.
+
+**153** See my lowliness and redeem me, for I did not forget your laws.
+
+**154** Judge my judgment and redeem me, and according to your word make me live.
+
+**155** Salvation is far from sinners, for they did not keep your judgments.
+
+**156** Your pities are many, Lord, and according to your judgments make me live.
+
+**157** Many are those who pursue and afflict me; I did not turn aside from your testimonies.
+
+**158** I looked upon the merciless and wasted away, for they did not keep your commandments.
+
+**159** See that I loved your commandments; Lord, by your mercy make me live.
+
+**160** The beginning of your words is truth; for ever are all the judgments of your righteousness.
+
+**161** Rulers pursued me in vain, and my heart was afraid of your words.
+
+**162** I exulted in your words, like one who finds much spoil.
+
+**163** I hated sins and dishonoured them, and I loved your laws.
+
+**164** Seven times in the day I will praise you, because of your judgments and your righteousness.
+
+**165** Great peace is to those who love your laws, and there is no stumbling in them.
+
+**166** I waited for your salvation, Lord, and I loved your commandments.
+
+**167** My soul kept your testimonies, and loved them greatly.
+
+**168** I kept your commandments and your testimonies, for all my ways are before you.
+
+**169** Let my requests come near before you, Lord; according to your word make me wise.
+
+**170** Let my prayers enter before you, Lord, and by your word redeem me.
+
+**171** My lips shall pour out your praises, when you teach me your righteous ordinances.
+
+**172** My tongue shall speak your words, for all your commandments are in righteousness.
+
+**173** Let your hand be there to make me live, for I chose your commandments.
+
+**174** I desired your salvation, Lord, and your laws were my talk.
+
+**175** My soul shall live, and I will praise you, and your judgments shall help me.
+
+**176** I went astray like a lost sheep; seek your servant, for I did not forget your commandments.
+
+## Psalm 119
+
+**1** *Praises of the steps.* In my affliction I called to the Lord, and he heard me.
+
+**2** The Lord redeemed my soul from the lips of the deceitful and from the evil tongue.
+
+**3** What shall be given to you, or what shall be added to you, deceitful tongue?
+
+**4** As the arrows of a mighty man, when they are dipped in burning coals of oak.
+
+**5** Woe is me, for my sojourning became long; I dwelt in the tents of Kedar. Many times my soul dwelt
+
+**6** with those who hated peace. I was a peacemaker; when I spoke, they fought with me.
+
+## Psalm 120
+
+**1** *Praises of the steps.* I lifted up my eyes to the mountains, from where help shall come to me.
+
+**2** Help shall come to me from the Lord, who made the heavens and the earth.
+
+**3** Do not give your foot to shaking, and let your keeper not slumber,
+
+**4** as he neither slumbers nor goes to sleep, the keeper of Israel.
+
+**5** The Lord shall keep you, and the Lord shall receive you with his right hand.
+
+**6** The sun shall not harm you by day, nor the moon by night.
+
+**7** The Lord shall keep you from all evil; the Lord shall keep your soul.
+
+**8** The Lord shall keep your coming in and your going out, from now on and for ever.
+
+## Psalm 121
+
+**1** *Praises of the steps.* I was glad at those who said to me: Let us go to the house of the Lord.
+
+**2** Our feet had come and stood at your gates, Jerusalem.
+
+**3** Jerusalem, built as a city, and its dwelling round about it.
+
+**4** There the tribes went up, the tribes of the Lord, the testimonies of Israel, to give praise to the name of the Lord.
+
+**5** There the thrones of judgment are set, thrones set in the house of David.
+
+**6** Ask for the peace of Jerusalem, for its building up, you who love it.
+
+**7** Let there be peace in your power, building up in your strong towers.
+
+**8** For the sake of my brothers and my companions I spoke peace; for your sake
+
+**9** and for the sake of the house of the Lord our God we sought good for you.
+
+## Psalm 122
+
+**1** *Praises of the steps.* To you, Lord, I lifted up my eyes, who dwell in the heavens.
+
+**2** As the eyes of servants are on the hands of their lords, as the eyes of a maidservant on the hands of her lady, so are our eyes on you, Lord our God, until you have mercy upon us.
+
+**3** Have mercy on us, Lord, have mercy on us, for we were greatly filled with scorn.
+
+**4** Still more our souls were filled with the reproaches of those who reproach us, with the scorn of the proud.
+
+## Psalm 123
+
+**1** *Praises of the steps.* If the Lord had not been with us, said Israel,
+
+**2** if the Lord had not been with us, when men rose up against us,
+
+**3** they wanted to swallow us alive. When they were angry with fury against us,
+
+**4** then surely even the waters would have drowned us.
+
+**5** Our souls passed through torrents; our souls passed through unceasing waters.
+
+**6** Blessed is the Lord, who did not give us as a prey to their teeth.
+
+**7** Our souls were saved like a sparrow from the snare of the hunters. Their snares were shattered, and we were saved.
+
+**8** Help is to us from the name of the Lord, who made the heavens and the earth.
+
+## Psalm 124
+
+**1** *Praises of the steps.* Whoever hopes in the Lord is like Mount Zion; he who dwells in Jerusalem shall not be shaken for ever.
+
+**2** Mountains are round about it, and the Lord is round about his people, from now on and for ever.
+
+**3** The Lord does not leave the rod of sinners on the lots of the righteous, and the righteous shall not stretch out their hands to lawlessness.
+
+**4** The Lord does good to the good, and to those who are upright in heart.
+
+**5** But those who are crooked with plunder the Lord leads away with those who do lawlessness. Peace upon Israel.
+
+## Psalm 125
+
+**1** *Praises of the steps.* When the Lord turned back the captivity of Zion, we too became comforted.
+
+**2** Then our mouths were filled with joy, and our tongues with exultation. Then they shall say among the heathen: The Lord did great things with them.
+
+**3** The Lord did great things in his dealing with us, and we became joyful.
+
+**4** Turn back our captivity, Lord, like the torrents from the south.
+
+**5** Those who ploughed with tears shall reap with exultation.
+
+**6** Going they went and wept, who took up and carried their seeds. Coming they shall come and exult, who take up and bring their sheaves.
+
+## Psalm 126
+
+**1** *Praises of the steps.* If the Lord does not build the house, its builders laboured in vain. If the Lord does not keep the city, its keepers are sleepless for nothing.
+
+**2** It is in vain for you to rise early. Rise now, before you have fallen asleep, you who eat the bread of pains.
+
+**3** At the time when he gives sleep to his beloved ones: sons are the inheritance of a man; they are his reward, that is, the fruit of his belly.
+
+**4** Like arrows in the hands of a mighty man, so are the sons of those who were shaken off.
+
+**5** Blessed is he who filled his desire from them; and they shall not be ashamed when their enemies speak with them at the gate.
+
+## Psalm 127
+
+**1** *Praises of the steps.* Blessed are all who fear the Lord and go in his ways.
+
+**2** You shall eat the labours of your hands; blessed are you, and it shall be well.
+
+**3** Your wife is like a beautiful vine in the corners of your house; your sons are like young olive plants round about your table.
+
+**4** So shall every man be blessed who fears the Lord.
+
+**5** The Lord shall bless you from Zion. And you shall see the good in Jerusalem all the days of your life.
+
+**6** You shall see the sons of your sons. Peace upon Israel.
+
+## Psalm 128
+
+**1** *Praises of the steps.* Many times they fought with me from my childhood, said Israel;
+
+**2** many times they fought with me from my childhood, and they did not overcome me.
+
+**3** Sinners struck my back; for long they did their lawlessnesses.
+
+**4** The Lord is righteous; he breaks the neck of sinners.
+
+**5** All those who hate Zion shall be ashamed and turned back.
+
+**6** They shall be like the grass of the roofs, which dried up before it had come to hand,
+
+**7** with which the reaper did not fill his hand, nor he who gathered the sheaves his bosom.
+
+**8** And all those who passed by near them did not say: The blessing of the Lord is with you, and we blessed you from the house of the Lord.
+
+## Psalm 129
+
+**1** *Praises of the steps.* From the depths I called to you, Lord;
+
+**2** Lord, hear my voice. Let your ears be there to hear the voice of my prayers.
+
+**3** If you keep my lawlessnesses, Lord, Lord, Lord, who can stand before you?
+
+**4** For from you is expiation. For your name's sake I waited, Lord;
+
+**5** my soul waited for your word, my soul hoped in the Lord.
+
+**6** From the morning watch until evening, in the morning watch,
+
+**7** Israel hoped in the Lord. From the Lord is mercy, and great is the redemption from him,
+
+**8** and he redeems Israel from all its afflictions.
+
+## Psalm 130
+
+**1** *Praises of the steps.* Lord, my heart was not made high, and my eyes did not wander. I did not go with the great, nor with those who were more wonderful than I.
+
+**2** But I was made low, like a child weaned from the breast of his mother, and his turning back to the same. But if I made my soul proud, so shall the repayment be to my soul.
+
+**3** Israel hoped in the Lord, from now on and for ever.
+
+## Psalm 131
+
+**1** *Praises of the steps.* Remember, Lord, David and all his meekness,
+
+**2** as he swore to the Lord and vowed to the God of Jacob:
+
+**3** I will not enter under the roof of my house, I will not go up to the beds of my rest,
+
+**4** I will not give sleep to my eyes, or slumber to my eyelids,
+
+**5** or rest to my sides, until I find a place for a dwelling of the Lord God of Jacob.
+
+**6** Behold, we heard of it in Ephratha, and we found it in the plains of the woods.
+
+**7** Let us enter under his roof, let us worship in the place where his feet have stood.
+
+**8** Arise, Lord, to your rest, you and the covenants of your holiness.
+
+**9** Your elders shall put on righteousness, and your saints shall exult with exultation.
+
+**10** For the sake of David your beloved, do not turn away your face from your anointed.
+
+**11** The Lord swore to David in truth, and did not lie to him: From the fruit of your belly I will seat one on your throne,
+
+**12** if your sons keep my laws, and my testimonies which I will teach them. Their sons shall sit on your throne for ever and ever.
+
+**13** The Lord took pleasure in Zion, and chose to dwell in it.
+
+**14** He says: This is my rest for ever and ever; in it I dwelt, for I took pleasure in it.
+
+**15** I will bless its game with blessing, and I will fill its poor with bread.
+
+**16** I will clothe its priests with salvation, and its saints shall exult with exultation.
+
+**17** There I will make a horn dawn in David; I will make ready a lamp for my anointed.
+
+**18** I will clothe his enemies with shame, but upon him my holiness shall flower.
+
+## Psalm 132
+
+**1** *Praises of the steps.* What is good or what is lovely, but that brothers dwell together?
+
+**2** Like oil that comes down on the head and on the beard of Aaron; from the beard it comes down to the hem of his garment.
+
+**3** Like the dew that falls from Hermon upon Mount Zion. There the Lord made ready the blessing, and life for ever.
+
+## Psalm 133
+
+**1** *Praises of the steps.* Here bless the Lord, all you servants of the Lord, who stand in the house of the Lord, in the courts of our God.
+
+**2** By night lift up your hands to the holy place, and bless the Lord.
+
+**3** The Lord shall bless you from Zion, he who made the heavens and the earth.
+
+## Psalm 134
+
+**1** *Alleluia.* Bless the name of the Lord; bless the Lord, you servants of the Lord,
+
+**2** who stand in the house of the Lord, in the courts of the house of our God.
+
+**3** Bless the Lord, for he is good; say a psalm to his name, for he is sweet.
+
+**4** The Lord chose Jacob for himself, and Israel as his inheritance.
+
+**5** I knew that the Lord is great, and that the Lord is greater than all idols.
+
+**6** Everything that the Lord willed he also did, in the heavens and on the earth, in the seas and in all the depths.
+
+**7** He brings up clouds from the ends of the earth; he made his lightnings into rain, and he brings out winds from his storehouses.
+
+**8** Who struck all the firstborn of the Egyptians, from man to beast.
+
+**9** He sent his signs and wonders into your midst, Egypt, upon Pharaoh and upon all his armies.
+
+**10** Who struck many nations, and slew mighty kings:
+
+**11** Sihon king of the Amorites, Og king of Bashan, and all the kingdoms of the Canaanites.
+
+**12** He gave their land as an inheritance, an inheritance to Israel his people.
+
+**13** Lord, your name is for ever; Lord, your memory is from generation to generation.
+
+**14** The Lord judges his people, and is comforted in his servants.
+
+**15** The idols of the heathen are silver and gold, the handiwork of the sons of men.
+
+**16** There is a mouth, and they do not speak; there are eyes, and they do not see.
+
+**17** There are ears, and they do not hear; and there is no breath in their mouths.
+
+**18** Like them shall be those who made them, and all who have hoped in them.
+
+**19** House of Israel, bless the Lord; house of Aaron, bless the Lord.
+
+**20** Let the house of Levi bless the Lord; you who fear the Lord, bless the Lord.
+
+**21** Blessed is the Lord from Zion, he who dwells in Jerusalem.
+
+## Psalm 135
+
+**1** *Alleluia.* Give praise to the Lord, for he is good, for his mercy is for ever.
+
+**2** Give praise to the God of gods, for his mercy is for ever.
+
+**3** Give praise to the Lord of lords, for his mercy is for ever.
+
+**4** He alone did great wonders, for his mercy is for ever.
+
+**5** He made the heavens with his wisdom, for his mercy is for ever.
+
+**6** He made the earth firm upon the waters, for his mercy is for ever.
+
+**7** He alone made the great lights, for his mercy is for ever.
+
+**8** He made the sun as ruler of the day, for his mercy is for ever.
+
+**9** He made the moon and the stars as rulers of the night, for his mercy is for ever.
+
+**10** He struck the land of the Egyptians with its firstborn, for his mercy is for ever.
+
+**11** And he brought out Israel from its midst, for his mercy is for ever.
+
+**12** With a high hand and with his mighty arm, for his mercy is for ever.
+
+**13** He cleft the great sea and divided it into two parts, for his mercy is for ever.
+
+**14** And he made Israel pass through its midst, for his mercy is for ever.
+
+**15** He drowned Pharaoh and his armies in the Red Sea, for his mercy is for ever.
+
+**16** He brought out his people into the desert, for his mercy is for ever.
+
+**17** Who struck great kings, for his mercy is for ever.
+
+**18** And slew mighty kings, for his mercy is for ever.
+
+**19** Sihon king of the Amorites, for his mercy is for ever.
+
+**20** Og king of Bashan, for his mercy is for ever.
+
+**21** He gave their land as an inheritance, for his mercy is for ever.
+
+**22** An inheritance to Israel his servant, for his mercy is for ever.
+
+**23** The Lord remembered us in our lowliness, for his mercy is for ever.
+
+**24** And he redeemed us from the hands of our enemies, for his mercy is for ever.
+
+**25** Who gives food to all the living, for his mercy is for ever.
+
+**26** Give praise to the heavenly God, for his mercy is for ever.
+
+## Psalm 136
+
+**1** *To David. Through Jeremiah. Unmarked among the Hebrews.* By the rivers of the Babylonians, there we sat and wept, when we remembered Zion there.
+
+**2** In the midst of their willows we hung up our instruments.
+
+**3** There our captors asked us for words of praise; those who led us away pressed us and said: Sing praise to us from the praise of Zion.
+
+**4** But how shall we sing the praises of the Lord in a foreign land?
+
+**5** If I forget you, Jerusalem, let my right hand forget me.
+
+**6** Let my tongue cleave to my palate, if I do not remember you, if I do not sing first of you, Jerusalem, the beginning of my gladness.
+
+**7** Remember, Lord, the sons of Edom in the days of Jerusalem, who said: Tear down, tear down, until you bring it to the foundation!
+
+**8** Wretched daughter of the Babylonians, blessed is he who repaid you the repayment that you repaid us.
+
+**9** Blessed is he who took hold of your children and struck them against a rock.
+
+## Psalm 137
+
+**1** *Psalm to David.* I will give praise to you, Lord, with my whole heart; before the angels I will say a psalm to you. Because you heard the words of my mouth,
+
+**2** I will worship toward your holy temple, and I will give praise to your name for the sake of your mercy and truth. You made your holy name great in everything.
+
+**3** On the day when I call to you, hear me quickly, and you shall make powers many in my soul.
+
+**4** All the kings of the earth shall give praise to you, Lord, for they heard the words of your mouth,
+
+**5** and they shall praise your ways. Great is the glory of the Lord;
+
+**6** the Lord is high: he sees the low; the high he knows from afar.
+
+**7** If I go in the midst of afflictions, you shall make me live, away from the anger of the enemy. You stretched out your hand, and your right hand saved me,
+
+**8** and the Lord shall repay with me. Lord, your mercy is for ever; do not overlook the works of your hands.
+
+## Psalm 138
+
+**1** *To the end. To David, a psalm.* Lord, you tested me and knew me;
+
+**2** you knew my sitting down and my rising up.
+
+**3** You understood my thoughts from afar; my paths and my lots you searched out,
+
+**4** and all my ways you saw beforehand, for there is no deceit on my tongue.
+
+**5** Behold, you, Lord, knew my last things and my first; you formed me and laid your hand upon me.
+
+**6** The knowledge of you became too wonderful for me; it grew strong, and I cannot stand up to it.
+
+**7** Where shall I go from your spirit, and from your face where shall I flee?
+
+**8** If I go up to the heavens, you are there; and if I go down to Hades, there too you are near.
+
+**9** If I take my wings at morning and dwell at the edges of the sea,
+
+**10** yet there too your hand shall guide me, and your right hand shall receive me.
+
+**11** I said: Darkness, then, has perhaps covered me, or night, in place of the light of my delight.
+
+**12** The darkness is not dark from you, and the night shall be bright like the day; and its darkness is like its light.
+
+**13** You possessed my kidneys, and you received me from my mother's womb.
+
+**14** I will give praise to you, Lord, for you are fearful and wonderful; wonderful are your works, and my soul knew it greatly.
+
+**15** My bone was not hidden from you, which you made in secret, nor the force of my strength in the lowest parts of the earth.
+
+**16** Your eyes saw my unmade parts, and in your book all were written. By day they went astray, and there was no one to guide them.
+
+**17** Your friends became very honourable to me, God, and their rulers grew very strong.
+
+**18** I counted them, and they multiplied beyond the sand; I awoke, and now I am with you.
+
+**19** If you kill the sinners, God – men of blood, turn away from me!
+
+**20** In strife and in envy they shall take your cities in vain.
+
+**21** Did I not hate those who hate you, Lord, and waste away over your enemies?
+
+**22** With perfect hatred I hated them, and they became enemies to me.
+
+**23** Test me, God, and know my heart; search me and know my paths,
+
+**24** and see whether there are lawlessnesses in my ways, and guide me in your ways for ever.
+
+## Psalm 139
+
+**1** *To the end. Psalm to David.*
+
+**2** Deliver me, Lord, from the wicked man; from the unjust man save me.
+
+**3** They planned lawlessness in their hearts; all the day they made ready for war.
+
+**4** They sharpened their tongues like the serpent, and the venom of vipers is under their lips.
+
+**5** Keep me, Lord, from the hands of the sinner, and from the wicked man save me. They planned to stop my steps;
+
+**6** the proud hid a snare for me. They stretched cords, a snare for my feet; around my paths they set a stumbling block for me.
+
+**7** I said: Lord God, you are mine; give ear, Lord, to the voice of my prayers.
+
+**8** Lord, Lord, power of my salvation, shelter of my head on the day of war!
+
+**9** Do not hand me over, Lord, to the desire of sinners; when they plan against me, do not strike me down for nothing. Let them never be lifted up, and let their plans not be fulfilled.
+
+**10** The end of their ending, the labour of their lips, shall cover them.
+
+**11** You shall cast upon them coals of fire; you shall overthrow them; from their miseries they shall not be able to live.
+
+**12** The man of tongue shall not prosper on the earth; the sinful man his own evils shall hunt to destruction.
+
+**13** I knew that the Lord does judgment for the poor, and justice for the needy.
+
+**14** The righteous shall give thanks to your name; the upright shall dwell before your face.
+
+## Psalm 140
+
+**1** *Psalm to David.* Lord, I called to you, and hear me; look to the voice of my prayers when I call to you.
+
+**2** Let my prayers be straight like incense before you, Lord; the lifting up of my hands, an evening sacrifice.
+
+**3** Set, Lord, a guard to my mouth, and the strong door of my lips,
+
+**4** and let my heart not turn aside to words of wickedness, to plead the pleas of sins with men who work lawlessness. I did not become a partner of their chosen ones.
+
+**5** Let the righteous man instruct me with mercy, and rebuke me; let the oil of the sinner not anoint my head,
+
+**6** and my prayers are according to his will. Their judges were swallowed up near the rock;
+
+**7** they shall hear my words, for they are sweet. Like the thickness of soil that is spread upon the earth,
+
+**8** their bones were scattered near Hades. To you, Lord, Lord, are my eyes; in you I hoped; do not take the spirit out of me.
+
+**9** Keep me from the snare that was hidden for me, from the stumbling block of those who work lawlessness.
+
+**10** Sinners shall fall into his nets; I am alone, until I pass by.
+
+## Psalm 141
+
+**1** *Understanding. To David. A prayer, at the time when he was in the cave.*
+
+**2** With my voice I called to the Lord; with my voice I begged the Lord.
+
+**3** I spread out my prayers before the Lord, and I will tell my afflictions before him.
+
+**4** When my spirit fainted away from me, you, Lord, knew my paths; on the way by which I went a snare was hidden for me.
+
+**5** I looked on the right hand and saw, and there was no one who knew me; my flight was lost to me, and there was no one who sought my soul.
+
+**6** I cried to you, Lord, and said: You are my hope and my portion in the land of the living.
+
+**7** Look, Lord, upon my prayers, for I became very low; deliver me from my persecutors, for they became mightier than I.
+
+**8** Lord, bring my soul out of prison; I give thanks to your name. Your righteous wait for me until you repay me.
+
+## Psalm 142
+
+**1** *Psalm to David, at the time when Absalom his son persecuted him.* Lord, hear my prayers; give ear to my requests in your truth. Hear in your righteousness,
+
+**2** and do not come in as an accuser with your servant, for no flesh is justified before you.
+
+**3** The enemy persecuted my soul; he brought my life down to the earth;
+
+**4** he made me sit in darkness like the dead of all ages. My spirit grew weary in me, and my heart was troubled in me.
+
+**5** I remembered the first days; I pondered in all your works; on the creatures of your hands I thought,
+
+**6** and I lifted up my hands to you. My soul is thirsty for you, like the earth.
+
+**7** Hear me quickly, Lord, for my spirit has fainted away from me. Do not turn your face from me; I shall become like those who go down into the pit.
+
+**8** Make me hear your mercies in the morning, for in you, Lord, I hoped. Show me the way by which I shall go, for to you, Lord, I lifted up my soul.
+
+**9** Save me from my enemies, Lord, for I made you my refuge. Teach me to do your will, for you are my God.
+
+**10** Your good spirit shall guide me in a straight land. For your name's sake, Lord, you shall make me live in your righteousness;
+
+**11** you shall bring my soul out of affliction. In your mercy you shall destroy my enemies;
+
+**12** you shall make all those perish who afflict my soul, for I am your servant.
+
+## Psalm 143
+
+**1** *To David. Against Goliath.* Blessed is the Lord my God, who taught my hands for war, and my fingers for battle.
+
+**2** My mercy and my refuge, my helper and my Saviour; my refuge, and I hope in him, who makes the peoples obedient under me.
+
+**3** Lord, who is man, that you appeared to him, or the son of man, that you count him for anything?
+
+**4** Man became like vanity, and his days passed like a shadow.
+
+**5** Lord, make the heavens low, and come down; touch the mountains, and they shall smoke.
+
+**6** Flash your lightnings and trouble them; send your arrows and scatter them.
+
+**7** Send your hand from the heights, and save me from many waters, and from the hands of the sons of strangers,
+
+**8** whose mouths spoke vanity, and their right hand is a right hand of sins.
+
+**9** God, with a new praise I will praise you; on the ten-stringed psaltery I will say a psalm to you,
+
+**10** who gives salvation to our kings, who will save David his servant. From the evil sword save me, and deliver me,
+
+**11** and from the hands of the sons of strangers, whose mouths spoke vanity, and their right hand is a right hand of sins;
+
+**12** whose sons, like a new plant, are firm from their childhood; their daughters are adorned and decked in the likeness of a temple.
+
+**13** Their storehouses are full and pour over into one another; their flocks bear many young, and multiply in their goings,
+
+**14** and their fields are fat. There is no breach in their fence, and no outcry in their open places.
+
+**15** So I will call blessed the people for whom this is so; rather, blessed is the people whose God is the Lord.
+
+## Psalm 144
+
+**1** *Psalm of praises, to David.* (*alef*) I lift you high, my God and my King, and I bless your name for ever and for ever and ever.
+
+**2** (*beth*) Every day I will bless you, and I will extol your name for ever and for ever and ever.
+
+**3** (*gamel*) Great is the Lord, and greatly praised, and of his greatness there is no measure.
+
+**4** (*daleth*) Generations and generations shall extol your works, and tell of your powers.
+
+**5** (*he*) They shall speak of the majesty of the glory of your holiness, and tell of your wonders.
+
+**6** (*waw*) They shall say the power of your dread, and tell of your greatnesses.
+
+**7** (*zayin*) They shall pour out the memory of your great sweetness, and exult in your righteousness.
+
+**8** (*heth*) Compassionate, merciful is the Lord, longsuffering and of great mercy.
+
+**9** (*teth*) Sweet is the Lord to all, and his compassion is upon all his creatures.
+
+**10** (*yodh*) All your works shall give praise to you, Lord, and your saints shall bless you.
+
+**11** (*kaph*) They shall say the glory of your kingdom, and tell of your powers,
+
+**12** (*lamedh*) to make known to the sons of men your power, the glory, the majesty of your kingdom.
+
+**13** (*mem*) Your kingdom is a kingdom of all ages, and your lordship is from generation to generation. (*nun*) Faithful is the Lord in all his words, and righteous he is in all his works.
+
+**14** (*samekh*) The Lord makes firm all who stumble, and sets up all who are fallen.
+
+**15** (*ayin*) The eyes of all hope in you, and you give them food in season. You give to them, and they eat;
+
+**16** (*pe*) you open your hand, and fill all with sweetness by your will.
+
+**17** (*tsade*) Righteous is the Lord in all his ways, and holy he is in all his works.
+
+**18** (*qoph*) Near is the Lord to all who call to him, to all who call to him in truth.
+
+**19** (*resh*) The Lord does the will of those who fear him; he hears their prayers and makes them live.
+
+**20** (*shin*) The Lord keeps all who love him, and all sinners the Lord destroys.
+
+**21** (*taw*) My mouth shall speak the praises of the Lord; every living thing shall bless his holy name for ever and for ever and ever.
+
+## Psalm 145
+
+**1** *Alleluia. Of Haggai and Zechariah.*
+
+**2** Praise the Lord, my soul. I will praise the Lord in my life; I will say a psalm to my God as long as I am.
+
+**3** Do not hope in princes, in the sons of men, for there is no salvation in them.
+
+**4** The spirit shall go out of them, and they shall turn back again to dust, and on that day all their thoughts shall perish.
+
+**5** Blessed is he to whom the Lord God of Jacob is a helper, and his hope is in the Lord God,
+
+**6** who made the heavens and the earth, the sea and all that is in them.
+
+**7** He keeps the truth for ever, and does justice for those who are robbed. He gives bread to the hungry,
+
+**8** and the Lord looses those who are bound. The Lord opens the eyes of the blind and sets up the fallen; the Lord loves the righteous;
+
+**9** the Lord keeps the strangers. The orphans and the widows the Lord receives, and he destroys the ways of the ungodly.
+
+**10** The Lord shall reign for ever, your God, Zion, from generation to generation.
+
+## Psalm 146
+
+**1** *Alleluia. Of Haggai and Zechariah.* Praise the Lord, for he is good; with psalms let praise be sweet to our God.
+
+**2** The Lord builds Jerusalem, and gathers the scattered of Israel.
+
+**3** He heals broken hearts, and binds up all their wounds.
+
+**4** He counts the multitude of the stars, and calls them all by name.
+
+**5** Great is our Lord, and great is his power; of his wisdom there is no limit.
+
+**6** The Lord receives the meek, and makes the proud low, down to the earth.
+
+**7** Praise the Lord with thanksgiving, say a psalm to him with praise.
+
+**8** He clothed the heavens with clouds; he made his rain ready for the earth. He made grass grow on the mountains, and green things for the service of men.
+
+**9** It is he who gives the beasts their food, and the young of the ravens that call to him.
+
+**10** Not in the powers of the horse did the Lord take pleasure, and not with the thighs of the mighty man was he pleased;
+
+**11** but the Lord was pleased with those who fear him, and with those who hope in his mercy.
+
+## Psalm 147
+
+**12** *Alleluia. Of Haggai and Zechariah.* Extol the Lord, Jerusalem, and praise your God, Zion;
+
+**13** for he strengthened the bars of your gates, and blessed your sons in you;
+
+**14** who set your borders in peace, and filled you with the fatness of wheat;
+
+**15** who sends his word to the earth: swiftly run his commands.
+
+**16** He lays down snow like wool, and he scattered mist like dust.
+
+**17** He casts down ice like crumbs; before his cold who can stand?
+
+**18** He sends his word and melts them; the winds shall blow, and the waters shall go.
+
+**19** He tells his word to Jacob, his righteousness and judgments to Israel.
+
+**20** Not so did the Lord do to all the nations, and his judgments he did not make known to them.
+
+## Psalm 148
+
+**1** *Alleluia. Of Haggai and Zechariah.* Praise the Lord from the heavens, praise him from the heights.
+
+**2** Praise him, all his angels; praise him, all his powers.
+
+**3** Praise him, sun and moon; praise him, all stars and light.
+
+**4** Praise him, heavens of heavens; and you waters that are above the heavens, praise the name of the Lord.
+
+**5** For he spoke, and it came to be; he commanded, and it was made firm.
+
+**6** He set them in order for ever and ever; he gave a command, and it does not pass away.
+
+**7** Praise the Lord from the earth, dragons and all deeps,
+
+**8** fire and hail, snow and ice, wind and storm, which do his word;
+
+**9** mountains and all hills, fruit-bearing trees and all cedars;
+
+**10** wild beasts and all cattle, creeping things and all winged birds;
+
+**11** kings of the earth and their armies, princes and all judges of the earth;
+
+**12** young men and virgins, old men and children, praise the name of the Lord. His name alone was lifted high;
+
+**13** praise is his in the heavens and on the earth. The Lord makes high the horn of his people,
+
+**14** a praise for all his saints, for the sons of Israel, the people that is near to the Lord.
+
+## Psalm 149
+
+**1** *Alleluia. Of Haggai and Zechariah.* Praise the Lord with a new praise; his praise is in the assemblies of the saints.
+
+**2** Israel was glad in its Maker; the sons of Zion shall exult in their King.
+
+**3** They shall praise his name with praise; with psalms and praise they shall say a psalm to him.
+
+**4** The Lord is pleased with his holy people, and lifts the meek high in salvation.
+
+**5** The saints shall boast in glory, and exult in their rest,
+
+**6** and lift God high with their mouths. Two-edged swords are in their hands,
+
+**7** to take repayment from the heathen, a rebuke to all peoples;
+
+**8** to bind their kings with bonds, their mighty men with an iron shackle;
+
+**9** to do among them the judgment that is written. This is the glory in all his saints.
+
+## Psalm 150
+
+**1** *Alleluia.* Praise God in his holiness; praise him in the firmness of his power.
+
+**2** Praise him in his power; extol him in his great majesty.
+
+**3** Praise him with the voice of praise; praise him with psalms and praise.
+
+**4** Praise him with exultation; extol him with gladness.
+
+**5** Praise him with sweet words; praise him with a voice that is heard. Praise him with the voice of thanksgiving.
+
+**6** All spirits, praise the Lord.
+
+## Psalm 151
+
+*This psalm is by David's own hand, outside the number; at the time when he went out as champion against Goliath, before Saul.*
+
+**1** I was small among my brothers, and the youngest in my father's house; I pastured my father's sheep.
+
+**2** My hands made psalteries, and my fingers put together an instrument of praise.
+
+**3** And now, who shall tell this to my Lord? The Lord of all himself shall hear everything:
+
+**4** he who sent his angel, and took me up from the flock of my father's sheep, and anointed me with the anointing of his oil.
+
+**5** My brothers were beautiful and tall, and the Lord was not pleased with them.
+
+**6** I went out to meet the foreigner, and I cursed his idols.
+
+**7** I drew the sword from him and cut off his head, and I took away the reproach from the sons of Israel.

@@ -1,0 +1,126 @@
+% Template; tools/book/build.py fills in the @@...@@ fields.
+\documentclass[10pt,twoside,openany]{book}
+\newif\ifplain @@PLAIN@@
+\usepackage[paperwidth=156mm,paperheight=234mm,inner=18mm,outer=14mm,top=20mm,bottom=19mm,headheight=12pt,headsep=5.5mm,footskip=9.5mm]{geometry}
+\usepackage[british]{babel}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{xcolor,graphicx,multicol,eso-pic,etoolbox,enumitem,fancyhdr}
+\usepackage[hidelinks,bookmarksdepth=2,bookmarksopen=true,bookmarksopenlevel=0]{hyperref}
+\usepackage{bookmark}\urlstyle{same}
+\usepackage{hyperxmp}
+\hypersetup{pdftitle={@@TITLE@@},pdfsubject={@@SUB@@},pdfauthor={@@EDITOR@@},
+ pdfcopyright={© @@YEAR@@ @@EDITOR@@. CC BY-SA 4.0},pdflicenseurl={@@LURL@@},pdflang={en-GB},pdfdate={@@DATE@@},pdfpagelayout=TwoPageRight}
+
+\newcommand\Fam[4]{\newfontfamily#1{#2}[Path=@@FONTS@@,Extension=.ttf,#3,#4]}
+\setmainfont{EBGaramondText}[Path=@@FONTS@@,Extension=.ttf,UprightFont=*-Regular,ItalicFont=*-Italic,BoldFont=*-Bold,Ligatures=Common,Numbers=OldStyle]
+\newfontfamily\Disp{Cormorant}[Path=@@FONTS@@,Extension=.ttf,UprightFont=*-Medium,BoldFont=*-SemiBold,ItalicFont=*-MediumItalic,Numbers=Lining]
+\newfontfamily\Verse{EBGaramondText-Bold}[Path=@@FONTS@@,Extension=.ttf,Numbers=Lining]
+\newfontfamily\Sans{AlegreyaSans}[Path=@@FONTS@@,Extension=.ttf,UprightFont=*-Regular,ItalicFont=*-Italic,BoldFont=*-Bold,Numbers=OldStyle]
+
+\definecolor{ink}{HTML}{211A14}\definecolor{rubric}{HTML}{7C2018}\definecolor{hair}{HTML}{B9A88A}\definecolor{gold}{HTML}{D9BC7A}
+\ifplain\definecolor{ink}{gray}{0}\fi
+\AtBeginDocument{\color{ink}}
+
+% --- measures: everything in the columns stands on one grid of 11.6pt
+\newlength\Lead \Lead=11.6pt
+\newcommand\Body{\normalfont\fontsize{9.7pt}{\Lead}\selectfont}
+\parindent=0pt \parskip=0pt \topskip=9pt \maxdepth=4pt
+\columnsep=7mm \columnseprule=.35pt \def\columnseprulecolor{\color{hair}}
+\multicolsep=0pt \raggedcolumns \setcounter{unbalance}{0}% the last page of a book may run one line long: better than a page with two lines
+\tolerance=1800 \pretolerance=300 \emergencystretch=1em \hyphenpenalty=120 \exhyphenpenalty=80 \frenchspacing
+\clubpenalty=60 \widowpenalty=200 \finalhyphendemerits=4000 \brokenpenalty=60 \interlinepenalty=0
+\geometry{textheight=580.4pt}% 50 lines: 9 + 49*11.6 (+3)
+\hbadness=10000 \vbadness=10000 \hfuzz=.6pt
+
+% --- pages
+\newcommand\Paper{\ifplain\else\AddToShipoutPictureBG{\AtPageLowerLeft{\includegraphics[width=\paperwidth,height=\paperheight]{paper.jpg}}}\fi}
+\NewMarkClass{vs}
+\pagestyle{fancy}\fancyhf{}\renewcommand\headrulewidth{0pt}
+\newcommand\HF{\Disp\bfseries\fontsize{11}{12}\selectfont}
+\fancyhead[LE]{\HF\FirstMark{vs}}\fancyhead[RO]{\HF\LastMark{vs}}
+\fancyfoot[C]{\Disp\fontsize{10.5}{12}\selectfont\thepage}
+\fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\Disp\fontsize{10.5}{12}\selectfont\thepage}}
+\newcommand\Orn{{\color{hair}\rule[.5ex]{17mm}{.4pt}\hskip2.2mm\raisebox{.12ex}{\rotatebox{45}{\color{rubric}\rule{1.25mm}{1.25mm}}}\hskip2.2mm\rule[.5ex]{17mm}{.4pt}}}
+\newcommand\NL{\hfil\break}
+\newcommand\Caps[1]{{\addfontfeatures{LetterSpace=7}\MakeUppercase{#1}}}
+\newcommand\Recto{\clearpage\ifodd\value{page}\else\thispagestyle{empty}\null\clearpage\fi}
+
+\newcommand\Part[2]{\Recto\InsertMark{vs}{}\thispagestyle{empty}\phantomsection\label{part.#2}\bookmark[level=0,dest=part.#2]{#1}\hypertarget{part.#2}{}%
+ \vspace*{62mm}{\centering\Disp\fontsize{29}{36}\selectfont\Caps{#1}\par\vskip6mm\Orn\par}\clearpage
+ \thispagestyle{empty}\null\clearpage\ifstrequal{#2}{OT}{\pagenumbering{arabic}}{}}
+
+% --- a book
+\newif\iffirst \newif\ifcarry \newif\iftight \newbox\Chb
+\newcommand\Book[3]{\clearpage\thispagestyle{opening}\firsttrue\carryfalse
+ {\InsertMark{vs}{#1}\phantomsection\label{#3}\hypertarget{#3}{}\bookmark[level=1,dest=#3]{#1}%
+  \centering\vbox to 7\Lead{\centering\vskip1mm\Disp\fontsize{26}{29}\selectfont\Caps{#1}\par
+   \if\relax\detokenize{#2}\relax\else\vskip1mm{\itshape\fontsize{13}{15}\selectfont #2\par}\fi\vskip3.2mm\Orn\par\vfil}\par}\nointerlineskip
+ \begin{multicols}{2}\Body}
+\newcommand\EndBook{\par\end{multicols}\clearpage}
+\newcommand\Mark[2]{\gdef\Anchor{\raisebox{\Lead}[0pt][0pt]{\hypertarget{#1}{}}\bookmark[level=2,dest=#1]{#2}}}
+\gdef\Anchor{}
+\newcommand\Drop{\Anchor\gdef\Anchor{}}
+\newcommand\Gap[1]{\par\carryfalse\iffirst\firstfalse\else\iftight\else\penalty-60\vskip#1\Lead\relax\fi\fi\tightfalse}
+\newcommand\Line[1]{\hbox to\hsize{\vrule width0pt height8.4pt depth3.2pt\hfil\smash{#1}\hfil}}
+\newcommand\Psalm[1]{\Gap1\Line{\Drop\raise1.2pt\hbox{{\Disp\bfseries\color{rubric}\fontsize{14}{14}\selectfont#1}}}\nobreak}
+\newcommand\Num[1]{\Gap1\Line{\Drop\raise.6pt\hbox{{\Disp\bfseries\color{rubric}\fontsize{19}{19}\selectfont#1}}}\nobreak\tighttrue}
+\newcommand\vn[1]{{\Verse\fontsize{7}{7}\selectfont\color{rubric}#1}\nobreak\hskip.28em\relax}
+\newcommand\Ind{\hskip.85em\relax}
+\newcommand\V[3]{\par\tightfalse\noindent\ifcarry\hangindent\wd\Chb\hangafter-1 \fi\InsertMark{vs}{#1}\Ind\vn{#2}#3\par\carryfalse}
+\newcommand\D[4]{\Gap1\setbox\Chb\hbox{{\Disp\bfseries\color{rubric}\fontsize{28}{28}\selectfont#1\kern.14em}}%
+ {\clubpenalty10000 \noindent\hangindent\wd\Chb\hangafter-2 \Drop\InsertMark{vs}{#2}\llap{\smash{\lower\Lead\copy\Chb}}\if\relax\detokenize{#3}\relax\else\vn{#3}\fi#4\par\xdef\Lines{\the\prevgraf}}%
+ \ifnum\Lines<2 \nobreak\carrytrue\fi}
+\newcommand\Hh[1]{{\centering\Disp\bfseries\fontsize{12}{\Lead}\selectfont#1\par}\nobreak}
+\renewcommand\H[1]{\Gap1\Hh{#1}}
+\newcommand\I[1]{\par\tightfalse\penalty-30{\noindent\Drop\itshape#1\par}\nobreak}
+\renewcommand\P[1]{\par\tightfalse\noindent\Drop\Ind#1\par}
+
+% --- postface
+\newcommand\PostText{\normalfont\Sans\fontsize{10.6}{14.6}\selectfont\parskip=5pt plus1pt\widowpenalty10000 \clubpenalty10000 \tolerance900 \hyphenpenalty400 }
+\newcommand\PostTitle[1]{\Recto\thispagestyle{opening}\phantomsection\label{postface}\hypertarget{postface}{}\bookmark[level=0,dest=postface]{#1}\InsertMark{vs}{#1}%
+ {\centering\Disp\fontsize{26}{30}\selectfont\vspace*{4mm}\Caps{#1}\par\vskip4mm\Orn\par\vskip9mm}\raggedbottom\PostText}
+\newif\ifsub
+\newcommand\PostHead[1]{\par\penalty-200\vskip11pt plus3pt{\Disp\bfseries\color{rubric}\fontsize{16.5}{19}\selectfont#1\par}\nobreak\vskip1pt\subtrue}
+\newcommand\PostSub[1]{\par\ifsub\nobreak\else\penalty-100\fi\subfalse\vskip5pt{\bfseries#1\par}\nobreak}
+\setlist{leftmargin=1.35em,itemsep=2.5pt,topsep=1pt,parsep=0pt,partopsep=0pt,beginpenalty=10000}\setlist[itemize]{label={\color{rubric}\raisebox{.1ex}{\rotatebox{45}{\rule{.7mm}{.7mm}}}}}
+\setlist[enumerate]{label={\color{rubric}\arabic*.}}
+
+% --- contents
+\newcommand\TocPart[2]{\ifstrequal{#2}{NT}{\clearpage\thispagestyle{empty}\vspace*{6mm}}{}\vskip7mm{\centering\Disp\bfseries\color{rubric}\fontsize{14.5}{19}\selectfont\hyperlink{part.#2}{#1}\par}\nobreak\vskip1mm}
+\newcommand\TocLine[2]{\par\hbox to\hsize{\hyperlink{#2}{#1}\ {\color{hair}\leaders\hbox to 2mm{\hss.\hss}\hfil}\ \pageref{#2}}}
+\newcommand\TocLast[2]{\vskip9mm{\leftskip0pt\centering\hsize.5\hsize\hbox to\textwidth{\hfil\vbox{\TocLine{#1}{#2}}\hfil}}}
+
+\begin{document}
+\pdfextension info{/Author (@@EDITOR@@)}
+\pagenumbering{roman}\pagestyle{empty}
+\ifplain\else
+\AddToShipoutPictureBG*{\AtPageLowerLeft{\includegraphics[width=\paperwidth,height=\paperheight]{leather.jpg}}%
+ \AtPageLowerLeft{\color{gold}\setlength\unitlength{1mm}%
+  \put(9,9){\framebox(138,216){}}\linethickness{.25mm}\put(10.6,10.6){\framebox(134.8,212.8){}}}}
+\begingroup\color{gold}\null\vspace{43mm}
+\noindent\hskip-2mm\makebox[\textwidth][c]{\vbox{\hsize\textwidth\centering\Disp\addfontfeatures{LetterSpace=10}
+ {\fontsize{25}{30}\selectfont THE\par}\vskip6mm{\fontsize{53}{58}\selectfont HOLY\par}\vskip3mm{\fontsize{53}{58}\selectfont BIBLE\par}}}
+\par\endgroup\clearpage
+\Paper\null\clearpage
+\fi
+\pagestyle{fancy}
+\thispagestyle{empty}\vspace*{52mm}{\centering\Disp\fontsize{19}{24}\selectfont\Caps{@@TITLE@@}\par}\clearpage
+\thispagestyle{empty}\null\clearpage
+\thispagestyle{empty}{\centering\Disp\vspace*{22mm}{\fontsize{35}{42}\selectfont\Caps{@@TITLE@@}\par}\vskip8mm\Orn\par\vskip8mm
+ {\fontsize{16}{21}\selectfont\itshape The Pre-Imperial and Pre-Masoretic\\Armenian Bible\par}\vskip17mm
+ {\normalfont\fontsize{11}{15.5}\selectfont Translated from the Classical Armenian\\of the edition of Yovhannes Zohrab\\Venice, 1805\par}\vskip17mm
+ {\normalfont\fontsize{11}{15.5}\selectfont\textit{Edited by}\par}\vskip1mm{\bfseries\fontsize{15}{19}\selectfont @@EDITOR@@\par}
+ \vfill{\fontsize{13}{17}\selectfont\addfontfeatures{LetterSpace=5}@@PLACE@@\\@@YEAR@@\par}\vspace*{4mm}}\clearpage
+\thispagestyle{empty}\vspace*{\fill}{\normalfont\fontsize{9.4}{13}\selectfont\raggedright\rightskip=18mm plus1fil\parskip=8.5pt
+@@IMPRINT@@\par}\clearpage
+\thispagestyle{empty}\phantomsection\hypertarget{toc}{}\bookmark[level=0,dest=toc]{Contents}%
+{\centering\Disp\fontsize{22}{26}\selectfont\Caps{Contents}\par\vskip3mm\Orn\par}\vskip1mm
+{\columnseprule=0pt\normalfont\fontsize{10.4}{15.6}\selectfont
+@@TOC@@
+\par}
+@@BODY@@
+\begingroup
+@@POSTFACE@@
+\par\endgroup
+\end{document}
