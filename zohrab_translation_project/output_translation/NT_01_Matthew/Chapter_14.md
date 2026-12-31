@@ -43,7 +43,7 @@
 - **14:1** Chapter 25 of the old list.
 - **14:2** The margin of the base manuscript marks the words as questions: "Is that John the baptizer? Has he risen from the dead?" [262].
 - **14:3** In the base manuscript a space is left after "Herodias" and marked, perhaps to point to a longer form of the name, which a few copies have [263]. The same in verse 6; there Oskan has "company" in the plural [265].
-- **14:5** The base manuscript lacks "And he wished to kill him" [264].
+- **14:5** The base manuscript lacks "him" in "And he wished to kill him" [264].
 - **14:9** Some copies: "was *greatly* grieved" [266]. "*To her*": the Peshitta; not in the Greek.
 - **14:11** Many copies have a small difference of form [267].
 - **14:12** "The *body*": the Byzantine text; SBLGNT and the Peshitta have "the corpse".

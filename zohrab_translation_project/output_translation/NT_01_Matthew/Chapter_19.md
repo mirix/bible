@@ -44,7 +44,7 @@
 - **19:12** Some copies have a small difference of form [352].
 - **19:13** Oskan: "*they brought* children"; some copies have a small difference of form in "rebuked" [353].
 - **19:15** Some copies: "his *hand*" [354].
-- **19:16** Chapter 41 of the old list. "*Good* teacher": the Byzantine text and the Syriac; not in SBLGNT, but not a late addition, since the Old Syriac has it. Oskan lacks "someone ... to him, says" [355].
+- **19:16** Chapter 41 of the old list. "*Good* teacher": the Byzantine text and the Syriac; not in SBLGNT, but not a late addition, since the Old Syriac has it. Oskan lacks "to him" [355].
 - **19:17** "*Why do you ask me about the good? One is good*": SBLGNT and S; C the same, with "God" added; the Byzantine text and the Peshitta have "Why do you call me good? None is good but one, God". Here the Armenian escaped the later revision. "*Everlasting* life" is only in the Armenian. Some copies: "keep the *commandment*" [356].
 - **19:18** Oskan lacks "and do not commit adultery, and do not steal" [357].
 - **19:20** "*From my childhood*": the Byzantine text, C and the Peshitta; not in SBLGNT, but not a late addition, since the Old Syriac has it. Some copies have a small difference of form [358].

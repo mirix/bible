@@ -95,13 +95,13 @@
 - **26:17** Chapter 63 of the old list. One copy: "that *we should go and* prepare" [494].
 - **26:18** Some copies and Oskan have small differences of form [495].
 - **26:20** "The twelve *disciples*": SBLGNT and the Peshitta; the Byzantine text has only "the twelve".
-- **26:22** Many copies lack "and began" [496]. "Each one *of them*": the Byzantine text and the Syriac; SBLGNT has "each one". Not a late addition, since the Old Syriac has it.
+- **26:22** Many copies lack "and" before "they began" [496]. "Each one *of them*": the Byzantine text and the Syriac; SBLGNT has "each one". Not a late addition, since the Old Syriac has it.
 - **26:23** Some copies have small differences of form [497].
 - **26:24** Some copies: "as it is *also* written", and "*by* whose hand" [498]. The second is also the reading of the Syriac; the Greek has "through whom".
 - **26:26** Chapter 64 of the old list. Some copies have small differences of form [499]. "*Blessed*": SBLGNT and the Syriac; the Byzantine text has "gave thanks".
 - **26:27** Some copies have a small difference of form [500].
 - **26:28** "Of the *new* covenant": the Byzantine text and the Syriac; SBLGNT has "of the covenant". Not a late addition, since the Old Syriac has it.
-- **26:29** The base manuscript lacked "it with you new" [501].
+- **26:29** The base manuscript lacked "with you" [501].
 - **26:30** "*Sang a blessing*": the Greek has "sang a hymn", the Syriac "glorified".
 - **26:31** Some copies lack "of the flock" [502].
 - **26:33** Some copies have small differences of form [503].
@@ -118,7 +118,7 @@
 - **26:50** "For what *have you come*?": the question is that of the Diatessaron; the Greek may also be read "do that for which you have come".
 - **26:51** Some copies have small differences of form [514].
 - **26:52** Other copies have a small difference of form [515].
-- **26:53** Some copies have small differences of form. The base manuscript lacked "would send me now"; some copies have only "me more than" [516].
+- **26:53** Some copies have small differences of form. The base manuscript lacked "me" in "would send me now"; some copies have only "me more than" [516].
 - **26:55** "*Then*": the Greek and the Syriac have "in that hour". "*With you*": the Byzantine text and the Peshitta; not in SBLGNT or S. Some copies: "to the *crowd*", and "I *was* with you in the temple" [517].
 - **26:59** "The high priests and the whole council": SBLGNT; the Byzantine text and the Peshitta add "and the elders". Some copies have a small difference of form [518].
 - **26:60** "Two *false witnesses*": the Byzantine text and S; SBLGNT and the Peshitta have only "two". Not a late addition, since the Old Syriac has it.

@@ -45,7 +45,7 @@
 - **7:2** "They found fault" is in the later Greek text and the Peshitta; SBLGNT and the Old Syriac lack it. Some have a shorter form of "that is, unwashed". [703]
 - **7:3** "With the full hand": the Greek has "with the fist"; the Peshitta has "carefully", and the Old Syriac has no word for it.
 - **7:4** "When they come in" is only in the Armenian; the Greek has "from the market". Some: "baptism of cups". [704] The Old Syriac has only "cups and pots".
-- **7:5** "Common": with SBLGNT; the later Greek text and the Syriac have "unwashed". The words "ask him the Pharisees" were lacking in the base manuscript; some have a small difference of grammar. [705]
+- **7:5** "Common": with SBLGNT; the later Greek text and the Syriac have "unwashed". The word "him" in "ask him" was lacking in the base manuscript; some have a small difference of grammar. [705]
 - **7:6** "As he said": the Greek has "as it is written"; the Old Syriac "as it is written that he had said". [706] is a difference of spelling only.
 - **7:8** The later Greek text adds "baptisms of pots and cups, and many other such things you do", and the Peshitta has nearly the same; SBLGNT does not. The Old Syriac lacks the whole verse. Oskan has the addition, "which", Zohrab says, "is seen nowhere in our manuscripts". [707]
 - **7:9** "Establish": so both Syriac versions; SBLGNT and the later Greek text have "keep". [708] is a difference of spelling and form.

@@ -58,14 +58,14 @@
 - **1:9** Some: "in the river Jordan". [571]
 - **1:10** "The Spirit *of God*": both Greek texts and the Peshitta have only "the Spirit" (compare Matthew 3:16). Some have a slightly different form of "as he went up". [572]
 - **1:11** "In you": with SBLGNT and the Peshitta. Some: "in whom I was pleased", with the later Greek text. [573]
-- **1:13** "There", without "in the wilderness": so also the Old Syriac. SBLGNT has "in the wilderness", the later Greek text and the Peshitta have both. Some copies lack "and he was there". [574]
+- **1:13** "There", without "in the wilderness": so also the Old Syriac. SBLGNT has "in the wilderness", the later Greek text and the Peshitta have both. Some copies lack "he" in "and he was there". [574]
 - **1:14** "The gospel of God": with SBLGNT and the Old Syriac. The later Greek text and the Peshitta have "the gospel of the kingdom of God".
 - **1:15** "Has arrived": the Greek has "has come near"; both Syriac versions have "has arrived".
 - **1:16** "The brother of Simon": with SBLGNT; the Syriac has "his brother". [575] is a difference of spelling only.
 - **1:19** "From there" is in the later Greek text only. Some: "were mending nets". [576]
 - **1:19–20** "He called them. And at once they left": so the Peshitta. The Greek has "and at once he called them; and they left". [577] is a difference in the form of the name Zebedee.
 - **1:21** "He entered … and taught": with the later Greek text; SBLGNT has only "he taught in the gathering". The Old Syriac has no "entered".
-- **1:23** Chapter 1 of the old list. Oskan lacks "there was" (he has "a man, in whom an unclean spirit"). [578]
+- **1:23** Chapter 1 of the old list. Oskan lacks "in him". [578]
 - **1:24** "Let be!" is in the later Greek text; SBLGNT and both Syriac versions lack it. "We know": the Greek and the Syriac have "I know". Some: "What have I to do with you". [579]
 - **1:27** "What is this new teaching, that with authority": almost word for word the Old Syriac. SBLGNT: "What is this? A new teaching with authority!" Some have other forms of "murmured". [580]
 - **1:28** Both Greek texts have "at once"; the Armenian and the Old Syriac lack it. Some: "through all the regions"; one copy: "through all the borders of the Galileans". [581]
@@ -79,7 +79,7 @@
 - **1:40** Chapter 4 of the old list. Others: "to cleanse me", as in the Greek and the Syriac. [587] "Lord" is not in the Greek texts or the Syriac here (compare Matthew 8:2).
 - **1:41** "Had compassion": with the later Greek text, the Old Syriac and the Peshitta. SBLGNT prints "being angry", a reading of few witnesses that was known to Ephrem. "Compassion" is not a late addition, since the Old Syriac has it. Some: "says: I will", without "to him". [588]
 - **1:42** "When he had said it" is in the later Greek text only.
-- **1:43** Many copies lack "and says to him". [589]
+- **1:43** Many copies lack "to him". [589]
 - **1:44** From here to 2:21 the Old Syriac is lost.
 - **1:45** Some: "to enter the cities". [590]
 - **Scan:** p. 670 read. The digital text agrees with it (in 1:29 it has a misprint, *žorovrdenēn* for *žołovrdenēn*, "the gathering").

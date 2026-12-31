@@ -22,10 +22,10 @@
 
 ## Textual & Philological Apparatus
 - **3:1** The letter G (3) in the margin marks a chapter of the old list.
-- **3:3** Some copies lack "prophet, who says"; some: "the *ways* of the Lord" [42].
+- **3:3** Some copies lack "who says"; some: "the *ways* of the Lord" [42].
 - **3:4** Some copies: "a camel-hair garment" [43].
 - **3:5** "All *the people of Jerusalem*": C has "the men of Jerusalem and all Judaea"; the Greek and the Peshitta have only the name of the city. "*All* the people of Jerusalem" is only in the Armenian.
-- **3:6** Some copies: "*and* they were baptized"; many lack "in the river Jordan, and" [44]. "The *river*": SBLGNT and the Syriac; the Byzantine text has only "in the Jordan".
+- **3:6** Some copies: "*and* they were baptized"; many lack "river" [44]. "The *river*": SBLGNT and the Syriac; the Byzantine text has only "in the Jordan".
 - **3:7** Oskan has a small difference of form [45]. The order "Sadducees and Pharisees" is only in the Armenian. C has "publicans and Pharisees and Sadducees".
 - **3:8** Some copies: "*fruits* worthy", by the adjective [46].
 - **3:9** Some copies have another form of "do not think" [47].

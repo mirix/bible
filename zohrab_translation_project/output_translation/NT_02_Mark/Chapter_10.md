@@ -58,7 +58,7 @@
 ## Textual & Philological Apparatus
 - **10:1** "Beyond the Jordan", without "and": so the Syriac; SBLGNT has "and beyond", the later Greek text "through the land beyond". [765] is a small difference of grammar.
 - **10:2** Chapter 28 of the old list. "The Pharisees came near" is in the later Greek text and the Peshitta (compare Matthew 19:3); SBLGNT and the Old Syriac have only "they asked him".
-- **10:5** The base manuscript lacked "Jesus answered"; [766] the later Greek text and both Syriac versions have it. Some: "wrote *you* that commandment", as in the Greek.
+- **10:5** The base manuscript lacked "Jesus"; [766] the later Greek text and both Syriac versions have it. Some: "wrote *you* that commandment", as in the Greek.
 - **10:6** "God": with the later Greek text and both Syriac versions; SBLGNT has "he made them". "And says" is not in the Greek or the Syriac.
 - **10:7** "And shall go after his wife": the Greek has "and shall be joined to his wife"; the Old Syriac lacks the clause. [767] is a small difference of the pronoun.
 - **10:10** Some: "together with the disciples they were asking him the same". [768]
@@ -70,7 +70,7 @@
 - **10:19** The order "adultery, kill" is that of the later Greek text; SBLGNT and the Old Syriac put "kill" first. The Greek and the Peshitta have also "do not defraud"; the Armenian and the Old Syriac lack it.
 - **10:20** "I have done": so the Old Syriac; the Greek and the Peshitta have "I have kept". Probably *Arm1*. "What do I still lack?" is not in the Greek texts or the Syriac here (compare Matthew 19:20), but Aphraates quotes the passage with these words.
 - **10:21** "If you wish to be perfect": the same is true of these words (compare Matthew 19:21). "Take up the cross": with the later Greek text and both Syriac versions; SBLGNT lacks it. Not a late addition, since the Old Syriac has it. [773] is a small difference of grammar.
-- **10:23** The base manuscript lacked "and that, Jesus". Some have a difference of the article. [774]
+- **10:23** The base manuscript lacked "Jesus". Some have a difference of the article. [774]
 - **10:24** "For those who trust in goods": with the later Greek text and both Syriac versions; SBLGNT lacks it. Not a late addition, since the Old Syriac has it.
 - **10:25** "A cable": see the note to Matthew 19:24.
 - **10:26** "To live": so the Syriac verb; the Greek has "to be saved". Some have a small difference of grammar. [775]
@@ -86,7 +86,7 @@
 - **10:40** "Has been given": the Greek and the Syriac have "is prepared", and so others of Zohrab's copies. [785]
 - **10:42** [786] is a difference of the article.
 - **10:43** [787] is a small difference of wording.
-- **10:44** Many lack "let him be [the servant] of you all" in this form. [788]
+- **10:44** Many lack "of you" in "of you all". [788]
 - **10:46** Chapter 31 of the old list. Some have "Bartemaeus" or "Batimaeus", and "crowd" in another form. [789]
 - **10:47** "The Nazoraean": with the later Greek text; SBLGNT has "the Nazarene".
 - **10:48** [790] is a difference in the order of words.

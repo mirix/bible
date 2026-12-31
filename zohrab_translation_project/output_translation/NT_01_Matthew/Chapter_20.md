@@ -44,7 +44,7 @@
 - **20:5** Many copies have another word for "so" [365].
 - **20:6** "*Idle*", the first time: the Byzantine text and the Peshitta; not in SBLGNT, C or S. Some copies: "*and* says to them", with small differences of form [366].
 - **20:7** "*And whatever is right you shall receive*": the Byzantine text and the Peshitta; not in SBLGNT or S. It is not a late addition, since C has "and what is right I will give you". Some copies have a small difference of form [367].
-- **20:9** Many copies lack "they received ... each" in part [368].
+- **20:9** Many copies lack "and" before "they received ... each" [368].
 - **20:11** Some of the newer copies have another spelling [369].
 - **20:12** The Greek and C make this a statement; the Armenian has the sign of a question.
 - **20:14** Oskan has a small difference of form; many copies: "as *also* to you" [370].

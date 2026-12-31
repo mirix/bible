@@ -72,7 +72,7 @@
 - **5:26** *Nak'arakit*, a small coin; the Greek has *kodrantes*.
 - **5:27** The words "to the men of old", which C has, are missing, as in SBLGNT, S and the Peshitta.
 - **5:28** "A *married* woman": literally "a woman with a man".
-- **5:30** The base manuscript lacked "all your body". Some copies: "not *fall* into Gehenna" [82], as in the Peshitta.
+- **5:30** The base manuscript lacked "your" in "all your body". Some copies: "not *fall* into Gehenna" [82], as in the Peshitta.
 - **5:31** Some copies have another form of "he who sends away" [83].
 - **5:32** Some copies: "he who *takes*", in the plain form of the verb [84]; the text has literally "makes".
 - **5:34** Some copies: "*do not swear* at all" [85].
@@ -82,7 +82,7 @@
 - **5:40** Some copies have a small difference of form [88].
 - **5:41** "Two *more*": literally "also two"; C has "two others", S "again two". Some copies write "by force" otherwise [89].
 - **5:42** Oskan: "*Whoever* asks of you" [90].
-- **5:44** Zohrab has the long text without brackets: "bless those who curse you; do good to those who hate you; and pray for those who torment you and persecute you", with the Byzantine text and the Peshitta. SBLGNT, C and S have only "Love your enemies, and pray for those who persecute you". Oskan lacks "your enemies; bless those who curse you", and some copies express the verb of "pray" [91].
+- **5:44** Zohrab has the long text without brackets: "bless those who curse you; do good to those who hate you; and pray for those who torment you and persecute you", with the Byzantine text and the Peshitta. SBLGNT, C and S have only "Love your enemies, and pray for those who persecute you". Oskan lacks "bless those who curse you", and some copies express the verb of "pray" [91].
 - **5:45** "The *sinners*": the Greek has "the unrighteous", the Peshitta and C "the wicked".
 - **5:46** Some copies have a small difference of form [92].
 - **5:47** "Your *friends*": the Byzantine text; SBLGNT, the Peshitta and C have "your brothers". "The *tax-gatherers and the sinners*": the Byzantine text and the Peshitta have only "the tax-gatherers", SBLGNT and C "the heathen". The double wording is only in the Armenian. S lacks the verse.

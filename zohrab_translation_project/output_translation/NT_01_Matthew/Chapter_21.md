@@ -63,7 +63,7 @@
 - **21:12** "The temple": SBLGNT; the Byzantine text and the Syriac have "the temple *of God*". Some copies have small differences of form [383].
 - **21:13** "You *have made*": the Byzantine text and the Syriac; SBLGNT has "you make".
 - **21:14** Chapter 46 of the old list.
-- **21:16** The base manuscript lacked "Jesus says to them"; some copies: "you *established* blessing" [384]. "*Blessing*": the Greek has "praise".
+- **21:16** The base manuscript lacked "Jesus"; some copies: "you *established* blessing" [384]. "*Blessing*": the Greek has "praise".
 - **21:18** Chapter 47 of the old list.
 - **21:19** Some copies and Oskan have small differences of form [385].
 - **21:21** Many copies have a small difference of form [386].
@@ -71,7 +71,7 @@
 - **21:24** Some copies have a small difference of form [388].
 - **21:25** The margin of the base manuscript, and the text of some copies: "they reasoned *in their minds*" [389].
 - **21:26** Many copies: "*held* John" [390].
-- **21:27** The base manuscript lacked "He also says to them" [391].
+- **21:27** The base manuscript lacked "he also" [391].
 - **21:28** Chapter 49 of the old list.
 - **21:29–31** In Zohrab's text the *first* son says "I go", and does not go; the *second* refuses, repents and goes; and the answer is "the last". In SBLGNT, the Byzantine text and the Peshitta the first refuses and goes, and the answer is "the first". Some old Greek copies, Codex Vaticanus among them, have the Armenian order. C agrees with the Greek editions; S has their order, but the answer "the last". The Armenian is kept.
 - **21:31** "The kingdom of *heaven*": the Greek and the Syriac have "of God", as has one Armenian copy [392].

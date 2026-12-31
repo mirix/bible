@@ -47,7 +47,7 @@
 - **9:4** "*Perceived*": SBLGNT and the Peshitta ("knew"); the Byzantine text has "saw". "*To them*": also the Syriac. Some copies have a small difference of form [144].
 - **9:5** Some copies have a small difference of form [145].
 - **9:8** "*Marvelled*": the Byzantine text; SBLGNT, the Peshitta and S have "*were afraid*". Some copies have a small difference of form [146].
-- **9:9** Chapter 14 of the old list. The base manuscript lacked "and he says to him: Come" [147].
+- **9:9** Chapter 14 of the old list. The base manuscript lacked "and" before "he says to him: Come" [147].
 - **9:10** Some copies add "*many* tax-gatherers" [148], with the Greek and the Syriac.
 - **9:11** S has "are *ye* eating"; the Armenian agrees with the Greek.
 - **9:12** "*Jesus*" and "*to them*": the Byzantine text and the Peshitta; not in SBLGNT or S. Some copies have another order of words [149].

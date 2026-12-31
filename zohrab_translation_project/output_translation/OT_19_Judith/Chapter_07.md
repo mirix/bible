@@ -47,7 +47,7 @@
 The verse numbers are those printed by Zohrab, taken from the Latin Bible; the number of Rahlfs stands in brackets where it differs. "The Greek" is Rahlfs; the other Greek copies are quoted from the large Cambridge edition (vol. III part I), which does not quote the Armenian for this book.
 
 - **7:2:** the Greek has the same numbers; the Syriac has 172,000 and 22,000.
-- **7:3:** some copies: "in the valley which *is* … which *was* opposite … that is, Yezrayēl" with other words; others: "and they *struck the bases* of the camps" [5366]. "On the south side" is only in the Armenian. "That is, Yezrayēl" is a gloss explaining the Greek form *Esdrēlōm*. *Kiam*: the Greek Kyamōn.
+- **7:3:** some copies: "in the valley which *is* … which *was* opposite … that is, Yezrayēl" with other words; others: "and they *struck the bases* of the camps" [5366]. "On the south side" is only in the Armenian. "That is, Yezrayēl" is a gloss explaining the Greek form *Esdrēlōm*. *Kiam*: the Greek Kyamōn. "Betighua": the form in *-ay* (*Betighuay*, as in 7:11) is only the inflected case of the same name, so the rendering is Betighua either way; *Betiugha*, earlier in the verse, is one of the spellings that Zohrab kept from his base manuscript (note 5329).
 - **7:4:** some copies: "Now *the tongue*", *lezun*, for *lizun* "they lick" [5367]. "Force": the Greek "weight".
 - **7:5:** Oskan: "and they stood, and watched that" [5368].
 - **7:6:** some copies: "the spring of the waters" [5369]. The number 7 is missing on the page.

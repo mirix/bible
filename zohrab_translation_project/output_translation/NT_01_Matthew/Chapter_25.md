@@ -58,7 +58,7 @@
 - **25:12** Some copies: "Amen, *amen*, I say to you, I *never* knew you" [467].
 - **25:13** The Byzantine text adds "in which the Son of Man comes"; SBLGNT, the Syriac and the Armenian do not have it. Some copies have a small difference of form [468].
 - **25:14** Chapter 60 of the old list.
-- **25:15** Many copies lack "and to one one" [469].
+- **25:15** Many copies lack "and" before "to one, one" [469].
 - **25:16** "*At once*" belongs to the servant's going, as in SBLGNT. "*Gained*": SBLGNT; the Byzantine text has "made".
 - **25:20** "*Besides them*": the Byzantine text and the Peshitta; not in SBLGNT. The same in verse 22. S is damaged here. Some copies have a small difference of form [470].
 - **25:21** Many copies: "I *will* set you" [471], with the Greek and the Syriac, and as in verse 23.

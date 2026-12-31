@@ -31,21 +31,21 @@
 
 ## Textual & Philological Apparatus
 - **Verse numbers:** Zohrab joins two verses in 14; his 15–20 are 16–21 of the Greek editions, and his 21–26 are 22–27.
-- **17:1** Chapter 34 of the old list. Some copies lack "Jesus takes with him" [311].
+- **17:1** Chapter 34 of the old list. Some copies lack "with him" [311].
 - **17:2** Some copies: "white as *snow*" [312]; so C. "As the light": the Greek and the Peshitta.
 - **17:4** "*Let us make*": the Byzantine text and the Syriac; SBLGNT has "I will make". "Here" is not repeated in the Armenian. Many copies have a small difference of form [313].
 - **17:5** Some copies have a small difference of form [314].
 - **17:6** One copy: "upon their faces *to the ground*" [315].
-- **17:9** One copy has small differences of form; many copies lack "that vision" [316].
+- **17:9** One copy has small differences of form; many copies lack "that" before "vision" [316].
 - **17:10** "*The* disciples": SBLGNT; the Byzantine text and the Syriac have "his disciples".
 - **17:11** "Elijah comes": SBLGNT and C; the Byzantine text and the Peshitta have "Elijah comes *first*".
-- **17:12** Many copies lack "that Elijah also has come", and Oskan and some copies have small differences of form [317].
+- **17:12** Many copies lack "also" in "Elijah also has come", and Oskan and some copies have small differences of form [317].
 - **17:14** Chapter 35 of the old list. Oskan: "when *he* came to the crowd". Some copies: "came near *to him*" [318].
 - **17:16** Oskan adds: "*and they brought him to Jesus*" [319].
 - **17:19** (17:20) "*Little faith*": SBLGNT and C; the Byzantine text, the Peshitta and S have "unbelief", as has one Armenian copy. Oskan and many copies have small differences of form [320].
-- **17:20** (17:21) The verse is in the Byzantine text and the Peshitta; it is not in SBLGNT, C or S. It is bracketed as an addition (compare Mark 9:29). Some copies lack "goes out by nothing" [321].
+- **17:20** (17:21) The verse is in the Byzantine text and the Peshitta; it is not in SBLGNT, C or S. It is bracketed as an addition (compare Mark 9:29). Some copies lack "by anything" [321].
 - **17:21** (17:22) Chapter 36 of the old list. "*Going about*": the Byzantine text and the Peshitta; SBLGNT has "gathering together", C "abiding".
-- **17:23** (17:24) Many copies lack "And he says: Yes" [322]; so also C.
+- **17:23** (17:24) Many copies lack "he" in "And he says: Yes" [322].
 - **17:24** (17:25) "The kings of the *nations*": the Greek and the Syriac have "of the earth". Oskan has "of the earth", and some copies note it in the margin [323].
 - **17:25** (17:26) "And when *he said*": SBLGNT; the Byzantine text and the Syriac have "Peter (Simon) says to him".
 - **17:26** (17:27) Some copies and Oskan have small differences of form; Oskan lacks "to them" [324].

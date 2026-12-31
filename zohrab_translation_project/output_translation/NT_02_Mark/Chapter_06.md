@@ -63,7 +63,7 @@
 - **6:1–5** The Old Syriac is lost up to the first words of 6:5. [672] is a small difference of grammar.
 - **6:2** [673] is a small difference of grammar in Oskan.
 - **6:3** "The carpenter's child, and the son of Mary": SBLGNT, the later Greek text and the Peshitta have "the carpenter, the son of Mary"; some other Greek copies have "the son of the carpenter" (compare Matthew 13:55). Some: "his sisters", without the article. [674]
-- **6:4** Some lack "And Jesus says to them". [675]
+- **6:4** Some lack "Jesus". [675]
 - **6:5** Some: "do mighty works … he healed them", in another form; Oskan: "a few sick" in another form. [676]
 - **6:6** Chapter 14 of the old list, from "And he went round about". Oskan: "their unbeliefs". [677]
 - **6:7** [678] is a small difference of grammar.

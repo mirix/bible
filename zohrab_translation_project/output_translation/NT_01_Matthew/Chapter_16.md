@@ -40,8 +40,8 @@
 - **16:11** Some copies have another form of "to beware", and seem to name the Sadducees first [298].
 - **16:12** Some copies have the other form of "to beware" [299]. "Of *leaven*": S; the Greek and the Peshitta have "of the leaven of bread", C "the leaven of the Pharisees and of the Sadducees".
 - **16:13** Chapter 33 of the old list. "Say *of me*": C, S, the Peshitta and the Byzantine text; not in SBLGNT, but not a late addition, since the Old Syriac has it.
-- **16:15** "*Jesus*" is not in the Greek or the Syriac. Some copies lack "to them Jesus" and "who" [300].
-- **16:16** Many copies lack "answered him"; Oskan: "and says *to him*" [301].
+- **16:15** "*Jesus*" is not in the Greek or the Syriac. Some copies lack "Jesus", and a small word in "who do you say" [300].
+- **16:16** Many copies lack "him" after "answered"; Oskan: "and says *to him*" [301].
 - **16:17** Some copies have a small difference of form [302].
 - **16:18** "You are a *rock*, *vēm*, and on this *rock*, *vēm*": the Armenian uses one word both times, as the Syriac does (*kepha*); the Greek has *Petros* and *petra*. "Hell", *džoxkʻ*: the Greek has "Hades", the Syriac "Sheol".
 - **16:19** "*And*": the Byzantine text; not in SBLGNT or the Syriac. Some copies have a small difference of form [303].

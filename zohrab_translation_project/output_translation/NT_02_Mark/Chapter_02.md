@@ -41,12 +41,12 @@
 - **2:9** "And go to your house": the Greek and the Peshitta have "and walk"; the words come from verse 11.
 - **2:12** Some: "And he arose at once, took". [595]
 - **2:14** Chapter 6 of the old list.
-- **2:15** Oskan lacks "tax-gatherers and sinners … reclining". [596]
+- **2:15** Oskan lacks "and sinners". [596]
 - **2:16** "The scribes and the Pharisees": with the later Greek text and the Peshitta; SBLGNT: "the scribes of the Pharisees". "And drink" is in the later Greek text and the Peshitta. "You eat": the Greek and the Peshitta have "he eats" (compare Luke 5:30); so also some of Zohrab's copies: "For he eats and drinks with tax-gatherers and with sinners". [597]
 - **2:17** Without "to repentance", which the later Greek text adds; so also SBLGNT and the Peshitta. [598] is a difference in the order of words.
 - **2:19** Some: "for the children", for "for the sons". [599]
 - **2:20** "On that day": with SBLGNT and the Peshitta; the later Greek text has "in those days". Some lack "the bridegroom". [600]
-- **2:21** "By its fullness": the Greek has "the fullness takes away from it". Some lack "a patch of new, unfulled cloth". [601]
+- **2:21** "By its fullness": the Greek has "the fullness takes away from it". Some lack "new". [601]
 - **2:22** "The wine is poured out, and the wineskins perish": with the later Greek text and both Syriac versions; SBLGNT: "the wine perishes, and the wineskins". Not a late change, since the Old Syriac has it. "Is to be put" is in the later Greek text; the Old Syriac has "they put". One copy has another form of "bursts"; many have "*the* wine is poured out", with the article. [602]
 - **2:23** "And to eat": the Greek has "began to make their way, plucking the ears"; the Old Syriac has "were eating the ears" (compare Matthew 12:1).
 - **2:24** "Your disciples": so also the Old Syriac, but not the Greek or the Peshitta. [603] is a small difference of grammar.

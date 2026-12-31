@@ -26,7 +26,17 @@ def split(text):
         return text, {}
     body, tail = text[:first], text[first:]
     q = re.split(r"(?m)^\[(\d+)\]", tail)
-    return body, {q[i]: " ".join(q[i + 1].split()) for i in range(1, len(q) - 1, 2)}
+    return body, {q[i]: note(q[i + 1]) for i in range(1, len(q) - 1, 2)}
+
+
+def note(t):
+    """Join a footnote. In a note on words that are lacking (պակաս), the page sets the lacking words in the
+    small type of Zohrab's own remarks; the source keeps them as lines without a leading blank: mark them ‹ ›."""
+    if "պակաս" not in t:
+        return " ".join(t.split())
+    out = [l.strip() if l[0] in " \t" or l.rstrip().endswith(".") and len(l.split()) > 1 else f"‹{l.strip()}›"
+           for l in t.split("\n") if l.strip()]
+    return " ".join(" ".join(out).split())
 
 
 def chapters(body):

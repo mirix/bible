@@ -53,7 +53,7 @@
 - **18:14** "*My* Father": S; SBLGNT, the Byzantine text, C and the Peshitta have "your Father".
 - **18:16** "Of two *and* of three": C; the Greek and the Peshitta have "or". Some copies have small differences of form [335].
 - **18:17** "The *assembly*", *ekełecʻi*: so C and the Peshitta (*ʻedta*); S has "the synagogue". Some copies: "as the *heathens* and the *tax-gatherers*" [336].
-- **18:18** Many copies lack "to you, that" [337].
+- **18:18** Many copies lack "that" after "I say to you" [337].
 - **18:19** "Again I say to you": the Peshitta; the Greek and C have "Again, *amen*, I say to you". Some copies have a small difference of form [338].
 - **18:22** Oskan has a small difference of form [339].
 - **18:23** Chapter 39 of the old list. Some copies: "to *take* a reckoning" [340], with C and the Peshitta.
@@ -63,5 +63,5 @@
 - **18:29** "*At his feet*": the Byzantine text and the Peshitta; not in SBLGNT, C or S. Some copies have a small difference of form [343].
 - **18:31** Some copies have small differences of form [344].
 - **18:32** Some copies have a small difference of form [345].
-- **18:35** "*Their trespasses*": the Byzantine text, and the Peshitta ("his fault"); not in SBLGNT, C or S. The base manuscript lacked "if you do not forgive" [346].
+- **18:35** "*Their trespasses*": the Byzantine text, and the Peshitta ("his fault"); not in SBLGNT, C or S. The base manuscript lacked "not" in "if you do not forgive" [346].
 - **Scan:** pp. 660–661 read. The digital text agrees with them.

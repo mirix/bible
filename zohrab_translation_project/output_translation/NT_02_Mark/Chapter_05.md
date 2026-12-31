@@ -51,7 +51,7 @@
 - **5:3** [647] is a small difference of grammar in Oskan.
 - **5:4** Many have another form of "fetters". [648]
 - **5:5** "Beat himself": the Greek has "cut himself". [649] is a difference of spelling only.
-- **5:7** Some lack "Son of God Most High". [650]
+- **5:7** Some lack "of God" in "Son of God Most High". [650]
 - **5:9** "He said to him": with SBLGNT and the Syriac; the later Greek text has "he answered, saying". [651] is a difference in the order of words and in spelling.
 - **5:10** "They begged", with the Old Syriac; in the Greek and the Peshitta "he begged". [652] is a small difference of grammar.
 - **5:11** [653] is a small difference of grammar.
@@ -63,7 +63,7 @@
 - **5:19** "Jesus" is in the later Greek text only. [659] is a small difference of grammar in Oskan.
 - **5:21** Without "in the boat", which the Greek and the Peshitta have; the Old Syriac lacks it too.
 - **5:22** Chapter 12 of the old list. "Behold" is in the later Greek text only. Some: "and when he saw". [660]
-- **5:23** The Greek and the Syriac have the man's own words: "My daughter is …; come". Zohrab's base manuscript lacked "begged him greatly"; some have other forms. [661]
+- **5:23** The Greek and the Syriac have the man's own words: "My daughter is …; come". Zohrab's base manuscript lacked "him" in "begged him greatly"; some have other forms. [661]
 - **5:25** Chapter 13 of the old list. [662] is a difference of the article. From verse 26 on (up to 6:5) the Old Syriac is lost.
 - **5:28** "She thought in her mind": Oskan "she said in her mind"; [663] the Greek has "she said".
 - **5:30–31** Some have another form of "who". [664] [665] In verse 31 the Greek has "who touched me?"

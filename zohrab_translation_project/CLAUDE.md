@@ -131,4 +131,4 @@ Save each translated chapter to `output_translation/<Book_Name>/Chapter_<XX>.md`
 - 3 Corinthians: the papyrus itself (Bodmer X) is in `raw_sources/Corinthians 3/` (scans) and `raw_sources/supplementary/3_Corinthians_Bodmer_X_transcription_from_scans.md` (transcription read from them, with the page order). Use these as the Greek witness. `3_Corinthians_Bodmer_X_UNVERIFIED.txt` does not reproduce the papyrus: never cite it.
 
 ### E. Material Zohrab doubted
-- Everything he considered suspicious goes at the end of the appendix (`AP_*`) with a flag at the top of the file: `> **Flag:** ...reason...`. The user will decide later whether to keep it. This includes Revelation (his place for it: after Philemon) and Sirach.
+- Everything he considered suspicious goes at the end of the appendix (`AP_*`) with a flag at the top of the file: `> **Flag:** ...reason...`. The user has decided to keep all of it (31 December 2026). This includes Revelation (his place for it: after Philemon) and Sirach.
