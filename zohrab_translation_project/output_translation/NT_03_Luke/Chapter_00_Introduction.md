@@ -99,7 +99,7 @@ Luke: Resurrection.
 
 ## Notes
 
-- **The list of chapters** is not in the digital text; it was translated from the printed page. Beside each chapter that page gives the numbers of the matching chapters of the other gospels; they are not reproduced here. The old Greek list has 83 chapters; this one has 84.
+- **The list of chapters** is in a separate file of the digital text (`87_Book_87.md`); it was translated from the printed page. Beside each chapter that page gives the numbers of the matching chapters of the other gospels; they are not reproduced here. The old Greek list has 83 chapters; this one has 84.
 - **The two countings.** The 84 chapters of the list are the old Greek ones (*kephalaia*); the 342 "chapters" of the preface are the sections of Ammonius and Eusebius.
 - **"In the Syrian tongue":** a late opinion; the gospel was written in Greek.
 - **"His praise is in the gospel":** 2 Corinthians 8:18, where no name is given.

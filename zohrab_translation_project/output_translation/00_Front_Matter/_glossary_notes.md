@@ -34,6 +34,10 @@ Settled here so that later books use the same titles.
 - Daniel, Susanna, Bel: compare the Theodotion files (`27a`, `73a`, `75a`) as well as the LXX files.
 - Judges and Tobit exist in two Greek forms; compare both (`07a_Judges_A`, `88a_Tobit_S`).
 
+## Zohrab's footnote labels (defined in his preface, `Chapter_03.md`)
+- *Ոմանք* "some": two copies, up to about half. *Բազումք* "many": more than half. *Այլք* "others": **all** his other copies together, against the base manuscript. *Օրինակ մի* "one copy": one against all.
+- *Յօրինակին* "in the copy": a slip of the base manuscript, corrected in the text from all the others. *Ոսկան*: Oskan alone, against every manuscript.
+
 ## Finding pages in the scans
 
 **Use the three `Zohrab_1805_OneVolume_*` files.** They are the clearest, are in page order, and are the printing the digital text was made from. The offset is constant:

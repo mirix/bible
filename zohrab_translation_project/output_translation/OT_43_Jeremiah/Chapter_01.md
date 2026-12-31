@@ -23,7 +23,7 @@
 **1:19** And they shall fight with you, and shall not be able to harm you at all; for I am with you to save you, says the Lord.
 
 ## Textual & Philological Apparatus
-- **Title:** "The Book of Jeremiah the Prophet". Zohrab says that this is the heading in the better copies; others have "Jeremiah the Prophet", and one "The Prophecy of Jeremiah".
+- **Title:** "The Book of Jeremiah the Prophet". [10933] Zohrab says that this is the heading in the better copies; others have "Jeremiah the Prophet", and one "The Prophecy of Jeremiah".
 - **Division:** the letter 1 stands beside verse 1.
 - **1:1** [10934] Oskan: "of the priests *who lived*", and the name shortened.
 - **1:3** "Until the *end* of the eleventh year": with the Lucianic and the hexaplaric Greek copies, the Hebrew and the Syriac; not in Rahlfs.

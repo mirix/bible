@@ -58,7 +58,7 @@ John: Obedience.
 
 ## Notes
 
-- **The list of chapters** is not in the digital text; it was translated from the printed page. Beside each chapter that page gives the numbers of the matching chapters of the other gospels; they are not reproduced here.
+- **The list of chapters** is in a separate file of the digital text (`90_Book_90.md`); it was translated from the printed page. Beside each chapter that page gives the numbers of the matching chapters of the other gospels; they are not reproduced here.
 - **The two countings.** The 43 chapters of the list belong to the old chapter divisions; the 232 "chapters" of the preface are the sections of Ammonius and Eusebius.
 - **"580 lines"** for all four gospels cannot be right, since John alone has 1800; the page has the letters *pʻp*, and the sign for the thousands must be missing. The number is left as it stands.
 - **"Obedience":** such explanations of names are guesses of the old lists.

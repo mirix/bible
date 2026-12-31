@@ -84,7 +84,7 @@ Matthew is interpreted: Song of life.
 ## Notes
 - **Titles.** In the base manuscript the titles of the four lists of chapters were not alike; Zohrab made them uniform from better copies [1].
 - **The numbers** of the chapters and of their agreements differed much among the copies; Zohrab corrected only the plain mistakes of his own manuscript [2].
-- **The list of chapters** is not in the digital text. In print it stands only in the fourth volume of the edition in four volumes (pp. 1–2), and was translated from there. Beside each chapter that page gives the numbers of the matching chapters of Mark, Luke and John, and after the list a summary of these agreements; they are not reproduced here.
+- **The list of chapters** is in a separate file of the digital text (`81_Book_81.md`). In print it stands only in the fourth volume of the edition in four volumes (pp. 1–2), and was translated from there. Beside each chapter that page gives the numbers of the matching chapters of Mark, Luke and John, and after the list a summary of these agreements; they are not reproduced here.
 - **The two countings.** The 68 chapters of the list are the old Greek ones (*kephalaia*); the 355 "chapters" of the preface are the sections of Ammonius and Eusebius.
 - **"On the second day":** so the text; the gospel has the third.
 - **"Assembly":** the word (*ekełecʻi*) is the usual one for the church.
