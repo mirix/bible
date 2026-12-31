@@ -6,7 +6,7 @@
 
 **Verse numbers:** chapter 2 runs one behind from 2:46 (it ends at 2:51); chapter 4 one ahead from 4:39 (it ends at 4:45); chapter 8 has 57 verses (8:54–57 = 8:54–56 elsewhere). In 17:36–37 the disciples' question is verse 36, and the "two in the field" stand in verse 35.
 
-**How divergences are marked:** words found in the later Greek text but not in SBLGNT are put in [brackets]. If the Old Syriac also has them they are not late, and stand without brackets. "Probably *Arm1*" is used where the wording itself follows the Syriac against the Greek.
+**How divergences are marked:** in the notes only; there are no brackets in the text. The Armenian text is translated also where it agrees with the later Greek text against SBLGNT. Another reading is taken into the text only from Armenian copies, never from the Greek or the Syriac alone; the note then says "copies are followed" and gives the reading of the base manuscript (CLAUDE.md, section 10).
 
 **Renderings:** as in Mark and Matthew. Also:
 - *aprecʻucʻanel* – save alive; *kecʻucʻanel* – make live; "your faith has made you live" (7:50, 8:48, 17:19, 18:42)
@@ -15,7 +15,7 @@
 - *stambak* – harsh (19:21–22); *awetikʻ* – promise (24:49), elsewhere good news
 - *vankʻ* – lodging; *cerakoyt* – council of elders; *atean* – assembly
 - *naxarar* – nobleman (23:50); *dałmatarēn* – Latin (23:38); *Gagatʻn* – the Skull
-- *drakht* – paradise; *dzhokhkʻ* – hell (16:23)
+- *drakht* – paradise; *dzhokhkʻ* – Hades (16:23)
 
 **Traces of the Syriac (*Arm1*, "probably")**
 - 1:35; 1:61; 3:28 Elmodad; 4:16–17 (order); 4:24; 5:5; 5:7; 5:10; 6:21; 6:22

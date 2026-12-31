@@ -58,7 +58,7 @@
 
 **31:28** And her mercies raised up her sons, and made them great. And her husband praises her, and says:
 
-**31:29** "Many daughters gained greatness; many did mighty things; but you have become greater, and have surpassed all."
+**31:29** Many daughters gained greatness; many did mighty things; but you have become greater, and have surpassed all.
 
 **31:30** False pleasings and the empty beauty of a woman are not in you; for a wise and God-fearing woman shall be blessed. Those who fear the Lord she shall honour;
 

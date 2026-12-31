@@ -2,19 +2,19 @@
 
 ## Translation
 
-**52:1** Awake, awake, Sion! Put on your strength, Sion! And you, put on your glory, Jerusalem, holy city! For no more shall the unclean and the uncircumcised pass through you.
-**52:2** Shake off the dust, stand up, and sit, Jerusalem! Loosen the band of your neck, captive daughter of Sion!
-**52:3** For so says the Lord: "You were sold for nothing, and not with silver shall you be redeemed."
-**52:4** So says the Lord: "My people went down to the land of the Egyptians at first, to live there as strangers; and they were driven to Assyria by force.
-**52:5** And now, why are you here?" So says the Lord: "Why was my people driven away for nothing? They were amazed, and wept." So says the Lord: "Because of you my name is always blasphemed among the nations.
-**52:6** For this my people shall know my name on that day: that I am the same who was speaking, and now I have come and arrived."
-**52:7** How beautiful upon the mountains are the feet of one who brings the good news of the report of peace, like one who brings good news of good things! "For I will make your salvation heard, to say to Sion, 'God shall be king for you.'"
-**52:8** For the voice of your keepers was raised, and at that sound they shall rejoice altogether; for face to face they shall see the time in which the Lord shall have mercy on Sion.
+**52:1** Awake, awake, Zion! Put on your strength, Zion! And you, put on your glory, Jerusalem, holy city! For no more shall the unclean and the uncircumcised pass through you.
+**52:2** Shake off the dust, stand up, and sit, Jerusalem! Loosen the band of your neck, captive daughter of Zion!
+**52:3** For thus says the Lord: You were sold for nothing, and not with silver shall you be redeemed.
+**52:4** Thus says the Lord: My people went down to the land of the Egyptians at first, to live there as strangers; and they were driven to Assyria by force.
+**52:5** And now, why are you here? Thus says the Lord: Why was my people driven away for nothing? They were amazed, and wept. Thus says the Lord: Because of you my name is always blasphemed among the heathen.
+**52:6** For this my people shall know my name on that day: that I am the same who was speaking, and now I have come and arrived.
+**52:7** How beautiful upon the mountains are the feet of one who brings the good news of the report of peace, like one who brings good news of good things! For I will make your salvation heard, to say to Zion: God shall be king for you.
+**52:8** For the voice of your keepers was raised, and at that sound they shall rejoice altogether; for face to face they shall see the time in which the Lord shall have mercy on Zion.
 **52:9** The mountains, with the ruins of Jerusalem, shall shout rejoicing; for the Lord had mercy on her, and redeemed Jerusalem.
 **52:10** And the Lord shall make known his holy arm before all the nations; and all the ends of the earth shall see the salvation of our God.
 **52:11** Stand away, stand away! Come out from here, and do not touch what is unclean. Come out from among them, and set yourselves apart, you who carry the vessels of the Lord!
 **52:12** For you shall not come out in turmoil, and shall not go in flight; for the Lord himself shall go before you, and the one who gathers you, the God of Israel.
-**52:13** See, my child shall take it to mind; he shall be lifted up, and raised, and glorified exceedingly.
+**52:13** Behold, my child shall take it to mind; he shall be lifted up, and raised, and glorified exceedingly.
 **52:14** As many shall be amazed at you, so shall your appearance be without honour among men, and your glory among the sons of men.
 **52:15** So shall many nations marvel at you, and kings shall shut their mouths. For those who were not told about him shall see, and those who had not heard shall take it to mind.
 

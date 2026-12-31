@@ -35,7 +35,7 @@
 **7:31** and those who manage this world, as if they did not enjoy it; for the comeliness of this world has passed.
 **7:32** But I wish you to be without care. For he who is without a wife cares for the things of the Lord, how he may please the Lord;
 **7:33** and he who has a wife cares for the things of this world, how he may please his wife.
-**7:34** And see, the wife and the virgin are parted from one another; for the virgin cares for the things of the Lord, that she may be holy in body and in spirit; and the wife cares for the things of this world, how she may please her husband.
+**7:34** And behold, the wife and the virgin are parted from one another; for the virgin cares for the things of the Lord, that she may be holy in body and in spirit; and the wife cares for the things of this world, how she may please her husband.
 **7:35** But I say this for your profit; not to cast any noose upon you, but for decency, and for attendance on the Lord without distractions.
 **7:36** But if anyone counts it a shame about his virgin, if she is past the measure, and it must be so, let him do what he wishes; he does not sin; let her marry.
 **7:37** But he who is made firm in his heart, and has no distress, has authority over his own wishes; and he who has chosen this in his heart, to keep his virgin, does well.

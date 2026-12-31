@@ -10,11 +10,11 @@
 
 **9:3** And she sent her servants, to call with high proclamation to her mixing bowls,
 
-**9:4** and says, "Whoever is foolish, let him come to me." And to those lacking sense she says,
+**9:4** and says: Whoever is foolish, let him come to me. And to those lacking sense she says:
 
-**9:5** "Come, eat of my bread, and drink my wine which I mixed for you.
+**9:5** Come, eat of my bread, and drink my wine which I mixed for you.
 
-**9:6** Leave folly, and live; seek wisdom, that you may be saved; and set understanding straight by knowledge, and by a straight way understand instruction."
+**9:6** Leave folly, and live; seek wisdom, that you may be saved; and set understanding straight by knowledge, and by a straight way understand instruction.
 
 **[Section 21]**
 
@@ -36,11 +36,11 @@
 
 **9:15** and she calls the passers-by who go straight on their ways:
 
-**9:16** "Whoever of you is most mindless, let him turn to me; and to you who lack sense I give command, and say,
+**9:16** Whoever of you is most mindless, let him turn to me; and to you who lack sense I give command, and say:
 
-**9:17** 'Eat hidden bread with good heart, and drink stolen water with relish.'"
+**9:17** Eat hidden bread with good heart, and drink stolen water with relish.
 
-**9:18** And who does not know that the earth-born perish with her, and arrive at the pit of hell? But you, spring away, and do not linger in her place; and do not fix your eye on her. For so you shall pass through a strange water, and cross over a foreign river. And from strange water keep away, and from a strange fountain do not drink; for you shall live a long time, and years of life shall be added to you.
+**9:18** And who does not know that the earth-born perish with her, and arrive at the pit of Hades? But you, spring away, and do not linger in her place; and do not fix your eye on her. For so you shall pass through a strange water, and cross over a foreign river. And from strange water keep away, and from a strange fountain do not drink; for you shall live a long time, and years of life shall be added to you.
 
 ## Textual & Philological Apparatus
 
@@ -58,5 +58,5 @@
 - **9:15** [7955] Some: "who go straight", in the indicative.
 - **9:16** [7956] Some: "let him turn aside to me", as in the Greek.
 - **9:17** [7957] Some: "and stolen water", in another form, or, "hidden (water)".
-- **9:18** [7958] Some: "and he does not know that ... and arrive at the depths of hell ... but run away, and do not linger ... because so you shall pass". Without the question ("he does not know") the reading is that of the Greek and the Syriac; Zohrab prints the sign of a question on "who". The long ending (Rahlfs 18a–d) is in the Syriac too. "Your eye": so most Greek manuscripts and the Syriac; Vaticanus has "your name".
+- **9:18** [7958] Some: "and he does not know that ... and arrive at the depths of Hades ... but run away, and do not linger ... because so you shall pass". Without the question ("he does not know") the reading is that of the Greek and the Syriac; Zohrab prints the sign of a question on "who". The long ending (Rahlfs 18a–d) is in the Syriac too. "Your eye": so most Greek manuscripts and the Syriac; Vaticanus has "your name".
 - **Scan:** pp. 438 (right column) and 439 (left column) read. The notes to verses 9 and 12 stand in the wrong order in the digital text.

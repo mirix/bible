@@ -20,7 +20,7 @@
 **8:16** The same Spirit himself bears witness to our spirit, that we are sons of God.
 **8:17** And if sons, then heirs too; heirs of God, and fellow heirs of Christ; if we become sharers in the sufferings, we are also to become partakers in the glory.
 **8:18** To me it seems so, that the sufferings of this time are not worthy of the glory to come, that is to be made plain in us.
-**8:19** For the expectation of the created things waits for the revealing of the Son of God.
+**8:19** For the expectation of the created things waits for the revealing of the sons of God.
 **8:20** For the created things were made obedient to vanity, not by their own will, but because of him who made them obedient, in hope;
 **8:21** that the created things themselves too shall be freed from the servitude of corruption, into the freedom of the glory of the Son of God.
 **8:22** For we know that all created things groan and are in labour until now.
@@ -57,7 +57,7 @@
 - **8:16** [3437] gives small differences.
 - **8:17** "If we *become sharers in the sufferings*": the Greek has "if indeed we suffer with him, that we may also be glorified with him". Some: "the sufferings *of Christ*". [3438] gives also a small difference.
 - **8:18** Chapter 12 of the old list. [3439] is a small difference of the article.
-- **8:19** "The *Son* of God": the Greek and the Peshitta have "the *sons* of God", and so some copies in the margin. [3440] gives also small differences.
+- **8:19** "The *Son* of God": the Greek and the Peshitta have "the *sons* of God", and so some copies in the margin. [3440] gives also small differences. The margin of some copies is followed, as the sense requires; the base manuscript has "the Son".
 - **8:20** [3441] gives small differences.
 - **8:21** "The *Son* of God": the Greek and the Peshitta have "the *children* of God"; some copies have "the sons of God" in the margin. [3442] gives also a small difference.
 - **8:23** "The *fruit* of the Spirit": the Greek has "the first fruits", the Peshitta "the beginning". [3443] gives small differences.

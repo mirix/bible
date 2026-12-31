@@ -14,7 +14,7 @@
 **3:10** and they knew him, that it was he who sat for alms at the Beautiful door of the temple; and they were filled with wonder at the sign that had come to be.
 **3:11** And while he held Peter and John, all the people ran to them, wondering, into the porch that was called Solomon's.
 **3:12** When Peter saw it, he answered the people, and says: Men of Israel, why do you wonder at this? Or why do you look fixedly at us, as if we had made this one walk by some power or prowess of our own?
-**3:13** The God of Abraham, and the God of Isaac, and the God of Jacob, the God of our fathers, glorified his Son Jesus, whom you handed over, and denied before Pontius Pilate, when he had judged to release him.
+**3:13** The God of Abraham, and the God of Isaac, and the God of Jacob, the God of our fathers, glorified his Son Jesus, whom you handed over, and denied before Pilate, when he had judged to release him.
 **3:14** And you denied the Holy and the Righteous One, and asked that a man guilty of death be granted to you.
 **3:15** And the Leader of life you killed, whom God raised from the dead, to whom we ourselves bear witness.
 **3:16** And by faith in his name, his name has made firm this one, whom you see and know; and the faith that is through him gave him this soundness before you all.
@@ -23,7 +23,7 @@
 **3:19** Now repent, and turn back, that your sins may be blotted out,
 **3:20** so that times of rest may come from the face of the Lord, and he may send him who was laid down for you beforehand, Jesus Christ;
 **3:21** whom heaven must receive until the times of the establishing of all things, of which God spoke by the mouth of his holy prophets.
-**3:22** Moses said [to our fathers]: The Lord your God shall raise up a prophet for you from your brothers, like me; hear him in everything that he shall speak to you.
+**3:22** Moses said to our fathers: The Lord your God shall raise up a prophet for you from your brothers, like me; hear him in everything that he shall speak to you.
 **3:23** And it shall be that every soul that does not hear that prophet shall perish from the people.
 **3:24** And all the prophets, from Samuel onward, prophesied, and told of these days.
 **3:25** You are the sons of the prophets, and of the covenant that God made with our fathers, and says to Abraham: In your seed shall all the nations of the earth be blessed.
@@ -40,7 +40,7 @@
 - **3:10** "*Sign*": the Greek and the Peshitta have "what had happened".
 - **3:11** "While he held": with SBLGNT and the Peshitta; the later Greek text has "while the lame man who had been healed held". [2139] is a small difference.
 - **3:12** Many lack "and says". "*Prowess*": the Greek has "piety", the Peshitta "authority". Some have small differences. [2140]
-- **3:13** "The *God* of Isaac, and the *God* of Jacob": in many Greek copies; SBLGNT, the later Greek text and the Peshitta have "God" once. "His *Son*": so the Peshitta; the Greek has a word that can mean "servant" or "child". Many lack "Pontius", [2141] as do the Greek and the Peshitta.
+- **3:13** "The *God* of Isaac, and the *God* of Jacob": in many Greek copies; SBLGNT, the later Greek text and the Peshitta have "God" once. "His *Son*": so the Peshitta; the Greek has a word that can mean "servant" or "child". Many lack "Pontius", [2141] as do the Greek and the Peshitta. Many copies are followed; the base manuscript has "Pontius".
 - **3:14** "*Guilty of death*": the Greek and the Peshitta have "a murderer". [2142] is a small difference.
 - **3:15** Some: "we too are *witnesses*". [2143]
 - **3:16** [2144] is a small difference of the form.

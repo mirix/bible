@@ -2,7 +2,7 @@
 
 ## Translation
 
-**2:1** They reasoned crookedly in themselves, and say: "Short and painful is our life; and there is no healing at the end of a man, and no one has appeared who returned from hell.
+**2:1** They reasoned crookedly in themselves, and say: Short and painful is our life; and there is no healing at the end of a man, and no one has appeared who returned from Hades.
 
 **2:2** For we came to be as if by chance, and after this we shall be as if we had not been. For like smoke is the breath in our nostrils, and like a spark the word in the movement of our heart;
 
@@ -40,7 +40,7 @@
 
 **2:19** With insults and blows let us torment him. Will there be a visitation to him? For let us take the measure of his meekness, and come to know his forbearance.
 
-**2:20** Let us condemn him to a death of shame. Will there be a visitation to him, from his words?"
+**2:20** Let us condemn him to a death of shame. Will there be a visitation to him, from his words?
 
 **2:21** These things they thought, and were deceived; for their own wickedness blinded them,
 

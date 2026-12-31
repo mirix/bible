@@ -2,7 +2,7 @@
 
 ## Translation
 
-**16:1** And he came and arrived at Derbe and at Lystra. And look, there was a disciple there, named Timothy, the son of a believing Jewish woman, and of a heathen father;
+**16:1** And he came and arrived at Derbe and at Lystra. And behold, there was a disciple there, named Timothy, the son of a believing Jewish woman, and of a heathen father;
 **16:2** who was well witnessed to by the brothers of Lystra and Iconium.
 **16:3** Paul wished to take this man with him; and he took him, and circumcised him, because of the Jews who were in those places; for they all knew his father, that he was a heathen.
 **16:4** As they passed through the cities, they handed on to them to keep the decrees commanded by the apostles and the elders who were in Jerusalem.
@@ -14,7 +14,7 @@
 **16:10** And when he had seen the vision, at once we sought to go out into Macedonia, being sure that the Lord had called us to bring them the good news.
 **16:11** And we went out from Troas, and went straight on to Samothrace, and on the next day to New City,
 **16:12** and from there to Philippi, which is the first portion of the Macedonians, a city, Colonia. And we stayed there in the city for some days.
-**16:13** On the day of the sabbath we went outside the city to the bank of the river, where they thought that Paul was offering prayers; and we sat down, and spoke with the women who had gathered.
+**16:13** On the day of the sabbath we went outside the city to the bank of the river, where they were thought to offer prayers; and we sat down, and spoke with the women who had gathered.
 **16:14** And a woman named Lydia, a seller of purple, from the city of Thyatira, God-fearing, listened; whose heart the Lord opened, to give ear to the speech of Paul.
 **16:15** And when she and her house had been baptized, she begged, and said: If you count me a believer in the Lord, come into my house, and lodge there. And she pressed us, and took us.
 **16:16** And it came to be, while we were going to prayer, that a maidservant met us, who had a demon of soothsaying; who gave her lords much gain by raving.
@@ -54,7 +54,7 @@
 - **16:10** "The *Lord*": with the later Greek text and the Peshitta; SBLGNT has "God". [2519] is a small difference.
 - **16:11** "New City": Neapolis; the Armenian translates the name. [2520] is a small difference of the article.
 - **16:12** "Colonia": the Armenian takes the word for a name; it means that Philippi was a settlement of Roman citizens. In the margin over it: "*Corinth*". [2521] gives also forms of the name of Philippi.
-- **16:13** "Outside the *city*": with the later Greek text; SBLGNT has "outside the gate", the Peshitta "outside the gate of the city". "Where they thought that *Paul* was offering prayers": the Greek has "where we thought there was a place of prayer". Many lack "Paul". [2522]
+- **16:13** "Outside the *city*": with the later Greek text; SBLGNT has "outside the gate", the Peshitta "outside the gate of the city". "Where they thought that *Paul* was offering prayers": the Greek has "where we thought there was a place of prayer". Many lack "Paul". [2522] Many copies are followed; the base manuscript adds "Paul".
 - **16:14** [2523] gives small differences.
 - **16:15** [2524] gives small differences.
 - **16:16** "A demon of soothsaying": literally "an asking demon", one that is asked for answers; the Greek has "a python spirit". [2525] is a small difference.

@@ -30,7 +30,7 @@
 
 **1:13** For God did not make death, and does not rejoice in the destruction of the living.
 
-**1:14** For he established all things that they might be, and the works of the world are for salvation. There is in them no poison of destruction, and no kingdom of hell upon the earth;
+**1:14** For he established all things that they might be, and the works of the world are for salvation. There is in them no poison of destruction, and no kingdom of Hades upon the earth;
 
 **1:15** for righteousness is immortal.
 
@@ -48,7 +48,7 @@
 - **1:10** [8748] Some: "is not hidden".
 - **1:11** [8749] Some: "a secret whispering ... kills *his own* soul". "Shall not pass by": *pareleusetai*, in some Greek manuscripts and the Syro-Hexapla; Rahlfs "shall not go".
 - **1:12** [8750] One copy: "upon your own selves".
-- **1:14** [8751] Some: "of hell *under heaven*". "Works": the Greek *geneseis*, "generations".
+- **1:14** [8751] Some: "of Hades *under heaven*". "Works": the Greek *geneseis*, "generations".
 - **1:15** [8752] Oskan adds: "for righteousness is *everlasting and* immortal". The Latin tradition has an addition here too, about unrighteousness. Neither is in the Greek.
 - **1:16** [8753] Some change the word order. "Him": death.
 - **Scan:** p. 464 read, both columns. The digital text agrees.

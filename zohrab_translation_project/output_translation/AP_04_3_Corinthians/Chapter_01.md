@@ -15,7 +15,7 @@
 **1:7** Now either write to us, or come yourself to us quickly.
 **1:8** We believe in the Lord, that as a revelation was shown to Theone, the Lord has delivered you from the hands of the lawless one.
 **1:9** And these are the words of the error of the unclean ones, which they say and teach, thus:
-**1:10** "One ought not", they say, "to receive the prophets";
+**1:10** One ought not, they say, to receive the prophets;
 **1:11** and they say that God is not almighty;
 **1:12** and they say there is no resurrection of the flesh of the dead;
 **1:13** and they say that man was not fashioned by God at all;
@@ -27,7 +27,7 @@
 
 ### How the letter was brought to Paul
 
-**1:19** The servants, Thereptos and Tikos, took and brought the letter to the city of the Philippians. When Paul received the letter, though he himself was in bonds because of Stratonike, the wife of Apopholanos, it was as if he forgot the bonds, and he took up mourning because of the words that he heard. And he says, weeping: "How much better it were for me if I had died and were with the Lord, than to be here in this same flesh, and to hear such words and the calamities of false teaching, that sadness upon sadness should come upon me! And besides so great perplexities, to be in bonds, and to see this calamity, this perplexity, to which Satan and his wiles have run, contriving to work evils!" And so with many torments Paul made the answer to the letter.
+**1:19** The servants, Thereptos and Tikos, took and brought the letter to the city of the Philippians. When Paul received the letter, though he himself was in bonds because of Stratonike, the wife of Apopholanos, it was as if he forgot the bonds, and he took up mourning because of the words that he heard. And he says, weeping: How much better it were for me if I had died and were with the Lord, than to be here in this same flesh, and to hear such words and the calamities of false teaching, that sadness upon sadness should come upon me! And besides so great perplexities, to be in bonds, and to see this calamity, this perplexity, to which Satan and his wiles have run, contriving to work evils! And so with many torments Paul made the answer to the letter.
 
 ## Textual & Philological Apparatus
 

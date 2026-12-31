@@ -2,19 +2,19 @@
 
 ## Translation
 
-**23:1** And Balaam says to Balak, Build me here seven altars, and prepare me here seven bullocks and seven rams.
+**23:1** And Balaam says to Balak: Build me here seven altars, and prepare me here seven bullocks and seven rams.
 
 **23:2** And Balak did as Balaam said to him; and he offered up a bullock and a ram on the altar.
 
-**23:3** And Balaam says to Balak, Stand by your sacrifice, and I will go; perhaps God, coming to meet me, will appear to me; and the word that he shows me I will tell you. And Balak stood by his sacrifice. And Balaam went to ask God;
+**23:3** And Balaam says to Balak: Stand by your sacrifice, and I will go; perhaps God, coming to meet me, will appear to me; and the word that he shows me I will tell you. And Balak stood by his sacrifice. And Balaam went to ask God;
 
-**23:4** and he went straight on. And God appeared to Balaam; and Balaam says, I prepared seven altars, and offered up a bullock and a ram on each altar.
+**23:4** and he went straight on. And God appeared to Balaam; and Balaam says: I prepared seven altars, and offered up a bullock and a ram on each altar.
 
-**23:5** And God put a word into the mouth of Balaam, and says, Turn back to Balak, and so you shall speak.
+**23:5** And God put a word into the mouth of Balaam, and says: Turn back to Balak, and so you shall speak.
 
-**23:6** And he turned back to him; and he was standing by his burnt offerings, and all the rulers of the Moabites with him.
+**23:6** And he turned back to him; and he was standing by his whole burnt offerings, and all the rulers of the Moabites with him.
 
-**23:7** And the Spirit of God came upon him; and lifting up his parable, he says, From Mesopotamia Balak king of the Moabites called me, from the mountains of the east, and says, Come, lay a curse for me on Jacob; and come, revile Israel for me.
+**23:7** And the Spirit of God came upon him; and lifting up his parable, he says: From Mesopotamia Balak king of the Moabites called me, from the mountains of the east, and says: Come, lay a curse for me on Jacob; and come, revile Israel for me.
 
 **23:8** What curse shall I lay on him whom the Lord does not curse? Or what ill shall I speak of him of whom God does not speak ill?
 
@@ -22,21 +22,21 @@
 
 **23:10** Who has made exact count of the offspring of Jacob, and who shall number the companies of Israel? May my soul die with the souls of the righteous, and may my offspring be like their offspring.
 
-**23:11** And Balak says to Balaam, What have you done with me? To curse my enemies I called you, and have you blessed a blessing?
+**23:11** And Balak says to Balaam: What have you done with me? To curse my enemies I called you, and have you blessed a blessing?
 
-**23:12** And Balaam says to Balak, Is it not whatever God puts into my mouth that I will be careful to speak?
+**23:12** And Balaam says to Balak: Is it not whatever God puts into my mouth that I will be careful to speak?
 
-**23:13** And Balak says to him, Come with me once more to another place, from which you shall not see him; but you shall see some part of him, and shall not see them all; and curse him for me from there.
+**23:13** And Balak says to him: Come with me once more to another place, from which you shall not see him; but you shall see some part of him, and shall not see them all; and curse him for me from there.
 
 **23:14** And he took him and went to the fields of the lookout, to the top of the hewn place; and he built there seven altars, and offered up a bullock and a ram on the altar.
 
-**23:15** And Balaam says to Balak, Stand by your sacrifice, and I will go to ask God.
+**23:15** And Balaam says to Balak: Stand by your sacrifice, and I will go to ask God.
 
-**23:16** And God met Balaam, and put a word into his mouth, and says, Turn back again to Balak, and so you shall speak.
+**23:16** And God met Balaam, and put a word into his mouth, and says: Turn back again to Balak, and so you shall speak.
 
-**23:17** And he turned back to him; and he was standing by his burnt offering, and all the rulers of the Moabites with him. And Balak says to him, What did the Lord speak?
+**23:17** And he turned back to him; and he was standing by his whole burnt offering, and all the rulers of the Moabites with him. And Balak says to him: What did the Lord speak?
 
-**23:18** And lifting up his parable, he says, Rise, Balak, and hear; give ear, you witness, you son of Sepphor.
+**23:18** And lifting up his parable, he says: Rise, Balak, and hear; give ear, you witness, you son of Zippor.
 
 **23:19** God is not like a man, to start up, nor like a son of man, to threaten. You said that he will not do it; he will speak, and will not establish it.
 
@@ -50,15 +50,15 @@
 
 **23:24** Behold, the people shall rise like the cub of a lion, and shall strut like a lion; and it shall not sleep until it eats the prey, and drinks the blood of the wounded.
 
-**23:25** And Balak says to Balaam, Neither cursing curse him for me, nor blessing bless him.
+**23:25** And Balak says to Balaam: Neither cursing curse him for me, nor blessing bless him.
 
-**23:26** Balaam answered, and says to Balak, Did I not speak words with you, and say, Whatever God speaks with me, that I will do?
+**23:26** Balaam answered, and says to Balak: Did I not speak words with you, and say: Whatever God speaks with me, that I will do?
 
-**23:27** And Balak says to Balaam, Come, I will take you to another place; perhaps it will be pleasing to God, and you will curse them for me from there.
+**23:27** And Balak says to Balaam: Come, I will take you to another place; perhaps it will be pleasing to God, and you will curse them for me from there.
 
 **23:28** And Balak took Balaam to the top of Phogor, which stretches toward the desert.
 
-**23:29** And Balaam says to Balak, Build me here seven altars, and prepare me here seven bullocks and seven rams.
+**23:29** And Balaam says to Balak: Build me here seven altars, and prepare me here seven bullocks and seven rams.
 
 **23:30** And Balak did as Balaam said to him, and offered up a bullock and a ram on the altar.
 

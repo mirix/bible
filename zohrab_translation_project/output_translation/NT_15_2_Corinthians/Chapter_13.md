@@ -14,7 +14,7 @@
 **13:10** For this I write these things from afar, that when I come I may not act with severity, by the authority which the Lord gave me to build, and not to take down.
 **13:11** So then, brothers, be well; stand firm; be comforted; be of one mind; make peace; and the God of peace and love shall be with you.
 **13:12** Give greeting to one another with a kiss of holiness. All the holy ones give you greeting.
-**13:13** The graces of our Lord Jesus Christ, and the love of God, and the partnership of the Holy Spirit be with you all. Amen.
+**13:13** The graces of our Lord Jesus Christ, and the love of God, and the partnership of the Holy Spirit be with you all.
 
 *The second letter to the Corinthians was written from Philippi, by the hand of Titus and Luke. 590 verses.*
 ## Textual & Philological Apparatus
@@ -28,6 +28,6 @@
 - **13:8** "*Overseers* of the truth" (*verakacʻu*): the Greek and the Peshitta have "for the truth".
 - **13:10** Some: "*we* write". [4170]
 - **13:11** "Of *peace and love*": the Greek and the Peshitta have "love and peace".
-- **13:13** "*Our* Lord": so the Peshitta; the Greek has "the Lord". "Amen": in the later Greek text and the Peshitta; SBLGNT lacks it, and so many copies. The Peshitta has it, so it need not be late. One copy: "the *peace* of the Holy Spirit". [4171]
+- **13:13** "*Our* Lord": so the Peshitta; the Greek has "the Lord". "Amen": in the later Greek text and the Peshitta; SBLGNT lacks it, and so many copies. The Peshitta has it, so it need not be late. One copy: "the *peace* of the Holy Spirit". [4171] Many copies are followed; the base manuscript has "Amen".
 - **At the end** "From Philippi": as in many later Greek copies. Some: "Second letter; was written … of Titus and Luke". Zohrab notes that some manuscripts add here a letter of the Corinthians to Paul, and of Paul to them, headed "Third letter to the Corinthians"; his base manuscript, with many others, puts them after the fourteen letters of the apostle, and so he put them in his appendix. [4172]
 - **Scan:** pp. 792–793 read. In note [4171] only "Amen" stands in the small type of what many lack; the digital text does not show it.

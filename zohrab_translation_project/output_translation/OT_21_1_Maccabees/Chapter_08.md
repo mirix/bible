@@ -2,17 +2,17 @@
 
 ## Translation
 
-**8:1** When Yuda heard the name of the Hrovmayets'ik', that they are mighty in their force; and that it seems good to them if anyone makes them his support, and is their ally; and that they have grown strong in force over the earth;
+**8:1** When Judas heard the name of the Romans, that they are mighty in their force; and that it seems good to them if anyone makes them his support, and is their ally; and that they have grown strong in force over the earth;
 
-**8:2** and about the fights of battle, that by their bravery they were striking the parts of the Gaghatats'ik', that they grew strong over them, and put them under tribute;
+**8:2** and about the fights of battle, that by their bravery they were striking the parts of the Galatians, that they grew strong over them, and put them under tribute;
 
 **8:3** and all that they did in the parts of the Spanians, and that they stripped from them the furnaces from which gold and silver are cut; and they took hold of those places altogether by their counsels and by their long patience, for the place was very far removed from them;
 
 **8:4** and of the kings who had come against them from the ends of the earth, until they struck them. And they struck them with very great blows, and wiped them out, and put the rest under tribute, to give them tribute year by year.
 
-**8:5** And P'ilippos, and the king of the Kineats'ik', who had risen against them, they destroyed in battle and overcame them.
+**8:5** And Philip, and the king of the Kineans, who had risen against them, they destroyed in battle and overcame them.
 
-**8:6** And Antiok'os, the great king of the Asians, who had come against them with great battle: he had with him a hundred and twenty elephants, and chariots, and very many horses; and he was defeated by them;
+**8:6** And Antiochus, the great king of the Asians, who had come against them with great battle: he had with him a hundred and twenty elephants, and chariots, and very many horses; and he was defeated by them;
 
 **8:7** for they made him prisoner alive, and set him in one place, to pay tribute;
 
@@ -34,35 +34,35 @@
 
 **8:16** And one man from among them, who was trustworthy, they set as ruler, as head for the year, to be lord over all their land; and all in obedience listened to one; and there was no grudge at all, nor envy, among them.
 
-**8:17** Then Yuda appointed chosen men out of each regiment, Apoghemos the Akkosean, son of Yovnat'an, and Yason son of Eghiazar; and he sent them to the city Rome, to ask of them reconciliation and support;
+**8:17** Then Judas appointed chosen men out of each regiment, Apoghemos the Akkosean, son of Jonathan, and Jason son of Eleazar; and he sent them to the city Rome, to ask of them reconciliation and support;
 
 **8:18** and that they should lift the yoke from their neck; for the yoke of servitude of the Greeks had been made heavy upon the neck of the Israelites.
 
-**8:19** And they went to the parts of the Hromayets'ik'. And the road was great; the messengers came and arrived, and presented themselves to them in the temple of counsellors; they stood in the midst, and began to give the message:
+**8:19** And they went to the parts of the Romans. And the road was great; the messengers came and arrived, and presented themselves to them in the temple of counsellors; they stood in the midst, and began to give the message:
 
-**8:20** Yuda Makabē and his brothers, and all the army of the people of Judea: to speak with you for reconciliation, to make you a support, and to ask peace of you; that you also may be willing to write us as your comrades in arms and friends.
+**8:20** Judas Maccabaeus and his brothers, and all the army of the people of Judea: to speak with you for reconciliation, to make you a support, and to ask peace of you; that you also may be willing to write us as your comrades in arms and friends.
 
 **8:21** And the word seemed pleasing before them.
 
 **8:22** And this is that copy of their letter which they wrote to them on tablets of bronze, and sent to Jerusalem; and they left with themselves a memorial of support and of peace:
 
-**8:23** Peace and good be with Judea and with the Hromayets'ik', with all, by sea and by land; let sword and enemy be far from them.
+**8:23** Peace and good be with Judea and with the Romans, with all, by sea and by land; let sword and enemy be far from them.
 
-**8:24** But if battle comes first upon the Hromayets'ik', or anywhere upon their friends, in every place of their lordship,
+**8:24** But if battle comes first upon the Romans, or anywhere upon their friends, in every place of their lordship,
 
 **8:25** the regiment of the people of Judea shall come quickly to their support, as the time shows them, with willing mind of heart.
 
-**8:26** And to the enemy they shall give nothing, and shall not lend a hand, with silver, or with gold, or with arms, or with ships. So also it seemed pleasing to the Hromayets'ik'; that they should keep this command without bribe.
+**8:26** And to the enemy they shall give nothing, and shall not lend a hand, with silver, or with gold, or with arms, or with ships. So also it seemed pleasing to the Romans; that they should keep this command without bribe.
 
-**8:27** In the same way, if battle comes upon the nation of the Jews, the Hromayets'ik' shall come quickly to their support, with single mind of heart, as the time shows them.
+**8:27** In the same way, if battle comes upon the nation of the Jews, the Romans shall come quickly to their support, with single mind of heart, as the time shows them.
 
-**8:28** And to the enemy they shall not give anything, gold or silver or arms or ships, as it seemed pleasing to the Hromayets'ik'. They shall keep these commands without deceit.
+**8:28** And to the enemy they shall not give anything, gold or silver or arms or ships, as it seemed pleasing to the Romans. They shall keep these commands without deceit.
 
-**8:29** And according to these words the Hromayets'ik' thus established with the regiment of the Jews.
+**8:29** And according to these words the Romans thus established with the regiment of the Jews.
 
 **8:30** But if after these words some counsel comes in among these or those, to take away or to add, whatever the occasion gives, they shall set in order by common consent, and it shall stand firm.
 
-**8:31** And concerning the evils that king Demetr brings upon them, let us write to him; let us say: Why do you make heavy the yoke upon the neck of our comrades in arms, our friends?
+**8:31** And concerning the evils that king Demetrius brings upon them, let us write to him; let us say: Why do you make heavy the yoke upon the neck of our comrades in arms, our friends?
 
 **8:32** Know this: if these bring accusation against you, we shall hold judgment with justice, we shall give the fight of battle with you, whether by sea or by land.
 
@@ -82,7 +82,7 @@ The verse numbers are those printed by Zohrab, taken from the Latin Bible; the n
 - **8:14** "that lordship might be established": the Greek has "to be made great by it".
 - **8:15** "concerning the troops, to keep the country prosperous": the Greek has "about the multitude, that they might be well ordered".
 - **8:16** Oskan [5766]: "they set as ruler *and* head".
-- **8:17** Some [5767]: "*Epoghemos* the *Akosean*". The Greek has "Eupolemos, son of *John*, of Akkos"; the father's name has been replaced by Yovnat'an.
+- **8:17** Some [5767]: "*Epoghemos* the *Akosean*". The Greek has "Eupolemos, son of *John*, of Akkos"; the father's name has been replaced by Jonathan.
 - **8:19** Some [5768]: "they *wept* before us, and began", a corruption of "they stood in the midst".
 - **8:20** Some [5769] have another spelling of "army".
 - **8:22** Oskan [5770]: "And this is the copy". In the Greek the memorial is for those in Jerusalem.

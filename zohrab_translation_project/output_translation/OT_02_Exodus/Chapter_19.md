@@ -6,7 +6,7 @@
 
 **19:2** They set out from Raphidim, and came into the desert of Sinai, and encamped there in the desert; and Israel encamped there over against the mountain.
 
-**19:3** And Moses went up to the mountain of God. And God called him from the mountain, and says, So shall you say to the house of Jacob, and tell the sons of Israel:
+**19:3** And Moses went up to the mountain of God. And God called him from the mountain, and says: So shall you say to the house of Jacob, and tell the sons of Israel:
 
 **19:4** You yourselves saw how much I did to the Egyptians; and I took you as upon the wings of an eagle, and joined you to myself.
 
@@ -16,21 +16,21 @@
 
 **19:7** Moses came, and called the elders of the people, and set before them all these words that God commanded him.
 
-**19:8** The people answered all together, and say, Everything that God said we will do and hear. And Moses carried the people's answer to God.
+**19:8** The people answered all together, and say: Everything that God said we will do and hear. And Moses carried the people's answer to God.
 
-**19:9** And the Lord says to Moses, See, I will come to you in a pillar of cloud, that the people may hear while I speak with you, and may believe you for ever. And Moses told the words of the people to the Lord.
+**19:9** And the Lord says to Moses: Behold, I will come to you in a pillar of cloud, that the people may hear while I speak with you, and may believe you for ever. And Moses told the words of the people to the Lord.
 
-**19:10** And the Lord says to Moses, Go down, bear witness to the people, and make them holy today and tomorrow; and let them wash their garments;
+**19:10** And the Lord says to Moses: Go down, bear witness to the people, and make them holy today and tomorrow; and let them wash their garments;
 
 **19:11** and let them be ready for the third day; for on the third day the Lord shall come down in the sight of all the people upon Mount Sinai.
 
-**19:12** And you shall set the people apart round about, and say, Take care for yourselves of going up onto the mountain, and of drawing near to it; for everyone who draws near to the mountain shall die by death.
+**19:12** And you shall set the people apart round about, and say: Take care for yourselves of going up onto the mountain, and of drawing near to it; for everyone who draws near to the mountain shall die by death.
 
 **19:13** Let no hand draw near to it; for he shall be stoned with stones, and pierced with arrows; whether it be beast or man, let it not live. But when the voices and the trumpet and the cloud are lifted from the mountain, they shall go up onto the mountain.
 
 **19:14** And Moses came down from the mountain to the people, and made them holy; and they washed their garments.
 
-**19:15** And he says to the people, Be ready; for three days do not draw near to women.
+**19:15** And he says to the people: Be ready; for three days do not draw near to women.
 
 **19:16** And it came to be on the third day, in the morning, there were voices and lightnings and a mingled cloud upon Mount Sinai; and the sound of the trumpet was ringing loud. And all the people that was in the camp was terrified.
 
@@ -42,13 +42,13 @@
 
 **19:20** And the Lord came down upon Mount Sinai, on the head of the mountain. And the Lord called Moses to the head of the mountain; and Moses went up there.
 
-**19:21** And God spoke with Moses, and says, Go down, bear witness to the people, lest they draw near to look at God, and many of them fall.
+**19:21** And God spoke with Moses, and says: Go down, bear witness to the people, lest they draw near to look at God, and many of them fall.
 
 **19:22** And let the priests who draw near to God be made holy, lest the Lord kill some of them.
 
-**19:23** And Moses says to God, The people cannot go up onto Mount Sinai; for you yourself bore witness to us, and said, Set the mountain apart, and make it holy.
+**19:23** And Moses says to God: The people cannot go up onto Mount Sinai; for you yourself bore witness to us, and said: Set the mountain apart, and make it holy.
 
-**19:24** And the Lord says to him, Go, get down, and come up here, you, and Aaron with you; but let the priests and the people not press to go up to God, lest the Lord kill some of them.
+**19:24** And the Lord says to him: Go, get down, and come up here, you, and Aaron with you; but let the priests and the people not press to go up to God, lest the Lord kill some of them.
 
 **19:25** Moses went down to the people, and says to them:
 

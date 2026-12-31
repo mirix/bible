@@ -7,7 +7,7 @@
 **20:3** He answered, and says to them: I too will ask you one word, and tell me:
 **20:4** The baptism of John, was it from heaven, or from men?
 **20:5** And they thought in their minds, and say:
-**20:6** If we say, From heaven, he says: Then why did you not believe him? And if we say, From men, all the people will stone us; for they are settled in mind about John that he is a prophet.
+**20:6** If we say: From heaven, he says: Then why did you not believe him? And if we say: From men, all the people will stone us; for they are settled in mind about John that he is a prophet.
 **20:7** And they answered that they did not know where it was from.
 **20:8** And Jesus says to them: Nor do I tell you by what authority I do this.
 **20:9** He began to tell the people this parable: A certain man planted a vineyard, and gave it to husbandmen; and he went on a journey for a long time.
@@ -48,7 +48,7 @@
 **20:44** Now if David calls him Lord, how can he be his son?
 **20:45** And in the hearing of all the people, he says to the disciples:
 **20:46** Beware of the scribes, who like to walk about in robes, and love greetings in the squares, and the first seats in the gatherings, and the first couches at suppers;
-**20:47** who devour the houses of widows, and for a pretext make long prayers. They shall receive greater judgement.
+**20:47** who devour the houses of widows, and for a pretext make long prayers. They shall receive greater judgment.
 
 ## Textual & Philological Apparatus
 - **20:1** Chapter 69 of the old list. [1448] is a small difference.

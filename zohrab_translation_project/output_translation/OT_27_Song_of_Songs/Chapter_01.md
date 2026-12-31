@@ -50,11 +50,11 @@
 
 *The bridegroom says to the bride:*
 
-**1:14** See, you stand there beautiful, my near one; see, you stand there beautiful; your eyes are doves.
+**1:14** Behold, you stand there beautiful, my near one; behold, you stand there beautiful; your eyes are doves.
 
 *The bride says to the bridegroom:*
 
-**1:15** See, you stand there comely, my brother's son; and beautiful too, shady beside our couch.
+**1:15** Behold, you stand there comely, my brother's son; and beautiful too, shady beside our couch.
 
 **1:16** The beams of our houses are cedars, our panellings cypresses.
 
@@ -76,7 +76,7 @@ The words in italics name the speakers. They are not in Rahlfs or the Syriac; si
 - **1:11** [8644] Some: "until the king receives (you) in (his) bosom. My nard breathed out its smell". The Greek: "as long as the king is at his reclining".
 - **1:12** [8645] Some copies divide the words "bundle of myrrh" differently (*tsrars tashkhin*). "My brother's son" (*eġbōrordi*) renders the Greek *adelphidos* literally; the Hebrew and the Syriac have "my beloved".
 - **1:13** [8646] Some: "a *flowering* cluster ... in the vineyard of Engaddi". "Cypress": the Greek *kypros* is henna, a shrub.
-- **1:14** [8647] Some: "see, you are beautiful ... see, you are beautiful", as the Greek. Oskan: "your eyes are *of* a dove"; compare the Syriac.
-- **1:15** [8648] Some: "see, you are beautiful, my brother's son, and comely; those who give shade beside our couch".
+- **1:14** [8647] Some: "behold, you are beautiful ... behold, you are beautiful", as the Greek. Oskan: "your eyes are *of* a dove"; compare the Syriac.
+- **1:15** [8648] Some: "behold, you are beautiful, my brother's son, and comely; those who give shade beside our couch".
 - **1:16** [8649] Some spell the word for "panellings" differently; Oskan another word for "cypresses".
 - **Scan:** pp. 459 (right column) and 460 (left column) read. The digital text agrees.

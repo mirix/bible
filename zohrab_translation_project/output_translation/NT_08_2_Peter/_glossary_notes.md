@@ -11,6 +11,6 @@
 
 **With SBLGNT against the later Greek text:** 1:12; 1:21; 2:12; 2:17 "mists"; 3:7; 3:9 "you"; 3:10 "shall be found", without "in the night".
 
-**From the later Greek text, in [brackets]:** 2:11 "from the Lord"; 2:17 "for ever"; 2:18 "truly".
+**Words shared with the later Greek text, not in SBLGNT or the Peshitta:** 2:11 "from the Lord"; 2:17 "for ever"; 2:18 "truly".
 
 **Peculiar to the Armenian:** 1:4 "of the faith"; 2:3 "exiles"; 2:22 "of good sense"; 3:5.

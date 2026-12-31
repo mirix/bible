@@ -5,7 +5,7 @@
 **21:1** When they drew near to Jerusalem, and came to Bethphage, near the Mount of Olives, then Jesus sent two of his disciples,
 **21:2** and says to them: Go into the village that is before you, and there you will find an ass tied, and a foal with it; loose them, bring them to me.
 **21:3** And if anyone says anything to you, say: Their Lord has need of them; and at once he will send them.
-**21:4** But [all] this came to pass, that the word of the prophet might be fulfilled, who says:
+**21:4** But all this came to pass, that the word of the prophet might be fulfilled, who says:
 **21:5** Say to the daughter of Zion: Behold, your king comes to you, meek, and riding upon an ass, and upon the foal of an ass.
 **21:6** The disciples went, and did as Jesus commanded them;
 **21:7** and they brought the ass and the foal, and cast garments upon them, and he sat upon them.
@@ -14,22 +14,22 @@
 **21:10** And when he entered Jerusalem, the whole city shook, and says: Who is this?
 **21:11** And the crowds say: This is the prophet Jesus, who is from Nazareth of the Galileans.
 **21:12** And Jesus entered the temple, and cast out all who sold and bought there in the temple; and he overthrew the tables of the money-changers, and the seats of the dove-sellers;
-**21:13** and says to them: It is written, My house shall be called a house of prayer; and you have made it a den of robbers.
+**21:13** and says to them: It is written: My house shall be called a house of prayer; and you have made it a den of robbers.
 **21:14** And blind and lame came near to him in the temple, and he healed them.
-**21:15** When the high priests and scribes saw the wonders that he did, and the children who cried out in the temple, and said, Blessing to the son of David, they were angry,
-**21:16** and say to him: Do you hear what they say? Jesus says to them: Yes; have you not read, From the mouth of children and sucklings you perfected blessing?
+**21:15** When the high priests and scribes saw the wonders that he did, and the children who cried out in the temple, and said: Blessing to the son of David, they were angry,
+**21:16** and say to him: Do you hear what they say? Jesus says to them: Yes; have you not read: From the mouth of children and sucklings you perfected blessing?
 **21:17** And he left them, went out of the city to Bethany, and lodged there.
 **21:18** And in the morning, when he returned to the city, he hungered.
 **21:19** And he saw a fig tree by the road, came to it, and found nothing on it but leaves only. And he says to it: Let there be no fruit from you henceforth for ever. And at once the fig tree dried up.
 **21:20** When the disciples saw it, they marvelled, and say: How did the fig tree wither at once?
-**21:21** Jesus answered, and says to them: Amen, I say to you, if you have faith, and do not doubt, you shall not only do what was done to the fig tree, but even if you say to that mountain, Be lifted up, and fall into the sea, it shall be.
+**21:21** Jesus answered, and says to them: Amen, I say to you, if you have faith, and do not doubt, you shall not only do what was done to the fig tree, but even if you say to that mountain: Be lifted up, and fall into the sea, it shall be.
 **21:22** And everything whatever you ask in prayers with faith, you shall receive.
 **21:23** And when he came into the temple, there came near to him, while he was teaching, the high priests and elders of the people, and say: By what authority do you do that? And who gave you that authority?
 **21:24** Jesus answered, and says to them: I too will ask you one word; if you tell it to me, I too will tell you by what authority I do this.
 **21:25** The baptism of John, from where was it: from heaven, or from men? And they reasoned with one another, and said:
-**21:26** If we say, From heaven, he says to us, Then why did you not believe him? And if we say, From men, we fear the people; for all hold John as a prophet.
+**21:26** If we say: From heaven, he says to us: Then why did you not believe him? And if we say: From men, we fear the people; for all hold John as a prophet.
 **21:27** They answered Jesus, and say: We do not know. He also says to them: Neither do I tell you by what authority I do this.
-**21:28** But how does it seem to you? A man had two sons; and he came near to the first, says: My son, go today, work in the vineyard.
+**21:28** But how does it seem to you? A man had two sons; and he came near to the first and says: My son, go today, work in the vineyard.
 **21:29** He answered, and says: I go, lord; and he did not go.
 **21:30** He came near to the other also, and says the same. He answered, and says: I will not; but afterwards he repented, and went to the vineyard.
 **21:31** Now which of the two did the will of the father? They say: The last. Jesus says to them: Amen, I say to you, that tax-gatherers and harlots shall go before you into the kingdom of heaven.

@@ -2,15 +2,15 @@
 
 ## Translation
 
-**1:1** The book of the words of Tovbit, son of Tovbegh, son of Ananiel, son of Anawegh, son of Gabayegh, of the seed of Sasiegh, of the tribe of Nephthaghim;
+**1:1** The book of the words of Tobit, son of Tovbegh, son of Ananiel, son of Anawegh, son of Gabayegh, of the seed of Sasiegh, of the tribe of Naphtali;
 
-**1:2** who was taken captive in the days of Enemesar, king of the Assyrians, from Thezbue, which is on the right side of the parts of Nephthaghim, in Galilee, above Ase.
+**1:2** who was taken captive in the days of Enemesar, king of the Assyrians, from Thezbue, which is on the right side of the parts of Naphtali, in Galilee, above Ase.
 
-**1:3** I, Tubit, walked the ways of truth, and in righteousness all the days of my life; and many mercies I did to my brothers and to my nation, who were with me in the land of the Assyrians, in Nineveh.
+**1:3** I, Tobit, walked the ways of truth, and in righteousness all the days of my life; and many mercies I did to my brothers and to my nation, who were with me in the land of the Assyrians, in Nineveh.
 
-**1:4** And when I was in my own province, in the land of Israel, and while I was a child, all the tribe of Nephthaghim my father rejected and withdrew from the temple of Jerusalem, which was chosen out of all the tribes of Israel for all the clans to sacrifice; and the temple of the dwelling of the Most High was hallowed, and was built for all the days of eternity.
+**1:4** And when I was in my own province, in the land of Israel, and while I was a child, all the tribe of Naphtali my father rejected and withdrew from the temple of Jerusalem, which was chosen out of all the tribes of Israel for all the clans to sacrifice; and the temple of the dwelling of the Most High was hallowed, and was built for all the days of eternity.
 
-**1:5** And all the tribes which were rebels were at the sacrificing to the heifer of Bahagh, and the house of Nephthaghim my father.
+**1:5** And all the tribes which were rebels were at the sacrificing to the heifer of Baal, and the house of Naphtali my father.
 
 **1:6** [1:6–7a] And I alone went many times to Jerusalem at the yearly feasts, as also it is written for all Israel by an everlasting command: the firstfruits and the tithes of the produce, and the offerings that were to be had; and I gave that to the priests, the sons of Aaron, before the altar, from all the produce. And the tithes I gave to the sons of Levi, who were ministers in Jerusalem.
 
@@ -18,38 +18,38 @@
 
 **1:8** And the third I gave to those to whom it was due, as Derura, my father's mother, commanded; for I was left an orphan by my father.
 
-**1:9** And when I became a man, I took to myself a wife of the seed of my father's house, and I begot of her Tubi.
+**1:9** And when I became a man, I took to myself a wife of the seed of my father's house, and I begot of her Tobias.
 
-**1:10** And when I was led captive to Nineveh, all my brothers and my nation ate of the bread of the nations;
+**1:10** And when I was led captive to Nineveh, all my brothers and my nation ate of the bread of the heathen;
 
 **1:12** [1:11–12] and I kept my soul, that I should not eat, because I remembered God with all my soul.
 
 **1:13** And the Most High gave me grace and beauty before Nemesar, and I was his merchant.
 
-**1:15** [1:14] I used to go to the Medes. And I put in safekeeping with Gabayegh, the brother of Guria, at Hraga in the land of the Medes, ten talents of silver.
+**1:15** [1:14] I used to go to the Medes. And I put in safekeeping with Gabayegh, the brother of Guria, at Raga in the land of the Medes, ten talents of silver.
 
-**1:18** [1:15] And when Nemesar died, and Senekerim his son reigned in his place, and because there was turmoil in his years, it was not possible for me to go to the land of the Medes.
+**1:18** [1:15] And when Nemesar died, and Sennacherib his son reigned in his place, and because there was turmoil in his years, it was not possible for me to go to the land of the Medes.
 
 **1:19** [1:16] And in the days of Nemesar I did many mercies to my brothers:
 
-**1:20** [1:17–18a] my bread I gave to the hungry, and my clothing to the naked; and whomever I saw of my nation, that he had died and they had thrown him outside the wall, I would bury him. And also, whenever Senekerim the king killed anyone,
+**1:20** [1:17–18a] my bread I gave to the hungry, and my clothing to the naked; and whomever I saw of my nation, that he had died and they had thrown him outside the wall, I would bury him. And also, whenever Sennacherib the king killed anyone,
 
 **1:21** [1:18b] when he came fleeing from Judea, I would steal them and bury them; for he slaughtered many in his fury, and afterwards he made search for the bodies of the dead, and did not find them.
 
 **1:22** [1:19–20a] And a certain one of the Ninevites went in and informed the king about me, about the burying of the dead; and I hid, for I knew that they were seeking to kill me; and struck with terror I went away in flight. And they plundered all my goods,
 
-**1:23** [1:20b] and nothing at all was left, except that my wife remains, and Tubi my son.
+**1:23** [1:20b] and nothing at all was left, except that my wife remains, and Tobias my son.
 
 **1:24** [1:21–22a] And there did not pass fifty days before his two sons killed him; and they fled to the mountains of Armenia. And Asordan his son reigned after him; and he set Akiakaros Anayel, my brother's son, over all the chief men of his kingdom, and over all his house. And Akiakaros entreated the king for me,
 
-**1:25** [1:22b; 2:1a] and they came to bring me back; and I came to Nineveh. And Akiakaros was butler, and every writing of account, the going out and the coming in of the king's house, was in his hand; and he appointed them, Kerdon, his second; and he was my brother's son. And when I came to my house, they gave me Anna my wife, and Tubi my son.
+**1:25** [1:22b; 2:1a] and they came to bring me back; and I came to Nineveh. And Akiakaros was butler, and every writing of account, the going out and the coming in of the king's house, was in his hand; and he appointed them, Kerdon, his second; and he was my brother's son. And when I came to my house, they gave me Anna my wife, and Tobias my son.
 
 ## Textual & Philological Apparatus
 
 The verse numbers are those printed by Zohrab, taken from the Latin Bible; the number of Rahlfs stands in brackets where it differs. "The Greek" is Rahlfs' main text (the shorter form of Tobit); "the Sinai form" is the longer Greek of Codex Sinaiticus. The other Greek copies are quoted from the large Cambridge edition (vol. III part I), which does not quote the Armenian for this book.
 
 - **1:1** The Greek names are Tobiel, Ananiel, Adouel, Gabael, Asiel. *Gabayegh*, *Anawegh* and *Tovbegh* are written with gh for l. The line "of Raphael, of Raguel" of the Sinai form is absent, as in the shorter Greek. *Sasiegh* has gathered an extra s; Oskan: "of the seed of Asiel" [5459].
-- **1:2** *Enemesar* is the Greek Enemessaros, the name this book uses for Shalmaneser (the Syriac writes Shalmaneser). *Thezbue* is Thisbe. The Greek has "on the right of Kydios of Naphtali … above Aser"; the Armenian has "the parts" in place of the town Kydios, and *Ase* without its last letter.
+- **1:2** *Enemesar* is the Greek Enemessaros, the name this book uses for Shalmaneser (the Syriac writes Shalmaneser). *Thezbue* is Thisbe. The Greek has "on the right of Kydios of Naphtali … above Asher"; the Armenian has "the parts" in place of the town Kydios, and *Ase* without its last letter.
 - **1:3** "mercies": *ołormut'iwnk'*, which in this book also means gifts to the poor.
 - **1:4** Others [5460]: "in the land of Israel … withdrew from the temple of Jerusalem"; Oskan: "*and* withdrew". "For all the days of eternity": the Greek has "for all the generations of the age"; Codex Venetus (N) alone reads "days". "Temple of Jerusalem" for the Greek "house of Jerusalem".
 - **1:5** The Greek is "sacrificed to Baal the heifer". The base manuscript [5461] has only "the sacrificing of Bahagh", without the heifer; Oskan: "all his rebel nations". *Bahagh* is Baal in the older Armenian spelling.

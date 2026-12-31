@@ -4,11 +4,11 @@
 
 **3:1** *Prayer of the prophet Habakkuk, with a song.*
 **3:2** Lord, I heard the report of you, and was afraid; Lord, I looked at your works, and was terrified. In the midst of two beasts you shall be known; when the years draw near you shall be revealed; when the time arrives you shall appear; when my soul is troubled in wrath you shall remember mercies.
-**3:3** God shall come from T'eman, and the Holy One from a shady and thickly wooded mountain. *Rest.* His glory covered the heavens; with his praise the earth was filled.
+**3:3** God shall come from Teman, and the Holy One from a shady and thickly wooded mountain. *Rest.* His glory covered the heavens; with his praise the earth was filled.
 **3:4** His rays shall be like light, and horns are in his hand;
 **3:5** and he established the mighty love of his strength. Before his face the word shall go, and it shall go out into the plains behind him.
 **3:6** He stood, and the earth was shaken; he looked, and nations melted. The mountains were shattered by force, and the eternal hills melted. His eternal goings
-**3:7** I saw in place of toils. The tents of the Ethiopians were terrified, and the tents of the land of Madiam.
+**3:7** I saw in place of toils. The tents of the Ethiopians were terrified, and the tents of the land of Midian.
 **3:8** Will you be angry with the rivers, Lord? Or is your anger upon the rivers, or your onrush upon the sea? For you shall mount your horses, and your riding is salvation.
 **3:9** Bending, you shall bend your bow against dominion, says the Lord. With rivers the earth was torn.
 **3:10** Nations shall see you, and be in birth-pangs, you who scatter the waters of the courses. The deeps gave their voices, the height of their violence.

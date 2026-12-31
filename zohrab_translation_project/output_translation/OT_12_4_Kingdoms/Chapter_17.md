@@ -2,17 +2,17 @@
 
 ## Translation
 
-**17:1** In the twelfth year of Ak'az king of Judah, Ovsee son of Ela began to reign over Israel in Samaria, for nine years.
+**17:1** In the twelfth year of Ahaz king of Judah, Hoshea son of Ela began to reign over Israel in Samaria, for nine years.
 
 **17:2** And he did evil before the Lord, but not like the kings of Israel who were before him.
 
-**17:3** Against him went up Saghmanasar king of Assyria; and Ovsee became his servant, and had *mannay* brought to him.
+**17:3** Against him went up Shalmaneser king of Assyria; and Hoshea became his servant, and had *mannay* brought to him.
 
-**17:4** And the king of Assyria found an offence in Ovsee: that he sent messengers to Sova king of the Egyptians, and gave no *manna* to the king of Assyria in that year. And the king of Assyria besieged him, and bound him in the prison house.
+**17:4** And the king of Assyria found an offence in Hoshea: that he sent messengers to Sova king of the Egyptians, and gave no *manna* to the king of Assyria in that year. And the king of Assyria besieged him, and bound him in the prison house.
 
 **17:5** And the king of Assyria went up into all the land; he went up to Samaria too, and besieged it three years.
 
-**17:6** In the ninth year of Ovsee, the king of Assyria took Samaria, and moved Israel away to Assyria, and settled them in Alat', and in Abovr, and around the river of Govzan, and around the mountains of the Medes.
+**17:6** In the ninth year of Hoshea, the king of Assyria took Samaria, and moved Israel away to Assyria, and settled them in Alat', and in Abovr, and around the river of Gozan, and around the mountains of the Medes.
 
 **17:7** And it came to pass, when the sons of Israel sinned against the Lord their God, who brought them out of the land of the Egyptians, from the hands of Pharaoh king of the Egyptians, and they feared strange gods,
 
@@ -24,9 +24,9 @@
 
 **17:11** and they burned incense on all heights, like all the nations that the Lord removed from their face. They made partners, and banded together, to make the Lord angry;
 
-**17:12** and they served the idols, of which the Lord said to them, You shall not do this thing to the Lord.
+**17:12** and they served the idols, of which the Lord said to them: You shall not do this thing to the Lord.
 
-**17:13** And the Lord bore witness against Israel and against Judah by the hand of all his prophets and of all his seers, and says, Turn back from your evil ways, and keep my commandments and my judgements, and all the law that I commanded your fathers, which I sent to you by the hand of my servants the prophets.
+**17:13** And the Lord bore witness against Israel and against Judah by the hand of all his prophets and of all his seers, and says: Turn back from your evil ways, and keep my commandments and my judgments, and all the law that I commanded your fathers, which I sent to you by the hand of my servants the prophets.
 
 **17:14** And they did not listen to them, and made their spine harder than the spine of their fathers, and did not believe in the Lord their God;
 
@@ -42,39 +42,39 @@
 
 **17:20** And they thrust away the Lord from all the seed of Israel; and he shook them, and gave them into the hands of their plunderers, until he threw them away from his face.
 
-**17:21** However, Israel, by the very house of David, made Yerobovam son of Nabat king; and Yerobovam thrust Israel away from the paths of the Lord, and made them sin very great sins.
+**17:21** However, Israel, by the very house of David, made Jeroboam son of Nebat king; and Jeroboam thrust Israel away from the paths of the Lord, and made them sin very great sins.
 
-**17:22** And the sons of Israel did according to all the sins of Yerobovam that he did, and did not withdraw from them,
+**17:22** And the sons of Israel did according to all the sins of Jeroboam that he did, and did not withdraw from them,
 
 **17:23** until the Lord removed Israel from his face, as the Lord spoke by the hand of all his servants the prophets; and Israel was driven from its land to Assyria, until this day.
 
-**17:24** And the king of Assyria brought [people] from Babylon, and from K'ut'ay, and from Aya, and from Emat', and from Sep'aruim; and they settled in the cities of Samaria in place of the sons of Israel, and inherited Samaria, and settled in its cities.
+**17:24** And the king of Assyria brought people from Babylon, and from K'ut'ay, and from Aya, and from Hamath, and from Sepharvaim; and they settled in the cities of Samaria in place of the sons of Israel, and inherited Samaria, and settled in its cities.
 
 **17:25** And it came to pass, at the beginning of their settling there, that they did not fear the Lord; and the Lord sent lions, and they were slaughtering them.
 
-**17:26** And they spoke with the king of Assyria, and say, The nations that you moved, and that settled in their place in the cities of Samaria, do not know the rites of the God of the land; and the Lord sent lions among them, and see, they are slaughtering them, because they do not know the rites of the God of the land.
+**17:26** And they spoke with the king of Assyria, and say: The nations that you moved, and that settled in their place in the cities of Samaria, do not know the rites of the God of the land; and the Lord sent lions among them, and behold, they are slaughtering them, because they do not know the rites of the God of the land.
 
-**17:27** And the king of Assyria gave an order, and says, Take there one of the priests who were taken captive from there, that he may go and live there, and show the rites of the Lord, and enlighten them in the judgements of the God of the land.
+**17:27** And the king of Assyria gave an order, and says: Take there one of the priests who were taken captive from there, that he may go and live there, and show the rites of the Lord, and enlighten them in the judgments of the God of the land.
 
 **17:28** And they took one of the priests whom they had taken captive from Samaria; and he sat down in Bethel, and enlightened them, that they should fear the Lord.
 
 **17:29** And they made, nation by nation, their own gods, and put them in the houses of the heights that the Samaritans had made, each of the nations in their cities in which they were living.
 
-**17:30** And the men of Babylon made Sok'k'ovt' and Banovt'; and the men of K'ut'ay made Angegh; and the men of Emat' made Asimat';
+**17:30** And the men of Babylon made Succoth and Banovt'; and the men of K'ut'ay made Angegh; and the men of Hamath made Asimat';
 
-**17:31** and the Ayiats'ik' made Abghazer, and Nebas, and T'art'ak, and Sep'aruim, where they burned their sons in the fire to Adramelek' and Amelek', the gods of Sep'aruim;
+**17:31** and the Ayiats'ik' made Abghazer, and Nebas, and T'art'ak, and Sepharvaim, where they burned their sons in the fire to Adramelek' and Amelek', the gods of Sepharvaim;
 
 **17:32** and they feared the Lord, and settled their loathings in the houses of the heights that they made in Samaria, each of the nations where it was living. And they feared the Lord, and made for themselves idol-priests of the heights.
 
 **17:33** And they feared the Lord, and served their gods, by the rites of the nations whom God removed from there.
 
-**17:34** And until this day they do by their rites; and they fear the Lord, and do by their rites, and by their judgements, and by the law, and by the commandment that the Lord commanded the sons of Jacob, on whom he put the name Israel;
+**17:34** And until this day they do by their rites; and they fear the Lord, and do by their rites, and by their judgments, and by the law, and by the commandment that the Lord commanded the sons of Jacob, on whom he put the name Israel;
 
-**17:35** and the Lord made a covenant, and commanded them, and says, You shall not fear strange gods, and you shall not bow down to them, and you shall not serve them, and you shall not sacrifice to them;
+**17:35** and the Lord made a covenant, and commanded them, and says: You shall not fear strange gods, and you shall not bow down to them, and you shall not serve them, and you shall not sacrifice to them;
 
 **17:36** but to the Lord God, who brought you out of the land of the Egyptians with great force and with a high arm: him you shall fear, and to him you shall bow down, and to him you shall sacrifice.
 
-**17:37** And the judgements, and the decisions, and the laws, and the commandments that he wrote for you, you shall take care to do; and you shall not fear strange gods;
+**17:37** And the judgments, and the decisions, and the laws, and the commandments that he wrote for you, you shall take care to do; and you shall not fear strange gods;
 
 **17:38** and the covenant that he made with you, you shall not scatter; and you shall not fear strange gods;
 
@@ -96,10 +96,10 @@
 - **17:9** "But not so concerning the Lord": some copies "decked out a word, not so" [3961], with the Greek "clothed words, not so". On "heights" a margin says "altars" [3961]; the Syro-Hexapla has the same in its margin.
 - **17:14–15** "And did not believe in the Lord their God" and "they threw away their statutes, and the covenant that he struck with their fathers": from the Hebrew, with A, x, y; the first also with the Lucianic manuscripts. Not in Rahlfs. **17:16** Like A, the Armenian lacks "and they made groves".
 - **17:17** "They **made bold**": the Greek and the Hebrew "they sold themselves"; the Armenian agrees with no other witness, though the Greek "tried" (one corrected manuscript, z) is not far off.
-- **17:4** "**Sova**": with most Greek manuscripts (*Sōa*, *Sōba*), the Hebrew *So* and the Syriac; Rahlfs "Segor". The Lucianic manuscripts have "Adrammelech the Ethiopian, who lived in Egypt".
+- **17:4** "**Sova**": with most Greek manuscripts (*Sōa*, *Sōba*), the Hebrew *So* and the Syriac; Rahlfs "Zoar". The Lucianic manuscripts have "Adrammelech the Ethiopian, who lived in Egypt".
 - **17:31** "And **Nebas**": the Hebrew *Nibhaz*, with A and g; not in Rahlfs.
 - **17:26** "That **settled** in their place": with A, g, n, v; Rahlfs "you settled".
 - **17:34** The Hebrew "they do **not** fear the Lord"; the Greek and the Armenian without "not".
 - **17:38** "You shall not **scatter**": the Greek and the Hebrew "forget".
-- **Zohrab's other notes.** 17:1 some another ending of the name "Ela" [3956]. 17:4 some "set him in the prison house" [3958]. 17:5 "to Samaria too" (in "he went up to Samaria too") is missing in the base manuscript [3959]. 17:6 others "and Abovr, around the river" [3960]. 17:11 some "were burning incense … from his face" for "burned incense … from their face" [3962]. 17:13 Oskan "gave witness" [3963]. 17:15 one copy a slip in "struck" [3964]. 17:20 some "threw it away" [3965]. 17:21 some "he made Yerobovam king"; others "great sins" in another form [3966]. 17:24 some "king of the Assyrians"; another spelling of Sep'aruim [3967]. 17:30 some "Sak'ovt'" or "Sovk'ovt'" [3969]. 17:31 some "Abeghazer", "Amamelek'" [3970]. 17:32 some "each nation by nation" [3971]. 17:34 some past tenses, and "by their commandments" [3972]. 17:40 others another form of "do not listen" [3973].
+- **Zohrab's other notes.** 17:1 some another ending of the name "Ela" [3956]. 17:4 some "set him in the prison house" [3958]. 17:5 "to Samaria too" (in "he went up to Samaria too") is missing in the base manuscript [3959]. 17:6 others "and Abovr, around the river" [3960]. 17:11 some "were burning incense … from his face" for "burned incense … from their face" [3962]. 17:13 Oskan "gave witness" [3963]. 17:15 one copy a slip in "struck" [3964]. 17:20 some "threw it away" [3965]. 17:21 some "he made Jeroboam king"; others "great sins" in another form [3966]. 17:24 some "king of the Assyrians"; another spelling of Sepharvaim [3967]. 17:30 some "Sak'ovt'" or "Sovk'ovt'" [3969]. 17:31 some "Abeghazer", "Amamelek'" [3970]. 17:32 some "each nation by nation" [3971]. 17:34 some past tenses, and "by their commandments" [3972]. 17:40 others another form of "do not listen" [3973].
 - **Scan:** printed pp. 242–243 read against the digital text. No difference. Section letters 56 and 57 stand at 17:1 and 17:21.

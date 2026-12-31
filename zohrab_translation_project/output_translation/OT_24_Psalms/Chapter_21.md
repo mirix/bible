@@ -18,7 +18,7 @@
 
 **21:8** All who saw me were scorning me; they were speaking with their lips, and shaking their heads:
 
-**21:9** "He hoped in the Lord, and he shall save him; he shall make him live, for he wills him."
+**21:9** He hoped in the Lord, and he shall save him; he shall make him live, for he wills him.
 
 **21:10** You are he who drew me from the womb, my hope from the breasts of my mother.
 

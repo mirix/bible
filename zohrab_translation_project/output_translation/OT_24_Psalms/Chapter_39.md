@@ -14,7 +14,7 @@
 
 **39:6** Many you made, Lord my God, your wonders; to your counsels there is no one who resembles you. I told and I spoke, and they became more than number.
 
-**39:7** With sacrifices and with offerings you were not pleased; ears you made firm for me. Whole burnt offerings and what is for sins you did not seek.
+**39:7** With sacrifices and with offerings you were not pleased; ears you made firm for me. Whole whole burnt offerings and what is for sins you did not seek.
 
 **39:8** Then I said: Behold, I come; in the heads of the books it is written about me.
 

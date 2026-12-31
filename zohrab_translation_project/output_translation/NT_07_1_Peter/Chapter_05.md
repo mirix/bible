@@ -15,7 +15,7 @@
 **5:11** To him be authority and glory for ever.
 **5:12** Through Silvanus, a faithful brother, as I think, I have written to you a little out of much, to comfort, and to bear witness to this, that this too is true grace from God, in which you should stand firm.
 **5:13** The assembly that is in Babylon, chosen with you, gives you greeting, and Mark my son.
-**5:14** Give greeting to one another with a kiss of holiness. Peace be with you all, who are in Christ [Jesus]. Amen.
+**5:14** Give greeting to one another with a kiss of holiness. Peace be with you all, who are in Christ Jesus. Amen.
 ## Textual & Philological Apparatus
 - **5:1** Chapter 7 of the old list. "*Then*": with SBLGNT; the later Greek text lacks it. [3061] gives small differences.
 - **5:2** "*According to God*": with SBLGNT; the later Greek text lacks it. "To be overseers" is in both; the Peshitta has "take care in a spiritual way". [3062] gives small differences.

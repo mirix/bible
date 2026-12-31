@@ -2,13 +2,13 @@
 
 ## Translation
 
-**16:1** And I heard a great voice from the temple, saying to the seven angels: "Go, pour out the seven bowls of the wrath of God on the earth."
+**16:1** And I heard a great voice from the temple, saying to the seven angels: Go, pour out the seven bowls of the wrath of God on the earth.
 **16:2** And the first angel went, and poured out his bowl on the earth; and there were very evil plagues upon the men who had the stamp of the beast, and bowed down to its image.
 **16:3** And the second angel poured out his bowl into the sea, and the waters turned into dead blood; and every living breath that was in the sea perished.
 **16:4** And the third angel poured out his bowl into the rivers and into the springs of waters, and it became blood.
-**16:5** And I heard from the angel, saying: "Righteous is he, He Who Is, and who is, and holy in his works, that he judged so.
-**16:6** For the ungodly shed the blood of the saints and the blood of the prophets; because of that he gave them blood to drink, as they deserved."
-**16:7** And I heard from the altar, saying: "Yes, Lord God Almighty, righteous and true are your judgments."
+**16:5** And I heard from the angel, saying: Righteous is he, He Who Is, and who is, and holy in his works, that he judged so.
+**16:6** For the ungodly shed the blood of the saints and the blood of the prophets; because of that he gave them blood to drink, as they deserved.
+**16:7** And I heard from the altar, saying: Yes, Lord God Almighty, righteous and true are your judgments.
 **16:8** And the fourth angel poured out from his bowl upon the sun;
 **16:9** and it was given to it to scorch men with fire. And men burned with great burning; and they blasphemed God, who has authority over these blows; and they did not repent, to the glory of God.
 **16:10** And the fifth angel poured out from his bowl upon the throne of the beast; and its kingdom was darkened. And they chewed their tongues from the sickness of the pains,
@@ -16,9 +16,9 @@
 **16:12** And the sixth angel poured out from his bowl upon the great river Euphrates; and its waters dried up, that the way might be made ready for the king of the rising of the sun.
 **16:13** And I saw coming out of the mouth of the dragon, and out of the mouth of the beast, and out of the mouth of the false prophet, three unclean spirits like frogs.
 **16:14** For they were spirits of demons, who did the signs, and went to the kings of all the earth, to gather them to war, to the great day of the Lord Almighty; for so said the Lord:
-**16:15** "Behold, I am coming like a thief. Blessed are they who are awake, and keep their garments, that they may not go about naked, and their shame appear.
-**16:16** And I will gather them into one place, that is called in Hebrew Armakʻedon."
-**16:17** And the seventh angel poured out from his bowl upon the air; and a great voice came from heaven and from the throne, saying: "It is done."
+**16:15** Behold, I am coming like a thief. Blessed are they who are awake, and keep their garments, that they may not go about naked, and their shame appear.
+**16:16** And I will gather them into one place, that is called in Hebrew Armakʻedon.
+**16:17** And the seventh angel poured out from his bowl upon the air; and a great voice came from heaven and from the throne, saying: It is done.
 **16:18** And there were lightnings and voices and thunders; and there was a great earthquake, such as has not been from the beginning, since man came to be upon the earth, so great an earthquake.
 **16:19** And the great city came to be in three parts, and the cities of the nations fell. And Babylon the great was remembered before God, to give her the cup of the wine of the wrath of his anger.
 **16:20** And all the islands fled, and the mountains were taken away from the midst.

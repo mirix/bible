@@ -10,7 +10,7 @@
 
 **84:4** You silenced all your furies; you turned back from the wrath of your fury.
 
-**84:5** Turn to us, God our saviour, and turn your furies away from us.
+**84:5** Turn to us, God our Saviour, and turn your furies away from us.
 
 **84:6** Do not be angry with us for ever, Lord, and do not stretch out your wrath from generation to generation.
 

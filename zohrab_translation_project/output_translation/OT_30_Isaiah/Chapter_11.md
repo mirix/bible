@@ -2,7 +2,7 @@
 
 ## Translation
 
-**11:1** And a rod shall spring from the root of Yesse, and a flower shall come up from the root there.
+**11:1** And a rod shall spring from the root of Jesse, and a flower shall come up from the root there.
 
 **11:2** And the Spirit of God shall rest upon him: the Spirit of wisdom and understanding, the Spirit of counsel and power, the Spirit of knowledge and godliness;
 
@@ -20,11 +20,11 @@
 
 **11:9** And they shall do no wrong, nor be able to strike anyone, on my holy mountain; for all the earth was filled with the knowledge of the Lord, as many waters that cover the seas.
 
-**11:10** And there shall be on that day the root of Yesse, and he who is to stand up as ruler of the nations; and in him the nations shall hope; and his rest shall be with honour.
+**11:10** And there shall be on that day the root of Jesse, and he who is to stand up as ruler of the heathen; and in him the heathen shall hope; and his rest shall be with honour.
 
 **11:11** And it shall be on that day, the Lord shall again show his hand, to make jealous the remnant of his people that is left from the Assyrians, and from the Egyptians, and from the Babylonians, and from the Ethiopians, and from the Elamites, and from the rising of the sun, and from the Arabians※, and from the islands of the sea.
 
-**11:12** And he shall raise a sign among the nations, and shall gather the lost of Israel; and the scattered of Judah he shall gather from the four corners of the earth.
+**11:12** And he shall raise a sign among the heathen, and shall gather the lost of Israel; and the scattered of Judah he shall gather from the four corners of the earth.
 
 **11:13** And the jealousy of Ephraim shall be taken away, and the enemies of Judah shall perish. Ephraim shall not be jealous of Judah, and Judah shall not be jealous of Ephraim.
 
@@ -45,7 +45,7 @@
 - **11:9** [9714] Some have another negative. "Earth": Rahlfs has only "the whole"; many Greek copies add "earth".
 - **11:10** [9715] Others leave out "and" before "in him", as in the Greek.
 - **11:11** The asterisk is in place: "and from the islands of the sea" is added from the Hebrew. Two Greek witnesses in Holmes–Parsons (23 and the hexaplaric copy) also mark it with the asterisk; the Lucianic copies have it without one. [9716] Some spell "Et'eovpats'ik'" and "Elimats'ik'".
-- **11:12** [9717] Some: "a sign *from* the nations".
+- **11:12** [9717] Some: "a sign *from* the heathen".
 - **11:13** "Judah shall not be *jealous*": the Greek has "shall not afflict", and so the Syriac. The verb of the first half is repeated.
 - **11:14** "They shall fly in ships": the noun is written *nawk'*, which can also be read as the subject, "ships of the foreigners shall fly". [9718] In the base manuscript the words "together they shall plunder the side of the sea" were missing.
 - **11:15** [9719] Some have other forms: "with wind *of might*".

@@ -6,14 +6,14 @@
 
 **24:1** Prudence shall praise itself;
 **24:2** it shall open its mouth in the assemblies, and shall boast before his powers.
-**24:5** "I came from the mouth of the Most High,
+**24:5** I came from the mouth of the Most High,
 **24:6** and like a mist I covered the earth.
 **24:7** I dwelt in the heights, and my throne is like a pillar of cloud.
 **24:8** I went around the ends of the earth, and trod the abysses of the depths.
 **24:9** I went about upon the waves of the sea, and through all the earth,
 **24:10** and gained all the nations.
 **24:11** And after all this I sought rest. And now, in whose inheritance shall I rest?
-**24:13** And the Lord says to me: 'You shall dwell in the midst of Jacob, and Israel is your inheritance.'
+**24:13** And the Lord says to me: You shall dwell in the midst of Jacob, and Israel is your inheritance.
 **24:14** In his holiness I served,
 **24:15** and in Zion I was made firm, in my beloved city, which is like myself. And I rested; in Jerusalem is my rule, and I am in it.
 **24:16** And I was made firm in the midst of Israel, in the lot of the inheritance of God.
@@ -24,17 +24,17 @@
 **24:22** And like a terebinth I rooted my branches. My branches are branches of glory and grace.
 **24:26** Come near to me, you who desire me, and be filled from the fruit of my crops.
 **24:27** My memory is from generation to generation;
-**24:29** and those who drink of me shall long for me again."
+**24:29** and those who drink of me shall long for me again.
 **24:32** All these are the books of the covenants of God Most High,
 **24:35** the knowledge of truth over us, like the Tigris,
 **24:36** which fills the Euphrates with wisdom; and like the Jordan in the days of harvest,
 **24:37** and like the Gihon in the days of vintage.
 **24:38** The first were not able to reach it, and the last did not even learn its end.
 **24:39** For its wisdom was multiplied from the sea, and its counsel from many abysses.
-**24:41** "I am like a channel from a river, and like a stream which gushes to enter a garden.
+**24:41** I am like a channel from a river, and like a stream which gushes to enter a garden.
 **24:43** And behold, the channel became for me like a river, and the river became for me like a sea.
 **24:46** I shall spread my teaching like prophecy, and share it out to the everlasting generations.
-**24:47** Behold, see that I have not laboured for myself alone, but for all who seek it."
+**24:47** Behold, see that I have not laboured for myself alone, but for all who seek it.
 
 ## Textual & Philological Apparatus
 

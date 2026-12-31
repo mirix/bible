@@ -4,7 +4,7 @@
 
 **26:1** And it came to pass, when Jesus finished all these words, he says to his disciples:
 **26:2** You know that after two days is the passover, and the Son of Man is delivered up, to be lifted up on the cross.
-**26:3** Then the high priests [and scribes] and elders of the people gathered in the court of the high priest, whose name was Caiaphas,
+**26:3** Then the high priests and scribes and elders of the people gathered in the court of the high priest, whose name was Caiaphas,
 **26:4** and took counsel, to seize Jesus by guile, and to kill him.
 **26:5** But they said: Not at this feast, lest there be a tumult among the people.
 **26:6** When Jesus came to Bethany, to the house of Simon the leper,
@@ -14,7 +14,7 @@
 **26:10** Jesus knew, and says to them: Why do you trouble the woman? She has done a good work to me.
 **26:11** The poor you have with you at all times, but me you do not always have with you.
 **26:12** That she cast that oil on my body, she made a sign for my burial.
-**26:13** But amen, I say to you, that wherever this gospel is proclaimed throughout all the world, what she did shall also be told, for a memorial of her.
+**26:13** But amen, I say to you, that wherever this good news is proclaimed throughout all the world, what she did shall also be told, for a memorial of her.
 **26:14** Then one of the twelve, called Judas Iscariot, went to the high priests, and says:
 **26:15** What will you give me, and I will deliver him to you? And they weighed out for him thirty pieces of silver.
 **26:16** And from then on he sought leisure to deliver him to them.
@@ -32,18 +32,18 @@
 **26:28** for that is my blood of the new covenant, which is shed for many for the forgiveness of sins.
 **26:29** But I say to you, I shall drink no more henceforth of the fruit of the vine, until that day when I drink it with you new in the kingdom of my Father.
 **26:30** And they sang a blessing, and went out to the Mount of Olives.
-**26:31** Then Jesus says to them: All of you are to stumble because of me in this night; for it is written, I will strike the shepherd, and the sheep of the flock shall be scattered.
+**26:31** Then Jesus says to them: All of you are to stumble because of me in this night; for it is written: I will strike the shepherd, and the sheep of the flock shall be scattered.
 **26:32** And after my rising I will go before you to Galilee.
 **26:33** Peter answered, and says to him: Though all should stumble because of you, yet I will not stumble.
 **26:34** Jesus says to him: Amen, I say to you, that in this night, before the cock has crowed, three times you shall deny me.
 **26:35** Peter says to him: Even if it comes to dying with you, I will not deny you. Likewise also all the disciples said.
 **26:36** Then Jesus comes with them to a village, whose name was Gethsemane, and says to them: Sit there, while I go and pray.
 **26:37** And he took with him Peter, and the two sons of Zebedee, and began to be sad and troubled.
-**26:38** Then he says to them: My soul is sad unto death; stay here, and watch with me.
+**26:38** Then he says to them: My soul is sad to death; stay here, and watch with me.
 **26:39** And he came forward a little, fell upon his face, prayed, and says: My Father, if it is possible, let this cup pass from me; but not as I will, but as you.
 **26:40** He comes to the disciples, and finds them asleep, and says to Peter: So could you not keep awake with me one hour?
 **26:41** Keep awake, and pray, that you may not fall into temptation. The spirit is eager, but the flesh weak.
-**26:42** Again a second time Jesus went, prayed, and says: My Father, if it is possible that this cup pass [from me]; and if not, I drink it; your will be done.
+**26:42** Again a second time Jesus went, prayed, and says: My Father, if it is possible that this cup pass from me; and if not, I drink it; your will be done.
 **26:43** And he came, and found them asleep once more, for their eyes had grown heavy.
 **26:44** He left them, and went, prayed a third time, and said again the same word.
 **26:45** Then he comes to the disciples, and says to them: Sleep now, and rest; for behold, the hour has come, and the Son of Man is delivered into the hands of sinners.
@@ -56,7 +56,7 @@
 **26:52** Then Jesus says to him: Return your sword to its place; for all who take the sword shall fall by the sword.
 **26:53** Do you think that I could not beseech my Father, and he would send me here now more than twelve legions of angels?
 **26:54** But how then are the scriptures fulfilled, that so it must be?
-**26:55** Then Jesus said to the crowds: As against a robber have you come out, with swords and clubs, to seize me; daily I sat [with you] in the temple and taught, and you did not seize me.
+**26:55** Then Jesus said to the crowds: As against a robber have you come out, with swords and clubs, to seize me; daily I sat with you in the temple and taught, and you did not seize me.
 **26:56** But all this came to pass, that the scriptures of the prophets might be fulfilled. Then all the disciples left him, and fled.
 **26:57** But they seized Jesus, and led him to Caiaphas the high priest, where the scribes and elders were gathered.
 **26:58** And Peter went after him from afar, as far as the court of the high priest; and he entered inside, and sat with the attendants, to see the end.
@@ -66,13 +66,13 @@
 **26:62** And the high priest rose, and says to him: Do you give no answer? What do they accuse you of?
 **26:63** And Jesus was silent. The high priest answered, and says to him: I adjure you by the living God, that you tell us whether you are the Christ, the Son of God.
 **26:64** Jesus says to him: You said it. But I say to you, henceforth you shall see the Son of Man sitting on the right hand of the Power, and coming with the clouds of heaven.
-**26:65** Then the high priest tore his garments, and says: He has blasphemed! Why are witnesses still needed for us? Behold, now you have heard [his] blasphemy.
+**26:65** Then the high priest tore his garments, and says: He has blasphemed! Why are witnesses still needed for us? Behold, now you have heard his blasphemy.
 **26:66** What is pleasing to you? They answered, and say: He is guilty of death.
 **26:67** Then they spat in his face, and buffeted him; and some slapped him, and say:
 **26:68** Prophesy to us, you Christ: who is it that struck you?
 **26:69** But Peter sat outside in the courtyard. A maidservant came near to him, and says: You too were with Jesus the Galilean.
 **26:70** He denied before all, and says: I do not know what you say.
-**26:71** And when he went out beyond the door, another woman saw him, and says to those who stood there: This man [also] was with Jesus the Nazarene.
+**26:71** And when he went out beyond the door, another woman saw him, and says to those who stood there: This man also was with Jesus the Nazarene.
 **26:72** And again he denied with an oath: I do not know the man.
 **26:73** And after a little, those who stood there came near, and say to Peter: Truly you too are one of them, for your speech too makes you known.
 **26:74** Then he began to curse and to swear: I do not know the man. And at once the cock crowed.

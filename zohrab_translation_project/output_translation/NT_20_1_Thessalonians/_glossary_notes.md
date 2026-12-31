@@ -19,7 +19,7 @@
 
 **Traces of the Syriac (*Arm1*):** probably 3:3 "grow weary". Possibly 2:16 "complete"; 5:3 "peace and prosperity"; 5:8 "awake"; 5:22 "matters".
 
-**From the later Greek text, in [brackets]:** none. The long greeting of the later Greek text in 1:1 is not in the Armenian.
+**Words shared with the later Greek text, not in SBLGNT or the Peshitta:** none. The long greeting of the later Greek text in 1:1 is not in the Armenian.
 
 **Peculiar to the Armenian:** 2:19 "in the Lord"; 3:2 "of God and of the Father of Christ"; 3:7 "your griefs".
 

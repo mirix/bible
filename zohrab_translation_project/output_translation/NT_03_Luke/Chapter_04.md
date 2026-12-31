@@ -5,8 +5,8 @@
 **4:1** And Jesus, full of the Holy Spirit, returned from the Jordan, and was led by the Spirit into the wilderness,
 **4:2** tempted forty days by Satan. And he did not eat, and did not drink, in those days; and when they were ended, he was hungry.
 **4:3** And Satan says to him: If you are the Son of God, say to this stone that it become bread.
-**4:4** Jesus answered him, and says: It is written: Not by bread alone shall man live[, but by every word of God].
-**4:5** And he took him up [to a high mountain], and showed him all the kingdoms of the world in an instant of time.
+**4:4** Jesus answered him, and says: It is written: Not by bread alone shall man live, but by every word of God.
+**4:5** And he took him up to a high mountain, and showed him all the kingdoms of the world in an instant of time.
 **4:6** And Satan says to him: To you I will give all this authority, and the glory of these; for it is given to me, and to whom I will I give it.
 **4:7** Now you, if you will fall down and bow to the ground before me, all shall be yours.
 **4:8** Jesus answered him, and says: It is written: You shall bow down to the Lord your God, and him only shall you serve.
@@ -19,7 +19,7 @@
 **4:15** And he taught in their gatherings, glorified by all.
 **4:16** And he came to Nazareth, where he had been brought up; and he went, according to his custom, on the sabbath day into the gathering;
 **4:17** and they gave him the book of Isaiah the prophet, and he stood up to read. And when he opened the book, he found the place in which it was written:
-**4:18** The Spirit of the Lord is upon me, because of which he has also anointed me; to bring good news to the poor he has sent me, [to heal those broken in heart,]
+**4:18** The Spirit of the Lord is upon me, because of which he has also anointed me; to bring good news to the poor he has sent me,
 **4:19** to proclaim release to captives, and to the blind to see; to send the wounded away in release; to proclaim the acceptable year of the Lord.
 **4:20** And he closed the book, gave it to the attendant, and sat down; and the eyes of all who were in the gathering were looking at him.
 **4:21** And he began to say to them: Today these writings are fulfilled in your ears.
@@ -44,9 +44,9 @@
 **4:40** He stood by her, rebuked the fever, and it left her; and at once she rose, and served them.
 **4:41** And when the sun was setting, all who had people sick with divers pains brought them to him. And he laid his hands on each one of them, and healed them.
 **4:42** Demons too came out of many; they cried out, and said: You are the Son of God. And he rebuked them, and did not give them leave to speak; for they knew him, that he was the Christ.
-**4:43** And when it was day, he went out, went to a desert place. And the crowds sought him, came as far as him, and held him back, that he might not go from them.
+**4:43** And when it was day, he went out and went to a desert place. And the crowds sought him, came as far as him, and held him back, that he might not go from them.
 **4:44** And he says to them: To other cities too I must bring the good news of the kingdom of God; for that very thing I was sent.
-**4:45** And he was proclaiming in the gatherings of the [Galileans].
+**4:45** And he was proclaiming in the gatherings of the Galileans.
 
 ## Textual & Philological Apparatus
 - **4:1** Chapter 7 of the old list. "Into the wilderness": with the later Greek text and the Syriac; SBLGNT has "in the wilderness".
@@ -63,7 +63,7 @@
 - **4:13** [1052] is a small difference of grammar.
 - **4:14** "Of the province": the Armenian has *gawaṙ* for the Greek "neighbouring country".
 - **4:16–17** In the Greek and the Peshitta "he stood up to read" stands before the giving of the book. The Old Syriac has the order of the Armenian: "there was given him the book of Isaiah the prophet, and he stood up to read". Probably *Arm1*. [1053] and [1054] are small differences of grammar.
-- **4:18** "To heal those broken in heart" is in the later Greek text and the Peshitta (Isaiah 61:1); SBLGNT and the Old Syriac lack it. Many copies too lack "to heal those broken in heart". [1055]
+- **4:18** "To heal those broken in heart" is in the later Greek text and the Peshitta (Isaiah 61:1); SBLGNT and the Old Syriac lack it. Many copies too lack "to heal those broken in heart". [1055] Many copies are followed; the base manuscript has the words.
 - **4:19** "To proclaim release … in release" belongs to verse 18 in the Greek. Oskan adds "and the day of requital". [1056]
 - **4:21** "These writings are fulfilled": or "this book"; the Armenian word is always plural.
 - **4:22** [1057] is a small difference of grammar.
@@ -83,5 +83,5 @@
 - **4:40** Some: "she rose, and was serving them". [1071]
 - **4:41** Chapter 10 of the old list. Some: "laid his hand", [1072] as in both Syriac versions.
 - **4:42** "The Christ": the later Greek text and the Peshitta have "You are the Christ, the Son of God"; Zohrab has only "You are the Son of God", with SBLGNT and the Old Syriac. Some lack "too" in "demons too came out". [1073]
-- **4:45** "Of the Galileans": with the later Greek text and the Peshitta; SBLGNT and the Old Syriac have "of Judaea".
+- **4:45** "Of the Galileans": with the later Greek text and the Peshitta; SBLGNT and the Old Syriac have "of Judea".
 - **Scan:** pp. 687–688 read. The digital text agrees with the page.

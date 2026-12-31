@@ -12,21 +12,21 @@
 
 **6:6** [6:5–6] And the lad did as the angel also told him; and the fish they roasted and ate; and then the two went on together, until they were near Ekbatans.
 
-**6:7** And the lad says to the angel: Azaria, brother, for whose sake are we carrying the heart and the liver and the gall of the fish?
+**6:7** And the lad says to the angel: Azariah, brother, for whose sake are we carrying the heart and the liver and the gall of the fish?
 
 **6:8** And he says to him: The heart and the liver: if a demon or a foul spirit has hold of anyone, one must burn these before the man or woman, and he will be demon-ridden no more.
 
 **6:9** And the gall: if anyone has the white film in his eyes, he is anointed with this and is healed.
 
-**6:10** And when they had come near to Hrague,
+**6:10** And when they had come near to Raguel,
 
-**6:11** [6:11–12a] the angel says to the lad: Brother, today we are to rest at Hraguel's, and he himself is a kinsman of yours; and he has a daughter, and her name is Sarra. Now shall I speak about her, that he should give her to you as wife?
+**6:11** [6:11–12a] the angel says to the lad: Brother, today we are to rest at Raguel's, and he himself is a kinsman of yours; and he has a daughter, and her name is Sarah. Now shall I speak about her, that he should give her to you as wife?
 
 **6:12** [6:12b–13a] For to you falls the inheritance of the girl, and you alone are of her nation; and the girl is truly good; she is modest and wise. And now hear me,
 
-**6:13** [6:13b] and I will speak with the girl's father; and when we return here from the Hragians, we will make the wedding for you. For I know Hraguel, that he will not give her to a stranger, according to the laws of Moses, one who is not near of blood; because it is right that you take the inheritance rather than any man.
+**6:13** [6:13b] and I will speak with the girl's father; and when we return here from the people of Raga, we will make the wedding for you. For I know Raguel, that he will not give her to a stranger, according to the laws of Moses, one who is not near of blood; because it is right that you take the inheritance rather than any man.
 
-**6:14** Then the lad says to the angel: Brother Azaria, I have heard thus about the girl, that they have given her to seven men, and all of them died there in the bridal chamber;
+**6:14** Then the lad says to the angel: Brother Azariah, I have heard thus about the girl, that they have given her to seven men, and all of them died there in the bridal chamber;
 
 **6:15** and I am one, an only child to my father. I am afraid that I may go in and die, as also the former ones; for a demon has hold of the girl, and loves her, who comes near to harm no one except only those who come near to take her in marriage. Now if I do this, I am afraid that I may bring down my father and my mother with pains over me into their grave; and there is no other son to bury them.
 
@@ -42,7 +42,7 @@
 
 **6:21** [6:18b] for she was prepared for you from his beginning, and you shall save her; and she will come with you to your house, and I think that sons will be yours from her.
 
-**6:22** [6:19] And when Tubia heard this, compassion for the girl fell upon him, and his soul was joined to the love of her.
+**6:22** [6:19] And when Tobias heard this, compassion for the girl fell upon him, and his soul was joined to the love of her.
 
 ## Textual & Philological Apparatus
 

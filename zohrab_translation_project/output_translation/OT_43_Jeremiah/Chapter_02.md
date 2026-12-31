@@ -7,36 +7,36 @@
 **2:3** The holy one of Israel, of the Lord is the beginning of his harvest. All who eat him shall repent; evils shall come upon them, says the Lord.
 **2:4** Hear the word of the Lord, house of Jacob, and every tribe of the house of Israel.
 **2:5** Thus says the Lord: What fault did your fathers find in me, that they went far from me, and went after vain things, and became vain?
-**2:6** And they did not say: "Where is the Lord, who brought us out of the land of the Egyptians, and guided us in the desert, in a boundless and untrodden and waterless and fruitless land, and in shadows of death; in a land through which no man passed, and in which no son of man dwelt,
-**2:7** and brought us to K'ermel, to eat its fruit and the good things?" And you entered, and defiled my land, and made my inheritance into defilement.
-**2:8** And the priests did not say: "Where is the Lord?" And the overseers of my laws did not know me; and the shepherds acted impiously against me; and the prophets prophesied by Baal, and went after unprofitable things.
-**2:9** Because of this I will still go to judgement with you, says the Lord; and with the sons of your sons I will go to judgement.
+**2:6** And they did not say: Where is the Lord, who brought us out of the land of the Egyptians, and guided us in the desert, in a boundless and untrodden and waterless and fruitless land, and in shadows of death; in a land through which no man passed, and in which no son of man dwelt,
+**2:7** and brought us to K'ermel, to eat its fruit and the good things? And you entered, and defiled my land, and made my inheritance into defilement.
+**2:8** And the priests did not say: Where is the Lord? And the overseers of my laws did not know me; and the shepherds acted impiously against me; and the prophets prophesied by Baal, and went after unprofitable things.
+**2:9** Because of this I will still go to judgment with you, says the Lord; and with the sons of your sons I will go to judgment.
 **2:10** Now cross over to the islands of the Ketimites, and see; and send to Kedar, and take careful notice; and see whether any such thing has happened:
 **2:11** whether the nations changed their gods, and they are not gods. And my people changed its glory, for that from which they shall have no profit.
 **2:12** The heavens were out of their mind at this, and shuddered greatly, says the Lord.
 **2:13** For my people did two evils: they left me, the spring of living water, and dug for themselves leaking pits, which could not hold water.
 **2:14** Is Israel a servant, or Jacob a slave, that they became plunder?
 **2:15** Over him lions roared, and gave out their voices; who made his land a ruin, and his cities were overthrown, because there are no inhabitants.
-**2:16** And the sons of Memphis and of Tap'nas knew you and mocked you.
+**2:16** And the sons of Memphis and of Tahpanhes knew you and mocked you.
 **2:17** Was it not your leaving me that did this to you, says the Lord your God, at the time of my leading you through the desert?
 **2:18** And now, what have you to do with the way of the Egyptians, to drink the water of Gehon? And what have you to do with the way of the Assyrians, to drink the water of the rivers?
 **2:19** Your rebellion shall instruct you, and your evils shall rebuke you; and you shall know and see that your leaving me is evil and bitter for you, says the Lord your God. And I was not pleased with you, says the Lord your God.
-**2:20** For from of old you shattered your yoke, and tore your bonds apart, and said: "I will not serve; but I will go upon every high hill, and under all shady trees; and there I will give myself up to prostitution."
+**2:20** For from of old you shattered your yoke, and tore your bonds apart, and said: I will not serve; but I will go upon every high hill, and under all shady trees; and there I will give myself up to prostitution.
 **2:21** And I planted you a fruit-bearing vine, altogether true. How did you turn for me into bitterness, you vine become foreign?
 **2:22** If you wash yourself with nitre, and use much soap, still you stand soiled in your injustices before me, says the Lord, Lord.
-**2:23** How will you say: "I was not defiled, and I did not go after Baal"? See your ways in the tombs, and know what you did.
+**2:23** How will you say: I was not defiled, and I did not go after Baal? See your ways in the tombs, and know what you did.
 **2:24** In the evening the voice of her weeping cried ill tidings in her ways; she grew bold at the waters of the desert; by the desire of her soul she was carried by the wind. She was given up, and who shall turn her back? All who seek her shall not toil; in her torments you shall find her.
-**2:25** Turn back your heart from the rough way, and your throat from thirst. And she says: "I am able"; for she loved strangers, and went after them.
+**2:25** Turn back your heart from the rough way, and your throat from thirst. And she says: I am able; for she loved strangers, and went after them.
 **2:26** As a thief is ashamed when he is seized, so shall the sons of Israel be ashamed, they and their kings, and their commanders, their priests, and their prophets.
-**2:27** To the wood they said: "You are my father", and to the stone: "You bore me." And they turned their backs to me, and not their faces; and at the time of their evils they shall say: "Rise, and save us."
+**2:27** To the wood they said: You are my father, and to the stone: You bore me. And they turned their backs to me, and not their faces; and at the time of their evils they shall say: Rise, and save us.
 **2:28** And where are your gods, which you made for yourself? Let them rise and save you at the time of your evils. For according to the number of your cities were your gods, Judah; and according to the number of the streets of Jerusalem you sacrificed to Baal.
 **2:29** Now why do you speak with me? For you all acted impiously, and you all acted lawlessly against me, says the Lord.
 **2:30** In vain I struck your sons, and you did not accept instruction. The sword devoured your prophets; like a lion it slaughtered, and you were not afraid.
-**2:31** Hear the oracles of the Lord: Thus says the Lord: Was I a desert to the house of Israel, or a waste land gone wild? For my people said: "Without a master we will roam, and to you we will not come."
+**2:31** Hear the oracles of the Lord: Thus says the Lord: Was I a desert to the house of Israel, or a waste land gone wild? For my people said: Without a master we will roam, and to you we will not come.
 **2:32** Shall a bride forget her adornment, or a virgin the sash that graces her breast? But my people forgot me for days without number.
 **2:33** What good will you still contrive in your ways, to seek reconciliation? Not so; but you yourself acted wickedly, to defile your ways.
 **2:34** And in your hands was found the blood of poor, innocent souls; not in chasms did I find them, but by every oak.
-**2:35** And you said: "I am innocent; let his anger turn back from me." Behold, I will go to judgement with you, because you said: "I did not sin."
+**2:35** And you said: I am innocent; let his anger turn back from me. Behold, I will go to judgment with you, because you said: I did not sin.
 **2:36** For you despised me greatly, repeating your ways. And by Egypt you shall be put to shame, as you were put to shame by the Assyrian;
 **2:37** for from there too you shall go out with hands upon your head. For the Lord rejected your hope, and you shall no more prosper in it.
 

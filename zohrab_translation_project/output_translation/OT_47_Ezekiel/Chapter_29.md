@@ -4,24 +4,24 @@
 
 **29:1** In the tenth year, in the tenth month, on the day that was the first of the month, the word of the Lord came to me, and says:
 **29:2** Son of man, set your face firmly against Pharaoh, king of the Egyptians; prophesy against him, and against all Egypt.
-**29:3** Speak, and you shall say: So says the Lord, the Lord: Behold, I am against you, Pharaoh, king of the Egyptians, great dragon, who sit in the midst of rivers, who say: These rivers are mine, and I made them.
+**29:3** Speak, and you shall say: Thus says the Lord, the Lord: Behold, I am against you, Pharaoh, king of the Egyptians, great dragon, who sit in the midst of rivers, who say: These rivers are mine, and I made them.
 **29:4** And I will put a bit into your jaws, and will fasten the fishes of the river to your fins, and will bring up your rivers out of your midst; and all the fishes of the river shall cling to your fins.
 **29:5** And I will throw you down with speed, with speed, and all the fishes of your river; you shall fall upon the face of the plain, and shall not be gathered, and shall not be collected again; for to the beasts of the earth and to the birds of heaven I have given you for food.
 **29:6** And all the inhabitants of the Egyptians shall know that I am the Lord; because you were a staff of reed to the house of Israel.
 **29:7** And when they leaned on you, you went into their hands; and when every hand took hold of you, and when they leaned on you, you broke, and shattered all their loins.
-**29:8** Therefore so says the Lord, the Lord: Behold, I bring a sword against you, and will destroy from you man and beast.
+**29:8** Therefore thus says the Lord, the Lord: Behold, I bring a sword against you, and will destroy from you man and beast.
 **29:9** And the land of the Egyptians shall be for destruction and for ruin; and you shall know that I am the Lord; because you used to say: These rivers are mine, and I made them.
-**29:10** Therefore, behold, I am against you, and against all your rivers; and I will give the land of the Egyptians to ruin and to the sword and to destruction, from Makdovł and from Suhen to the borders of the Ethiopians.
+**29:10** Therefore, behold, I am against you, and against all your rivers; and I will give the land of the Egyptians to ruin and to the sword and to destruction, from Migdol and from Suhen to the borders of the Ethiopians.
 **29:11** And the foot of man shall not pass through it, and the hoof of beast shall not go through it; and it shall not be inhabited forty years.
 **29:12** And I will give its land to destruction in the midst of a ruined land, and their cities in the midst of ruined cities; and they shall be in corruption forty years. And I will scatter Egypt in the midst of the nations, and will winnow them through the countries.
-**29:13** For so says the Lord, the Lord: After the forty years I will gather the Egyptians from the nations among whom they were scattered,
-**29:14** and will turn back the captivity of the Egyptians, and will make them dwell in the land of Pat'urēs, in the land from which they were taken; and there shall be there a dominion, afflicted beyond all dominions.
+**29:13** For thus says the Lord, the Lord: After the forty years I will gather the Egyptians from the nations among whom they were scattered,
+**29:14** and will turn back the captivity of the Egyptians, and will make them dwell in the land of Pat'ures, in the land from which they were taken; and there shall be there a dominion, afflicted beyond all dominions.
 **29:15** And it shall be most lowly, and shall no more be lifted up over the nations; and I will make them few, that they may not multiply in the midst of the nations.
-**29:16** And they shall no more be to the house of Israel a hope, a memory of lawlessness, in going after their hearts; and they shall know that I am Adonay the Lord.
+**29:16** And they shall no more be to the house of Israel a hope, a memory of lawlessness, in going after their hearts; and they shall know that I am Adonai the Lord.
 **29:17** And it came to pass in the twenty-seventh year, on the day that was the first of the first month, the word of the Lord came to me, and says:
 **29:18** Son of man, Nebuchadnezzar king of the Babylonians made his forces labour with a great labour against Tyre; every head was bald, and every shoulder worn bare; and there was no payment for him and for his forces from Tyre, for the service that they served me in it.
-**29:19** Therefore so says the Lord, the Lord: Behold, I will give to Nebuchadnezzar king of the Babylonians the land of the Egyptians; and he shall take its multitude, and shall spoil its spoil, and shall plunder its plunder; and it shall be payment for his forces.
-**29:20** In return for the duty in which he served me against Tyre, I have given him the land of the Egyptians, for all that they did for me. So says the Lord, the Lord.
+**29:19** Therefore thus says the Lord, the Lord: Behold, I will give to Nebuchadnezzar king of the Babylonians the land of the Egyptians; and he shall take its multitude, and shall spoil its spoil, and shall plunder its plunder; and it shall be payment for his forces.
+**29:20** In return for the duty in which he served me against Tyre, I have given him the land of the Egyptians, for all that they did for me. Thus says the Lord, the Lord.
 **29:21** In that day a horn shall spring up in all the house of Israel; and to you I will give an open mouth in the midst of them; and they shall know that I am the Lord.
 
 ## Textual & Philological Apparatus

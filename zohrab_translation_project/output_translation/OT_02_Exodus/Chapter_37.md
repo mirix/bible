@@ -2,7 +2,7 @@
 
 ## Translation
 
-**37:1** And Beseliel made the ark of wood that does not rot: of two cubits and a half its length, and of a cubit and a half its breadth, and of a cubit and a half its height. And he overlaid it with pure gold, inside and outside.
+**37:1** And Bezalel made the ark of wood that does not rot: of two cubits and a half its length, and of a cubit and a half its breadth, and of a cubit and a half its height. And he overlaid it with pure gold, inside and outside.
 
 **37:2** And he made for it golden mouldings round about.
 
@@ -14,11 +14,11 @@
 
 **37:6** And they made the propitiation above the ark, of pure gold: of two cubits and a half its length, and of a cubit and a half its breadth.
 
-**37:7** And he made two golden cherubs; turned work he worked them, from the two sides of the propitiation;
+**37:7** And he made two golden cherubim; turned work he worked them, from the two sides of the propitiation;
 
-**37:8** one cherub upon the one head of the propitiation, and one cherub upon the second head of the propitiation; of one piece with the propitiation he made the two cherubs, from both its ends.
+**37:8** one cherub upon the one head of the propitiation, and one cherub upon the second head of the propitiation; of one piece with the propitiation he made the two cherubim, from both its ends.
 
-**37:9** And the cherubs had their wings spread out above, and were casting a shade with their wings over the propitiation; and the faces of the cherubs over against one another, upon the propitiation.
+**37:9** And the cherubim had their wings spread out above, and were casting a shade with their wings over the propitiation; and the faces of the cherubim over against one another, upon the propitiation.
 
 **37:10** And he made the table that is set before, of pure gold; and cast for it four golden rings, two on the one side, and two on the second side; and housings, to carry it by the housings. And the housings of the ark and of the table he made of wood that does not rot, and overlaid them with gold; of two cubits its length, and of a cubit and a half its breadth, and of a cubit and a half its height.
 

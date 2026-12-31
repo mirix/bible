@@ -14,21 +14,21 @@
 
 **5:6** he shall bring, for his transgressions that he transgressed against the Lord, and for the sins that he sinned, a female of the sheep, a ewe lamb, or one she-goat of the goats, for sins; and the priest shall make propitiation for him from his sins, and his sins shall be forgiven him.
 
-**5:7** But if his hand does not reach far enough for a sheep, he shall bring for the sins that he sinned two turtledoves, or two young pigeons, one for sins, and one for a burnt offering;
+**5:7** But if his hand does not reach far enough for a sheep, he shall bring for the sins that he sinned two turtledoves, or two young pigeons, one for sins, and one for a whole burnt offering;
 
 **5:8** he shall bring them to the priest. And the priest shall bring in first the one for sins; and the priest shall wring its head from the neck, and not cut it off;
 
 **5:9** and he shall sprinkle of the blood of the one that is for sins on the wall of the altar; and the blood that is left he shall press out by the floor of the altar; for it is for sins.
 
-**5:10** And the second he shall make a burnt offering, as the law is; and the priest shall make propitiation for him for the sins that he sinned, and it shall be forgiven him.
+**5:10** And the second he shall make a whole burnt offering, as the law is; and the priest shall make propitiation for him for the sins that he sinned, and it shall be forgiven him.
 
 **5:11** And if a pair of turtledoves or two young pigeons are not found by his hand, he shall bring as his offering, for what he sinned, the tenth of one measure of fine flour for sins; and he shall pour no oil on it, and put no frankincense on it, for it is for sins.
 
-**5:12** And he shall bring it to the priest; and the priest, taking from it a full handful of its memorial, shall put it on the altar of the burnt offerings of the Lord; for it is for sins.
+**5:12** And he shall bring it to the priest; and the priest, taking from it a full handful of its memorial, shall put it on the altar of the whole burnt offerings of the Lord; for it is for sins.
 
 **5:13** And the priest shall make propitiation for him for the sins that he sinned, by whatever one of these it is, and it shall be forgiven him; and what is left shall be the priest's, like the sacrifice of fine flour.
 
-**5:14** The Lord spoke with Moses, and says,
+**5:14** The Lord spoke with Moses, and says:
 
 **5:15** A person who fails, and sins unwillingly against the holy things of the Lord, shall bring to the Lord for his transgressions a ram without blemish of the sheep, at the price of silver, of fifty shekels, by the shekel of the holy place,
 

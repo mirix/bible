@@ -2,10 +2,10 @@
 
 ## Translation
 
-**10:1** In the third year of Kiuros, king of the Persians, a word was revealed to Daniel, whose name was called Bałtasar; and the word is true; and great power and insight were given to him in the vision.
+**10:1** In the third year of Cyrus, king of the Persians, a word was revealed to Daniel, whose name was called Baltasar; and the word is true; and great power and insight were given to him in the vision.
 **10:2** In those days I, Daniel, was in mourning for three sevens of days.
 **10:3** Bread of desire I did not eat, and meat and wine did not enter my mouth, and with oil I was not anointed, until the completing of three sevens of days.
-**10:4** On the twenty-fourth day of the first month I was standing by the bank of the great river, which is Tigris, Dklat'.
+**10:4** On the twenty-fourth day of the first month I was standing by the bank of the great river, which is Tigris, Tigris.
 **10:5** I lifted up my eyes, and behold, a man clothed in glory, and girded about his middle with a belt of gold of Op'az;
 **10:6** and his body was the colour of the sea, and his face like the look of lightning, and his eyes like rays of fire; his arms and thighs like the look of gleaming bronze; and the sound of his words like the sound of an army.
 **10:7** And I, Daniel, alone saw the vision; and the men who were with me did not see the vision; but great dread fell upon them, and they fled in terror.
@@ -14,7 +14,7 @@
 **10:10** And behold, a hand stretched out to me set me up on my knees and on the palms of my hands;
 **10:11** and he says to me: Daniel, man desired, understand these words that I shall speak with you, and stand in your place, for now I have been sent to you. And while he was speaking these words with me, I stood on my feet with trembling.
 **10:12** And he says to me: Do not fear, Daniel; for from the day on which you gave your heart to understand, and to be afflicted before your God, your words were heard; and I came at your words.
-**10:13** And the commander of the kingdom of the Persians stood against me twenty-one days; and behold, Mik'ayēl, one of the first commanders, came to help me; and I left him there with the commander of the kingdom of the Persians;
+**10:13** And the commander of the kingdom of the Persians stood against me twenty-one days; and behold, Michael, one of the first commanders, came to help me; and I left him there with the commander of the kingdom of the Persians;
 **10:14** and I came to make you understand what is to befall your people in the last days; for that vision is for days.
 **10:15** And as he was speaking with me according to these words, I fell upon my face to the ground, and stood stunned.
 **10:16** And behold, as in the likeness of a son of man, one came near to my lips. I opened my mouth, and spoke, and say to the man who stood facing me: Lord, at your appearing to me my belly was troubled within me, and there is no power in me.
@@ -22,7 +22,7 @@
 **10:18** And once more one like the look of a man came near to me, and strengthened me,
 **10:19** and says: Do not fear, man desired; peace be with you; be strong and be brave. And while he was speaking with me I grew strong, and say: Let the lord speak, for you have strengthened me.
 **10:20** And he says: Do you know why I came to you? And now I return to give battle to the commander of the Persians; and I was going, and the commander of the Greeks was coming.
-**10:21** But I will tell you what is set down in the writing of truth; and there is no one who helps me in these things, but Mik'ayēl your commander.
+**10:21** But I will tell you what is set down in the writing of truth; and there is no one who helps me in these things, but Michael your commander.
 
 ## Textual & Philological Apparatus
 - **Division:** above the chapter stands the heading "Sixth vision"; margin letter 11 at verse 1.

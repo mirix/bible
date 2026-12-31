@@ -2,13 +2,13 @@
 
 ## Translation
 
-**2:1** The word that came to Isaiah son of Amovs, over Judea and over Jerusalem.
+**2:1** The word that came to Isaiah son of Amoz, over Judea and over Jerusalem.
 
-**2:2** For in the last days the mountain of the Lord shall be manifest, and the house of God upon the heads of the mountains; and it shall be raised above the hills, and all nations shall come to it.
+**2:2** For in the last days the mountain of the Lord shall be manifest, and the house of God upon the heads of the mountains; and it shall be raised above the hills, and all heathen shall come to it.
 
-**2:3** And many peoples shall go and say, "Come, let us go up to the mountain of the Lord, and to the house of the God of Jacob; and he shall tell us his ways, and we shall walk in them." For out of Sion shall go forth laws, and the word of the Lord out of Jerusalem.
+**2:3** And many peoples shall go and say: Come, let us go up to the mountain of the Lord, and to the house of the God of Jacob; and he shall tell us his ways, and we shall walk in them. For out of Zion shall go forth laws, and the word of the Lord out of Jerusalem.
 
-**2:4** And he shall judge among the nations, and reprove many peoples. And they shall forge their swords into ploughshares, and their spears into sickles; and nation shall not take up sword against nation, and they shall learn no more to make war.
+**2:4** And he shall judge among the heathen, and reprove many peoples. And they shall forge their swords into ploughshares, and their spears into sickles; and nation shall not take up sword against nation, and they shall learn no more to make war.
 
 **2:5** And now, you house of Jacob, come, let us go in the light of the Lord.
 
@@ -24,7 +24,7 @@
 
 **2:11** For the eyes of the Lord are high, and man is wretched; and the height of men shall be brought low, and the Lord alone shall be exalted in that day.
 
-**2:12** For it is the day of the Lord of hosts upon all the proud and haughty, and upon all that is high and lifted up, and they shall be brought low;
+**2:12** For it is the day of the Lord of powers upon all the proud and haughty, and upon all that is high and lifted up, and they shall be brought low;
 
 **2:13** and upon all the cedars of Lebanon, high and lifted up, and upon all the oak trees of Basan;
 

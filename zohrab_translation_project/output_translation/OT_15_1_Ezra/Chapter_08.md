@@ -4,9 +4,9 @@
 
 **8:1** And when all this had come to pass and was completed,
 
-Artashes the king reigned over the Persians. To him went Ezra, son of Azaria, son of Ezeria, who was of K'eghke, who was of Saghem,
+Artashes the king reigned over the Persians. To him went Ezra, son of Azariah, son of Ezeria, who was of K'eghke, who was of Saghem,
 
-**8:2** who was of Yaduk, who was of Yak'itovb, who was of Yamaret', who was of Yaghek, who was of Marerovt', who was of Zare, who was of Sevia, who was of Bovke, who was of Yabase, who was of Phinehas, who was of Eghiazar, who was of Aaron the first priest.
+**8:2** who was of Yaduk, who was of Yak'itovb, who was of Yamaret', who was of Yaghek, who was of Marerovt', who was of Zerah, who was of Sevia, who was of Bovke, who was of Yabase, who was of Phinehas, who was of Eleazar, who was of Aaron the first priest.
 
 **8:3** This is the Ezra who went up from Babylon, who is a ready scribe of the laws of Moses that were given by the God of Israel.
 
@@ -24,9 +24,9 @@ Artashes the king reigned over the Persians. To him went Ezra, son of Azaria, so
 
 **8:10** King Artashes to Ezra the priest and expounder of the laws of the Lord, greeting.
 
-**8:11** Weighing it with all my humane will, I have commanded all the clans of Judea who should wish to go up to Jerusalem; and to the chief priests and Levites, let there be freedom to go with you to Jerusalem;
+**8:11** Weighing it with all my humane will, I have commanded all the clans of Judea who should wish to go up to Jerusalem; and to the high priests and Levites, let there be freedom to go with you to Jerusalem;
 
-**8:12** and as they long with desire to arrive in Judea and in Jerusalem, we have commanded, I and my seven counsellors,
+**8:12** and as they long with desire to arrive in Judea and in Jerusalem, we have commanded: I and my seven counsellors,
 
 **8:13** that they go and complete everything by the laws,
 
@@ -58,7 +58,7 @@ Artashes the king reigned over the Persians. To him went Ezra, son of Azaria, so
 
 **8:27** and those who do not know, you shall teach; and all who should transgress the laws of the Lord your God, and our laws of kings, authority is given you to punish and to torment; and if they are guilty of death, to kill; or if worthy of punishment, to punish, and to demand fines.
 
-**8:28** And Ezra the scribe of the laws of the Lord says, Blessed is the Lord God of our fathers, who gave all this into the heart of the king, to glorify the temple of the Lord that is in Jerusalem;
+**8:28** And Ezra the scribe of the laws of the Lord says: Blessed is the Lord God of our fathers, who gave all this into the heart of the king, to glorify the temple of the Lord that is in Jerusalem;
 
 **8:29** and me he greatly honoured before the king, and before all his counsellors and dear ones and all his great men;
 
@@ -66,25 +66,25 @@ Artashes the king reigned over the Persians. To him went Ezra, son of Azaria, so
 
 **8:31** And these are the commanders by the patriarchate of their fathers, and by the portions of their tribes, who went up with Ezra from Babylon, in the kingdom of Artashes the king:
 
-**8:32** of the sons of Phinehas, Gerson; of the sons of It'amar, Gamayel; of the sons of David, P'ares;
+**8:32** of the sons of Phinehas, Gershon; of the sons of Ithamar, Gamayel; of the sons of David, Perez;
 
-**8:33** of the sons of P'oros, Zak'arias, and those who with him were carried captive, a hundred and fifty men;
+**8:33** of the sons of P'oros, Zechariah, and those who with him were carried captive, a hundred and fifty men;
 
-**8:34** of the sons of P'aat', Movab, Eghia, Ovnias, Zarea, and with him two hundred men;
+**8:34** of the sons of P'aat', Moab, Elijah, Ovnias, Zarea, and with him two hundred men;
 
 **8:35** of the sons of Zat'se, Yezonias, Yet'eghe, and with him three hundred men;
 
-**8:36** of the sons of Adinob, Yovnat'an, and with him three hundred and fifty men; of the sons of Eghamese, Godoghia, and with him seventy men;
+**8:36** of the sons of Adinob, Jonathan, and with him three hundred and fifty men; of the sons of Eghamese, Gedaliah, and with him seventy men;
 
-**8:37** of the sons of Sap'atia, Zak'arias son of Mik'ayel, and with him seventy men;
+**8:37** of the sons of Shephatiah, Zechariah son of Michael, and with him seventy men;
 
-**8:38** of the sons of Yovab, Abadiser son of Ezel, and with him two hundred and twelve men;
+**8:38** of the sons of Joab, Abadiser son of Ezel, and with him two hundred and twelve men;
 
 **8:39** of the sons of Bane, Asaghimovt' son of Yovsap', and with him a hundred and sixty men;
 
-**8:40** of the sons of Beer, Zak'aria of Bere, and with him twenty-eight men;
+**8:40** of the sons of Beer, Zechariah of Bere, and with him twenty-eight men;
 
-**8:41** of the sons of Astat', Yovhanes of Katan, and with him a hundred and ten men;
+**8:41** of the sons of Astat', John of Katan, and with him a hundred and ten men;
 
 **8:42** of the sons of Adonikam, of Esp'at, and these are their names: Eghip'aghat, Gevuel, Sameas, and with them seventy men; of the sons of Bane, Ut'iastawk son of Ur, and with him seventy men.
 
@@ -92,7 +92,7 @@ Artashes the king reigned over the Persians. To him went Ezra, son of Azaria, so
 
 **8:44** Of the sons of the priests, and of the sons of the Levites, no one was found with them.
 
-**8:45** And I sent to Eghiazar; and there came to me Sameas, and Oribon, and Nat'an, Ennatan, Zak'aria, and Mosoghabon: these, the commanders and teachers of the laws.
+**8:45** And I sent to Eleazar; and there came to me Sameas, and Oribon, and Nathan, Ennatan, Zechariah, and Mosoghabon: these, the commanders and teachers of the laws.
 
 **8:46** And I said to them to go to Ghodeon, the commander of the treasurers;
 
@@ -120,17 +120,17 @@ Artashes the king reigned over the Persians. To him went Ezra, son of Azaria, so
 
 **8:58** and other furnishings of gold, twenty; and furnishings of bronze, holy and pure, of the colour of gold, twelve.
 
-**8:59** And I said to them, You too are the hallowed of the Lord, and all this holy equipment is the Lord's, both the things of gold and the things of silver. Make prayers to the Lord; and the Lord God of our fathers will keep you and bring you in peace to the place of his holiness.
+**8:59** And I said to them: You too are the hallowed of the Lord, and all this holy equipment is the Lord's, both the things of gold and the things of silver. Make prayers to the Lord; and the Lord God of our fathers will keep you and bring you in peace to the place of his holiness.
 
 **8:60** Be watchful and keep them, until you have brought and carried them to the heads of the priests and Levites, and to the commanders of the patriarchs of Israel who are in Jerusalem.
 
-**8:61** And the keepers of the temple of the Lord, and the chief priests and Levites, took the silver and the gold and the furnishings of the service, to carry them into the temple of the Lord that is in Jerusalem.
+**8:61** And the keepers of the temple of the Lord, and the high priests and Levites, took the silver and the gold and the furnishings of the service, to carry them into the temple of the Lord that is in Jerusalem.
 
 **8:62** And rising up we set out from the river T'era, which was the twelfth day of the first month, and came and arrived in Jerusalem, guarded, lifted up and strengthened by the hand of the Lord; and the Lord our God delivered us from all our enemies; and we arrived whole and in peace in Jerusalem.
 
 **8:63** And when we had rested three days in Jerusalem, on the fourth day we weighed and gave the silver and the gold, into the house of the Lord our God, to the priest Marmot'i son of Ure, and to those who were with him,
 
-**8:64** Eghiazar son of Phinehas, and Yovsabdos son of Yeso, and Met'or son of Saban, and other Levites, to whom we gave them by weight and by number;
+**8:64** Eleazar son of Phinehas, and Yovsabdos son of Yeso, and Met'or son of Saban, and other Levites, to whom we gave them by weight and by number;
 
 **8:65** and the weight of the number was written on that day.
 
@@ -140,9 +140,9 @@ Artashes the king reigned over the Persians. To him went Ezra, son of Azaria, so
 
 **8:68** And they gave the writing of the king's command to the king's officials, and to the commanders and the governors of provinces of the Assyrians and Phoenicians; and with great honour our nation was glorified, and the temple of the Lord.
 
-**8:69** And when all this was completed, there came before me the patriarchs and commanders of the sons of Israel, and say, The whole nation of the sons of Israel has made no distinction, and their commanders, and the priests and the Levites.
+**8:69** And when all this was completed, there came before me the patriarchs and commanders of the sons of Israel, and say: The whole nation of the sons of Israel has made no distinction, and their commanders, and the priests and the Levites.
 
-**8:70** They have mingled with the heathen and with those of other nations, and with the defilements of all the faithless: with the Canaanites, and with the Hittites, and with the Perizzites, and with the Jebusites, and with the Moabites, and with the Ammonites, and with the Girgashites, and with the Edomites;
+**8:70** They have mingled with the heathen and with those of other nations, and with the defilements of all the faithless: with the Canaanites, and with the Hittites, and with the Perizzites, and with the Jebusites, and with the Moabites, and with the Ammonites, and with the Egyptians, and with the Edomites;
 
 **8:71** for they married their daughters, they themselves and their sons; and the seed of their holiness was mingled with the heathen of other nations of the land; and the commanders and great men each received this lawlessness upon themselves; for they became leaders of these evil minglings.
 
@@ -158,7 +158,7 @@ Artashes the king reigned over the Persians. To him went Ezra, son of Azaria, so
 
 **8:77** from the years and from the times of our fathers; and we are in very great sins until today.
 
-**8:78** And because of our sins, and the transgressions of our fathers, we were delivered into captivity, together with our brothers, and with our kings, and with our chief priests; and all the kings of the earth, putting us to the edge of the sword, carried us captive, and laid waste our places, and we have become a shame until this day's time.
+**8:78** And because of our sins, and the transgressions of our fathers, we were delivered into captivity, together with our brothers, and with our kings, and with our high priests; and all the kings of the earth, putting us to the edge of the sword, carried us captive, and laid waste our places, and we have become a shame until this day's time.
 
 **8:79** And now how great has your mercy been upon us, Lord, in leaving a root and offspring, and a name in this place, in your holiness;
 
@@ -188,7 +188,7 @@ Artashes the king reigned over the Persians. To him went Ezra, son of Azaria, so
 
 **8:92** And while Ezra stood in prayer with these confessions, and with very great laments, he was fallen upon the face of the ground before the temple of the Lord. There gathered to him all who were in Jerusalem, many peoples, men and women, young men and maidens; for there were very great laments among the multitude.
 
-**8:93** And Yek'onia son of Ieghu, of the sons of Israel, called out and says to Ezra, We have sinned against the Lord God, and have taken wives of those of other nations of this land;
+**8:93** And Jeconiah son of Ieghu, of the sons of Israel, called out and says to Ezra: We have sinned against the Lord God, and have taken wives of those of other nations of this land;
 
 **8:94** and now there are today lawlessnesses in our midst. Come, all of you, let us make oaths before the Lord, and put away our wives whom we took of the other nations, together with their children,
 
@@ -203,7 +203,7 @@ Artashes the king reigned over the Persians. To him went Ezra, son of Azaria, so
 Zohrab numbers the verses as the Latin Bible does; Greek numbers in brackets are those of Rahlfs. The Cambridge edition does not quote the Armenian for this book. Its Lucianic manuscripts here are b (= 19 and 108). The Syriac is the later version (Syro-Hexaplaric type), made from Greek, and is not evidence for *Arm1*.
 
 - **8:1–97** From 8:7 the verse numbers run ahead of the Greek, by five at the end.
-- **8:1–2** "Azaria": Vaticanus; Rahlfs *Saraias*. "Yaghek, Marerovt', Zare, Sevia": A, N and most copies have *Eziou, Mareroth, Zaraiou, Saouia* here; Vaticanus and Rahlfs have only *Oziou*. The *Y-* before many names is the Armenian "from".
+- **8:1–2** "Azariah": Vaticanus; Rahlfs *Saraias*. "Yaghek, Marerovt', Zerah, Sevia": A, N and most copies have *Eziou, Mareroth, Zaraiou, Saouia* here; Vaticanus and Rahlfs have only *Oziou*. The *Y-* before many names is the Armenian "from".
 - **8:6** "Seventh year": as Rahlfs; Vaticanus "second". "The new moon also of the fifth month": A, N and most; missing in Vaticanus.
 - **8:9** "Expounder" (*patmich'*): the Greek is "reader of the law".
 - **8:17–20** The order follows the Latin numbering, but the content is that of the Greek.
@@ -211,7 +211,7 @@ Zohrab numbers the verses as the Latin Bible does; Greek numbers in brackets are
 - **8:21** "In Assyria and in the regions of the Canaanites": Syria and Phoenicia, as in 2:17.
 - **8:22** "And oil": not in the Greek, which has "and salt in plenty". Compare 6:30.
 - **8:27** "Leading away" as a prisoner, the last of the four punishments in the Greek, is lost.
-- **8:32** "Of the sons of David, P'ares": so Vaticanus. A, N and Rahlfs have "of the sons of David, Attous son of Sechenias", and P'oros begins the next group. The Armenian has the same name twice, as P'ares here and as P'oros in 8:33.
+- **8:32** "Of the sons of David, Perez": so Vaticanus. A, N and Rahlfs have "of the sons of David, Attous son of Sechenias", and P'oros begins the next group. The Armenian has the same name twice, as Perez here and as P'oros in 8:33.
 - **8:33** "**Carried captive**" (*gereal*): the base manuscript has "**written**" (*greal*) [4898], as the Greek "by register". One letter differs, and the printed text is the weaker one. Zohrab does not say from where he took it.
 - **8:34** The single name *Phaath-Moab* has become a father and a son, and *Eliaonias* two men.
 - **8:35** "Three hundred": with A, N and Rahlfs; Vaticanus "two hundred".
@@ -223,11 +223,11 @@ Zohrab numbers the verses as the Latin Bible does; Greek numbers in brackets are
 - **8:52** "We thought it a burden": Greek "I was ashamed".
 - **8:63** "On the fourth day": as A, N and the Syriac; Vaticanus and Rahlfs leave it out. **Rested** (*hangeak'*): the margin of the base manuscript corrects it to "arrived"; other copies have two more forms of the verb [4908].
 - **8:66** "Ninety rams": the Greek has ninety-six. Josephus also has ninety.
-- **8:70** The Ammonites and Girgashites are not in the Greek, and the **Egyptians** are missing; others have the Egyptians here [4910], as the Greek.
+- **8:70** The Ammonites and Girgashites are not in the Greek, and the **Egyptians** are missing; others have the Egyptians here [4910], as the Greek. The other copies are followed in the text; the base manuscript has "with the Girgashites".
 - **8:72, 74** "And the holy vestment", which the Greek has torn both times with the garments, is lacking in both places.
 - **8:73** The Greek has "all who were moved by the word of the Lord of Israel".
 - **8:74** "I was bowed down": Greek "I bent my knees".
 - **8:85** The order (their daughters first, then "your daughters") is that of A, N and the Syriac; Vaticanus and Rahlfs have it the other way round.
 - **8:94** "There are today **lawlessnesses** in our midst": the Greek is "and now there is **hope** for Israel".
-- **Zohrab's other notes.** **8:1** some copies "son of Azaria, son of K'eghke" [4882]. **8:2** Oskan "the sons of Sadovk, who was of Yak'itob" [4883]. **8:3** some copies "who **was** a scribe" [4884]. **8:6** some copies "of the **seventh** month" [4885]. **8:10** some copies other forms of "expounder" [4886]. **8:11** some copies another form of "weighing" [4887]. **8:13** Oskan adds "keeping as you have it in the laws of the Lord" [4888], as the Greek 8:12. **8:14** some copies "as we **also** vowed" [4889]. **8:17** some copies the verb in the plural [4890], and so in **8:19** [4891]. **8:20** some copies "in the house of treasures and of kings" [4892]. **8:21–22** Oskan "in the same way **gold** also, and wheat" [4893]. **8:26** some copies "who have learned" in another mood [4894]. **8:27** Oskan "authority **has been** given you" [4895]. **8:28** some copies the same with "is" expressed [4896]. **8:30** others "who were going up with him" [4897]. **8:35** some copies "Zat'ese"; Oskan "Zat'oes, Yek'onias" [4899]. **8:36** some copies "Yovnat'an" in another form [4900]. **8:42** some copies "Adonikor" [4901]. **8:48** Oskan "men" in the accusative [4902]. **8:51** Oskan "asking" [4904]. **8:55** some copies "Sebia" [4905]. **8:60** Oskan "who **were** in Jerusalem" [4906]. **8:62** some copies "and coming we arrived" [4907]. **8:63** the base manuscript lacked "our" (in "into the house of the Lord our God") (in the same note, [4908]). **8:65** some copies "and **we** wrote" [4909]. **8:71** others another form of "was mingled"; Oskan "with the nations of the heathen"; some copies "**evil leaders** of these minglings" [4911]. **8:78** some copies "and we have become" as a full verb [4912]. **8:81** the base manuscript lacked "us" (in "you did not let us go") [4913]. **8:84** some copies "is defiled … and with their filthinesses" [4914]. **8:85** some copies add "as wives" [4915]. **8:87** the base manuscript had *gam mi*, "once", to which a later hand added letters to make *angam*, "even"; a copy made from it has it so. No other manuscript has this; two leave the words out, and one leaves a blank [4916]. **8:88** others "you **many times** let go our sins"; the base manuscript "we again **went deep**" for "turned aside" [4917]. **8:92** Oskan "all gathered to him who were" [4918]. **8:97** some copies "Israel" in another case [4919].
-- **Scan:** printed pp. 296–298 read, enlarged, against the digital text. Differences: 8:32, the page has the one word "**It'amar**", which the digital text divides as "of T'amar"; 8:42, the page divides "Ut'iastawk Ureants'", "Ut'iastawk **son of Ur**", which the digital text runs together; note [4892], the page has "in the house of **treasures** and of kings" (*gandzuts'*), where the digital text has the misreading *dardzuts'*. The page is followed. Section letters Ժ (10) at "Artashes the king reigned" (8:1), ԺԱ (11) at 8:31, ԺԲ (12) at 8:69.
+- **Zohrab's other notes.** **8:1** some copies "son of Azariah, son of K'eghke" [4882]. **8:2** Oskan "the sons of Zadok, who was of Yak'itob" [4883]. **8:3** some copies "who **was** a scribe" [4884]. **8:6** some copies "of the **seventh** month" [4885]. **8:10** some copies other forms of "expounder" [4886]. **8:11** some copies another form of "weighing" [4887]. **8:13** Oskan adds "keeping as you have it in the laws of the Lord" [4888], as the Greek 8:12. **8:14** some copies "as we **also** vowed" [4889]. **8:17** some copies the verb in the plural [4890], and so in **8:19** [4891]. **8:20** some copies "in the house of treasures and of kings" [4892]. **8:21–22** Oskan "in the same way **gold** also, and wheat" [4893]. **8:26** some copies "who have learned" in another mood [4894]. **8:27** Oskan "authority **has been** given you" [4895]. **8:28** some copies the same with "is" expressed [4896]. **8:30** others "who were going up with him" [4897]. **8:35** some copies "Zat'ese"; Oskan "Zat'oes, Jeconiah" [4899]. **8:36** some copies "Jonathan" in another form [4900]. **8:42** some copies "Adonikor" [4901]. **8:48** Oskan "men" in the accusative [4902]. **8:51** Oskan "asking" [4904]. **8:55** some copies "Sebia" [4905]. **8:60** Oskan "who **were** in Jerusalem" [4906]. **8:62** some copies "and coming we arrived" [4907]. **8:63** the base manuscript lacked "our" (in "into the house of the Lord our God") (in the same note, [4908]). **8:65** some copies "and **we** wrote" [4909]. **8:71** others another form of "was mingled"; Oskan "with the nations of the heathen"; some copies "**evil leaders** of these minglings" [4911]. **8:78** some copies "and we have become" as a full verb [4912]. **8:81** the base manuscript lacked "us" (in "you did not let us go") [4913]. **8:84** some copies "is defiled … and with their filthinesses" [4914]. **8:85** some copies add "as wives" [4915]. **8:87** the base manuscript had *gam mi*, "once", to which a later hand added letters to make *angam*, "even"; a copy made from it has it so. No other manuscript has this; two leave the words out, and one leaves a blank [4916]. **8:88** others "you **many times** let go our sins"; the base manuscript "we again **went deep**" for "turned aside" [4917]. **8:92** Oskan "all gathered to him who were" [4918]. **8:97** some copies "Israel" in another case [4919].
+- **Scan:** printed pp. 296–298 read, enlarged, against the digital text. Differences: 8:32, the page has the one word "**Ithamar**", which the digital text divides as "of Tamar"; 8:42, the page divides "Ut'iastawk Ureants'", "Ut'iastawk **son of Ur**", which the digital text runs together; note [4892], the page has "in the house of **treasures** and of kings" (*gandzuts'*), where the digital text has the misreading *dardzuts'*. The page is followed. Section letters Ժ (10) at "Artashes the king reigned" (8:1), ԺԱ (11) at 8:31, ԺԲ (12) at 8:69.

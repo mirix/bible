@@ -17,7 +17,7 @@
 **1:13** And this witness is true; therefore rebuke them the more harshly, that they may be healthy in the faith;
 **1:14** and may not look to Jewish fables, and to commands of men who have swerved from the truth.
 **1:15** Everything is holy for the holy; but for the unclean and the unbelieving nothing is holy; but their minds and their thoughts are defiled.
-**1:16** They profess to know God, and by their works they deny him; unclean and unbelieving, and useless for all good works.
+**1:16** They profess to know God, and by their works they deny him; unclean and disobedient, and useless for all good works.
 ## Textual & Philological Apparatus
 - **Title:** [5029] is a small difference.
 - **1:1** [5030] gives small differences.
@@ -31,5 +31,5 @@
 - **1:11** "*All the* houses": the Greek has "whole houses", the Peshitta "many houses".
 - **1:12** "Mischievous *beasts*": the Armenian is one word; the Greek has "evil beasts". Many copies have in the margin: "from Epemindos the priest, an oracle"; some: "from Pemindes, priest of the Cretans, a command" (Epimenides). [5036]
 - **1:15** "*Holy*": the Greek and the Peshitta have "clean". [5037] is a small difference.
-- **1:16** "*Unbelieving*": others have "disobedient", as the Greek and the Peshitta. [5038]
+- **1:16** "*Unbelieving*": others have "disobedient", as the Greek and the Peshitta. [5038] The other copies are followed; the base manuscript has "unbelieving"; the two Armenian words differ in one letter (*anhawankʻ*, *anhawatkʻ*).
 - **Scan:** p. 822 read. The digital text agrees with the page.

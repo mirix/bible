@@ -7,7 +7,7 @@
 **2:3** if you have tasted that the Lord is sweet.
 **2:4** You have drawn near to him, the living Stone, who, though rejected by men, is with God chosen and precious;
 **2:5** and you, like living stones, be built up as a spiritual temple, for an undefiled priesthood, to offer spiritual sacrifices, pleasing to God, through Jesus Christ.
-**2:6** For it stands in the scripture: Look, I lay in Zion a chosen stone, the head of the corner, precious; and whoever believes in him shall not be put to shame.
+**2:6** For it stands in the scripture: Behold, I lay in Zion a chosen stone, the head of the corner, precious; and whoever believes in him shall not be put to shame.
 **2:7** For you then who have believed, a precious stone; but for the unbelieving, the stone that the builders rejected, that has become the head of the corner;
 **2:8** and a rolling stone, and a stone of stumbling; who stumble, rebels against the word, for which they were also set.
 **2:9** But you are a chosen people, a kingdom, a priesthood, a holy nation, a people for his own; that you may dedicate your virtues to him who called you from darkness to his wonderful light;

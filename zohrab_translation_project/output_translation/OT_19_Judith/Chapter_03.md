@@ -4,11 +4,11 @@
 
 **3:1** And they sent to him to speak with him with words of peace, and they say:
 
-**3:2** "Behold, we are servants of Nabuk'odonosor, and we stand before you; do with us as it seems pleasing to you.
+**3:2** Behold, we are servants of Nebuchadnezzar, and we stand before you; do with us as it seems pleasing to you.
 
-**3:3** For behold, our houses, and all the fields of wheat, and the flocks and herds, and all the folds of our sheep, are before your eyes; do as it seems good to you. [3:4] For behold, our cities also, and their inhabitants: we are your servants. Come, enter into them, as it seems good to you."
+**3:3** For behold, our houses, and all the fields of wheat, and the flocks and herds, and all the folds of our sheep, are before your eyes; do as it seems good to you. [3:4] For behold, our cities also, and their inhabitants: we are your servants. Come, enter into them, as it seems good to you.
 
-**3:6** [3:5] And the men, the messengers, came to Hoghap'eṙnēs, and told him according to these words.
+**3:6** [3:5] And the men, the messengers, came to Holofernes, and told him according to these words.
 
 **3:7** [3:6] And he came down to the seashore, he and his armies, and set guards in the high cities. And he took out of those cities picked men, to fight along with him.
 
@@ -20,7 +20,7 @@
 
 **3:12** And command had been given him to destroy the gods of the land,
 
-**3:13** that all nations and peoples might bring service to Nabuk'odonosor alone, and call him God.
+**3:13** that all nations and peoples might bring service to Nebuchadnezzar alone, and call him God.
 
 **3:14** [3:9] And he came facing Ezrayeghomea, which was near the inhabitants, which is facing the great ridge of Judea.
 

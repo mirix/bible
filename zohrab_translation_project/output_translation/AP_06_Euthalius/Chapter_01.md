@@ -12,7 +12,7 @@ For we have fallen neither into simple nor into compounded harms, but into many,
 
 And now, since you are wrapped in many griefs, O soul, do not despair in toils, but endure, O beloved, bringing it to mind as a good thing, that a man does not do what he wills and thinks, but bears what he does not seek and flees; but the divine decree is minded to conquer everything.
 
-Someone said, he said to us thus (the poet, chapter one): "Hopes are with the living; without hope they die." If it is so, one must endure griefs, and bear pains with virtue. For no one is anything, and there is nothing in the life of the earthborn, and nothing of the affairs of men stays in the same firmness; but like a wheel everything turns and runs.
+Someone said, he said to us thus (the poet, chapter one): Hopes are with the living; without hope they die. If it is so, one must endure griefs, and bear pains with virtue. For no one is anything, and there is nothing in the life of the earthborn, and nothing of the affairs of men stays in the same firmness; but like a wheel everything turns and runs.
 
 And now I, saddened in mind over all this, write to my own self, and to the nursling of my father, my great wretchedness. Woe is me, when I bring to mind the changes! All things of men I see as things of men; and one faithful hope alone have I left to myself: the love of God for man, and that only.
 

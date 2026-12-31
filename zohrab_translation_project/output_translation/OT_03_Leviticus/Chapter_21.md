@@ -2,7 +2,7 @@
 
 ## Translation
 
-**21:1** The Lord spoke with Moses, and says, Speak with the sons of Aaron, with the priests, and say to them, that they shall not make themselves unclean for the souls of their nation,
+**21:1** The Lord spoke with Moses, and says: Speak with the sons of Aaron, with the priests, and say to them, that they shall not make themselves unclean for the souls of their nation,
 
 **21:2** or for one of their household, or for their neighbour. But for father, or mother, or sons, or daughters, or brother,
 
@@ -32,9 +32,9 @@
 
 **21:15** and he shall not make his seed unclean among his people; for I am the Lord who make him holy.
 
-**21:16** The Lord spoke with Moses, and says,
+**21:16** The Lord spoke with Moses, and says:
 
-**21:17** Speak with Aaron, and say, Any man of your nation, in all your generations, in whom there is a blemish, shall not come near to bring the offering of his God;
+**21:17** Speak with Aaron, and say: Any man of your nation, in all your generations, in whom there is a blemish, shall not come near to bring the offering of his God;
 
 **21:18** for no man in whom there is a blemish shall come near: a man lame, or blind, or short-nosed, or with a cropped ear,
 

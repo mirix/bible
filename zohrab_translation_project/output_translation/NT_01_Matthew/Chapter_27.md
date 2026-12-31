@@ -3,7 +3,7 @@
 ## Translation
 
 **27:1** When it was morning, all the high priests and elders of the people took counsel about Jesus, to kill him.
-**27:2** They bound him, and took him, and went, and delivered him into the hands of [Pontius] Pilate the governor.
+**27:2** They bound him, and took him, and went, and delivered him into the hands of Pontius Pilate the governor.
 **27:3** Then Judas, who had delivered him up, saw that he was condemned, and repented; and he brought back the silver to the high priests and elders of the people,
 **27:4** and says: I have sinned, for I delivered up righteous blood. And they say: It is no concern of ours; you know.
 **27:5** And he threw down the silver in the temple, and went away, and went and strangled himself.
@@ -25,18 +25,18 @@
 **27:21** The governor answered, and says to them: Which of these two do you wish me to release to you? And they say: Barabbas.
 **27:22** Pilate says to them: Then what shall I do with Jesus, called Christ?
 **27:23** They all say: Let him be crucified. And he says: What evil has he done? And they cried out the more, and said: Let him be crucified.
-**27:24** And when Pilate saw that it helped nothing, but rather there was a tumult, he took water, washed his hands before the people, and says: I am clean of the blood of this [righteous] man; you shall know it.
+**27:24** And when Pilate saw that it helped nothing, but rather there was a tumult, he took water, washed his hands before the people, and says: I am clean of the blood of this righteous man; you shall know it.
 **27:25** All the people answered, and say: His blood be upon us, and upon our children.
 **27:26** Then he released to them Barabbas; and Jesus he scourged, and delivered up to be crucified.
 **27:27** Then the soldiers of the governor took Jesus into the palace, and gathered against him the whole troop.
 **27:28** They stripped him, and cast about him a scarlet cloak.
 **27:29** And they plaited a crown of thorns, put it on his head, and a reed in his right hand; they bent the knee before him, mocked him, and said: Hail, king of the Jews!
 **27:30** And they spat on him, took the reed, and beat his head.
-**27:31** And when they had made sport of him, they stripped from him the scarlet cloak, and put on him his own garments, and led him away to be lifted up on the cross.
+**27:31** And when they had made sport of him, they stripped from him the cloak, and put on him his own garments, and led him away to be lifted up on the cross.
 **27:32** And as they went out, they found a man of Cyrene, by name Simon; him they pressed into service, to carry his cross.
 **27:33** And when they came to the place called Golgotha, which is the place of a skull,
 **27:34** they gave him to drink wine mixed with gall; and when he tasted it, he did not wish to drink.
-**27:35** And when they had lifted him up on the cross, they divided his garments by lot [, that the word might be fulfilled, which was said by the prophet: They divided my garments among themselves, and upon my robe they cast lots].
+**27:35** And when they had lifted him up on the cross, they divided his garments by lot, that the word might be fulfilled, which was said by the prophet: They divided my garments among themselves, and upon my robe they cast lots.
 **27:36** And they sat, and kept watch over him.
 **27:37** And they put above his head his charge, written: This is Jesus, the king of the Jews.
 **27:38** Then they lifted up on the cross with him two robbers, one on his right, and one on the left.
@@ -47,7 +47,7 @@
 **27:43** If he trusted in God, let him save him now, if he wants him; for he said: I am the Son of God.
 **27:44** In the same way the robbers too, who were crucified with him, reproached him.
 **27:45** And from the sixth hour of the day there was darkness over all the land, until the ninth hour.
-**27:46** And at the ninth hour Jesus called out with a loud voice, and says: Ēłi, Ēłi, łama sabakʻtʻani; that is: My God, my God, why have you left me?
+**27:46** And at the ninth hour Jesus called out with a loud voice, and says: Eli, Eli, łama sabakʻtʻani; that is: My God, my God, why have you left me?
 **27:47** Some of those who stood there, when they heard it, said: He calls Elijah.
 **27:48** And at once one of them ran, took a sponge full of vinegar, fixed it on a reed, and gave him to drink.
 **27:49** And the others said: Let be, let us see whether Elijah comes to save him.
@@ -65,7 +65,7 @@
 **27:61** Mary Magdalene was there, and the other Mary; they sat opposite the tomb.
 **27:62** And on the morrow, which is after the Friday, the high priests and Pharisees gathered to Pilate,
 **27:63** and say: Lord, we have remembered that that deceiver said, while he was alive: After three days I rise.
-**27:64** Now command that the tomb be guarded for three days, lest his disciples come by night, steal him, and say to the people, He has risen from the dead; and the last deceit be worse than the first.
+**27:64** Now command that the tomb be guarded for three days, lest his disciples come by night, steal him, and say to the people: He has risen from the dead; and the last deceit be worse than the first.
 **27:65** Pilate says to them: You have the soldiers; go, guard it as you know how.
 **27:66** And they went, and guarded the tomb, and sealed the rock, together with the soldiers.
 
@@ -88,7 +88,7 @@
 - **27:24** "Of this *righteous* man": the Byzantine text and the Peshitta; SBLGNT and S have "of this blood". Some copies: "of *that* righteous man" [536].
 - **27:28** Some copies have small differences of form [537].
 - **27:29** Some copies have small differences of form [538].
-- **27:31** Many copies lack "scarlet" [539].
+- **27:31** Many copies lack "scarlet" [539]. Many copies are followed; the base manuscript has "the scarlet cloak", as in verse 28.
 - **27:33** Some copies have small differences of form [540].
 - **27:34** "*Wine*": SBLGNT and S; the Byzantine text and the Peshitta have "vinegar". S has "myrrh" for "gall". Some copies lack "to drink" [541].
 - **27:35** "*That the word might be fulfilled ... cast lots*": neither Greek edition has these words here, nor S, nor the Peshitta. They come from John 19:24 (Psalm 21:19), and are known in Greek only from some later copies.

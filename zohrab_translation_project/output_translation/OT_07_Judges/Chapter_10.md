@@ -2,13 +2,13 @@
 
 ## Translation
 
-**10:1** And there arose after Abimelech to save Israel Thola son of Phua, son of his father's brother, a man of Issachar; and he dwelt in Samaria, in the mountain of Ephrem.
+**10:1** And there arose after Abimelech to save Israel Thola son of Phua, son of his father's brother, a man of Issachar; and he dwelt in Samaria, in the mountain of Ephraim.
 
 **10:2** And he judged Israel twenty-three years, and died, and was buried in Samaria.
 
-**10:3** And after him arose Jair the Galaadite, and he judged Israel twenty-two years.
+**10:3** And after him arose Jair the Gileadite, and he judged Israel twenty-two years.
 
-**10:4** And he had sons, thirty-two, who rode on thirty-two young asses; and they had thirty-two cities; and he called them the villages of Jair, until this day, which are in Galaad.
+**10:4** And he had sons, thirty-two, who rode on thirty-two young asses; and they had thirty-two cities; and he called them the villages of Jair, until this day, which are in Gilead.
 
 **10:5** And Jair died, and was buried in Kamon.
 
@@ -16,13 +16,13 @@
 
 **10:7** And the Lord was stirred with anger at Israel, and gave them over into the hands of the foreigners, and into the hands of the sons of Ammon.
 
-**10:8** And they shook and shattered the sons of Israel at that time, eighteen years, all the Israelites on the other side of the Jordan, in the land of the Amorites, in Galaad.
+**10:8** And they shook and shattered the sons of Israel at that time, eighteen years, all the Israelites on the other side of the Jordan, in the land of the Amorites, in Gilead.
 
-**10:9** And the sons of Ammon crossed the Jordan to give battle to Judah and to Benjamin and to the house of Ephrem; and the sons of Israel were greatly pressed.
+**10:9** And the sons of Ammon crossed the Jordan to give battle to Judah and to Benjamin and to the house of Ephraim; and the sons of Israel were greatly pressed.
 
-**10:10** And the sons of Israel cried out to the Lord and say, We have sinned against you, for we have left our God, and worshipped the Baalim.
+**10:10** And the sons of Israel cried out to the Lord and say: We have sinned against you, for we have left our God, and worshipped the Baalim.
 
-**10:11** And the Lord says to the sons of Israel, Did not the Egyptians, and the Amorites, and the sons of Ammon, and Moab, and the foreigners,
+**10:11** And the Lord says to the sons of Israel: Did not the Egyptians, and the Amorites, and the sons of Ammon, and Moab, and the foreigners,
 
 **10:12** and the Sidonians, and Amalek, and Canaan oppress you, and you cried out to me, and I saved you from their hands?
 
@@ -30,13 +30,13 @@
 
 **10:14** But go, cry out to the gods whom you have chosen for yourselves, and let them save you in the time of your troubles.
 
-**10:15** And the sons of Israel say to the Lord, We have sinned. Do with us everything that seems pleasing before you; only, Lord, save us on this day.
+**10:15** And the sons of Israel say to the Lord: We have sinned. Do with us everything that seems pleasing before you; only, Lord, save us on this day.
 
 **10:16** And they cast out the foreign gods from their midst, and worshipped the Lord alone. And he was not reconciled with the people; and he was brought to his last breath by the toil of Israel.
 
-**10:17** And the sons of Ammon went up and encamped in Galaad; and the sons of Israel went out and encamped at the watching place.
+**10:17** And the sons of Ammon went up and encamped in Gilead; and the sons of Israel went out and encamped at the watching place.
 
-**10:18** And the princes of the people of Galaad say, each man to his fellow, The man who makes a beginning of making war on the sons of Ammon shall be head of all the inhabitants of Galaad.
+**10:18** And the princes of the people of Gilead say, each man to his fellow: The man who makes a beginning of making war on the sons of Ammon shall be head of all the inhabitants of Gilead.
 
 ## Textual & Philological Apparatus
 

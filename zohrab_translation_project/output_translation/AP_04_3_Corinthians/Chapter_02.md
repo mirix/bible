@@ -60,7 +60,7 @@
 **2:52** But if you receive anything else, vainly,
 **2:53** let no one from now on make labour for me; for I bear these bonds upon my own person,
 **2:54** that I may gain Christ; and I endure the torments of this body, that I may become worthy of the resurrection of the dead.
-**2:55** And you, each one, as you received the law from the hands of the blessed prophets and of the holy gospel, hold it firmly,
+**2:55** And you, each one, as you received the law from the hands of the blessed prophets and of the holy good news, hold it firmly,
 **2:56** and you shall receive wages in the resurrection of the dead, and shall inherit the everlasting life.
 **2:57** But if anyone is of little faith and transgresses, he prepares judgment for his own self with the evildoers, and is punished with those who hold to such proposals of erring men.
 **2:58** For these are themselves the offspring of vipers, and the young of snakes and of basilisks.
@@ -119,7 +119,7 @@
 - **2:52** [5545] Some: "now do not receive anything else, vainly".
 - **2:53** [5546] Some: "from now on let no one make labour for me; for I bear the *sufferings of Christ* in my body". The papyrus: "for I have the bonds on my *hands*".
 - **2:54** [5547] From "that I may gain Christ" some copies lack all the rest to the end, and have instead: "The grace of our Lord Jesus Christ be with your spirit, brothers. Amen." The papyrus: "and the *marks* in my body, that I may come to the resurrection from the dead".
-- **2:55** [5548] Some: "each as … and of the holy evangelist". The papyrus: "whoever stays by the *rule* which he received through the blessed prophets and the holy gospel".
+- **2:55** [5548] Some: "each as … and of the holy evangelist". The papyrus: "whoever stays by the *rule* which he received through the blessed prophets and the holy good news".
 - **2:57** The papyrus: "if anyone transgresses these things, the *fire* is with him".
 - **2:59** [5549] Some: "and stand far off from them".
 - **2:60** [5550] Some add: "of the beloved. *The Lord be with you all.* Amen." The papyrus ends: "and peace be with you".

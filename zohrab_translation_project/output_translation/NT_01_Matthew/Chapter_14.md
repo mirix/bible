@@ -13,7 +13,7 @@
 **14:9** And the king was grieved; but because of the oaths, and of those who sat at table, he commanded it to be given to her.
 **14:10** And he sent, and beheaded John in the prison.
 **14:11** And his head was brought upon a dish, and was given to the girl, and she carried it to her mother.
-**14:12** And his disciples came near, took up the body and buried it; and they came and told Jesus.
+**14:12** And his disciples came near and took up the body and buried it; and they came and told Jesus.
 **14:13** And when Jesus heard it, he went from there by boat to a desert place apart. When the crowds heard, they went after him on foot from the cities.
 **14:14** And when he went out, he saw a great crowd, and had compassion on them, and healed their sick.
 **14:15** When it was evening, the disciples came near to him, and say: This place is desert, and the day is past; send the crowds away, that they may go into the villages round about and buy food for themselves.

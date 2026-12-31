@@ -10,9 +10,9 @@
 
 **16:4** And he appointed before the face of the ark of the covenant of the Lord, from the Levites, servants to sing with the voice, and to give thanks, and to bless the Lord God of Israel:
 
-**16:5** Asaph the leader; and second to him Zak'arias, Yeel, Samiramovt', Yayel, Matat'ias, Eghiab, Baneas, Abeddovm, and Esiel, with instruments of harps and of lyres; and Asaph was playing with cymbals;
+**16:5** Asaph the leader; and second to him Zechariah, Yeel, Samiramovt', Yayel, Matat'ias, Eliab, Benaiah, Abeddovm, and Esiel, with instruments of harps and of lyres; and Asaph was playing with cymbals;
 
-**16:6** and Baneas and Oziel, the priests, with trumpets, continually, before the ark of the covenant of God.
+**16:6** and Benaiah and Uzziel, the priests, with trumpets, continually, before the ark of the covenant of God.
 
 **16:7** And on that day, then David appointed, at the first, to bless the Lord by the hand of Asaph and his brothers.
 
@@ -31,13 +31,13 @@ let the heart be glad that seeks what pleases him.
 seek his face at every time.
 
 **16:12** Remember his wonders which he has done,
-the signs, and the judgements of his mouth.
+the signs, and the judgments of his mouth.
 
 **16:13** The seed of Israel are his servants;
 the sons of Jacob, his chosen ones.
 
 **16:14** He is the Lord our God;
-in all the earth are his judgements.
+in all the earth are his judgments.
 
 **16:15** He will remember from everlasting his covenant,
 the word that he commanded to a thousand generations;
@@ -48,7 +48,7 @@ and his oath with Isaac.
 **16:17** He established it for Jacob as commands,
 and for Israel as an everlasting covenant.
 
-**16:18** He says, To you I will give the land of Canaan,
+**16:18** He says: To you I will give the land of Canaan,
 the lot of your inheritance.
 
 **16:19** For they were few in number,
@@ -66,7 +66,7 @@ and to my prophets do no evil.
 **16:23** Bless the Lord, all the earth;
 tell day by day his salvation.
 
-**16:24** Tell among the nations his glory,
+**16:24** Tell among the heathen his glory,
 in all the peoples his wonders.
 
 **16:25** For the Lord is great, and greatly blessed;
@@ -89,7 +89,7 @@ and worship the Lord in the court of his holiness.
 the earth shall be made to prosper, and let it not be shaken.
 
 **16:31** Let the heavens be glad, and let the earth rejoice;
-and let them say among the nations, The Lord has become king.
+and let them say among the heathen: The Lord has become king.
 
 **16:32** Let the sea resound with its fullness,
 the trees of the field, and all that is in it.
@@ -100,26 +100,26 @@ for he has come to judge the earth.
 **16:34** Give thanks to the Lord, for he is good,
 for his mercy is for ever.
 
-**16:35** And say, Save us, God of our salvation,
+**16:35** And say: Save us, God of our salvation,
 and rescue us from our enemies;
 that we may bless your holy name,
 and boast in your blessings.
 
 **16:36** Blessed is the Lord God of Israel,
 from everlasting to everlasting.
-And let all the people say, Amen. And they blessed the Lord.
+And let all the people say: Amen. And they blessed the Lord.
 
 **16:37** And he left there, before the ark of the covenant of the Lord, Asaph and his brothers, to serve before the ark at every time, day by day.
 
-**16:38** And Abdodom and his brothers, sixty-eight; and Abdodom was a son of Idit'un; and Ovsee, among the doorkeepers.
+**16:38** And Abdodom and his brothers, sixty-eight; and Abdodom was a son of Jeduthun; and Ovsee, among the doorkeepers.
 
-**16:39** And Sadovk the priest, and his brothers the priests, before the tent of the Lord in Bama, which is in Gabavon,
+**16:39** And Zadok the priest, and his brothers the priests, before the tent of the Lord in Bama, which is in Gibeon,
 
 **16:40** to offer whole burnt offerings to the Lord upon the altar of the whole burnt offerings, continually, morning and evening, and according to everything that is written in the law of the Lord, which he commanded to the sons of Israel by the hand of Moses the servant of God.
 
 **16:41** And with him Eman, and Idit'ovm, and others chosen by name, to bless the Lord, for his mercy is for ever;
 
-**16:42** and with them trumpets and cymbals, to play with the lyres of the songs of God; and the sons of Idit'un at the gate.
+**16:42** and with them trumpets and cymbals, to play with the lyres of the songs of God; and the sons of Jeduthun at the gate.
 
 **16:43** And all the people went, each to his house; and David turned back to bless his own house.
 

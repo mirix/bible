@@ -6,7 +6,7 @@
 
 **Verse numbers:** there are no verses 16:3 and 23:14. `check.py` therefore reports "16 verse sequence" and "23 verse sequence"; both are right.
 
-**How divergences are marked:** words found in the Byzantine text but not in SBLGNT are put in [brackets]. If the Old Syriac also has them they are not late, and stand without brackets. "Probably *Arm1*" is used where the wording itself follows the Syriac against the Greek.
+**How divergences are marked:** in the notes only; there are no brackets in the text. The Armenian text is translated also where it agrees with the later Greek text against SBLGNT. Another reading is taken into the text only from Armenian copies, never from the Greek or the Syriac alone; the note then says "copies are followed" and gives the reading of the base manuscript (CLAUDE.md, section 10).
 
 **Renderings**
 - *kʻahanayapet* – high priest; *dpir* – scribe; *žołovrdapet* – ruler of the gathering
@@ -16,7 +16,7 @@
 - *aprel, keal* – live; *kecʻucʻanel* – make live; *aprecʻucʻanel* – save alive; *pʻrkel* – save
 - *anjn* – life, soul; *hogi* – spirit; *sirt* – heart
 - *apašxarel* – repent; *gaytʻagłel* – stumble; *aṙ i mit* – take it to mind
-- *erkir paganel* – bow down to; *awetaran* – gospel; *kʻarozel* – proclaim
+- *erkir paganel* – bow down to; *awetaran* – good news; *kʻarozel* – proclaim
 - *kełcaworkʻ* – hypocrites; *gehen* – Gehenna; *varjkʻ* – wages; *pʻrkankʻ* – ransom
 - *zatik* – passover; *dahekan* – dahekan
 - *maluxn* – cable (19:24)

@@ -2,7 +2,7 @@
 
 ## Translation
 
-**9:1** The Lord spoke with Moses in the desert of Sinai, in the second year of their going out from Egypt, in the first month, and says,
+**9:1** The Lord spoke with Moses in the desert of Sinai, in the second year of their going out from Egypt, in the first month, and says:
 
 **9:2** Speak, and the sons of Israel shall keep the Pasch at its time.
 
@@ -14,13 +14,13 @@
 
 **9:6** And there came men who were not clean, by the soul of a man, and they could not keep the Pasch on that day.
 
-**9:7** And they drew near before Moses and Aaron on that day, and those men say to them, We are unclean by the soul of a man; now let us not be left behind in offering the offering of the Lord at its time in the midst of the sons of Israel.
+**9:7** And they drew near before Moses and Aaron on that day, and those men say to them: We are unclean by the soul of a man; now let us not be left behind in offering the offering of the Lord at its time in the midst of the sons of Israel.
 
-**9:8** Moses says to them, Stand there, and I will hear what command the Lord gives about you.
+**9:8** Moses says to them: Stand there, and I will hear what command the Lord gives about you.
 
-**9:9** And the Lord spoke with Moses, and says,
+**9:9** And the Lord spoke with Moses, and says:
 
-**9:10** Speak with the sons of Israel, and you shall say, Any man at all who is unclean by the soul of a man, or if anyone of you is on a far road, in your generations, shall keep the Pasch of the Lord
+**9:10** Speak with the sons of Israel, and you shall say: Any man at all who is unclean by the soul of a man, or if anyone of you is on a far road, in your generations, shall keep the Pasch of the Lord
 
 **9:11** in the second month; on the fourteenth day, toward evening, he shall keep it; with unleavened bread and with bitter herbs he shall eat it;
 

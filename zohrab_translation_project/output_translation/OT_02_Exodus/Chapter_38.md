@@ -44,7 +44,7 @@
 
 **38:21** And this was the arrangement of the tent of testimony, as the order was given to Moses, to set up the ministry of the Levites by the hand of Ithamar, the son of Aaron the priest.
 
-**38:22** And Beseliel the son of Uri, the son of Hur, of the tribe of Judah, did as the Lord gave the order to Moses;
+**38:22** And Bezalel the son of Uri, the son of Hur, of the tribe of Judah, did as the Lord gave the order to Moses;
 
 **38:23** and then Eliab the son of Akhisama, of the tribe of Dan, who was master builder of the weaving, and the needlework, and the figure work, in blue, and in purple, and in twisted scarlet, and in spun linen.
 

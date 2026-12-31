@@ -16,7 +16,7 @@
 
 **7:7** Those of the mindless children whom she may see, the ones lacking sense among the youths,
 
-**7:8** who pass through the open places by the pit(?) of the goings of her house,
+**7:8** who pass through the open places by the corner of the goings of her house,
 
 **7:9** and she talks in the evening darkness, when they are at rest from the gloom of the night:
 
@@ -28,7 +28,7 @@
 
 **7:13** Then she took hold of him and kissed him, and with a shameless face says to him:
 
-**7:14** "I have vows of peace; today I pay my prayers.
+**7:14** I have vows of peace; today I pay my prayers.
 
 **7:15** For this very thing I came out to meet you; desiring your face, I found you.
 
@@ -40,7 +40,7 @@
 
 **7:19** For my husband is not in the house, but has gone a far way;
 
-**7:20** having taken the purse of silver in his hand, after a long time perhaps he will come to the house."
+**7:20** having taken the purse of silver in his hand, after a long time perhaps he will come to the house.
 
 **7:21** And she led him astray with many words, and with the nooses of her lips she perplexed him.
 
@@ -54,7 +54,7 @@
 
 **7:26** For many has she laid low with wounding, and without number are those slain by her.
 
-**7:27** Her house is the ways of hell, which bring down to the storehouses of death.
+**7:27** Her house is the ways of Hades, which bring down to the storehouses of death.
 
 ## Textual & Philological Apparatus
 
@@ -63,7 +63,7 @@
 - **7:4** [7903] Oskan: "say to wisdom ... call yourself an acquaintance"; some: "and understanding (as) an acquaintance to your soul". Oskan's "say to" and "call" agree with the Syriac and the Latin.
 - **7:5–6** The Greek has "with words of favour". The Armenian "leaning out" is without a subject of its own and is taken with the woman, as in the Greek.
 - **7:7** On the page *zors*, "those whom", plural; the digital text has the singular *zor*. [7904] Oskan: "and she may see". The Greek is singular here ("whomever she sees ... a youth lacking sense"); the Syriac has plurals throughout.
-- **7:8** [7905] Some: "who may pass ... by the *corner* of the goings of her houses". The text's *akamb* ("by the eye, spring, pit") is most probably a slip for *ankeamb*, "by the corner", which is the Greek and the Syriac. "Through the open places": so three Greek witnesses (103, 253, the copy printed as Alexandrinus, with "in the market"); the Syriac has "in the street".
+- **7:8** [7905] Some: "who may pass ... by the *corner* of the goings of her houses". The text's *akamb* ("by the eye, spring, pit") is most probably a slip for *ankeamb*, "by the corner", which is the Greek and the Syriac. "Through the open places": so three Greek witnesses (103, 253, the copy printed as Alexandrinus, with "in the market"); the Syriac has "in the street". Some copies are followed in the text; the base manuscript has "a word that gives no clear sense ("by the pit"?)".
 - **7:9** [7906] Some: "when there may be a resting and a darkness of the night", which is the Greek.
 - **7:10** [7907] Some: "comes to meet him with the face of harlotry". Zohrab: in the base manuscript the words *or arbeal ew* ("who is drunken and") seem to have been fitted in by erasing and rewriting, so that he supposes *srarbeal* stood there before; one copy has: "the minds of children, *srarbeal* and wanton"; another has *srbeal*, perhaps by a slip. This is the beginning of verse 11 in the Greek, "she is flighty and dissolute" (so also the Syriac): *srarbeal* will be the old word for "flighty", spoken of the woman, and "drunken" a later guess.
 - **7:12** [7908] Some: "for for a time ... into the open places".

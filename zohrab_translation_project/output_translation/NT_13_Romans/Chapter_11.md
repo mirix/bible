@@ -16,7 +16,7 @@
 **11:12** But if their transgressions are the greatness of the world, and their defeat the greatness of the heathen, how much more their fullness!
 **11:13** But to you I say, the heathen: for as long a time as I am an apostle of the heathen, I make my service glorious;
 **11:14** that perhaps I may cast envy upon them by my flesh, and save some of them.
-**11:15** For if the casting off of them is the reconciling of the world, then what is the choosing, if not life from the dead?
+**11:15** For if the casting off of them is the reconciling of the world, then what is the receiving, if not life from the dead?
 **11:16** But if the beginning is holy, so is the lump; and if the root, then the branches too.
 **11:17** If some of the branches were broken off, and you, who were a wild olive tree, were grafted among them, and became a partaker of the root and of the fatness of the olive tree,
 **11:18** do not boast against the branches. But if you boast, it is not you who hold up the root, but the root you.
@@ -52,7 +52,7 @@
 - **11:12** One copy has by a slip "their *pride*" instead of "their defeat". [3510] gives also small differences.
 - **11:13** "*But* to you": with SBLGNT and the Peshitta; the later Greek text has "for". [3511] gives small differences.
 - **11:14** "Cast envy upon them *by my flesh*": the Greek has "make my flesh jealous". The base manuscript lacked "my". [3512]
-- **11:15** "The *choosing*": the Greek has "the receiving", and so many copies. [3513]
+- **11:15** "The *choosing*": the Greek has "the receiving", and so many copies. [3513] Many copies are followed; the base manuscript has "the choosing"; the two Armenian words are close (*ĕntrutʻiwn*, *ĕndunelutʻiwn*).
 - **11:16** [3514] gives small differences.
 - **11:17** "The root *and* the fatness": in the later Greek text and the Peshitta; SBLGNT has "the root of the fatness". The Peshitta has it, so it need not be late. [3515] gives small differences.
 - **11:18** [3516] gives small differences.

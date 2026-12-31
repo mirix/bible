@@ -2,9 +2,9 @@
 
 ## Translation
 
-**27:1** The Lord spoke with Moses, and says,
+**27:1** The Lord spoke with Moses, and says:
 
-**27:2** Speak with the sons of Israel, and say to them, Whoever vows a vow, to give the price of his person to the Lord,
+**27:2** Speak with the sons of Israel, and say to them: Whoever vows a vow, to give the price of his person to the Lord,
 
 **27:3** the price of a male, from twenty years old to sixty years old, his price shall be fifty didrachms of silver, by the shekel of holiness;
 

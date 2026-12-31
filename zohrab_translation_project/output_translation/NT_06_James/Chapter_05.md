@@ -5,14 +5,14 @@
 **5:1** Now then, you rich, weep and lament over the miseries that are to come upon you.
 **5:2** For your riches have come to nothing, and your clothes are food for moths;
 **5:3** and your silver and gold are rust-eaten, and their rust shall be to you for a witness, and shall eat your flesh; as fire you have stored it up for the last days.
-**5:4** Look, the wages of the labourers who work your fields are with you; he who was wronged by you cries out, and the complaint of the reapers has come to the ears of the Lord of hosts.
+**5:4** Behold, the wages of the labourers who work your fields are with you; he who was wronged by you cries out, and the complaint of the reapers has come to the ears of the Lord of powers.
 **5:5** You lived softly on the earth, and took your pleasure; you fed your hearts as for a day of slaughter.
 **5:6** You wronged, you killed the righteous one, who did not stand against you.
-**5:7** Be long-suffering, my brothers, until the coming of the Lord. Look, the labourer with long-suffering waits for the precious fruit of the earth, until he receives the early and the late.
+**5:7** Be long-suffering, my brothers, until the coming of the Lord. Behold, the labourer with long-suffering waits for the precious fruit of the earth, until he receives the early and the late.
 **5:8** Be long-suffering, you too, make your hearts firm; for the coming of the Lord has drawn near.
-**5:9** Do not grieve one another, brothers, that you may not be judged; look, the Judge stands at the doors.
+**5:9** Do not grieve one another, brothers, that you may not be judged; behold, the Judge stands at the doors.
 **5:10** Take as an example, brothers, of sufferings and of long-suffering, the prophets who spoke in the name of the Lord.
-**5:11** Look, we call blessed those who bear with patience. You have heard of the patience of Job, and have seen the end of the Lord; for the Lord is very compassionate, and merciful.
+**5:11** Behold, we call blessed those who bear with patience. You have heard of the patience of Job, and have seen the end of the Lord; for the Lord is very compassionate, and merciful.
 **5:12** Before everything, my brothers, do not swear, not by heaven, not by the earth, not by any other oath; but let your yes be yes, and your no, no; that you may not fall into some hypocrisy.
 **5:13** If one of you is in pain, let him stand in prayer; if one is glad, let him say a psalm.
 **5:14** If one of you is sick, let them call the elders of the assembly; and let them make prayers over him, let them anoint him with oil in the name of the Lord;

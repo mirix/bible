@@ -10,7 +10,7 @@
 **5:6** The young men stood up, and wrapped him up, and carried him away, and buried him.
 **5:7** And it came to be, when about three hours had passed, that his wife, who did not know what had happened, came in.
 **5:8** Peter answered her, and says to her: Tell me, did you sell the field for so much? And she says: Yes, for so much.
-**5:9** And Peter says to her: Why is it that you agreed to test the Spirit of the Lord? Look, the feet of those who buried your husband are at the door, and they will carry you out too.
+**5:9** And Peter says to her: Why is it that you agreed to test the Spirit of the Lord? Behold, the feet of those who buried your husband are at the door, and they will carry you out too.
 **5:10** And she fell there at his feet, and breathed out her soul. The young men came in, found her dead, and carried her out, and buried her beside her husband.
 **5:11** And great fear came upon all the assembly, and upon all who heard this.
 **5:12** And by the hands of the apostles many signs and wonders came to be among the people; and they were all with one mind in Solomon's porch.
@@ -25,20 +25,20 @@
 **5:21** And when they heard it, they went into the temple at dawn, and taught. The high priest came, and those with him; they called together the council, and all the elders of the sons of Israel, and sent to the prison to bring them.
 **5:22** And when the attendants came, they did not find them in the prison; they turned back again, and told it,
 **5:23** and say: We found the prison shut with all care, and the guards standing at the door. We opened it, and found no one inside.
-**5:24** When the chiefs of the temple and the chief priests heard these words, they were perplexed about them, what this might come to.
-**5:25** And someone came, and told them: Look, the men whom you put in the prison stand in the temple, and teach the people.
+**5:24** When the chiefs of the temple and the high priests heard these words, they were perplexed about them, what this might come to.
+**5:25** And someone came, and told them: Behold, the men whom you put in the prison stand in the temple, and teach the people.
 **5:26** Then the chiefs went together with the attendants, and brought them, not by force; for they feared the people, that they might be stoned.
 **5:27** And they brought them, and stood them in the council. The high priest asked them,
-**5:28** and says: Did we not command you with a command not to teach in that name? And now, see, you have filled Jerusalem with your teaching, and wish to bring upon us the blood of that man.
+**5:28** and says: Did we not command you with a command not to teach in that name? And now, behold, you have filled Jerusalem with your teaching, and wish to bring upon us the blood of that man.
 **5:29** Peter and the apostles answered, and say: One must obey God more than men.
 **5:30** The God of our fathers raised up Jesus, whom you killed, hanging him on wood.
 **5:31** God lifted him up by his right hand as Leader and Saviour, to give repentance to Israel, and forgiveness of sins.
-**5:32** And we are [his] witnesses of these words, and the Holy Spirit, whom God gave to those who obey him.
+**5:32** And we are his witnesses of these words, and the Holy Spirit, whom God gave to those who obey him.
 **5:33** And when they heard it, they boiled over, and took counsel to kill them.
 **5:34** A Pharisee rose in the midst of the council, whose name was Gamaliel, a teacher of the laws, honoured by all the people; he commanded that the men be taken outside for a little.
 **5:35** And he says to them: Men of Israel, look to yourselves about these men, what it is right to do.
 **5:36** Before these days Theudas rose, saying about himself that he was someone; and men fell to him, in number about four hundred. He was killed, and all who had joined with him were broken up, and came to nothing.
-**5:37** After him Judas the Galilean rose, in the days of the enrolment, and drew away [much] people after him; and he perished, and all who had been persuaded with him were scattered.
+**5:37** After him Judas the Galilean rose, in the days of the enrolment, and drew away much people after him; and he perished, and all who had been persuaded with him were scattered.
 **5:38** And now I say to you: Stand away from these men, and leave them alone; for if this counsel or this work is of men, it will be broken up;
 **5:39** but if it is of God, you cannot break them up; lest you be found fighting even against God. They were persuaded by him;
 **5:40** and they called the apostles, and beat them, and commanded them to speak no more in the name of Jesus, and let them go.

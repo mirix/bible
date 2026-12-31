@@ -2,15 +2,15 @@
 
 ## Translation
 
-**2:1** In the days of those times rose up Matat'i the Shmawonean, son of Yovhannēs, a priest from the sons of Yovarim, from Jerusalem; he came and settled in the strongholds of the caves, in Movdiim.
+**2:1** In the days of those times rose up Mattathias the Shmawonean, son of John, a priest from the sons of Yovarim, from Jerusalem; he came and settled in the strongholds of the caves, in Modein.
 
-**2:2** And his sons were five: Yovhannēs, who by surname is called Kaddish;
+**2:2** And his sons were five: John, who by surname is called Kaddish;
 
-**2:3** Shmawon, who is surnamed T'arssi;
+**2:3** Simon, who is surnamed T'arssi;
 
-**2:4** Yudas, who is surnamed Makabē;
+**2:4** Judas, who is surnamed Maccabaeus;
 
-**2:5** Eghiazar, who is surnamed Awaran; Yovnat'an, who was called Sap'ut'.
+**2:5** Eleazar, who is surnamed Awaran; Jonathan, who was called Sap'ut'.
 
 **2:6** And when he saw the blasphemies that were being done in Judea and in the midst of Jerusalem,
 
@@ -28,17 +28,17 @@
 
 **2:13** And what need have we at all of this life?
 
-**2:14** At that time Matat'i and the sons laid hand on their collars and tore their garments; they put on sackcloth, and entered into mourning.
+**2:14** At that time Mattathias and the sons laid hand on their collars and tore their garments; they put on sackcloth, and entered into mourning.
 
-**2:15** Then came and arrived those from the king, who were pressing and urging the rebellion; and they came to the city, to Movdiim, so that they should offer sacrifices there;
+**2:15** Then came and arrived those from the king, who were pressing and urging the rebellion; and they came to the city, to Modein, so that they should offer sacrifices there;
 
-**2:16** and many of the Israelites were with them; they came and gathered to them, and also Matat'i and the sons.
+**2:16** and many of the Israelites were with them; they came and gathered to them, and also Mattathias and the sons.
 
-**2:17** Up, then: those who had come from the king began to speak, and say to Matat'i: A glorious ruler are you, and great are you in this city; with sons and brothers are you established among these people.
+**2:17** Up, then: those who had come from the king began to speak, and say to Mattathias: A glorious ruler are you, and great are you in this city; with sons and brothers are you established among these people.
 
 **2:18** Now draw near first; do you the command of the king's will, as also all the nations have done, the men of Judea, and all who dwell in Jerusalem; and you shall be friends of the king; and you and your sons shall be honoured with gold and silver, and with royal edicts.
 
-**2:19** Matat'i gave answer with a great voice and said: If all the nations in the house of the king are hearers of the commands of the king, have rebelled and gone out, each from the laws of the fathers, and have chosen the command of the king;
+**2:19** Mattathias gave answer with a great voice and said: If all the nations in the house of the king are hearers of the commands of the king, have rebelled and gone out, each from the laws of the fathers, and have chosen the command of the king;
 
 **2:20** yet I and my sons and brothers will go according to the commandments of our fathers.
 
@@ -46,13 +46,13 @@
 
 **2:22** and to turn to the commands of a king! We do not leave the service of the fathers; we do not swerve to the right or to the left; and we do not heed the command of the king.
 
-**2:23** While his words were still in his mouth, a man from the Jews came forward in the presence of all to offer sacrifices before the idol temple, on the altar in Movdiim, according to the command of the king.
+**2:23** While his words were still in his mouth, a man from the Jews came forward in the presence of all to offer sacrifices before the idol temple, on the altar in Modein, according to the command of the king.
 
-**2:24** When Matat'i saw it, he was stirred up with the jealousy of anger; his kidneys were struck with trembling, and he was filled with wrath and anger according to the judgment of the laws. He gave spring to his foot, struck the Jew, and slew him there before the altar.
+**2:24** When Mattathias saw it, he was stirred up with the jealousy of anger; his kidneys were struck with trembling, and he was filled with wrath and anger according to the judgment of the laws. He gave spring to his foot, struck the Jew, and slew him there before the altar.
 
 **2:25** And the man also who by the royal command was urging the offering of the sacrifices he killed there; he overthrew the altar, he laid waste the idol temple;
 
-**2:26** he sought the jealousy of the laws, as P'enēēs did to Zambri, to the son of Edom.
+**2:26** he sought the jealousy of the laws, as Phinehas did to Zimri, to the son of Edom.
 
 **2:27** He began to cry with a loud voice, and to say: Up, then! Every man who sets it in his mind to seek the jealousy of the vengeance of the laws, who wishes for the establishing of the laws, let him come out after me.
 
@@ -78,19 +78,19 @@
 
 **2:38** When they heard that, they made the battle strong on the day of the sabbath, and killed of them a thousand souls, besides the people and the cattle that they drove into captivity.
 
-**2:39** When Matat'i and his brothers heard that, they took up great mourning, and were very sorrowful.
+**2:39** When Mattathias and his brothers heard that, they took up great mourning, and were very sorrowful.
 
 **2:40** They began to speak, one to the other, and say: If we all hold the manner that our brothers followed, and they did not go out to give battle with the heathen for their persons, and for our rights, then when some little time has passed they will destroy us yet more quickly than those before.
 
 **2:41** Up, then: they gathered, made a pact, took counsel with one another, and say: Every man who comes against us to the fight of battle on the days of the sabbath, let us boldly fight him; and let us not all be destroyed together, like our brothers also who had escaped in the desert.
 
-**2:42** At that time a great gathering came to them of the troops of the Asitats'ik', a mighty and warlike nation of the sons of Israel, every man of his own will a champion for the laws.
+**2:42** At that time a great gathering came to them of the troops of the Asidaeans, a mighty and warlike nation of the sons of Israel, every man of his own will a champion for the laws.
 
 **2:43** And all the fugitives from every evil came and were added to them; and it was to them a firm support of strength.
 
 **2:44** They equipped a force and completed a regiment; they made ready; they struck the sinners in the strength of their anger, and the lawless troops in the wrath of their anger; and the remnant they threw as fugitives upon the heathen.
 
-**2:45** Matat'i with his brothers and friends marched after them; he came, struck, laid waste the idol temples, overthrew the altars,
+**2:45** Mattathias with his brothers and friends marched after them; he came, struck and laid waste the idol temples, overthrew the altars,
 
 **2:46** circumcised the uncircumcised children; and he grew strong over the borders of the Israelites,
 
@@ -98,7 +98,7 @@
 
 **2:48** to visit the laws, to be avengers of them from the hands of the heathen, to blot out the lawless command of the king; and they did not let the horn of arrogance be lifted up.
 
-**2:49** When the days of Matat'i's dying drew near, he called his sons before him, and says to them: Now pride and arrogance have been made firm; and behold, the time of reproof has come, of overthrow and of pride.
+**2:49** When the days of Mattathias's dying drew near, he called his sons before him, and says to them: Now pride and arrogance have been made firm; and behold, the time of reproof has come, of overthrow and of pride.
 
 **2:50** But now, my children, come, be jealous with the jealousy of the laws; give in exchange, set your own persons in exchange for the covenants of the fathers.
 
@@ -108,17 +108,17 @@
 
 **2:53** Joseph in the time of his distress kept the commandment, and became lord over the land of the Egyptians.
 
-**2:54** P'enēēs our father, jealous, was jealous with the jealousy of righteousness, and received the covenant of the priesthood from eternity.
+**2:54** Phinehas our father, jealous, was jealous with the jealousy of righteousness, and received the covenant of the priesthood from eternity.
 
-**2:55** Yesu son of Nawē, for establishing and fulfilling the oracles of the Lord, became judge of the sons of Israel.
+**2:55** Joshua son of Nave, for establishing and fulfilling the oracles of the Lord, became judge of the sons of Israel.
 
-**2:56** K'agheb, for bearing witness in the midst of the people, became master of the inheritance.
+**2:56** Caleb, for bearing witness in the midst of the people, became master of the inheritance.
 
 **2:57** David, because of gentleness, of righteousness, of mercy, inherited the throne of the kingdom from eternity.
 
 **2:58** Elijah, because of the jealous zeal of seeking the vengeance of the laws, was taken up to heaven.
 
-**2:59** Anania, Azaria and Misayēl by their faith were saved from the fire, from the furnace.
+**2:59** Hananiah, Azariah and Mishael by their faith were saved from the fire, from the furnace.
 
 **2:60** Daniel, in the counsels of his innocence, was delivered from the mouth of the lions.
 
@@ -130,9 +130,9 @@
 
 **2:64** Grow strong, sons, be brave for the laws; for in the same you shall be glorified.
 
-**2:65** And behold Shmawon your brother: I know that he is a man of counsel; listen to him; let him be to you in the place of a father.
+**2:65** And behold Simon your brother: I know that he is a man of counsel; listen to him; let him be to you in the place of a father.
 
-**2:66** And Yuda Makabē: let him be to you commander, the general of the troops, and let him give battle with the armies.
+**2:66** And Judas Maccabaeus: let him be to you commander, the general of the troops, and let him give battle with the armies.
 
 **2:67** But you also, add to yourselves all the men who keep the pattern of the laws; be jealous, to seek the vengeance of your people.
 
@@ -140,7 +140,7 @@
 
 **2:69** He blessed them; and he himself was fulfilled, and passed over to his fathers.
 
-**2:70** And he died in the hundred and forty-eighth year; and they laid him in the tombs of his fathers in Movdiim; and all Israel mourned him with a great mourning.
+**2:70** And he died in the hundred and forty-eighth year; and they laid him in the tombs of his fathers in Modein; and all Israel mourned him with a great mourning.
 
 ## Textual & Philological Apparatus
 
@@ -152,8 +152,8 @@ The verse numbers are those printed by Zohrab, taken from the Latin Bible; the n
 - **2:8** Oskan [5598] has a slightly different form of "a man fallen from glory". The Greek has "like a man without glory".
 - **2:9** Oskan [5599]: "in its *street*"; some: "by the sword of *the enemy*", as in the Greek.
 - **2:10** Some [5600] add "is".
-- **2:14** Oskan [5601]: "Matat'i and *his* sons"; some have a different form for "put on sackcloth".
-- **2:16** Oskan [5602]: "and Matat'i and *his* sons".
+- **2:14** Oskan [5601]: "Mattathias and *his* sons"; some have a different form for "put on sackcloth".
+- **2:16** Oskan [5602]: "and Mattathias and *his* sons".
 - **2:17** Others [5603] add "are you" once more.
 - **2:18** In the base manuscript [5604] the first "and" (in "of the king; and you and your sons") was missing.
 - **2:21** In many copies [5605] "of God" (in "and the rights of God") is missing, as in the Greek.

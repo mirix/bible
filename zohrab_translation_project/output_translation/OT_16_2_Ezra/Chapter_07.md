@@ -2,7 +2,7 @@
 
 ## Translation
 
-**7:1** And after these things, in the kingdom of Artashes king of the Persians, there went up Ezra son of Sarua, son of Azaria, son of K'eghkea,
+**7:1** And after these things, in the kingdom of Artashes king of the Persians, there went up Ezra son of Sarua, son of Azariah, son of K'eghkea,
 
 **7:2** son of Seghuma, son of Sadovka, son of Ak'itovba,
 
@@ -20,7 +20,7 @@
 
 **7:9** And at the new moon, in the fifth month, Ezra came to Jerusalem; for the hand of the Lord God was with them in goodness.
 
-**7:10** And Ezra set it in his heart to seek the laws of the Lord, and to write them, and to teach Israel the commands and the judgements.
+**7:10** And Ezra set it in his heart to seek the laws of the Lord, and to write them, and to teach Israel the commands and the judgments.
 
 **7:11** And these are the matters of the command that Artashes the king gave to Ezra the priest, and scribe of the writings of the word of the laws of the Lord, and of his commands over Israel:
 
@@ -52,7 +52,7 @@
 
 **7:25** And you, Ezra, in whose hand is the wisdom of God, set up scribes and judges, that they may judge all the peoples who are on that side of the River, and teach all who do not know the laws of your God. And all who do not know,
 
-**7:26** and all who do not do according to the laws of the Lord, and according to the laws of the king, shall be handed over to judgement according to their works, whether to death, or to torments, or to fines, or to bonds.
+**7:26** and all who do not do according to the laws of the Lord, and according to the laws of the king, shall be handed over to judgment according to their works, whether to death, or to torments, or to fines, or to bonds.
 
 **7:27** Blessed is the Lord God of our fathers, who cast this into the heart of the king, and glorified the name of the Lord our God that is in Jerusalem;
 
@@ -62,7 +62,7 @@
 
 Where Zohrab numbers a verse differently, the number of Rahlfs stands in brackets. The Cambridge edition does not quote the Armenian for this book. In it b (= 19 and 108) and e₂ (= 93), often with y, are the Lucianic manuscripts; h goes with Vaticanus.
 
-- **7:1–5** The names follow the Greek of A and most: "Azaria" (Vaticanus *Zareiou*), "Ozia" (Vaticanus *Saouia*). "Samaria": so nearly all the Greek, for the Hebrew Amariah. "The first priest": with A, N and most; Vaticanus "the ancestral priest".
+- **7:1–5** The names follow the Greek of A and most: "Azariah" (Vaticanus *Zareiou*), "Ozia" (Vaticanus *Saouia*). "Samaria": so nearly all the Greek, for the Hebrew Amariah. "The first priest": with A, N and most; Vaticanus "the ancestral priest".
 - **7:6** "The king gave him all that he asked": the Greek is less smooth: "the king gave him, because the hand … upon him, in all that he sought".
 - **7:9** "**At the new moon, in the fifth month, Ezra came**": the short text of Vaticanus, A, N and two others. Most Greek copies, the Hebrew and the Syriac first say "on the first of the first month he began the going up from Babylon", as Rahlfs does. Here the Armenian keeps the shorter text, against its usual companions.
 - **7:10** "And to **write** them": the Greek "and to do it". In Armenian "write" (*grel*) and "do" (*gortsel*) can be confused.

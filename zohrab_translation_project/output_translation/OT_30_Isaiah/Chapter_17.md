@@ -6,7 +6,7 @@
 
 **17:2** abandoned for ever, for lairs of flocks and for resting-places of herds; and there shall be none to drive them off.
 
-**17:3** And there shall no more be a stronghold for Ephraim's refuge, and no more shall a kingdom stand in Damascus, and no remnants of the Syrians shall remain; for you are not better than the sons of Israel and their glory. Thus says the Lord of hosts:
+**17:3** And there shall no more be a stronghold for Ephraim's refuge, and no more shall a kingdom stand in Damascus, and no remnants of the Syrians shall remain; for you are not better than the sons of Israel and their glory. Thus says the Lord of powers:
 
 **17:4** There shall be on that day a failing of the glory of Jacob, and the abundance of his glory shall be shaken.
 
@@ -18,7 +18,7 @@
 
 **17:8** And they shall no more be trusting in temples, nor in the works of their hands that their fingers made; but they shall be trusting in the Holy One of Israel; and they shall no more look to their groves, nor to their abominations.
 
-**17:9** On that day your cities shall be abandoned, in the manner that the Amurhats'ik' and the Khewats'ik' abandoned theirs from the face of the sons of Israel; and they shall be ruins;
+**17:9** On that day your cities shall be abandoned, in the manner that the Amorites and the Hivites abandoned theirs from the face of the sons of Israel; and they shall be ruins;
 
 **17:10** because you forsook God your Saviour, and did not remember the Lord your helper. Therefore you shall plant a faithless plant, and a faithless seed.
 

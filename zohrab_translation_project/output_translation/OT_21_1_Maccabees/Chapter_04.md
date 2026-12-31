@@ -10,13 +10,13 @@
 
 **4:12** And the foreigners lifted up their eyes, and saw that they were coming in a rush against them,
 
-**4:13** and they went out before the regiment to battle. On Yuda's side they sounded the trumpet;
+**4:13** and they went out before the regiment to battle. On Judas's side they sounded the trumpet;
 
 **4:14** they gathered into one place, they rushed upon them; they set hand to the work, they turned them to flight.
 
-**4:15** Many they destroyed on the spot; many they made fugitives over the face of the plain, who fell by the edge of their sword, as far as the borders of Gaziron, to the parts of the Edomites, and to Azovt, and to Yamena; and there fell on that day wounded about three thousand men.
+**4:15** Many they destroyed on the spot; many they made fugitives over the face of the plain, who fell by the edge of their sword, as far as the borders of Gaziron, to the parts of the Edomites, and to Azotus, and to Yamena; and there fell on that day wounded about three thousand men.
 
-**4:16** And Yuda returned with the troops; when he came and arrived at the place of the battle,
+**4:16** And Judas returned with the troops; when he came and arrived at the place of the battle,
 
 **4:17** he began to speak with the troops, and says: Do not cast your eyes at all upon the spoil, upon the stripping of the fallen corpses;
 
@@ -26,25 +26,25 @@
 
 **4:20** And they knew that they had been given over to defeat; they began to throw fire into the camp; and the smoke that was piled up was a sign of the deed that had been done.
 
-**4:21** When these saw that, they hesitated; and above all when they looked at the regiment of Yuda, how it stood drawn up in readiness for the fight of battle.
+**4:21** When these saw that, they hesitated; and above all when they looked at the regiment of Judas, how it stood drawn up in readiness for the fight of battle.
 
 **4:22** They gave spring to the foot, and went as fugitives to the land of the Philistines.
 
-**4:23** And Yuda returned to the place of the battle, to the stripping and plundering of the spoil of the fallen corpses; and he took from their camp gold and silver, precious garments, red, blue, purple of the sea, great riches.
+**4:23** And Judas returned to the place of the battle, to the stripping and plundering of the spoil of the fallen corpses; and he took from their camp gold and silver, precious garments, red, blue, purple of the sea, great riches.
 
 **4:24** And when they returned from there, they began with thanksgiving to bless the Lord to heaven, and to say: For he is good, for his mercy is for ever.
 
 **4:25** And it became a great salvation upon Israel on this day.
 
-**4:26** And as many of the foreigners as were saved from there came and told Liwsia the whole deed that had been done.
+**4:26** And as many of the foreigners as were saved from there came and told Lysias the whole deed that had been done.
 
-**4:27** When Liwsia heard it, he was sorrowful; he bent down, he fell upon his face; for the wishes had not been fulfilled as he had planned against the Israelites; and as the king had given him command, that was not fulfilled.
+**4:27** When Lysias heard it, he was sorrowful; he bent down, he fell upon his face; for the wishes had not been fulfilled as he had planned against the Israelites; and as the king had given him command, that was not fulfilled.
 
 **4:28** At the coming of the next year he picked out a force, he made up cavalry: about six thousand footmen, five thousand mounted men in full armour, to come and arrive and take the land of Judea as spoil.
 
-**4:29** They came, arrived, and drew up in the parts of Bet'sovra. Yuda went out to meet them with eleven thousand men.
+**4:29** They came, arrived, and drew up in the parts of Bethsur. Judas went out to meet them with eleven thousand men.
 
-**4:30** And when they saw the regiment thick and mighty, they began to stand in prayer, to bless God, and say: Lord God, you are he who broke the strength of the rush of the mighty one by the hand of your servant David, and gave the camps of the foreigners into the hands of Yovnat'an son of Shawugh.
+**4:30** And when they saw the regiment thick and mighty, they began to stand in prayer, to bless God, and say: Lord God, you are he who broke the strength of the rush of the mighty one by the hand of your servant David, and gave the camps of the foreigners into the hands of Jonathan son of Shawugh.
 
 **4:31** Now break the strength of these troops by the hands of Israel; let their strength be quenched, with their horses and troops.
 
@@ -52,13 +52,13 @@
 
 **4:33** Overthrow them, throw them down by the sword of those who love you; and let those who know your name bless you with blessings.
 
-**4:34** And they struck one another face to face; and there fell at that time, of the regiment of Liwsia, five thousand mounted men before them.
+**4:34** And they struck one another face to face; and there fell at that time, of the regiment of Lysias, five thousand mounted men before them.
 
-**4:35** And when Liwsia saw the defeat of his regiment, and the victory of the bravery of the regiment of Yuda, and how they were ready to live and to die for the name of a brave victory, he departed, set out and went to the parts of the Antiochians. Again he assembled forces there, to equip and make ready, to march back into the parts of Judea.
+**4:35** And when Lysias saw the defeat of his regiment, and the victory of the bravery of the regiment of Judas, and how they were ready to live and to die for the name of a brave victory, he departed, set out and went to the parts of the Antiochians. Again he assembled forces there, to equip and make ready, to march back into the parts of Judea.
 
-**4:36** Yuda with the brothers began to speak with the people, and says: Behold, our enemies have been broken under our feet; come, let us go, let us cleanse the sanctuaries, let us cleanse the temple, to make a dedication in it.
+**4:36** Judas with the brothers began to speak with the people, and says: Behold, our enemies have been broken under our feet; come, let us go, let us cleanse the sanctuaries, let us cleanse the temple, to make a dedication in it.
 
-**4:37** All the assemblies gathered, they came and arrived at the mountain Sion;
+**4:37** All the assemblies gathered, they came and arrived at the mountain Zion;
 
 **4:38** they saw the sanctuaries laid waste, and the altar polluted, the doors burned, thicket upon thicket grown up in the courts, as in a forest, or as on one or another of the mountains; the basins laid waste, and the curtain-rods marred.
 
@@ -66,7 +66,7 @@
 
 **4:40** they rolled on the ground; they sounded trumpet signals, they cried to heaven.
 
-**4:41** At that time Yuda gave command; he set apart troops against the citadel, to besiege it, so that he might cleanse the sanctuaries.
+**4:41** At that time Judas gave command; he set apart troops against the citadel, to besiege it, so that he might cleanse the sanctuaries.
 
 **4:42** And he chose priests without blemish, doers of the will of the laws;
 
@@ -102,11 +102,11 @@
 
 **4:58** And there was very great joy over the people; and the reproach of the heathen was wiped out from them.
 
-**4:59** And Yuda with the brothers, and all the assembly of the Israelites, established that these days of the dedication of the altar should always stand at their time, from year to year, at the head of the yearly days, eight days, on the twenty-fifth of the ninth month, with joy and gladness.
+**4:59** And Judas with the brothers, and all the assembly of the Israelites, established that these days of the dedication of the altar should always stand at their time, from year to year, at the head of the yearly days, eight days, on the twenty-fifth of the ninth month, with joy and gladness.
 
-**4:60** And they built at that time the mountain Sion round about, with walls raised high, and with fortified towers, lest the heathen should come and trample them, as they did the first time.
+**4:60** And they built at that time the mountain Zion round about, with walls raised high, and with fortified towers, lest the heathen should come and trample them, as they did the first time.
 
-**4:61** And he left a force over it, as a guard for it; and he fortified it, to close in Bet'sura, that it might be a stronghold of the troops on the side of the Edomites.
+**4:61** And he left a force over it, as a guard for it; and he fortified it, to close in Bethsur, that it might be a stronghold of the troops on the side of the Edomites.
 
 ## Textual & Philological Apparatus
 

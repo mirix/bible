@@ -4,7 +4,7 @@
 
 **24:1** Behold, the Lord shall ruin the inhabited world, and lay it waste, and overturn its floor, and scatter those who dwell in it.
 
-**24:2** And the people shall be like the priest, and the servant like the master, and the maid like the mistress; and the buyer shall be like the seller, and the lender like the borrower, and the debtor like the creditor.
+**24:2** And the people shall be like the priest, and the servant like the master, and the maidservant like the mistress; and the buyer shall be like the seller, and the lender like the borrower, and the debtor like the creditor.
 
 **24:3** With ruin the earth shall be ruined※, and with plunder the earth shall be plundered; for the mouth of the Lord has spoken this.
 
@@ -26,7 +26,7 @@
 
 **24:12** Cities shall be left as ruins, and the palaces that remain shall perish.
 
-**24:13** All this shall be on the earth, in the midst of the nations. As when someone gleans an olive tree, so shall they glean them; and if the vintage ceases,
+**24:13** All this shall be on the earth, in the midst of the heathen. As when someone gleans an olive tree, so shall they glean them; and if the vintage ceases,
 
 **24:14** they shall cry out with a loud voice. But those who remain on the earth shall be glad together in the glory of the Lord, and the waters of the sea shall be troubled.
 
@@ -46,7 +46,7 @@
 
 **24:22** And they shall gather its assemblies into bonds, and shut them up in strongholds; and after many generations there shall be a visitation of them.
 
-**24:23** And the brick shall melt, and the wall shall fall; for the Lord shall reign in Mount Sion and in Jerusalem, and before the elders he shall be glorified.
+**24:23** And the brick shall melt, and the wall shall fall; for the Lord shall reign in Mount Zion and in Jerusalem, and before the elders he shall be glorified.
 
 ## Textual & Philological Apparatus
 
@@ -68,5 +68,5 @@
 - **24:20** [9844] Oskan, with one copy, has a different word for "and staggering", which seems corrupt.
 - **24:21** "And it shall be on that day" and "who are upon the earth": the hexaplaric copy marks both as additions from the Hebrew. Zohrab has no sign. "Host": the Greek and Armenian word means "ornament".
 - **24:22** [9845] Some: "after many *times*".
-- **24:23** "*Mount* Sion": "mount" is under the asterisk in the hexaplaric copy; unmarked in Zohrab.
+- **24:23** "*Mount* Zion": "mount" is under the asterisk in the hexaplaric copy; unmarked in Zohrab.
 - **Scan:** pp. 504 (right column) and 505 (left) read. The digital text agrees with them.

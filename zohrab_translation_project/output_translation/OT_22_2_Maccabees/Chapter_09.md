@@ -2,9 +2,9 @@
 
 ## Translation
 
-**9:1** In those times it happened that Antiok'os turned back with great dishonour from the parts of the Persians. For he had gone to the city, into their very nest; he planned to lay hand on the treasury; and he was striving, if he could manage it, to lay waste the city itself. When the troops of the city perceived that, all together they ran to their arms; and him who had gone up against them with great violence they were driving off from themselves unworthily, with head bowed.
+**9:1** In those times it happened that Antiochus turned back with great dishonour from the parts of the Persians. For he had gone to the city, into their very nest; he planned to lay hand on the treasury; and he was striving, if he could manage it, to lay waste the city itself. When the troops of the city perceived that, all together they ran to their arms; and him who had gone up against them with great violence they were driving off from themselves unworthily, with head bowed.
 
-**9:2** When Antiok'os was setting out, was moving and going away full of shame from the parts of the Persians, he was coming to the parts of Ekbatana; what sufferings had passed over him was becoming known to him.
+**9:2** When Antiochus was setting out, was moving and going away full of shame from the parts of the Persians, he was coming to the parts of Ekbatana; what sufferings had passed over him was becoming known to him.
 
 **9:3** He was bringing to mind the insolence of the citizens who had turned him to flight.
 
@@ -24,7 +24,7 @@
 
 **9:11** At that place he began to break off from that proud, arrogant hardness, and was coming down into his own mind at the tortures of God, struck by pain after pain of his inflamed body;
 
-**9:12** for he himself could not endure that rotten smell. He began to speak thus: "It is right and fitting to be obedient to the Lord God, and in this mortal body not to lift oneself up after the pattern of the likeness of God."
+**9:12** for he himself could not endure that rotten smell. He began to speak thus: It is right and fitting to be obedient to the Lord God, and in this mortal body not to lift oneself up after the pattern of the likeness of God.
 
 **9:13** He was begging, he was setting vows before him who would not have mercy on him:
 
@@ -32,13 +32,13 @@
 
 **9:15** the Hebrews, whom he was threatening not to make worthy of shrouds nor of burial, but with their women and children to make them food of birds, broken by wild beasts, them to set, by writing, by deeds, as his fellow citizens, equals of the Athenians;
 
-**9:16** and the holy temple, which before he was threatening to leave plundered and robbed, "I will adorn with beautiful offerings"; and the ornament and the vessels of the temple that had before been carried away from there, to give back many times over; and to supply from the royal house the orders of the income needed for the sacrifices;
+**9:16** and the holy temple, which before he was threatening to leave plundered and robbed: I will adorn with beautiful offerings; and the ornament and the vessels of the temple that had before been carried away from there, to give back many times over; and to supply from the royal house the orders of the income needed for the sacrifices;
 
 **9:17** and on top of all this, even to become a Hebrew, and to come to every inhabited place and to tell the power of the greatnesses of God.
 
 **9:18** When there was no way for the pains to cease, for the punishment from the Lord had come upon him by a just judgment; when he had no more expectation of his living from then on, he was making letters to the Hebrews with great humility, after this pattern:
 
-**9:19** "To the kindly Hebrews, to companions, brothers, fellow citizens, many greetings.
+**9:19** To the kindly Hebrews, to companions, brothers, fellow citizens, many greetings.
 
 **9:20** I have much thanks toward God on your account.
 
@@ -50,21 +50,21 @@
 
 **9:24** so that if any suffering should pass over him, or any hard report should come, they should know for whom the place is kept, and to whom it is entrusted, and should not be troubled.
 
-**9:25** And leaving this, I looked round about us, at those near our kingdom, and how those round about us were looking at us with the eye. I have made known my son Antiok'os in the place of my kingdom; whom many times indeed, when I was setting out and going, was going to the upper parts, I was going having entrusted and given into the hand of many of you. But I wrote to him also according to this copy, which I wrote to you below.
+**9:25** And leaving this, I looked round about us, at those near our kingdom, and how those round about us were looking at us with the eye. I have made known my son Antiochus in the place of my kingdom; whom many times indeed, when I was setting out and going, was going to the upper parts, I was going having entrusted and given into the hand of many of you. But I wrote to him also according to this copy, which I wrote to you below.
 
 **9:26** Now I beg you, to remember the benefits of the common good things; and, love and benefit to each one, to keep the agreement of unity with me, and with my son.
 
-**9:27** For this I know, confirmed and believing, that he will come still more kindly and more humanely to you, looking after my manners."
+**9:27** For this I know, confirmed and believing, that he will come still more kindly and more humanely to you, looking after my manners.
 
 **9:28** And the slaughterer of men, the lawless blasphemer, fallen in this manner, ruined, was perishing; in the mountains of strangers, with the very evil tortures that he made pass over others, he was being cut off from life.
 
-**9:29** But P'ilippos, his foster brother, who had taken up and was carrying his body, being afraid of the son, was a fugitive to Ptghomēos, to the land of the Egyptians, by a detour.
+**9:29** But Philip, his foster brother, who had taken up and was carrying his body, being afraid of the son, was a fugitive to Ptolemy, to the land of the Egyptians, by a detour.
 
 ## Textual & Philological Apparatus
 
 The verse numbers are those printed by Zohrab, taken from the Latin Bible; the number of Rahlfs stands in brackets where it differs. "The Greek" is Rahlfs' text; other Greek copies are quoted from the CATSS file of the Göttingen edition: A = Alexandrinus, V = Venetus, L and l = the "Lucianic" groups, q = a further group. For this book that edition also cites the Armenian. The Armenian is free and full, and often gives two or three words for one; only the differences that change the sense are noted.
 
-- **9:1–2** What is verse 1 here is Greek 9:1 and 9:2; verse 2 is Greek 9:3. The Greek names the city, "the so-called Persepolis". Others [6224]: "Antiok'os with great" or "*with great shames*, from the parts"; some: "for he had gone to *their* city … the troops … had *run up* against". "Their very nest" is perhaps a corruption: "of the (temple) *foundation*".
+- **9:1–2** What is verse 1 here is Greek 9:1 and 9:2; verse 2 is Greek 9:3. The Greek names the city, "the so-called Persepolis". Others [6224]: "Antiochus with great" or "*with great shames*, from the parts"; some: "for he had gone to *their* city … the troops … had *run up* against". "Their very nest" is perhaps a corruption: "of the (temple) *foundation*".
 - **9:2** In the Greek the news is of Nikanor and of Timothy's men.
 - **9:3** Many [6225]: "he was *also* bringing to mind".
 - **9:4** Some [6226]: "*also* bringing to mind (against) those of Jerusalem". In the margin, and in some copies of the text: "*and*, his mind set on the road, *this he was bringing* to mind, *that some judgments from heaven were going* (with him)", without the negations; some: "that no judgments *were helping*". The Greek: "the judgment of heaven already going with him".

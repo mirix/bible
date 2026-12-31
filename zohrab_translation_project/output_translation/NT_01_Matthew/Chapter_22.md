@@ -8,15 +8,15 @@
 **22:4** Again he sent other servants, and says: Say to those invited: Behold, I have prepared my meal; my oxen and fatlings are slain, and everything is ready; come to the wedding.
 **22:5** And they made light of it, went away, one to his field, and one to his trade;
 **22:6** and others seized his servants, insulted them, and killed them.
-**22:7** But the king, [when he heard it,] was angry, and sent his armies, and destroyed those murderers, and burned their city.
+**22:7** But the king, when he heard it, was angry, and sent his armies, and destroyed those murderers, and burned their city.
 **22:8** Then he says to his servants: The wedding is ready, and those invited were not worthy.
 **22:9** Now go to the outlets of the roads, and as many as you find, call to the wedding.
-**22:10** And the servants went out to the roads, gathered all whom they found, the evil and the good; and the wedding was filled with guests.
-**22:11** And the king came in to look upon the guests, saw there a man who was not clothed in a wedding garment;
+**22:10** And the servants went out to the roads and gathered all whom they found, the evil and the good; and the wedding was filled with guests.
+**22:11** And the king came in to look upon the guests and saw there a man who was not clothed in a wedding garment;
 **22:12** and he says to him: Friend, how did you enter here, since you had no wedding garment? And he was struck dumb.
 **22:13** Then the king says to the attendants: Bind his feet and hands, and cast him out into the outer darkness; there shall be weeping and gnashing of teeth.
 **22:14** For many are called, and few chosen.
-**22:15** Then the Pharisees went, took counsel about him, how they might lay a snare for him with words.
+**22:15** Then the Pharisees went and took counsel about him, how they might lay a snare for him with words.
 **22:16** And they send to him their disciples with the Herodians, and say: Teacher, we know that you are true, and teach the way of God in truth, and you care for no one, and do not look at the face of man.
 **22:17** Now tell us, how does it seem to you: ought one to give tribute to Caesar, or not?
 **22:18** Jesus knew their craftiness, and says: Why do you tempt me, hypocrites?
@@ -45,7 +45,7 @@
 **22:41** And when the Pharisees were gathered, Jesus asked them, and says:
 **22:42** How does it seem to you about the Christ? Whose son is he? They say to him: David's.
 **22:43** Jesus says to them: Then how does David in the Spirit call him Lord, and say:
-**22:44** The Lord said to my Lord: Sit at my right hand, until I put your enemies [as a footstool] under your feet?
+**22:44** The Lord said to my Lord: Sit at my right hand, until I put your enemies as a footstool under your feet?
 **22:45** Now if David calls him Lord, how is he his son?
 **22:46** And no one could give him one word of answer; nor did anyone from that day dare to ask him anything.
 

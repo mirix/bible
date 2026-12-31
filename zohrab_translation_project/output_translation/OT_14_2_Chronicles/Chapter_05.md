@@ -20,13 +20,13 @@
 
 **5:9** And the poles held it round about, and the heads of the poles looked from the holy place toward the front of the dabir, and did not appear outside; and they have been there to this day.
 
-**5:10** And there was nothing in the ark but the two tablets that Moses put there at K'oreb, which the Lord covenanted with the sons of Israel when they came out of the land of Egypt.
+**5:10** And there was nothing in the ark but the two tablets that Moses put there at Horeb, which the Lord covenanted with the sons of Israel when they came out of the land of Egypt.
 
 **5:11** And it came to pass, when the priests came out of the holy place (for all the priests who were found there were hallowed; and the ministers were not set in order day by day),
 
 **5:12** the Levites, the psalm singers, all of them, of the sons of Asaph, and of Eman, and of Idit'um, and of their sons, and of their brothers, clothed in robes of fine linen, with harps and lyres and pipes, stood on the east side of the altar; and with them a hundred and twenty priests, blowing trumpets.
 
-**5:13** And there was one voice together in blowing the trumpets, and in singing the psalms, and in lifting up their voices as one, saying, Give thanks and bless the Lord! And they raised their voices with trumpets, and with cymbals, and with the instruments of song; and they said, Give thanks to the Lord, for he is good; for his mercy is for ever. And the house was filled with the cloud of the glory of the Lord;
+**5:13** And there was one voice together in blowing the trumpets, and in singing the psalms, and in lifting up their voices as one, saying: Give thanks and bless the Lord! And they raised their voices with trumpets, and with cymbals, and with the instruments of song; and they said: Give thanks to the Lord, for he is good; for his mercy is for ever. And the house was filled with the cloud of the glory of the Lord;
 
 **5:14** and the priests were not able to stand to serve because of the cloud, for the glory of the Lord filled the house of God.
 

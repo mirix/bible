@@ -16,17 +16,17 @@
 
 **40:6** Joseph went in to them in the morning, and saw them; and they were troubled.
 
-**40:7** He asked Pharaoh's eunuchs who were with him in the prison there with his lord, and says, Why are your faces sad today?
+**40:7** He asked Pharaoh's eunuchs who were with him in the prison there with his lord, and says: Why are your faces sad today?
 
-**40:8** And they say to him, We saw a dream, and there is no one who interprets it. And Joseph says to them, Is not their interpretation in God's hands? Tell me.
+**40:8** And they say to him: We saw a dream, and there is no one who interprets it. And Joseph says to them: Is not their interpretation in God's hands? Tell me.
 
-**40:9** And the chief cupbearer told his dream to Joseph, and says, It seemed to me in my vision, there was a vine before me;
+**40:9** And the chief cupbearer told his dream to Joseph, and says: It seemed to me in my vision, there was a vine before me;
 
 **40:10** and on the vine three shoots, exceedingly green; and it had three ripe clusters, clusters of grapes.
 
 **40:11** And Pharaoh's cup was in my hand. I was taking the grapes and pressing them into the cup ※ of Pharaoh, and giving the cup into Pharaoh's hands.
 
-**40:12** And Joseph says to him, This is its interpretation. The three shoots are three days.
+**40:12** And Joseph says to him: This is its interpretation. The three shoots are three days.
 
 **40:13** Yet three days, and Pharaoh will remember your office, and will set you again in the same place of chief cupbearer; and you will give Pharaoh's cup into his hands, according to your former office, as you were chief cupbearer.
 
@@ -34,11 +34,11 @@
 
 **40:15** For by stealing they stole me from the land of the Hebrews; and here I have done nothing, and they threw me into the house of this pit.
 
-**40:16** When the provisioner saw that he interpreted rightly, he says to Joseph, I too was seeing in a dream; it seemed to me that I had three trays of fine meal on my head.
+**40:16** When the provisioner saw that he interpreted rightly, he says to Joseph: I too was seeing in a dream; it seemed to me that I had three trays of fine meal on my head.
 
 **40:17** And in the upper tray was of everything that king Pharaoh ate, the work of provisioners; and birds were eating it from the tray that was on my head.
 
-**40:18** Joseph answered, and says to him, This is its interpretation: the three trays are three days.
+**40:18** Joseph answered, and says to him: This is its interpretation: the three trays are three days.
 
 **40:19** After three days Pharaoh will take your head from you, and will hang you on a tree; and the birds of heaven will eat your flesh from you.
 

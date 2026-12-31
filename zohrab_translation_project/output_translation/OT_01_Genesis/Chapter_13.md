@@ -16,9 +16,9 @@
 
 **13:7** And there was fighting among the shepherds of Abram's flocks and among the shepherds of Lot's flocks. And the Canaanites and the Perizzites were then dwelling in the land.
 
-**13:8** Abram says to Lot, Let there be no quarrel between me and you, and between my shepherds and your shepherds; for we are men who are brothers.
+**13:8** Abram says to Lot: Let there be no quarrel between me and you, and between my shepherds and your shepherds; for we are men who are brothers.
 
-**13:9** See, is not all the land before you? Part from me. If you go to the left, I to the right; if you go to the right, I to the left.
+**13:9** Behold, is not all the land before you? Part from me. If you go to the left, I to the right; if you go to the right, I to the left.
 
 **13:10** Lot lifted up his eyes, and saw all the regions of the Jordan, that it was all watered; before God had destroyed Sodom and Gomorrah, it was like the garden of God, and like the land of the Egyptians, as far as the coming to Zoora.
 
@@ -28,7 +28,7 @@
 
 **13:13** And the men of the Sodomites were evil and sinful before God, exceedingly.
 
-**13:14** And God says to Abram, after Lot's parting from him, Look with your eyes, and see from that place in which you are, toward the north and the south, from the east and to the sea.
+**13:14** And God says to Abram, after Lot's parting from him: Look with your eyes, and see from that place in which you are, toward the north and the south, from the east and to the sea.
 
 **13:15** For all the land that you see, I will give it to you and to your offspring for ever.
 

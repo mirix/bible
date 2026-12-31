@@ -6,27 +6,27 @@
 
 **32:1** And Jacob went on his way. And looking he saw the camp of God encamped; and angels of God met him.
 
-**32:2** And Jacob says, when he saw them, This is the camp of God. And he called the name of that place Camps.
+**32:2** And Jacob says, when he saw them: This is the camp of God. And he called the name of that place Camps.
 
 **32:3** And Jacob sent messengers before him to Esau his brother, to the land in Seir, to the country of Edom.
 
-**32:4** He gave them orders and says, Thus you shall say to my lord Esau: Thus says your servant Jacob. I lived with Laban, and lingered until now.
+**32:4** He gave them orders and says: Thus you shall say to my lord Esau: Thus says your servant Jacob. I lived with Laban, and lingered until now.
 
 **32:5** And I came to have oxen and sheep and donkeys, manservants and maidservants; and I have sent to tell my lord Esau, that your servant may find grace before you.
 
-**32:6** And the messengers returned to Jacob; they say, We went to Esau your brother; and he is coming to meet you, and four hundred men with him.
+**32:6** And the messengers returned to Jacob; they say: We went to Esau your brother; and he is coming to meet you, and four hundred men with him.
 
 **32:7** Jacob was struck with fear, and was at a loss; and he divided the people that was with him, and the oxen, and the sheep, and the camels, into two camps.
 
-**32:8** And Jacob says, If Esau comes to the first camp and strikes it, the second camp will be saved.
+**32:8** And Jacob says: If Esau comes to the first camp and strikes it, the second camp will be saved.
 
-**32:9** And Jacob says, God of my father Abraham, and God of my father Isaac, Lord, who said to me, Go to the land of your birth, and I will do you good:
+**32:9** And Jacob says: God of my father Abraham, and God of my father Isaac, Lord, who said to me: Go to the land of your birth, and I will do you good:
 
-**32:10** I am not sufficient for all the righteousness and the truth that you have done with your servant; for staff in hand I passed over this Jordan, and now, see, I have become two camps.
+**32:10** I am not sufficient for all the righteousness and the truth that you have done with your servant; for staff in hand I passed over this Jordan, and now, behold, I have become two camps.
 
 **32:11** And now save me from the hands of my brother Esau; for I am struck with fear of him, lest he come and strike me, mother upon child.
 
-**32:12** And you said, I will do you good, and I will make your offspring like the sand of the sea, which shall not be numbered for multitude.
+**32:12** And you said: I will do you good, and I will make your offspring like the sand of the sea, which shall not be numbered for multitude.
 
 **32:13** And he slept there that night. And he took, of what he was bringing in his hand, gifts, and sent them to Esau his brother:
 
@@ -34,15 +34,15 @@
 
 **32:15** thirty camels that had borne, with their colts, forty cows, ten bulls, twenty donkeys, and ten foals.
 
-**32:16** And he gave them into the hands of his servants, flock by flock apart. And he says to his servants, Go on before me, and lead them at a distance from one another, flock from flock.
+**32:16** And he gave them into the hands of his servants, flock by flock apart. And he says to his servants: Go on before me, and lead them at a distance from one another, flock from flock.
 
-**32:17** He ordered the first and says, If Esau my brother meets you, and asks, Whose are you, and where are you going, and whose is that which goes before you?
+**32:17** He ordered the first and says: If Esau my brother meets you, and asks: Whose are you, and where are you going, and whose is that which goes before you?
 
-**32:18** then you shall say, They are gifts of your servant Jacob, which he has sent to his lord Esau; and he himself comes after us.
+**32:18** then you shall say: They are gifts of your servant Jacob, which he has sent to his lord Esau; and he himself comes after us.
 
-**32:19** He gave orders to the first and the second and the third; and to all who were going ahead behind the flocks he was saying, According to this word you shall speak with Esau, when you find him.
+**32:19** He gave orders to the first and the second and the third; and to all who were going ahead behind the flocks he was saying: According to this word you shall speak with Esau, when you find him.
 
-**32:20** And you shall say, See, your servant Jacob is coming after us. For he said, I will bring down his face with the gifts that go before; and then I will see his face; perhaps he will show honour to my face.
+**32:20** And you shall say: Behold, your servant Jacob is coming after us. For he said: I will bring down his face with the gifts that go before; and then I will see his face; perhaps he will show honour to my face.
 
 **32:21** And the presents were going on before him; and he slept that night there in the camp.
 
@@ -54,13 +54,13 @@
 
 **32:25** And when he saw that he was not overcoming him, he caught hold of the sinew of his thigh, and numbed the sinew of Jacob's thigh as he struggled with him.
 
-**32:26** And he says to him, Let me go, for it is dawn. And he says, I will not let you go unless you bless me.
+**32:26** And he says to him: Let me go, for it is dawn. And he says: I will not let you go unless you bless me.
 
-**32:27** And he says to him, What is your name? And he says to him, Jacob.
+**32:27** And he says to him: What is your name? And he says to him: Jacob.
 
-**32:28** And he says to him, From now on they shall not call your name Jacob, but Israel shall be your name; for you have held out with God, and with men you shall be mighty.
+**32:28** And he says to him: From now on they shall not call your name Jacob, but Israel shall be your name; for you have held out with God, and with men you shall be mighty.
 
-**32:29** Jacob asked, and says, Tell me your name. And he says, Why do you ask about my name? And he blessed him there.
+**32:29** Jacob asked, and says: Tell me your name. And he says: Why do you ask about my name? And he blessed him there.
 
 **32:30** And Jacob called the name of that place Vision of God; for I saw God face to face, and my soul was saved.
 

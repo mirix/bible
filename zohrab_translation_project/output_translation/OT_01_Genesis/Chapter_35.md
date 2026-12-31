@@ -2,9 +2,9 @@
 
 ## Translation
 
-**35:1** And God says to Jacob, Rise, pass on to the place, to Bethel, and there you shall dwell; and there you shall make an altar to God, who appeared to you when you were fleeing from the face of Esau your brother.
+**35:1** And God says to Jacob: Rise, pass on to the place, to Bethel, and there you shall dwell; and there you shall make an altar to God, who appeared to you when you were fleeing from the face of Esau your brother.
 
-**35:2** And Jacob says to his household, and to all who were with him, Take away the foreign gods that are with you from your midst, and cleanse yourselves, and change your robes.
+**35:2** And Jacob says to his household, and to all who were with him: Take away the foreign gods that are with you from your midst, and cleanse yourselves, and change your robes.
 
 **35:3** And let us rise and go up to Bethel, and make an altar there to God, who heard me on the day of affliction, who was with me, and saved me on the way that I went.
 
@@ -20,9 +20,9 @@
 
 **35:9** And God appeared to Jacob while he was there in Luz, when he came from Mesopotamia of the Syrians. And God blessed him.
 
-**35:10** And God says to him, Your name is Jacob; it shall no longer be called Jacob, but Israel shall be your name. And he called his name Israel.
+**35:10** And God says to him: Your name is Jacob; it shall no longer be called Jacob, but Israel shall be your name. And he called his name Israel.
 
-**35:11** And God says to him, I am your God, sufficient. Increase and multiply; nations and peoples of nations shall be from you, and kings shall come out of your loins.
+**35:11** And God says to him: I am your God, sufficient. Increase and multiply; nations and peoples of nations shall be from you, and kings shall come out of your loins.
 
 **35:12** And this land that I gave to Abraham and Isaac, to you I will give it, yours it shall be; and to your offspring after you I will give this land.
 
@@ -34,7 +34,7 @@
 
 **35:16** And he set out from Bethel. And it came to be, when he drew near to Chabratha, a land at the entering of Ephratha, that Rachel gave birth.
 
-**35:17** And she had a hard labour in the birth. And it came to be, as she was in pain in the birth, the midwife says to her, Take heart, for this one also is a son for you.
+**35:17** And she had a hard labour in the birth. And it came to be, as she was in pain in the birth, the midwife says to her: Take heart, for this one also is a son for you.
 
 **35:18** And it came to be, as she was giving up her spirit, for she was dying, she called his name Son of my Pains; and his father called him Benjamin.
 
@@ -48,9 +48,9 @@
 
 **35:23** The sons of Leah: Reuben the firstborn of Jacob, Simeon, Levi, Judah, Issachar, Zebulun.
 
-**35:24** And the sons of Balla, Rachel's handmaid: Dan and Nephthalim.
+**35:24** And the sons of Balla, Rachel's handmaid: Dan and Naphtali.
 
-**35:25** And the sons of Zelpha, Leah's handmaid: Gad and Aser.
+**35:25** And the sons of Zelpha, Leah's handmaid: Gad and Asher.
 
 **35:26** And the sons of Rachel: Joseph and Benjamin. These are the sons of Jacob, who were born to him in Mesopotamia of the Syrians.
 

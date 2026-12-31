@@ -46,7 +46,7 @@
 - **4:16** [3357] is a small difference.
 - **4:17** Genesis 17:5. [3358] gives small differences.
 - **4:18** Genesis 15:5. One copy: "many nations, *to whom* it was said: *I have made you a father of many nations*; and: So shall your seed be". [3359]
-- **4:19** "He did not *waver* in the faith, although he looked": the Greek has "without being weak in the faith he looked at". With SBLGNT and the Peshitta, the Armenian lacks "not" before "looked" of the later Greek text. "*Already* dead": in the later Greek text; SBLGNT and the Peshitta lack "already". Because the Armenian has "as already dead" in its own way, it is not put in brackets. [3360] gives small differences.
+- **4:19** "He did not *waver* in the faith, although he looked": the Greek has "without being weak in the faith he looked at". With SBLGNT and the Peshitta, the Armenian lacks "not" before "looked" of the later Greek text. "*Already* dead": in the later Greek text; SBLGNT and the Peshitta lack "already". [3360] gives small differences.
 - **4:20** [3361] is a small difference.
 - **4:21** [3362] is a small difference.
 - **4:22** Some: "for which cause *also*", as the later Greek text. [3363]

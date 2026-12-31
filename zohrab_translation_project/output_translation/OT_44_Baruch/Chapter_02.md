@@ -18,7 +18,7 @@
 **2:14** Hear, Lord, our prayers and our entreaties, and deliver us for the sake of your name; and give us grace before our captors,
 **2:15** that all the earth may know that you are the Lord our God; for your name has been called over Israel, and over his race.
 **2:16** Lord, look from your holy temple, and consider us; incline, Lord, your ear, and hear;
-**2:17** open your eyes, and see. For it is not the dead in hell, whose breaths have been taken from their midst, who will give glorification and right to the Lord;
+**2:17** open your eyes, and see. For it is not the dead in Hades, whose breaths have been taken from their midst, who will give glorification and right to the Lord;
 **2:18** but souls that grieve with griefs beyond measure, who go about bowed down and sickened, and eyes that flicker out, and hungry souls, will give you glory and righteousness.
 **2:19** Lord, it is not for the right deeds of our fathers and of our kings that we cast a plea before you, Lord our God.
 **2:20** For you have brought your wrath and your anger upon us, as you also spoke by the hand of your servants the prophets:
@@ -54,7 +54,7 @@
 - **2:12** "In all *that you hold right*" (*irawunk'*): the Greek *dikaiōmata*, "ordinances", which the Syriac takes as "commandments".
 - **2:14** "For the sake of your *name*": with the Alexandrinus, MS 88 and the margin of the Marchalianus, and the Syriac. [11827] Some: "for *your* sake", as Rahlfs.
 - **2:16** "From your holy *temple*": the Greek "house"; the Syriac "dwelling". [11828] Oskan: "hear *us*", as the Syriac.
-- **2:17** "In *hell*": *džoxk'*, for the Greek Hades and the Syriac Sheol; the word names the world of the dead. "From their *midst*": the Greek "from their entrails".
+- **2:17** "In *Hades*": *džoxk'*, for the Greek Hades and the Syriac Sheol; the word names the world of the dead. "From their *midst*": the Greek "from their entrails".
 - **2:18** "Who go about bowed down": the Greek "because of the greatness [of it] which goes bowed", an obscure sentence that the Armenian makes plain. The final "Lord" of the Greek stands in the Armenian at the head of verse 19.
 - **2:19** "*Cast a plea*": as in Jeremiah 36:7; 37:20; 38:26; here the Greek *eleos*, "mercy", is meant as "plea for mercy".
 - **2:21** "Your *necks*": as in Jeremiah 27; the Greek and the Syriac "shoulder". [11829] Many: a small difference of form.

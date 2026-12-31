@@ -40,7 +40,7 @@
 
 **5:16** For all his days are darkness and mourning, and in much wrath, and in sickness, and in anger.
 
-**5:17** Now see what I saw: it is good to eat and to drink, and to see goodness in all one's toils with which one strives under the sun, in the number of the days of one's life which God gave one; for that is one's portion.
+**5:17** Now behold what I saw: it is good to eat and to drink, and to see goodness in all one's toils with which one strives under the sun, in the number of the days of one's life which God gave one; for that is one's portion.
 
 **5:18** For every man to whom God gave greatness and goods, and made him ruler to eat of them, and to take his portion, and to be glad in his toils: this is a gift of God.
 

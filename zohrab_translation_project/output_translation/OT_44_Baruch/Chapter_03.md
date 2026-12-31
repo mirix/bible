@@ -12,7 +12,7 @@
 **3:8** Behold, we are today in our captivity, here where you scattered us, for a reproach and for a curse and for a debt, according to all the lawless acts of our fathers, who rebelled against the Lord our God.
 **3:9** Hear, Israel, the commandments of life; give ear, to know wisdom.
 **3:10** What is it, Israel? Why is it that you are in the land of the enemies?
-**3:11** You have grown old in a land of foreignness, you have mingled with corpses, you have been counted with those who go down to hell.
+**3:11** You have grown old in a land of foreignness, you have mingled with corpses, you have been counted with those who go down to Hades.
 **3:12** You have forsaken the land of wisdom.
 **3:13** If you had gone in the way of God, you would have dwelt in peace for ages of times.
 **3:14** Learn where wisdom is, where strength is, where understanding is, to know at once where long life is, where the light of the eyes and peace are.
@@ -20,11 +20,11 @@
 **3:16** Where are the commanders of the heathen, and those who were lords of the beasts of the earth,
 **3:17** who soared with the birds of heaven,
 **3:18** and treasured up silver and gold, in which men trusted, and there was no end of their possessions; and those who work the silver and the gold, and take care, and there is no measure of their works?
-**3:19** They have been destroyed, and have gone down to hell, and others have risen up in their stead.
+**3:19** They have been destroyed, and have gone down to Hades, and others have risen up in their stead.
 **3:20** Young men saw the light, and dwelt upon the earth, and did not know the ways of wisdom,
 **3:21** and did not understand her paths, and did not hold fast to her; their sons went far from her way.
-**3:22** She was not heard of in Canaan, and she did not appear in T'eman.
-**3:23** Nor do the sons of Hagar seek wisdom; the merchants of Mera and of T'eman, and tellers of fables, and searchers of wisdom did not know the way of wisdom, nor did her paths come to their mind.
+**3:22** She was not heard of in Canaan, and she did not appear in Teman.
+**3:23** Nor do the sons of Hagar seek wisdom; the merchants of Mera and of Teman, and tellers of fables, and searchers of wisdom did not know the way of wisdom, nor did her paths come to their mind.
 **3:24** O Israel, how great is the house of God, and wide is the place of his possessions!
 **3:25** It is great, and has no end; high, and without measure.
 **3:26** There were born the giants, the renowned, who from the beginning were very great, skilled in wars.
@@ -58,7 +58,7 @@
 - **3:17** "*Soared* with the birds": the Greek and the Syriac "made sport with" the birds. The words "who treasure up silver and gold … no end of their possessions" are in Rahlfs part of verse 17.
 - **3:18** "The silver *and the gold*": the Greek and the Syriac only "silver". [11843] "The silver and the gold" is missing in many copies. "No *measure*" (*hangamank'*, "manner, means"): the Greek "no finding out", the Syriac "no number".
 - **3:21** "From *her* way": with MSS 26 and 239 and the Syriac. [11844] Many: "from *their* way", as Rahlfs.
-- **3:23** "Seek wisdom": the Greek adds "upon the earth". *Mera* is Merran. [11845] "And of T'eman" is missing in many copies.
+- **3:23** "Seek wisdom": the Greek adds "upon the earth". *Mera* is Merran. [11845] "And of Teman" is missing in many copies.
 - **3:28** "For lack of wisdom": as the Greek. "*Were slain*": the Greek repeats "they perished".
 - **3:29** [11846] The base manuscript: "taken *them*", and "her" after it.
 - **3:30** [11847] Some: "will bring her, *the choicest* of gold"; and a small difference of form.

@@ -2,9 +2,9 @@
 
 ## Translation
 
-**19:1** The Lord spoke with Moses, and says,
+**19:1** The Lord spoke with Moses, and says:
 
-**19:2** Speak with the sons of Israel, and say to them, Be holy, for I am holy, the Lord your God.
+**19:2** Speak with the people of the sons of Israel, and say to them: Be holy, for I am holy, the Lord your God.
 
 **19:3** Each one of you shall fear his father and his mother. And my sabbaths you shall keep; for I am the Lord your God.
 
@@ -58,7 +58,7 @@
 
 **19:28** And cuts for a soul you shall not make in your bodies. And pricked writing you shall not make on yourselves. I am the Lord your God.
 
-**19:29** You shall not make your daughter unclean by making her a harlot, that the land may not go whoring, and the land be filled with injustice.
+**19:29** You shall not make your daughter unclean by making her a harlot, that the land may not go whoring, and the land be filled with lawlessness.
 
 **19:30** My sabbaths you shall keep, and of my holy things you shall be in fear; for I am the Lord.
 
@@ -82,12 +82,12 @@
 - **19:26** "Upon the **mountains**", with the LXX; the Syriac has "you shall not eat **blood**". Zohrab [1082]: Oskan has both, "you shall not eat flesh with blood, upon the mountains".
 - **19:28** "For a **soul**", that is, for a dead person, with the LXX and the Syriac. Zohrab [1083]: the margin, with others, "in **mourning**"; and for "**pricked** writing", the margin has "**written** writing".
 - **19:19** "Your **vineyard**", with the LXX; the Syriac has "your **fields**". The Armenian says "**till**" for the LXX "sow".
-- **19:2** "Speak with the sons of Israel"; Zohrab [1075]: others, "with the **people** of the sons of Israel", nearer the LXX and the Syriac, "the congregation of".
+- **19:2** "Speak with the sons of Israel"; Zohrab [1075]: others, "with the **people** of the sons of Israel", nearer the LXX and the Syriac, "the congregation of". The other copies are followed in the text; the base manuscript has "with the sons of Israel".
 - **19:14** The LXX has "the **deaf**"; the Armenian *համր* means "mute", and the Greek κωφός can be either.
 - **19:16** "Walk with **deceit**", with the LXX; the Syriac has "you shall not **slander** your people".
 - **19:17–18** "In your **mind**" with the LXX; the Syriac has "heart". "Love your neighbour as yourself" is quoted in Matthew 22:39, Romans 13:9 and James 2:8.
 - **19:3, 30** The Syriac has "my **commandments**" for "my sabbaths".
-- **19:29** Zohrab [1084]: others, "with **lawlessness**", with the LXX.
+- **19:29** Zohrab [1084]: others, "with **lawlessness**", with the LXX. The other copies are followed in the text; the base manuscript has "injustice".
 - **19:37** "The Lord God": the LXX has "the Lord **your** God", and the Syriac "the Lord".
 - **19:6** Zohrab [1076]; **19:10** [1077]; **19:13** [1078]; **19:18** [1079]; **19:19** [1080]; **19:25** [1081]; **19:36** [1085]: differences of form.
 - **Sections.** The Armenian divides this chapter into thirty-four numbered sections, one for almost every commandment, and they often cut across the verses. "I am the Lord your God" then stands at the head of the next commandment in vv. 14–15, 16–17, 25–26, 28–29 and 31–32.

@@ -6,7 +6,7 @@
 
 **5:2** seeing him, shall be shaken with terrible fear, and shall be amazed at his wonderful salvation.
 
-**5:3** And they shall repent in their minds, and in anguish of soul they shall groan and say: "This is that man of whom we once made a laughing stock, and a byword of reproach.
+**5:3** And they shall repent in their minds, and in anguish of soul they shall groan and say: This is that man of whom we once made a laughing stock, and a byword of reproach.
 
 **5:4** We, senseless ones, counted his life as error, and his end as dishonour.
 
@@ -26,7 +26,7 @@
 
 **5:12** Or as when an arrow is shot at a mark, the air, once cut, was at once mended into itself, so that its passage is not known;
 
-**5:13** so we too came to be, and ceased; and we could show no mark of virtue, but were worn away in our wickedness."
+**5:13** so we too came to be, and ceased; and we could show no mark of virtue, but were worn away in our wickedness.
 
 **5:15** For the hope of the ungodly man is like dust raised by the wind; and like a spider's web, and like hoarfrost melted fine by a storm; and like smoke worn away by the wind; or like the memory of a lodger of one day who has gone.
 

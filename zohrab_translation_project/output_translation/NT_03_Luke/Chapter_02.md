@@ -5,7 +5,7 @@
 **2:1** And it came to pass in those days that a command went out from Augustus Caesar, to make an enrolment through all the world.
 **2:2** This first enrolment was made in the governorship over the Syrians of Quirinius.
 **2:3** And all went to enter the enrolment, in every city.
-**2:4** Joseph too went up from Galilee, from the city of Nazareth, to Judaea, to the city of David, which is called Bethlehem, because he was of the house and of the nation of David,
+**2:4** Joseph too went up from Galilee, from the city of Nazareth, to Judea, to the city of David, which is called Bethlehem, because he was of the house and of the nation of David,
 **2:5** to enter the enrolment together with Mary, who was betrothed to him, and was with child.
 **2:6** And it came to pass, when they had come there, that the days for her to bear were filled.
 **2:7** And she bore her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; for there was no place for them in the lodging.
@@ -43,7 +43,7 @@
 **2:39** And when they had accomplished everything according to the laws of the Lord, they returned to Galilee, to their city Nazareth.
 **2:40** And the child grew, and became strong, full of wisdom; and the graces of God were upon him.
 **2:41** And his parents went year by year to Jerusalem, to the feast of the passover.
-**2:42** And when he was twelve years old, when they had gone up [to Jerusalem] according to the custom of the feast,
+**2:42** And when he was twelve years old, when they had gone up to Jerusalem according to the custom of the feast,
 **2:43** and had accomplished the days, and were returning, the child Jesus stayed in Jerusalem; and his parents did not know.
 **2:44** They thought of him that he was with the companions of the way. They came about one day's journey, and sought him among neighbours and among acquaintances.
 **2:45** And when they did not find him, they turned back to Jerusalem to seek him.

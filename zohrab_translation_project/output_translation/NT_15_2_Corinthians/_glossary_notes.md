@@ -17,7 +17,7 @@
 
 **Traces of the Syriac (*Arm1*):** probably 1:14 "a little out of much"; 1:15 "double graces"; 3:12 "conduct ourselves"; 5:6 "as long as"; 6:3 "do not give occasions"; 6:14 "yoke-fellows"; 7:2 "bear with us"; 8:15 "who took much"; 11:23 "more than they"; 11:24 "I drank"; 12:11 "witness"; 12:16 "perhaps"; 13:5 "stand". Possibly 1:12 "mind"; 2:17 "firmness"; 3:14 "blinded"; 3:18 "seeing as in a mirror"; 4:17 "greatness"; 5:3 "only, when"; 5:10 "in his own body"; 6:8; 8:24 "all".
 
-**From the later Greek text, in [brackets]:** none; the words it adds are in the Peshitta too.
+**Words shared with the later Greek text, not in SBLGNT or the Peshitta:** none; the words it adds are in the Peshitta too.
 
 **Peculiar to the Armenian:** 1:23 "graces" for "joy"; 4:4 "the unseen God" (in some other Greek copies); 4:18 "know" (for "look at"); 8:20 "firmness"; 11:4 "another Christ" (in some other Greek copies); 11:20 "if anyone deceives you"; 12:15 (damaged); 13:8 "overseers of the truth".
 

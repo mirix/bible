@@ -2,7 +2,7 @@
 
 ## Translation
 
-**11:1** Sophar the Minean, answering again, says:
+**11:1** Zophar the Minean, answering again, says:
 
 **11:2** He who speaks much shall surely also hear in return; or can he who is a talker be justified by his words?
 
@@ -16,7 +16,7 @@
 
 **11:7** Will you find the tracks of the Lord, or will you reach the last things that the Almighty made?
 
-**11:8** The heavens are high, and what will you do? Hell is deep, and what will you understand?
+**11:8** The heavens are high, and what will you do? Hades is deep, and what will you understand?
 
 **11:9** Long is the measure of the earth; broad is the sea.
 

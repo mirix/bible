@@ -6,7 +6,7 @@
 
 **61:2** But to God alone be obedient, my soul, for from him is my salvation.
 
-**61:3** He is my God and my saviour, my refuge, that I may not be shaken any more.
+**61:3** He is my God and my Saviour, my refuge, that I may not be shaken any more.
 
 **61:4** Until when will you rise against a man, to kill, all of you, as a wall that leans and a fence that is pushed?
 
@@ -14,7 +14,7 @@
 
 **61:6** But yet to God be obedient, my soul, for from him is my patience.
 
-**61:7** He is my God and my saviour, my refuge, that I may not be shaken.
+**61:7** He is my God and my Saviour, my refuge, that I may not be shaken.
 
 **61:8** From God is my power and my glory. God of my help, my hope is in God.
 

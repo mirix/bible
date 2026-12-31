@@ -4,7 +4,7 @@
 
 **Signs in the margin:** large letters = the 19 chapters of the old list; paired small letters = church readings.
 
-**How divergences are marked:** as in the gospels and Acts.
+**How divergences are marked:** in the notes only; there are no brackets in the text. The Armenian text is translated also where it agrees with the later Greek text against SBLGNT. Another reading is taken into the text only from Armenian copies, never from the Greek or the Syriac alone; the note then says "copies are followed" and gives the reading of the base manuscript (CLAUDE.md, section 10).
 
 **Renderings** (for all the letters of Paul):
 - *hetʻanos* – heathen (Greek "Greek", Peshitta "Aramean"); *amparištutʻiwn* – ungodliness; *anirawutʻiwn* – unrighteousness; *anōrēnutʻiwn* – lawlessness
@@ -20,7 +20,7 @@
 
 **Traces of the Syriac (*Arm1*):** probably 6:16 "obedience of righteousness"; 11:26 "and then all Israel shall live"; 16:10 "chosen in the Lord"; 16:24–27 the praise before the last greeting. Possibly 1:16 "heathen"; 2:9 "every man"; 2:18 "his will"; 8:28 "in everything"; 9:1 "mind"; 11:7 "became blind"; 12:6 "measure"; 13:13 "envy and contention"; 14:13 "a stumbling".
 
-**From the later Greek text, in [brackets]:** 9:28 "in righteousness; a concise word"; 9:33 "everyone"; 14:24–25 the praise.
+**Words shared with the later Greek text, not in SBLGNT or the Peshitta:** 9:28 "in righteousness; a concise word"; 14:24–25 the praise.
 
 **Peculiar to the Armenian:** 5:21; 7:21; 8:19, 21 "the Son of God"; 9:27 "some few remnants shall remain"; 14:22 "tests his neighbour"; 15:24 "by them"; 16:15 "his sister Olympia".
 

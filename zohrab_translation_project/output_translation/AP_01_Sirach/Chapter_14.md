@@ -16,7 +16,7 @@
 **14:14** Do not fall short of days of good things, and let a portion of wisdom not pass you by.
 **14:16** Before death work righteousness;
 **14:17** and in taking and in giving keep yourself spotless and holy.
-**14:18** Like garments all flesh wears out; and in hell there is no ease, for the covenant of death is from the beginning.
+**14:18** Like garments all flesh wears out; and in Hades there is no ease, for the covenant of death is from the beginning.
 **14:19** As of the leaves on leafy trees one falls and another sprouts, so also men: one is born, and another dies.
 **14:20** Every work passes away, and he who does it shall go with it.
 **14:21** Blessed is the man who thinks in wisdom, and speaks in the counsels of his understanding.

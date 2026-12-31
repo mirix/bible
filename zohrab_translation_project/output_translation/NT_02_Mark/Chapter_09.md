@@ -23,7 +23,7 @@
 **9:19** And they brought him to him. When the spirit saw him, at once it shook him, and he fell to the earth, rolled about, and foamed.
 **9:20** He asked his father, and says: How long is it since that came to him? And he says: From childhood;
 **9:21** many times it casts him into the fire and into the water, to destroy him. Now if you are able to do anything, help us, Lord, having compassion on us.
-**9:22** And Jesus says to him: You said, If you are able. Everything is possible to him who believes.
+**9:22** And Jesus says to him: You said: If you are able. Everything is possible to him who believes.
 **9:23** And at once the father of the child cried out, and says: I believe; help my unbelief.
 **9:24** When Jesus saw that the crowd was gathering upon them, he rebuked the unclean spirit, and says: Mute and deaf spirit, I give you command: go out of him, and enter no more into him.
 **9:25** And it cried out, and tormented him greatly, and went out; and the boy became as one dead, so that many said that he was dead.
@@ -36,15 +36,15 @@
 **9:32** He came to Capernaum; and when he entered the house, he asked them: What were you disputing on the way with one another?
 **9:33** And they were silent; for they had disputed with one another on the way, who was great.
 **9:34** And when he sat down, he called the twelve, and says to them: If anyone wishes to be first, let him be the least of all, and the servant of all.
-**9:35** And he took a child, set him in the midst of them; and he took him into his arms, says to them:
+**9:35** And he took a child and set him in the midst of them; and he took him into his arms and says to them:
 **9:36** Whoever receives one such child in my name receives me; and he who receives me does not receive me, but him who sent me.
 **9:37** John answered him, and says: Teacher, we saw someone who was casting out demons in your name, and he did not go about after us, and we hindered him.
 **9:38** And he says: Do not hinder him; for there is no one who does mighty works in my name, and will be able to blaspheme me.
 **9:39** For he who is not against us is on our side.
 **9:40** And whoever gives you water to drink in a cup in this name, that you are Christ's, amen, I say to you, he shall not lose his wages.
 **9:41** And whoever causes one of these little ones who believe in me to stumble, it were better for him rather that a millstone of an ass were cast about his neck, and he were thrown into the sea.
-**9:42** And if your hand causes you to stumble, cut it off, cast it from you; for it is better for you to enter maimed into everlasting life, than to have two hands, and to go into Gehenna, into the unquenchable fire.
-**9:44** And if your foot causes you to stumble, cut it off, cast it from you; it is better for you to enter lame into everlasting life, than to have two feet, and to fall into Gehenna.
+**9:42** And if your hand causes you to stumble, cut it off and cast it from you; for it is better for you to enter maimed into everlasting life, than to have two hands, and to go into Gehenna, into the unquenchable fire.
+**9:44** And if your foot causes you to stumble, cut it off and cast it from you; it is better for you to enter lame into everlasting life, than to have two feet, and to fall into Gehenna.
 **9:46** And if your eye causes you to stumble, pluck it out; it is better for you to enter with one eye into the kingdom of God, than to have two eyes, and to fall into Gehenna,
 **9:47** where their worm does not die, and the fire is not quenched.
 **9:48** For everything shall be salted with fire.

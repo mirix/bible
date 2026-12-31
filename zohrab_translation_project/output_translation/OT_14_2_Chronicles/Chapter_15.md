@@ -2,9 +2,9 @@
 
 ## Translation
 
-**15:1** And Azarias son of Adad: the Spirit of the Lord came upon him,
+**15:1** And Azariah son of Adad: the Spirit of the Lord came upon him,
 
-**15:2** and he went out to meet Asa, and all Judah and Benjamin, and says, Hear me, Asa, and all Judah, and Benjamin! The Lord is with you, because you are with him. And now, if you seek him, he will be found by you; and if you leave him, he will leave you.
+**15:2** and he went out to meet Asa, and all Judah and Benjamin, and says: Hear me, Asa, and all Judah, and Benjamin! The Lord is with you, because you are with him. And now, if you seek him, he will be found by you; and if you leave him, he will leave you.
 
 **15:3** And many days there were in Israel, not in the true God, and no priest who showed the way, and no law
 
@@ -16,9 +16,9 @@
 
 **15:7** And now, you, be strong, and let not your hands fail; for there are wages for your works.
 
-**15:8** And when he heard these words, and the prophecy of Azaria the prophet, he grew strong, and cast out all the abominations from all the land of Judah and Benjamin, and from the cities that he held in the mountain of Ephraim. And he made the dedication of the altar of the Lord that was before the temple of the Lord;
+**15:8** And when he heard these words, and the prophecy of Azariah the prophet, he grew strong, and cast out all the abominations from all the land of Judah and Benjamin, and from the cities that he held in the mountain of Ephraim. And he made the dedication of the altar of the Lord that was before the temple of the Lord;
 
-**15:9** and he called the assembly of Judah and Benjamin, and the incomers, and the sojourners with him, from Ephraim, and from Manase, and from Shmawon; for many from Israel were added to him, when they saw that the Lord their God was with him.
+**15:9** and he called the assembly of Judah and Benjamin, and the incomers, and the sojourners with him, from Ephraim, and from Manasseh, and from Simeon; for many from Israel were added to him, when they saw that the Lord their God was with him.
 
 **15:10** And they gathered in Jerusalem in the third month, in the fifteenth year of the kingship of Asa;
 
@@ -32,7 +32,7 @@
 
 **15:15** And all Judah was glad over the oath; for with all their hearts they swore, and with all their will they sought him; and he was found by them, and the Lord gave them rest round about.
 
-**15:16** And Maak'a his mother he drove away; for she was a servant of Astartea; and he shattered the idols, and burned them in the torrent bed of Kedron.
+**15:16** And Maacah his mother he drove away; for she was a servant of Astartea; and he shattered the idols, and burned them in the torrent bed of Kedron.
 
 **15:17** Yet they did not take away the high places, and they were still in Judah and in Israel; but the heart of Asa was full all the days of his life.
 
@@ -50,7 +50,7 @@
 - **15:4** "**That turned them … and he was found**": only the Armenian joins the verse to "law" and puts it in the past. Rahlfs "and he **will turn** to the Lord God of Israel, and he **will be found** by them".
 - **15:5** "**There was** no peace": past with g; the Greek "there is". "**Fell**": only the Armenian.
 - **15:7** "And **now**": only the Armenian.
-- **15:8** "The prophecy of **Azaria**": with A, N and most, and the Syriac; Rahlfs "of **Adad**", with Vaticanus. "Made the **dedication**": with A, N and most (*enekainisen*); Vaticanus "renewed" (*anekainisen*).
+- **15:8** "The prophecy of **Azariah**": with A, N and most, and the Syriac; Rahlfs "of **Adad**", with Vaticanus. "Made the **dedication**": with A, N and most (*enekainisen*); Vaticanus "renewed" (*anekainisen*).
 - **15:9** "**He called the assembly of**" (*ekeghets'oyts'*): the verb of *ekeghets'i*, "assembly", as the Greek *exekklesiasen*. "**And** the incomers, **and** the sojourners": two groups in the Armenian; the Greek "the incomers who sojourn with him".
 - **15:12** "He **made** a covenant, to **choose**": the Greek "he **went through** in a covenant to **seek**"; some copies "to seek" [4575].
 - **15:14** "With a **trumpet of horn**": the Greek "with trumpets and with horns".

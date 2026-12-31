@@ -18,5 +18,5 @@ It appears that this Third of the Maccabees is by thirty and more years earlier 
 ## Notes
 
 - The preface is right in placing the book in the time of Ptolemy IV Philopator (221–204 BCE) and Antiochus III. The list of chapters is confused: it makes Antiochus the persecutor all through, and Philopator the one who was killed in the tent. In the book itself Philopator lives, wins the battle, and is the persecutor.
-- The Armenian text of chapter 1 gives a cause for this mistake: in 1:3 it says that the enemies were destroyed "by the hands of Antiok'os".
+- The Armenian text of chapter 1 gives a cause for this mistake: in 1:3 it says that the enemies were destroyed "by the hands of Antiochus".
 - **Scan:** page 381 of the printed edition was read. No difference from the digital text was found.

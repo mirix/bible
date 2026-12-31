@@ -6,7 +6,7 @@
 
 **86:2** the Lord loves the gates of Zion more than all the dwellings of Jacob.
 
-**86:3** The Glorified One spoke because of you: See, the city of God!
+**86:3** The Glorified One spoke because of you: Behold, the city of God!
 
 **86:4** I remembered Rahab and Babylon, who know me; behold, the foreigners and Tyre and the peoples of the Ethiopians: these were there.
 

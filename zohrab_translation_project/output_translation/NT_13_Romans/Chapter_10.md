@@ -28,7 +28,7 @@
 - **10:2** [3485] gives small differences.
 - **10:3** "Their *own*": with SBLGNT; the later Greek text and the Peshitta have "their own righteousness". [3486] is a small difference.
 - **10:4** [3487] is a small difference.
-- **10:5** Leviticus 18:5. "Does *that* … by *it*": SBLGNT has "he who does [it] shall live by it"; the later Greek text and the Peshitta have "them … by them". Oskan: "by them". [3488] gives also small differences.
+- **10:5** Leviticus 18:5. "Does *that* … by *it*": SBLGNT has "he who does it shall live by it"; the later Greek text and the Peshitta have "them … by them". Oskan: "by them". [3488] gives also small differences.
 - **10:6** Deuteronomy 30:12–14.
 - **10:8** "*The scripture*": both Greek texts used here and the Peshitta lack it; some other Greek copies have it. [3489] is a small difference of number.
 - **10:9** "You shall *live*": so the Peshitta; the Greek has "you shall be saved". So too verse 13. One copy: "and *make it firm* in your heart". [3490] gives also a small difference.

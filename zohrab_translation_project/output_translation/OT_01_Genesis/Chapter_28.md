@@ -2,7 +2,7 @@
 
 ## Translation
 
-**28:1** Isaac called Jacob to himself, blessed him, and commanded him and says, Do not take a wife from the daughters of the Canaanites here.
+**28:1** Isaac called Jacob to himself, blessed him, and commanded him and says: Do not take a wife from the daughters of the Canaanites here.
 
 **28:2** But rise, go to Mesopotamia of the Syrians, to the house of Bathuel your mother's father, and take from there a wife for yourself, from the daughters of Laban your mother's brother.
 
@@ -12,7 +12,7 @@
 
 **28:5** And Isaac sent Jacob away, and he went to Mesopotamia of the Syrians, to Laban the son of Bathuel the Syrian, the brother of Rebekah, the mother of Jacob and Esau.
 
-**28:6** And when Esau saw that Isaac had blessed Jacob, and he had gone to Mesopotamia of the Syrians to take himself a wife from there; and that in blessing him he commanded and says, Do not take a wife from the daughters of the Canaanites here;
+**28:6** And when Esau saw that Isaac had blessed Jacob, and he had gone to Mesopotamia of the Syrians to take himself a wife from there; and that in blessing him he commanded and says: Do not take a wife from the daughters of the Canaanites here;
 
 **28:7** and that Jacob had listened to his father and mother, and had gone to Mesopotamia of the Syrians;
 
@@ -24,23 +24,23 @@
 
 **28:11** And he reached a certain place and slept there, for the sun was setting. And he took of the stones of the place, and put them under his head, and slept in that place.
 
-**28:12** And he saw a vision. And see, a ladder, set firm on the earth, whose head reached as far as the heavens; and angels of God were going up and coming down on it.
+**28:12** And he saw a vision. And behold, a ladder, set firm on the earth, whose head reached as far as the heavens; and angels of God were going up and coming down on it.
 
-**28:13** And the Lord stood fixed upon it. And he says, I am the Lord, the God of Abraham your father, and the God of Isaac. Do not fear; for the land on which you have slept, I will give it to you and to your offspring.
+**28:13** And the Lord stood fixed upon it. And he says: I am the Lord, the God of Abraham your father, and the God of Isaac. Do not fear; for the land on which you have slept, I will give it to you and to your offspring.
 
 **28:14** And your offspring shall be like the sand of the earth, and shall spread to the side of the sea, and toward the east, and toward the north, and toward the south. And in you all the nations of the earth shall be blessed, and in your offspring.
 
-**28:15** And see, I am with you, to keep you in all your ways wherever you go; and I will bring you back to this land; for I will not leave you until I have done everything that I spoke with you.
+**28:15** And behold, I am with you, to keep you in all your ways wherever you go; and I will bring you back to this land; for I will not leave you until I have done everything that I spoke with you.
 
-**28:16** And Jacob awoke from his sleep, and says, The Lord is in this place, and I did not know.
+**28:16** And Jacob awoke from his sleep, and says: The Lord is in this place, and I did not know.
 
-**28:17** He was struck with fear, and says, A thing of fear is this place; and this is nothing but the house of God, and this is the gate of heaven.
+**28:17** He was struck with fear, and says: A thing of fear is this place; and this is nothing but the house of God, and this is the gate of heaven.
 
 **28:18** And Jacob rose in the morning, and took the stone that he had put under his head, and set it up as a pillar, and poured oil on its head.
 
 **28:19** And Jacob called the name of that place House of God; and formerly the name of that city was Ulmaus.
 
-**28:20** And Jacob vowed a vow, and says, If the Lord God is with me, and saves me on this way that I am going, and gives me bread to eat, and clothing to wear,
+**28:20** And Jacob vowed a vow, and says: If the Lord God is with me, and saves me on this way that I am going, and gives me bread to eat, and clothing to wear,
 
 **28:21** and brings me back in safety to my father's house, then the Lord shall be God to me,
 

@@ -30,7 +30,7 @@
 
 **24:14** Having known their works, he delivered them into darkness; and at night they shall be like thieves.
 
-**24:15** And the eyes of the adulterer shall watch for darkness; ※ and he shall say, "No eye shall perceive me"; and he has thrown a veil over his face.
+**24:15** And the eyes of the adulterer shall watch for darkness; ※ and he shall say: No eye shall perceive me; and he has thrown a veil over his face.
 
 **24:16** He dug through his house in the dark; ※ by day they sealed themselves up, and did not know the light.
 

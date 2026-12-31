@@ -9,7 +9,7 @@
 **22:6** Songs in sorrow are like messages out of time. Wisdom and instruction at every hour belong to the wise.
 **22:7** And as one mends a potsherd, so also is he who teaches the fool.
 **22:8** He who tells a word to one who does not listen is like one who wakes a sleeper in a deep sleep.
-**22:9** He who tells wisdom to a mindless man, and seeks a word from him: he says, "What are you?" or, "What did you say?"
+**22:9** He who tells wisdom to a mindless man, and seeks a word from him: he says: What are you? or: What did you say?
 **22:10** Weep over the dead man, for he has fallen short of light; and weep over the fool, for he has fallen short of wisdom.
 **22:11** Weep but a little over the dead man, for he has gone to rest;
 **22:12** and for the fool life is worse than death.

@@ -12,23 +12,23 @@
 **33:8** When I say to the sinner: By death you shall die, and you do not speak to warn the impious man from his way, the lawless man himself shall die in his lawlessness, and his blood I will require from your hands.
 **33:9** But if you tell the impious man beforehand of his ways, that he turn from them, and he does not turn from his way, he himself shall die in his impiety, and you will have saved your own life.
 **33:10** And you, son of man, say to the house of Israel: So you have spoken, and said: Our errors and our lawlessnesses are upon us, and we waste away in them; and how shall we live?
-**33:11** Say to them: As I live, says Adovnay the Lord, I do not wish the death of the impious man, as that the impious man should turn from his evil way, and live. Turning, turn back from your evil ways; and why do you die, house of Israel?
+**33:11** Say to them: As I live, says Adonai the Lord, I do not wish the death of the impious man, as that the impious man should turn from his evil way, and live. Turning, turn back from your evil ways; and why do you die, house of Israel?
 **33:12** And you, son of man, say to the sons of your people: The righteousness of the righteous man shall not deliver him, in the day when he errs; and the lawlessness of the lawless man shall not torment him, in the day when he turns from all his lawlessness. And the righteous man shall not be able to live in the day of his sins.
 **33:13** When I say to the righteous man: Living you shall live, and he, trusting in his righteousness, does lawlessness, all his righteousnesses shall not be remembered; but by his lawlessness that he did, by that he shall die.
-**33:14** And when I say to the impious man: By death you shall die, and he turns from his sins, and does judgements and righteousness,
+**33:14** And when I say to the impious man: By death you shall die, and he turns from his sins, and does judgments and righteousness,
 **33:15** and gives back the pledge of the debtor, and returns what was seized, and walks in the commands of life so as not to do iniquity: living he shall live, and shall not die.
-**33:16** All his sins that he sinned shall not be remembered; for he did judgements and righteousness: by those he shall live.
-**33:17** And the sons of your people say: The ways of the Lord are not right. But it is their way that is not right.
+**33:16** All his sins that he sinned shall not be remembered; for he did judgments and righteousness: by those he shall live.
+**33:17** And the sons of your people say: The way of the Lord is not right. But it is their way that is not right.
 **33:18** When the righteous man turns from his righteousness, and does iniquities, by those he shall die;
-**33:19** and when the sinner turns from his lawlessness, and does judgements and righteousness, by those he shall live.
+**33:19** and when the sinner turns from his lawlessness, and does judgments and righteousness, by those he shall live.
 **33:20** And is this what you said, that the way of the Lord is not right? Each one according to your ways I will judge you, house of Israel.
 **33:21** And it came to pass in the twelfth year, in the tenth month, on the day that was the fifth of the month of our captivity, a certain man who had escaped from Jerusalem reached me, and says: The city has been taken.
 **33:22** And the hand of the Lord had come upon me in the evening, before he had come; and he opened my mouth, before he had come in the morning; and when my mouth was opened, it was not closed up again.
 **33:23** And the word of the Lord came to me, and says:
 **33:24** Son of man, the inhabitants of the ruins of the land of Israel say: Abraham was one man, and he took hold of the land; and now we are many, and to us the land is given for an inheritance. Shall we not inherit it?
-**33:25** Therefore say to them: So says Adovnay the Lord: Since you eat upon blood, and have lifted your eyes to idols, and pour out blood, and wish to inherit the land,
+**33:25** Therefore say to them: Thus says Adonai the Lord: Since you eat upon blood, and have lifted your eyes to idols, and pour out blood, and wish to inherit the land,
 **33:26** this shall be to you for a sword; for you did abominations, and each of you defiled the wife of his neighbour. And now, will you by this inherit the land?
-**33:27** Therefore say to them: So says the Lord, the Lord: As I live, I the Lord, those who are in the ruins shall fall by the sword; and those who are upon the face of the plain shall be given to the beasts of the wilderness for food; and those who are within the walls, and here, I will slaughter by death.
+**33:27** Therefore say to them: Thus says the Lord, the Lord: As I live, I the Lord, those who are in the ruins shall fall by the sword; and those who are upon the face of the plain shall be given to the beasts of the wilderness for food; and those who are within the walls, and here, I will slaughter by death.
 **33:28** And I will make the land a ruin and a corruption, and the pride of its strength shall perish; and the mountains of Israel shall be ruined, so that there is no one who goes through them.
 **33:29** And they shall know that I am the Lord; and I will make its land a ruin; and it shall be ruined because of all their loathsome things that they did.
 **33:30** And you, son of man, the sons of your people go about, murmuring about you by the walls and in the doors of the palaces, and they say to one another, each man to his brother: Let us gather, let us go, let us hear the messages that went out from the Lord.
@@ -48,7 +48,7 @@
 - **33:12** "And you, son of man": in XII under the asterisk, and in most others; "in the day of his sins": in 88 under the asterisk, and in most others; both also in the Syriac; not in Rahlfs.
 - **33:13** Some copies have "by that" in another form [12825]. "Living you shall live": in 88 under the asterisk, and in most others; not in Rahlfs.
 - **33:15** Some copies have "gives back" in another form, and "command of life" [12826]. "Of the debtor": the Greek 22, 23, 36, 48, 51, 231.
-- **33:17** Many copies: "the *way* of the Lord *is* not right" [12827], with the Greek and the Syriac.
+- **33:17** Many copies: "the *way* of the Lord *is* not right" [12827], with the Greek and the Syriac. Many copies are followed in the text; the base manuscript has "the ways".
 - **33:19** Some copies have no "and" before "does" [12828].
 - **33:20** Many copies: "according to *his* ways" [12829]. "Your ways": most Greek copies.
 - **33:21** Oskan has "in the tenth month" in another form [12830]. "In the tenth month": the Greek 23, 42, 62, 68, 88; also the Hebrew and the Syriac; Rahlfs has "in the twelfth month". The Syriac has the eleventh year.

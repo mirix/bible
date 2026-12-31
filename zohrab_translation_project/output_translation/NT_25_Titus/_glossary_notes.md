@@ -14,7 +14,7 @@
 
 **Traces of the Syriac (*Arm1*):** probably 3:5 "he made us live". Possibly 3:13 "scribe".
 
-**From the later Greek text, in [brackets]:** none.
+**Words shared with the later Greek text, not in SBLGNT or the Peshitta:** none.
 
 **Peculiar to the Armenian:** 1:7 "insulter"; 1:9 "overseer"; 2:2 "in steadfastness"; 2:5 "and the teaching".
 

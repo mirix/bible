@@ -12,7 +12,7 @@
 
 **26:5** Shall giants be brought to birth from beneath the water, and from its neighbours?
 
-**26:6** Hell is naked before him, and there is no clothing for destruction. He stretched out the north upon nothing;
+**26:6** Hades is naked before him, and there is no clothing for destruction. He stretched out the north upon nothing;
 
 **26:7** he hung the earth upon nothing.
 

@@ -6,7 +6,7 @@
 
 **6:2** the sons of God, seeing that the daughters of men were beautiful, took wives for themselves of all whom they chose.
 
-**6:3** And the Lord God says, My spirit shall not remain in these men for ever, because they are flesh. And their days shall be a hundred and twenty years.
+**6:3** And the Lord God says: My spirit shall not remain in these men for ever, because they are flesh. And their days shall be a hundred and twenty years.
 
 **6:4** And there were giants upon the earth in those days. And after that, when the sons of God went in to the daughters of men, they bore sons for themselves; those were the giants who were from of old, the men of name.
 
@@ -14,7 +14,7 @@
 
 **6:6** then God repented that he had made man upon the earth, and he became thoughtful in his heart.
 
-**6:7** And the Lord God says, I will wipe out all flesh that I made from the face of the earth, from man to cattle, and from creeping things to the birds of the heavens; for I was angered that I made them.
+**6:7** And the Lord God says: I will wipe out all flesh that I made from the face of the earth, from man to cattle, and from creeping things to the birds of the heavens; for I was angered that I made them.
 
 **6:8** But Noah found grace before the Lord God.
 
@@ -26,7 +26,7 @@
 
 **6:12** And the Lord God saw the earth, and it was corrupted; for all flesh had corrupted its way upon the earth.
 
-**6:13** And the Lord God says to Noah, The time of every man has come before me; for the earth is filled with injustices from them; and see, I will destroy them and the earth.
+**6:13** And the Lord God says to Noah: The time of every man has come before me; for the earth is filled with injustices from them; and behold, I will destroy them and the earth.
 
 **6:14** Now make for yourself an ark of squared timbers; with cells upon cells you shall work the ark; and you shall coat it with pitch, inside and outside.
 
@@ -34,7 +34,7 @@
 
 **6:16** Drawing it together you shall work the ark, and to one cubit you shall finish it from above; and the door of the ark you shall make in the side. Lower rooms and middle rooms and upper rooms you shall work in it.
 
-**6:17** And see, I bring a flood of water upon the earth, to destroy all flesh in which is living breath beneath the heavens; and whatever is upon the earth shall perish.
+**6:17** And behold, I bring a flood of water upon the earth, to destroy all flesh in which is living breath beneath the heavens; and whatever is upon the earth shall perish.
 
 **6:18** And I will set my covenant with you; and you shall enter the ark, you and your sons, and your wife, and your sons' wives with you.
 

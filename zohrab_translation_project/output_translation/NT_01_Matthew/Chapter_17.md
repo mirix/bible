@@ -21,12 +21,12 @@
 **17:17** And Jesus rebuked him, and the demon went out of him; and the child was healed from that hour.
 **17:18** Then the disciples came near apart, and say to Jesus: Why could we not cast it out?
 **17:19** And he says to them: Because of your little faith. Amen, I say to you, if you have faith as much as a grain of mustard, you shall say to this mountain, Move from here to there, and it shall move; and nothing shall be impossible to you.
-**17:20** [But this kind goes out by nothing, except by prayers and fasts.]
+**17:20** But this kind goes out by nothing, except by prayers and fasts.
 **17:21** And while they were still going about in Galilee, Jesus says to them: The Son of Man is to be delivered into the hands of men,
 **17:22** and they shall kill him, and on the third day he shall rise. And they were exceedingly grieved.
 **17:23** When they came to Capernaum, those who demanded the two-drachma tax came near to Peter, and say: Does your teacher not give the two drachmas? And he says: Yes.
 **17:24** And when he entered the house, Jesus was before him, and says: How does it seem to you, Simon? From whom do the kings of the nations take tribute or tax: from their own sons, or from strangers?
-**17:25** And when he said, From strangers, Jesus says to him: Then the sons are free.
+**17:25** And when he said: From strangers, Jesus says to him: Then the sons are free.
 **17:26** But, that we may not cause them to stumble, go to the sea, and cast a hook; and the first fish that comes up, take, and open its mouth, and you will find a stater; and take that, and give it to them for me and for you.
 
 ## Textual & Philological Apparatus
@@ -43,7 +43,7 @@
 - **17:14** Chapter 35 of the old list. Oskan: "when *he* came to the crowd". Some copies: "came near *to him*" [318].
 - **17:16** Oskan adds: "*and they brought him to Jesus*" [319].
 - **17:19** (17:20) "*Little faith*": SBLGNT and C; the Byzantine text, the Peshitta and S have "unbelief", as has one Armenian copy. Oskan and many copies have small differences of form [320].
-- **17:20** (17:21) The verse is in the Byzantine text and the Peshitta; it is not in SBLGNT, C or S. It is bracketed as an addition (compare Mark 9:29). Some copies lack "by anything" [321].
+- **17:20** (17:21) The verse is in the Byzantine text and the Peshitta; it is not in SBLGNT, C or S. It may be an addition (compare Mark 9:29), but no Armenian copy is said to lack it. Some copies lack "by anything" [321].
 - **17:21** (17:22) Chapter 36 of the old list. "*Going about*": the Byzantine text and the Peshitta; SBLGNT has "gathering together", C "abiding".
 - **17:23** (17:24) Many copies lack "he" in "And he says: Yes" [322].
 - **17:24** (17:25) "The kings of the *nations*": the Greek and the Syriac have "of the earth". Oskan has "of the earth", and some copies note it in the margin [323].

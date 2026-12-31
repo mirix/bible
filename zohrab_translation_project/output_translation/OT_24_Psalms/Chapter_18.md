@@ -30,7 +30,7 @@
 
 **18:14** and from the stranger keep your servant. But if they do not lord it over me, then I will be spotless, and I will be holy from great sins.
 
-**18:15** Let the words of my mouth be pleasing to you, and the counsels of my heart before you at every hour, Lord, my helper and my saviour.
+**18:15** Let the words of my mouth be pleasing to you, and the counsels of my heart before you at every hour, Lord, my helper and my Saviour.
 
 *Lines: 14.*
 

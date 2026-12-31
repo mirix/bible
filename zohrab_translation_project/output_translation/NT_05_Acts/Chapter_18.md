@@ -6,7 +6,7 @@
 **18:2** And he found a Jew named Aquila, by race from Pontus, who had just come from Italy, and Priscilla his wife, because of the command of Claudius to set apart all the Jews from Rome; and he joined them.
 **18:3** And because he was of the same craft, he was with them, and worked; for they were tentmakers by craft.
 **18:4** And he spoke in the gathering every sabbath, and persuaded Jews and heathen.
-**18:5** When Silas and Timothy came down from Macedonia, Paul was pressed [in the spirit] to bear witness to the Jews that Jesus is the Christ.
+**18:5** When Silas and Timothy came down from Macedonia, Paul was pressed in the spirit to bear witness to the Jews that Jesus is the Christ.
 **18:6** And when they turned against him, and blasphemed, he shook off his garments, and says to them: Your blood is on your own heads; I am clean. From now on I go to the heathen.
 **18:7** And he went from there, and entered the house of a man whose name was Titus Justus, a worshipper of God, whose house was near the place of gathering.
 **18:8** Crispus, the ruler of the gathering, believed in the Lord with all his house; and many of the Corinthians heard, and believed, and were baptized.

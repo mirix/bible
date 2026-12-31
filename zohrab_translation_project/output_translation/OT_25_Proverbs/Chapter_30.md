@@ -18,7 +18,7 @@
 
 **30:8** A vain and false word put far from me. Greatness and neediness do not give me; but weigh out to me my food in sufficiency,
 
-**30:9** that I may not grow great, and lie, and say, "Who sees me?" or become poor and steal, and swear by the name of my God.
+**30:9** that I may not grow great, and lie, and say: Who sees me? or become poor and steal, and swear by the name of my God.
 
 **30:10** Do not betray a servant into the hands of his lord, lest he curse you, and you be ruined.
 
@@ -30,9 +30,9 @@
 
 **30:14** An evil offspring has teeth like swords, and his jaw-teeth like shears, to consume and to eat the lowly of the earth, and the needy from among men.
 
-**30:15** The leech had three daughters, beloved with love; and these three did not satisfy her; and the fourth was not full, so as to say, "Enough."
+**30:15** The leech had three daughters, beloved with love; and these three did not satisfy her; and the fourth was not full, so as to say: Enough.
 
-**30:16** Hell, and destruction, and the love of women, and Tartarus, and the earth that is not filled with water; and water and fire never say, "Enough."
+**30:16** Hell, and destruction, and the love of women, and Tartarus, and the earth that is not filled with water; and water and fire never say: Enough.
 
 **30:17** The eye that despises a father, and dishonours the old age of a mother, let the ravens of the valleys tear it out, and the young of eagles make a carcass of it.
 
@@ -40,7 +40,7 @@
 
 **30:19** the tracks of an eagle flying, and the roads of a serpent upon a rock, and the paths of a ship going through the sea, and the roads of a young man.
 
-**30:20** Such also is the road of an adulterous woman; for when she does anything, she washes, and says, "I have done nothing."
+**30:20** Such also is the road of an adulterous woman; for when she does anything, she washes, and says: I have done nothing.
 
 **30:21** By three things the earth is shaken, and under the fourth it cannot be at rest:
 
@@ -62,7 +62,7 @@
 
 **30:30** the lion's cub is mightier than the beasts, which does not shrink, and does not turn its back before beasts;
 
-**30:31** and the cock, that goes about strutting among the hens; and the he-goat, leader of the flock; and a king who speaks proudly among the nations.
+**30:31** and the cock, that goes about strutting among the hens; and the he-goat, leader of the flock; and a king who speaks in public among the nations.
 
 **30:32** If you give your soul to ease, and stretch out your hand to your mouth with fighting, you shall be dishonoured.
 
@@ -93,7 +93,7 @@
 - **30:28** [8298] Some: "with its hands to the walls". "Spider": the Greek and the Syriac have a lizard. "Of kings": Vaticanus and the Syriac; Rahlfs "of a king".
 - **30:29** [8299] Oskan: another form of "walks beautifully".
 - **30:30** [8300] Oskan: "and does not turn its back before *the enemy*".
-- **30:31** [8301] Some: "when he speaks in public to the nation". Zohrab: "Here all the copies except ours have 'speaks in public' (*hraparakakhōs*)." His base manuscript alone reads "speaks proudly" (*hpartakhōs*), which is a slip; the Greek has "speaking in public".
+- **30:31** [8301] Some: "when he speaks in public to the nation". Zohrab: "Here all the copies except ours have 'speaks in public' (*hraparakakhōs*)." His base manuscript alone reads "speaks proudly" (*hpartakhōs*), which is a slip; the Greek has "speaking in public". The other copies are followed in the text; the base manuscript has "speaks proudly".
 - **30:32** [8302] Some: "and stretch out your hand with fighting"; so the Greek. "To the mouth" agrees with the Syriac ("do not stretch your hand to your mouth in strife"); no Greek manuscript in Holmes–Parsons has it.
 - **30:33** [8303] Some: "squeeze the teats", another form.
 - **Scan:** pp. 447 (left column foot and right column) and 448 (left column) read. The digital text agrees.

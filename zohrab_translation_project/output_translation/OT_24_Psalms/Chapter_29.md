@@ -8,7 +8,7 @@
 
 **29:3** Lord my God, I called to you, and you healed me.
 
-**29:4** Lord, you brought up my soul out of hell; you saved me from those who go down into the pit.
+**29:4** Lord, you brought up my soul out of Hades; you saved me from those who go down into the pit.
 
 **29:5** Say a psalm to the Lord, his saints; give praise to the memory of his holiness.
 

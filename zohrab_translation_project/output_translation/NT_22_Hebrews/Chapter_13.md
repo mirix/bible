@@ -7,11 +7,11 @@
 **13:3** Let the bound be in your remembrance, as if you were bound with them; and those who suffer, as if you yourselves too are in the flesh.
 **13:4** Marriage is honoured altogether, and the bed holy; but adulterers and fornicators God judges.
 **13:5** Let your ways be without love of silver, counting enough as much as is at hand; for he himself said: I shall not leave you, and shall not cast you off.
-**13:6** So that we may be bold to say: The Lord is my helper, [and] I shall not fear what man may do to me.
+**13:6** So that we may be bold to say: The Lord is my helper, and I shall not fear what man may do to me.
 **13:7** Remember your leaders, who spoke the word of God to you; looking at the outcome of their conduct, become imitators of the faith.
 **13:8** Jesus Christ yesterday and today, the same also for ever.
 **13:9** Do not waver toward teachings of many kinds and of strange sound; for it is good to make hearts firm by graces, and not by foods, by which those who walked so profited nothing.
-**13:10** We have a table, from which those who serve the service of the tabernacle have no authority to taste.
+**13:10** We have a table, from which those who serve the service of the tent have no authority to taste.
 **13:11** For the animals whose blood was brought into the holy places for sins by the high priest, their bodies were burned outside the camp.
 **13:12** Therefore Jesus too, that he might make the people holy by his own blood, suffered outside the gate.
 **13:13** Now come, let us go out to him outside the camp, taking on ourselves his reproach.
@@ -35,7 +35,7 @@
 - **13:3** "As if you were bound with them": so the Peshitta. [4873] gives small differences.
 - **13:4** "*But* adulterers": with the later Greek text and the Peshitta; SBLGNT has "for". Oskan leaves "altogether" out of the text, and has in the margin "in everything". [4874]
 - **13:5** Deuteronomy 31:6. [4875] gives small differences.
-- **13:6** Psalm 117:6. "[*And*] I shall not fear" is in the later Greek text; SBLGNT and the Peshitta lack "and". This is probably a later revision (*Arm2*). [4876] gives small differences.
+- **13:6** Psalm 117:6. "*And* I shall not fear" is in the later Greek text; SBLGNT and the Peshitta lack "and". This is probably a later revision (*Arm2*). [4876] gives small differences.
 - **13:7** [4877] is a small difference.
 - **13:8** [4878] is a small difference.
 - **13:9** "Those who *walked*": with the later Greek text and the Peshitta; SBLGNT has "who walk". [4879] gives small differences.

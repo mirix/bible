@@ -26,21 +26,21 @@
 
 *She heard the voice of the bridegroom, and says:*
 
-**2:8** The voice of my brother's son! See, this one came, bounding upon the mountains, quieted upon the hills.
+**2:8** The voice of my brother's son! Behold, this one came, bounding upon the mountains, quieted upon the hills.
 
 **2:9** Like is my brother's son to a gazelle, or to a fawn of the deer, upon the mountains of Bethel.
 
-*The bride makes a sign to the maidens about the bridegroom, and says:* See, this one stood on the far side of our wall, stooping through the windows, gazing through the lattice.
+*The bride makes a sign to the maidens about the bridegroom, and says:* Behold, this one stood on the far side of our wall, stooping through the windows, gazing through the lattice.
 
-**2:10** My brother's son answers me, and says: "Arise, come, my near one, my beautiful one, my dove.
+**2:10** My brother's son answers me, and says: Arise, come, my near one, my beautiful one, my dove.
 
-**2:11** For see, the winter passed; the rains passed, and going they departed.
+**2:11** For behold, the winter passed; the rains passed, and going they departed.
 
 **2:12** The flowers appeared in our land; the time of pruning arrived; the voice of the turtledove was heard in our land.
 
 **2:13** The fig tree sent out its buds; our vines, having flowered, gave their smell. Arise, come, my near one, my beautiful one,
 
-**2:14** my dove; and come you, my little dove, under the shelter of the rock, beside the rampart of the wall. Make your face appear to me, and make your voice heard to me; for your voice is sweet, and the sight of you beautiful."
+**2:14** my dove; and come you, my little dove, under the shelter of the rock, beside the rampart of the wall. Make your face appear to me, and make your voice heard to me; for your voice is sweet, and the sight of you beautiful.
 
 *The bridegroom says this to the maidens:*
 
@@ -60,9 +60,9 @@
 - **2:5** [8653] Some: "gather apples for me, because I am consumed of love", or "with love". "Consumed": the Greek "wounded", the Syriac "sick". "With oil": Vaticanus "with perfumes"; Rahlfs *amorais*, "cakes".
 - **2:6** [8654] Some: "his left hand upon my head, and his right shall enfold"; and some: "my head, and his right shall embrace me". "Upon": Greek manuscripts 155 and 157.
 - **2:7** [8655] Some: "I shall put you under oath, daughters ... if you raise ... *my* love, until it wills". The "if" is an oath formula: do not raise it.
-- **2:8** [8656] Some: "having heard the voice ... of my brother's son, near the doors. See, this one came, running over the mountains, *leaping* upon the hills". "Leaping" is the Greek *diallomenos*. "Quieted" (*khaġaġats'eal*) in the text perhaps rests on *diallassomenos*, "reconciled", or is a slip in the Armenian for *khaytats'eal* "leaping"; no Greek manuscript is reported with it.
+- **2:8** [8656] Some: "having heard the voice ... of my brother's son, near the doors. Behold, this one came, running over the mountains, *leaping* upon the hills". "Leaping" is the Greek *diallomenos*. "Quieted" (*khaġaġats'eal*) in the text perhaps rests on *diallassomenos*, "reconciled", or is a slip in the Armenian for *khaytats'eal* "leaping"; no Greek manuscript is reported with it.
 - **2:9** [8657] Some: "this one stood behind", or, "after our wall, bent forward through the windows". "Stood": most Greek manuscripts and the Syriac; Vaticanus lacks it.
-- **2:11** [8658] Some: "because see, the winter passed over, the rains withdrew, and (the rain) went by itself"; so the Greek.
+- **2:11** [8658] Some: "because behold, the winter passed over, the rains withdrew, and (the rain) went by itself"; so the Greek.
 - **2:12** "In our land" (first time): the Armenian copies; the Greek and the Syriac "in the land".
 - **2:13** [8659] Some: "the fig tree sprouted its buds; our vineyards flowered, and gave their smells". "Our": quoted so by Athanasius.
 - **2:14** [8660] Some: "come into the shelter of the rock, near to the outer wall; show me your face, and make me hear your voice; because your voice is sweet, and your face beautiful"; nearer the Greek.

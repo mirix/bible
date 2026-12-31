@@ -4,9 +4,9 @@
 
 *(Follows 12:6.)*
 
-**1:1** Artashēs held from the land of the Indians as far as Ethiopia a hundred and twenty-seven provinces,
+**1:1** Artashes held from the land of the Indians as far as Ethiopia a hundred and twenty-seven provinces,
 
-**1:2** in those same days in which he sat in the city of Sisis.
+**1:2** in those same days in which he sat in the city of Susa.
 
 **1:3** In the third year of his reign the king made a feast for his beloved ones and great men, and for others also of the nations, of the Persians and Medes, and for all the rulers of the *nakharars*.
 
@@ -20,21 +20,21 @@
 
 **1:8** and very much wine, for the king to drink. But this feast was not as the law was; for so the king wished to do, a servant to the servants.
 
-**1:9** And Ast'inē the king's wife made a feast for the women in the palace of king Artashēs.
+**1:9** And Ast'ine the king's wife made a feast for the women in the palace of king Artashes.
 
-**1:10** And on the seventh day the king was made merry in himself; and he said to Aman, and to Bazan, and to T'aṙa, and to Burazē, to T'aṙabba, to the seven of the eunuchs, his ministers,
+**1:10** And on the seventh day the king was made merry in himself; and he said to Haman, and to Bazan, and to T'ara, and to Buraze, to T'arabba, to the seven of the eunuchs, his ministers,
 
 **1:11** to call the wife into the royal palace, to make her queen; and to show her beauty to all the rulers and nations, for she was very beautiful.
 
-**1:12** And Ast'anē did not listen to him, to come to him with the eunuchs. And the king was grieved, and was very angry.
+**1:12** And Ast'ane did not listen to him, to come to him with the eunuchs. And the king was grieved, and was very angry.
 
-**1:13** And he told his beloved ones the thing that Ast'inē had done. "Now make," says the king, "laws and judgements from now on."
+**1:13** And he told his beloved ones the thing that Ast'ine had done. Now make, says the king, laws and judgments from now on.
 
-**1:14** And there came near before him Ark'insēos and Aṙnat'ew and Maghisear, rulers of the Persians and Medes, who were nearest to the king and sharers of his throne,
+**1:14** And there came near before him Ark'inseos and Arnat'ew and Maghisear, rulers of the Persians and Medes, who were nearest to the king and sharers of his throne,
 
-**1:15** and they told what the law was to do to Ast'anē the king's wife, because she did not do the commands of the king, which he commanded her by the hand of the eunuchs.
+**1:15** and they told what the law was to do to Ast'ane the king's wife, because she did not do the commands of the king, which he commanded her by the hand of the eunuchs.
 
-**1:16** And Omik'ews said to the king and to the rulers, "Not against the king alone has Ast'inē the lady of ladies turned, but against all the king's rulers and governors.
+**1:16** And Omik'ews said to the king and to the rulers: Not against the king alone has Ast'ine the lady of ladies turned, but against all the king's rulers and governors.
 
 **1:17** Likewise all the women will be disobedient to the rulers of the Persians and Medes;
 
@@ -42,9 +42,9 @@
 
 **1:19** Now, if it be the will of the king and seem pleasing to him, let her not go in to the king; and let him give her queenship to a woman who shall be better than she.
 
-**1:20** And let them hear this law, which you command in your kingdom; and the women shall honour their husbands with great honour, from the poor to the great."
+**1:20** And let them hear this law, which you command in your kingdom; and the women shall honour their husbands with great honour, from the poor to the great.
 
-**1:21** And the word seemed pleasing to the king and to all his rulers; and the king did as Murdk'ews had said.
+**1:21** And the word seemed pleasing to the king and to all his rulers; and the king did as Mordecai's had said.
 
 **1:22** And he sent through all his kingdom, to all the provinces, according to the command that was laid upon all women.
 
@@ -61,12 +61,12 @@ The verse numbers are those printed by Zohrab, taken from the Latin Bible; the n
 - **1:8:** some copies: "But this feast was as the law was" [5206], without "not". So also the second Greek form and the first hand of Sinaiticus; the other Greek copies have "not according to the established law". "A servant to the servants": the Greek has "and he commanded the stewards to do his will and that of the men".
 - **1:10:** five names stand for the seven eunuchs. The Greek has Haman, Bazan, Tharra, Boraze, Zatholtha, Abataza, Tharaba. That Haman himself is one of them agrees with the Greek; the Hebrew has *Mehuman*. Some copies spell the numeral differently [5207].
 - **1:11:** Oskan: "into the king's palace, and to show to all" [5208].
-- **1:14 Ark'insēos, Aṙnat'ew, Maghisear:** the Greek has *Arkesaios, Sarsathaios, Malēsear*. Some copies: *Ark'inēos* [5209]. *Aṙnat'ew* is also the name of Esther's eunuch in 4:5 (Greek *Achrathaios*).
-- **1:15:** some copies: "Ast'inē the king's wife", with the words in another order [5210].
+- **1:14 Ark'inseos, Arnat'ew, Maghisear:** the Greek has *Arkesaios, Sarsathaios, Malēsear*. Some copies: *Ark'inēos* [5209]. *Aṙnat'ew* is also the name of Esther's eunuch in 4:5 (Greek *Achrathaios*).
+- **1:15:** some copies: "Ast'ine the king's wife", with the words in another order [5210].
 - **1:16:** *Omik'ews* is the Greek *Mouchaios* (Hebrew *Memucan*). Some copies spell the queen's name *Asit'enē* [5211]. "Lady of ladies" (*tiknants' tikin*) was the title of the Armenian queen.
 - **1:17–18** are shorter than the Greek, which first says that he told them the words of the queen, and then speaks of "the other princesses of the rulers of the Persians and Medes"; in the Armenian the women disobey the rulers.
 - **1:19:** the Greek also has "let him give a royal command, and let it be written according to the laws of the Medes and Persians, and let it not be used otherwise".
 - **1:20:** some copies: "from the poor man to" [5212].
-- **1:21 "as Murdk'ews had said":** Zohrab: "All our manuscripts have it so … but two of them, corrected later by erasure, make it *Omik'ews*, as the sense requires" [5213]. The Greek copies f and k also have *Mardochaios* here and in 1:16, with an Old Latin copy. The Armenian may therefore have found the name in its Greek.
+- **1:21 "as Mordecai's had said":** Zohrab: "All our manuscripts have it so … but two of them, corrected later by erasure, make it *Omik'ews*, as the sense requires" [5213]. The Greek copies f and k also have *Mardochaios* here and in 1:16, with an Old Latin copy. The Armenian may therefore have found the name in its Greek.
 - **1:22:** the base manuscript has "to all the province"; many copies, "upon all the women" with another word order [5214]. The Greek has "according to their speech, so that there was fear towards them in their houses".
 - **Scan:** pp. 315–316 read. No difference from the digital text.

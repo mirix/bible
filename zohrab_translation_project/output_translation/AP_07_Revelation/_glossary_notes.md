@@ -4,7 +4,7 @@
 
 **Sources:** Zohrab pp. 824–836, all read; his notes 5081–5369; SBLGNT; the Byzantine text (only to compare). The Syriac file is a later version made from the Greek, never *Arm1* evidence.
 
-**Brackets:** [ ] = words found in the later Greek text and not in SBLGNT. Where the later text only *changes* a word, Zohrab's reading stands in the translation and the note tells it.
+**How divergences are marked:** in the notes only; there are no brackets in the text. The Armenian text is translated also where it agrees with the later Greek text against SBLGNT. Another reading is taken into the text only from Armenian copies, never from the Greek or the Syriac alone; the note then says "copies are followed" and gives the reading of the base manuscript (CLAUDE.md, section 10).
 
 ## Renderings
 
@@ -20,7 +20,7 @@
 | Բանսարկու | the Slanderer (Greek *diabolos*) |
 | Բէեղզեբուղ | Beelzebul (12:9) |
 | Նեռն | Antichrist (introduction only) |
-| դժոխք | hell (also for Greek "abyss" 9:11, 17:8, 20:1) |
+| դժոխք | Hades (also for Greek "abyss" 9:11, 17:8, 20:1) |
 | հեթանոս / ազգ | heathen / nation, tribe |
 | Ամենակալ | Almighty |
 | Էն | He Who Is |

@@ -2,17 +2,17 @@
 
 ## Translation
 
-**50:1** So says the Lord: "Where is the bill of divorce by which I sent away your mother? Or where is the pledge of the merchants, for which I sold you? But in your sins you were sold, and because of your lawless acts I sent away your mother.
-**50:2** For I came, and there was no man; I called, and there was no one who heard. Is my hand not able to redeem? Or am I not strong enough to save? See, by my rebuke I laid the sea waste, and I will ruin the rivers; and their fish shall dry up from the lack of water, and shall die of thirst.
-**50:3** I will clothe the heavens with darkness, and make their garment like sackcloth."
+**50:1** Thus says the Lord: Where is the bill of divorce by which I sent away your mother? Or where is the pledge of the merchants, for which I sold you? But in your sins you were sold, and because of your lawless acts I sent away your mother.
+**50:2** For I came, and there was no man; I called, and there was no one who heard. Is my hand not able to redeem? Or am I not strong enough to save? Behold, by my rebuke I laid the sea waste, and I will ruin the rivers; and their fish shall dry up from the lack of water, and shall die of thirst.
+**50:3** I will clothe the heavens with darkness, and make their garment like sackcloth.
 **50:4** The Lord, the Lord gives me a tongue of instruction, that I may know how to speak the word in its time. He prepared me in the mornings; he gave me an ear besides to hear.
 **50:5** And the instruction of the Lord opens my ears; and I do not harden myself, and do not turn against it.
 **50:6** I gave my back to blows, and my cheeks to slaps; and I did not turn my face away from the shame of spitting in the face.
 **50:7** And the Lord, the Lord became my helper; for this I was not ashamed, but made my face like a firm rock. And I knew that I shall not be ashamed,
 **50:8** for he is near who justifies me. Who is my adversary? Let him come and stand in the middle. And who is it that judges me? Let him draw near to me.
-**50:9** For see, the Lord, the Lord is my helper; who is it that shall torment me? See, you all shall grow old like clothes, and the moth shall eat you piece by piece.
+**50:9** For behold, the Lord, the Lord is my helper; who is it that shall torment me? Behold, you all shall grow old like clothes, and the moth shall eat you piece by piece.
 **50:10** Who is there among you who fears the Lord? Let him hear the voice of his servant. Those who walked in darkness, and had no light: trusting in the name of the Lord, and taking courage in God!
-**50:11** See, you all shall be hemmed in by kindled fire, as by a flame. You shall walk in the light of your fire, and blaze with flame. For my sake this came upon you, and in sorrow you shall fall asleep.
+**50:11** Behold, you all shall be hemmed in by kindled fire, as by a flame. You shall walk in the light of your fire, and blaze with flame. For my sake this came upon you, and in sorrow you shall fall asleep.
 
 ## Textual & Philological Apparatus
 - **50:1** "The pledge of the merchants": Greek "to which creditor". A group of Greek copies adds "of those who exact" (*ton prassonton me*); the Armenian "of the merchants" seems to stand for this.

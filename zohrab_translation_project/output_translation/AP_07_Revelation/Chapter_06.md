@@ -2,23 +2,23 @@
 
 ## Translation
 
-**6:1** And I saw that he opened one of the seals, and I heard from one of the four living creatures as it were the voice of thunder, saying: "I am coming."
+**6:1** And I saw that he opened one of the seals, and I heard from one of the four living creatures as it were the voice of thunder, saying: I am coming.
 **6:2** And I saw, and behold, a white horse; and he who rode on it had a bow; and a crown was given to him, and the conqueror came, that he might conquer.
-**6:3** And when he opened the second seal, I heard from the second creature, saying: "I am coming."
+**6:3** And when he opened the second seal, I heard from the second creature, saying: I am coming.
 **6:4** And another horse came out, red; and to him who rode upon it it was given to take peace from the earth, that they should slay one another; and a great sword was given to him.
-**6:5** And when he opened the third seal, I heard from the third creature, saying: "I am coming." And I saw, and behold, a black horse; and he who sat upon it had a pair of scales in his hand.
-**6:6** And I heard a voice from the midst of the four living creatures: "One measure of wheat for one denarius, and three measures of barley for one denarius; and the oil and the wine you shall not harm."
-**6:7** And when he opened the fourth seal, I heard a voice from the fourth creature, saying: "I am coming."
-**6:8** And I saw, and behold, a khloros horse (which is pawghlakh); and he who sat upon it had Death, and hell went after him. And authority was given to him over the fourth part of the world, to destroy with sword and with famine and with death, and with the beasts of the earth.
+**6:5** And when he opened the third seal, I heard from the third creature, saying: I am coming. And I saw, and behold, a black horse; and he who sat upon it had a pair of scales in his hand.
+**6:6** And I heard a voice from the midst of the four living creatures: One measure of wheat for one denarius, and three measures of barley for one denarius; and the oil and the wine you shall not harm.
+**6:7** And when he opened the fourth seal, I heard a voice from the fourth creature, saying: I am coming.
+**6:8** And I saw, and behold, a khloros horse (which is pawghlakh); and he who sat upon it had Death, and Hades went after him. And authority was given to him over the fourth part of the world, to destroy with sword and with famine and with death, and with the beasts of the earth.
 **6:9** And when he opened the fifth seal, I saw under the altar the souls of all men sealed because of the word of God, and because of his witness that they had.
-**6:10** They said with a great voice: "How long, Lord, holy and true, do you not judge, and seek vengeance for our blood from the dwellers of the earth?"
+**6:10** They said with a great voice: How long, Lord, holy and true, do you not judge, and seek vengeance for our blood from the dwellers of the earth?
 **6:11** And white robes were given to them; and it was said to them that they should rest a little time, until their fellow servants and their brothers should be fulfilled, who are going to be ended as they were.
 **6:12** And I saw, when he opened the sixth seal, there was a great earthquake, and the sun became black like goat's-hair cloth, and the moon became wholly blood.
 **6:13** And the stars of heaven were shaken down to the earth, like the leaf of a fig tree when it is shaken hard by the wind.
 **6:14** And heaven rolled up like a book of parchment; and all the mountains and islands were moved from their places.
 **6:15** And the kings of the earth and the rulers, the captains of thousands and the great and the mighty, and all servants and all free men, hid themselves in the caves and in the clefts of the rocks.
-**6:16** And they said to the mountains: "Fall upon us"; and to the hills: "Cover us;
-**6:17** for the great day of his anger has come, and who can stand before him?"
+**6:16** And they said to the mountains: Fall upon us; and to the hills: Cover us;
+**6:17** for the great day of his anger has come, and who can stand before him?
 
 ## Textual & Philological Apparatus
 - **6:1** "*I am coming*" (also vv. 3, 5, 7): the Greek *erchou* means "come!"; the translator took it as "I come". The later Greek text (vv. 1, 7), and Oskan (vv. 3, 5, 7), add "and see". One copy has "that *the Lamb* opened one of the *seven* seals", with the Greek. [5160]

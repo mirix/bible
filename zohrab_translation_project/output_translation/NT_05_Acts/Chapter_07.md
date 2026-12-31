@@ -36,7 +36,7 @@
 **7:32** I am the God of your fathers, the God of Abraham, and of Isaac, and of Jacob. And Moses was struck with fear, and did not dare to look.
 **7:33** And the Lord says to him: Loose the shoes of your feet; for the place on which you stand is holy ground.
 **7:34** Seeing, I have seen the torments of my people who are in Egypt, and I have heard their groaning, and have come down to save them. And now come, I will send you to Egypt.
-**7:35** That Moses, whom they denied, and said: Who set you as ruler and judge [over us]? – him God sent as ruler and saviour by the hand of the angel who appeared to him in the bush.
+**7:35** That Moses, whom they denied, and said: Who set you as ruler and judge over us? – him God sent as ruler and Saviour by the hand of the angel who appeared to him in the bush.
 **7:36** He led them out, having done signs and wonders in the land of the Egyptians, and at the Red Sea, and in the desert, for forty years.
 **7:37** This is Moses, who said to the sons of Israel: The Lord God shall raise up a prophet for you from your brothers, like me; him you shall hear.
 **7:38** This is he who was in the assembly in the desert with the angel who spoke with him on Mount Sinai, and with our fathers; who received living words to give to us;
@@ -45,18 +45,18 @@
 **7:41** And they made a calf in those days, and brought sacrifices to the idol, and were glad in the works of their hands.
 **7:42** God turned, and handed them over to the worship of the host of heaven; as it is written in the book of the prophets: Was it to me that you brought sacrifices and offerings for forty years in the desert, house of Israel?
 **7:43** And you took up the tent of Moloch, and the star of the god Rhempha, the images that you made to bow down to them. And I will move you beyond Babylon.
-**7:44** The tabernacle of witness was with our fathers in the desert, as he gave the command who spoke with Moses, to make it after the pattern that he saw;
+**7:44** The tent of witness was with our fathers in the desert, as he gave the command who spoke with Moses, to make it after the pattern that he saw;
 **7:45** which our fathers also received, and brought in together with Joshua, into the lot of the nations that God thrust out from the face of our fathers, until the days of David;
 **7:46** who found favour before God, and asked to find a dwelling for the God of Jacob.
 **7:47** And it was Solomon who built him a house.
-**7:48** But the Most High does not dwell in [temples] made with hands; but as the prophet says:
+**7:48** But the Most High does not dwell in temples made with hands; but as the prophet says:
 **7:49** Heaven is my throne, and earth the footstool of my feet. What kind of house will you build me? says the Lord; or what is the place of my rest?
 **7:50** Did not my hand make all this?
 **7:51** You stiff-necked, and uncircumcised in heart and ears, you always stand against the Holy Spirit; as your fathers, so you too.
 **7:52** Which one of the prophets did your fathers not persecute? And they killed those who told beforehand of the coming of the Righteous One, whose betrayers and killers you have now become;
 **7:53** you who received the laws by the commands of angels, and did not keep them.
 **7:54** And when they heard this, they were enraged in their hearts, and gnashed their teeth at him.
-**7:55** And he was full of the Holy Spirit; he looked into heaven, and saw the glory of God, and Jesus, that he stood at the right hand of God, and says: Look, I see the heavens opened, and the Son of Man, that he stands at the right hand of God.
+**7:55** And he was full of the Holy Spirit; he looked into heaven, and saw the glory of God, and Jesus, that he stood at the right hand of God, and says: Behold, I see the heavens opened, and the Son of Man, that he stands at the right hand of God.
 **7:56** They cried out with a great voice, stopped their ears, and rushed upon him all together.
 **7:57** And they drove him out of the city, and stoned him; and the witnesses laid their clothes at the feet of a young man who was called Saul.
 **7:58** And they stoned Stephen, who called out, and said: Lord Jesus, receive my spirit.

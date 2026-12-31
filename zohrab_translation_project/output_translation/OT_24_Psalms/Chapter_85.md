@@ -26,7 +26,7 @@
 
 **85:12** I will give praise to you, Lord my God, with all my heart; I will glorify your name for ever.
 
-**85:13** Great was your mercy upon me; you redeemed my soul from the lowest hell, God.
+**85:13** Great was your mercy upon me; you redeemed my soul from the lowest Hades, God.
 
 **85:14** The lawless rose against me, and assemblies of the mighty sought my soul, and did not count you, God, as being before them.
 

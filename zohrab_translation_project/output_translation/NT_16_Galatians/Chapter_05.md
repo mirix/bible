@@ -20,7 +20,7 @@
 **5:16** But this I say: Go by the Spirit, and do not carry out the desire of the flesh.
 **5:17** For the flesh desires against the spirit, and the spirit against the flesh; and since these are against one another, do not do what you wish.
 **5:18** But if you are led by the Spirit, then you are not under the law.
-**5:19** For plain are the works of the flesh, which are these: [adultery], whoredom, defilement, lewdness,
+**5:19** For plain are the works of the flesh, which are these: adultery, whoredom, defilement, lewdness,
 **5:20** idolatry, sorcery, enmity, strife, envy, anger, contentions, divisions, schisms,
 **5:21** ill will, murders, drunkenness, debaucheries, and whatever is like these; of which I tell you beforehand, as I also said before, that those who do such things do not inherit the kingdom of God.
 **5:22** But the fruit of the Spirit is this: love, joy, peace, long-suffering,

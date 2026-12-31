@@ -22,9 +22,9 @@
 **16:18** Everyone who sends his wife away, and takes another, commits adultery; and he who takes one sent away commits adultery.
 **16:19** There was a certain rich man, and he put on fine linen and purple, and made merry every day in abundance.
 **16:20** And a certain poor man, named Lazarus, lay cast down at his door, full of wounds;
-**16:21** and he longed to fill his belly from [the crumbs] that fell from the rich man's table; and even the dogs came, and licked his wounds.
+**16:21** and he longed to fill his belly from the crumbs that fell from the rich man's table; and even the dogs came, and licked his wounds.
 **16:22** It came to pass that the poor man died, and the angels carried him to the bosom of Abraham. The rich man too died, and was buried.
-**16:23** And in hell he lifted up his eyes, while he was in torments; he saw Abraham from afar, and Lazarus at rest in his bosom.
+**16:23** And in Hades he lifted up his eyes, while he was in torments; he saw Abraham from afar, and Lazarus at rest in his bosom.
 **16:24** And he cried out, and says: Father Abraham, have mercy on me, and send Lazarus, that he may dip the tip of his finger in water, and cool my tongue; for I am parched from this heat.
 **16:25** And Abraham says to him: Child, remember that you received your good things there in your life, and Lazarus likewise torments. Now he is comforted here, and you there are parched.
 **16:26** And besides all this, there is a great chasm between us and you: if they want to pass over from here to you, they cannot; nor can anyone pass over from there to us.

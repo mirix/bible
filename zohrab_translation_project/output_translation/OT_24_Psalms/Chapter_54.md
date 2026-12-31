@@ -32,7 +32,7 @@
 
 **54:15** Surely in the same place you made food sweet for me and for you, for we went with one mind in the house of God.
 
-**54:16** Let death come upon them, and let them go down alive to hell, for evil is in their dwelling and in their midst.
+**54:16** Let death come upon them, and let them go down alive to Hades, for evil is in their dwelling and in their midst.
 
 **54:17** I called to God, and the Lord heard me
 

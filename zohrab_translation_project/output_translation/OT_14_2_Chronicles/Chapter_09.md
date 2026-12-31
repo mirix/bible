@@ -10,9 +10,9 @@
 
 **9:4** and the dishes of the tables, and the seats of his servants, and the ranks of his ministers, and their robes, and his cupbearers, and their dress, and the whole burnt offerings that he offered in the house of the Lord; and she was amazed.
 
-**9:5** And she says to the king, True was the word that I heard in my land concerning your words, and about your wisdom;
+**9:5** And she says to the king: True was the word that I heard in my land concerning your words, and about your wisdom;
 
-**9:6** and I did not believe the words until I came, and my eyes saw. And see, what they told is not the half of the greatness of this wisdom of yours, which you have added to the report that I heard.
+**9:6** and I did not believe the words until I came, and my eyes saw. And behold, what they told is not the half of the greatness of this wisdom of yours, which you have added to the report that I heard.
 
 **9:7** Blessed are those men, and blessed are your wives, and those servants who are always with you, and hear your wisdom.
 
@@ -20,7 +20,7 @@
 
 **9:9** And she gave the king a hundred and twenty talents of gold, and very many spices, and precious stones; and there were none like those spices that the lady of Saba gave to King Solomon.
 
-**9:10** And the servants of Solomon and the servants of K'iram brought gold to Solomon from Sovp'era, and pine wood, and precious stones.
+**9:10** And the servants of Solomon and the servants of Hiram brought gold to Solomon from Sovp'era, and pine wood, and precious stones.
 
 **9:11** And the king made of the pine wood steps for the house of the Lord and for the king's house, and lyres and harps for the singers; and never before had such been seen in the land of Judah.
 
@@ -42,7 +42,7 @@
 
 **9:20** And all the vessels of King Solomon were of gold, and all the vessels of the house of the forest of Lebanon nailed with gold; and silver was counted as nothing in the days of Solomon.
 
-**9:21** For a ship of King Solomon went to T'arsis with the servants of K'iram; and once in three years the ship came from T'arsis to the king, full of gold and silver, and of elephants' teeth, and of apes, and of peacocks.
+**9:21** For a ship of King Solomon went to Tarshish with the servants of Hiram; and once in three years the ship came from Tarshish to the king, full of gold and silver, and of elephants' teeth, and of apes, and of peacocks.
 
 **9:22** And Solomon grew greater than all kings in goods and in wisdom.
 
@@ -58,11 +58,11 @@
 
 **9:28** And the going out of Solomon's horses was from Egypt, and from every land.
 
-**9:29** And the rest of the words of Solomon, the first and the last, see, they are written in the words of Nathan the prophet, and in the words of Ak'ia the Sighonite, and in the vision of Yovel the seer, about Yerobovam son of Nabat.
+**9:29** And the rest of the words of Solomon, the first and the last, behold, they are written in the words of Nathan the prophet, and in the words of Ahijah the Shilonite, and in the vision of Joel the seer, about Jeroboam son of Nebat.
 
 **9:30** And King Solomon reigned over all Israel forty years;
 
-**9:31** and Solomon slept, and they buried him in the city of David his father. And Rrobovam his son reigned in his place.
+**9:31** and Solomon slept, and they buried him in the city of David his father. And Rehoboam his son reigned in his place.
 
 ## Textual & Philological Apparatus
 
@@ -83,7 +83,7 @@
 - **9:23** "To **see** the face of Solomon": only the Armenian and the Syriac; the Greek "sought the face of Solomon".
 - **9:25** "**Forty thousand** mares": with A and N; Rahlfs "**four** thousand", with Vaticanus and the Hebrew; the Lucianic manuscripts "forty thousands" in another form. Compare 3 Kingdoms 10:26. "Twelve thousand **horses**": the Greek "horsemen". "They were **with Solomon**": the Greek "with the king".
 - **9:26** "The river **Euphrates**": only the Armenian and the Syriac.
-- **9:29** "**The Sighonite**": so printed (Rahlfs "the Selonite"); in 10:15 "the Silovnite". The Syriac omits the verse.
+- **9:29** "**The Shilonite**": so printed (Rahlfs "the Selonite"); in 10:15 "the Shilonite". The Syriac omits the verse.
 - "**The lady**" (*tikin*) of Saba in 9:9 and 9:12, but "**the queen**" (*t'aguhi*) in 9:1 and 9:3.
 - **Zohrab's other notes.** 9:1 Oskan "with a very **well-known** force" [4521]. 9:2 some lack "not": "that he told her" [4522]. 9:4 the base manuscript, another form of "dress" [4523]. 9:6 some "which they told, of the multitude of your wisdom" [4524]. 9:8 some, another case of "your God" [4525]. 9:10 some "**were bringing**" [4526]. 9:11 others, another spelling of "steps" [4527]. 9:13 the base manuscript "666" in figures [4528]. 9:14 others, another form of "appointed"; Oskan "and all the **kings** … and the commanders of the land, who brought" [4529]. 9:16 some, a shorter form of "each" [4530]. 9:20 some "all the vessels", plural [4531]. 9:21 some, another case of "peacocks" [4532]. 9:24 some, another spelling of "oil of myrrh" [4533]. 9:26 some "the **rivers** Euphrates" [4534]. 9:27 some, another spelling of "sycamores", and "many plains" [4535]. 9:30 some, another order [4536].
-- **Scan:** printed pp. 273–274 read, enlarged, against the digital text. No difference of sense. Section letter 8 at 9:1, and 9 at "And Rrobovam his son reigned" in 9:31.
+- **Scan:** printed pp. 273–274 read, enlarged, against the digital text. No difference of sense. Section letter 8 at 9:1, and 9 at "And Rehoboam his son reigned" in 9:31.

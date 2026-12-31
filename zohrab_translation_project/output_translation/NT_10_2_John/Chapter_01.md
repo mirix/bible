@@ -4,7 +4,7 @@
 
 **1:1** The elder to the chosen Kyria, and to her children, whom I love in truth; and not I only, but also all who know the truth,
 **1:2** because of the truth that is set fast in us; that it may be with you too, and that you may be with us for ever.
-**1:3** Grace, mercy, peace from God the Father, and from [the Lord] Jesus Christ, the Son of the Father, in truth and love be with you.
+**1:3** Grace, mercy, peace from God the Father, and from the Lord Jesus Christ, the Son of the Father, in truth and love be with you.
 **1:4** I was very glad, because I found some of your children who walk in truth, according to the commandment that we received from the Father.
 **1:5** And now I beg you, Kyria, not as though I were writing you some new commandment, but the one that we had from the beginning, that we should love one another.
 **1:6** And this is love, that we should walk by his commandments; and this is the commandment, that as you heard from the beginning, by it you should walk.

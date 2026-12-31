@@ -24,7 +24,7 @@ It agrees with the Syriac against the Latin in 12:32 ("from the race of David"),
 | ամբարիշտ | ungodly |
 | անօրէնութիւն | lawless deeds, lawlessness |
 | անձն, հոգի | soul or self, spirit |
-| դժոխք | hell |
+| դժոխք | Hades |
 | դրախտ | garden |
 | երկայնամիտ | long-suffering |
 | խրատել | instruct (chastise in 12:23) |

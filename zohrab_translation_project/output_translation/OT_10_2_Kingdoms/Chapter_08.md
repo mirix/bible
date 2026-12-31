@@ -6,25 +6,25 @@
 
 **8:2** And David struck Moab; and he measured them with lines, and laid them on the ground; and there were two lines for killing, and two lines for letting live. And Moab became David's servants, bearers of gifts.
 
-**8:3** And David struck Adraazar son of Rovam, king of Suba, as he went to put his hand over the river Euphrates.
+**8:3** And David struck Adraazar son of Rovam, king of Zobah, as he went to put his hand over the river Euphrates.
 
 **8:4** And David took of his a thousand chariots, and seven thousand horsemen, and twenty thousand foot-soldiers; and David broke up all the chariots, and left himself of them a hundred chariots.
 
-**8:5** And the Syrian came from Damascus to help Adraazar king of Suba; and David struck of the Syrians twenty-two thousand men.
+**8:5** And the Syrian came from Damascus to help Adraazar king of Zobah; and David struck of the Syrians twenty-two thousand men.
 
 **8:6** And David set guards among the Syrians, over against Damascus; and the Syrians became David's servants, bearers of gifts. And the Lord saved David everywhere he went.
 
-**8:7** And David took the golden bracelets that were on the servants of Adraazar king of Suba, and brought them to Jerusalem. And Sausakim king of the Egyptians took them when he came up to Jerusalem, in the days of Robovam son of Solomon.
+**8:7** And David took the golden bracelets that were on the servants of Adraazar king of Zobah, and brought them to Jerusalem. And Sausakim king of the Egyptians took them when he came up to Jerusalem, in the days of Rehoboam son of Solomon.
 
 **8:8** And from Masbak, from the choicest of the choice cities of Adraazar, King David took bronze, with which Solomon made the bronze sea, and the pillars, and the basins, and all the vessels.
 
-**8:9** And T'ovu king of Emat' heard that David had struck the whole force of Adraazar;
+**8:9** And Toi king of Hamath heard that David had struck the whole force of Adraazar;
 
-**8:10** and T'ovu sent Eddura his son to King David, to ask after his peace; and he blessed him, because he had destroyed Adraazar; for he was a man fierce in war with T'ov, and Adraazar stood against him. And in his hands were vessels of gold and silver, and vessels of bronze.
+**8:10** and Toi sent Eddura his son to King David, to ask after his peace; and he blessed him, because he had destroyed Adraazar; for he was a man fierce in war with T'ov, and Adraazar stood against him. And in his hands were vessels of gold and silver, and vessels of bronze.
 
 **8:11** And King David sanctified them to the Lord, with the silver and with the gold that he had sanctified from all the wars that he won:
 
-**8:12** from Edom, and from Moab, and from the sons of Amon, and from the foreigners, and from Amaghek, and from the spoil of Adraazar son of Rovb, king of Suba.
+**8:12** from Edom, and from Moab, and from the sons of Ammon, and from the foreigners, and from Amalek, and from the spoil of Adraazar son of Rovb, king of Zobah.
 
 **8:13** And David made a name. And as he turned back, David struck the Syrians at Gabeghem, eighteen thousand.
 
@@ -34,11 +34,11 @@ And the Lord saved David everywhere he went.
 
 **8:15** And he made David king over all Israel; and David was doing judgment and righteousness over all his people.
 
-**8:16** And Joab son of Sharuhi was over the force; and Yovsap'at son of Ak'ia over the records;
+**8:16** And Joab son of Zeruiah was over the force; and Jehoshaphat son of Ak'ia over the records;
 
-**8:17** and Sadovk son of Ak'itovb, and Ak'imelek' son of Abiat'ar, priests; and Asa, chief scribe;
+**8:17** and Zadok son of Ahitub, and Ahimelech son of Abiathar, priests; and Asa, chief scribe;
 
-**8:18** and Banea son of Yoviday, counsellor; and K'eret'in, and Op'elet'in; and David's sons were heads of the chambers.
+**8:18** and Benaiah son of Yoviday, counsellor; and K'eret'in, and Op'elet'in; and David's sons were heads of the chambers.
 
 ## Textual & Philological Apparatus
 

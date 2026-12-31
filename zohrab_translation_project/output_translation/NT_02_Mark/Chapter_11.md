@@ -12,11 +12,11 @@
 **11:8** And many spread their garments on the road; and others cut branches from the trees, and cast them along the road.
 **11:9** And those who went before and after cried out, and said: Hosanna to the Most High!
 **11:10** Blessed is he who comes in the name of the Lord! Blessed is the kingdom of our father David that has come! Peace in heaven, and glory in the heights!
-**11:11** And [Jesus] entered Jerusalem, into the temple, and looked round about at all; and because the hour was already evening, he went out to Bethany together with the twelve.
+**11:11** And Jesus entered Jerusalem, into the temple, and looked round about at all; and because the hour was already evening, he went out to Bethany together with the twelve.
 **11:12** And on the morrow, while they were going out from Bethany, he was hungry.
 **11:13** And he saw a fig tree from afar, full of leaves, and came, if perhaps he might find something on it; and when he came to it, he found nothing but leaves only; for it was not the season of figs.
 **11:14** He answered, and says to it: Let no one eat fruit from you any more for ever. And his disciples heard it.
-**11:15** They come to Jerusalem; and he entered the temple, began to cast out the sellers and the buyers who were in the temple; and he scattered the tables of the money-changers, and overthrew the seats of the dove-sellers;
+**11:15** They come to Jerusalem; and he entered the temple and began to cast out the sellers and the buyers who were in the temple; and he scattered the tables of the money-changers, and overthrew the seats of the dove-sellers;
 **11:16** and he did not allow anyone to carry any vessel through the temple.
 **11:17** He was teaching them, and said: It is written: My house shall be called a house of prayer for all the heathen; and you have made it a den of robbers.
 **11:18** The high priests and scribes heard it, and sought how they might destroy him; but they feared him, for all the people marvelled at his teaching.
@@ -24,12 +24,12 @@
 **11:20** And while they were passing by it in the morning, they saw the fig tree dried up from the roots.
 **11:21** Peter remembered, and says to him: Rabbi, behold, the fig tree that you cursed has dried up.
 **11:22** Jesus answered, and says to them: If you have the faith of God,
-**11:23** amen, I say to you, whoever says to this mountain: Be lifted up, and fall into the sea, and does not doubt in his heart, but believes that what he says comes to pass, it shall be to him [whatever he says].
+**11:23** amen, I say to you, whoever says to this mountain: Be lifted up, and fall into the sea, and does not doubt in his heart, but believes that what he says comes to pass, it shall be to him whatever he says.
 **11:24** For this I say to you: Everything for which you pray and ask, and believe that you receive it, it shall be yours.
 **11:25** And when you stand in prayer, forgive, if you have anything against anyone; that your Father also, who is in heaven, may forgive you your trespasses.
 **11:27** They come again to Jerusalem; and while he was walking in the temple, the high priests and scribes and elders come to him,
 **11:28** and say to him: By what authority do you do that? And who gave you that authority?
-**11:29** Jesus [answered, and] says to them: I also will ask you one word; give me answer, and I will say to you by what authority I do this.
+**11:29** Jesus answered, and says to them: I also will ask you one word; give me answer, and I will say to you by what authority I do this.
 **11:30** The baptism of John, was it from heaven, or from men? Give me answer.
 **11:31** They reasoned with one another, and said: If we say: From heaven, he says to us: Then why did you not believe him?
 **11:32** But if we say: From men, we fear the people; for all knew John, that he was a prophet.

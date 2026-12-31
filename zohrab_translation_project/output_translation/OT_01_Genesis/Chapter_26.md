@@ -4,7 +4,7 @@
 
 **26:1** And there was a famine in the land, besides the first famine that was in the times of Abraham. And Isaac went to Abimelech king of the Philistines, to Gerar.
 
-**26:2** And the Lord appeared to him and says, Do not go down to Egypt, but dwell in the land that I told you.
+**26:2** And the Lord appeared to him and says: Do not go down to Egypt, but dwell in the land that I told you.
 
 **26:3** And live as a stranger in this land; and I will be with you, and I will bless you; for to you and to your offspring I will give all this land; and I will confirm my oath, which I swore to Abraham your father.
 
@@ -14,13 +14,13 @@
 
 **26:6** And Isaac dwelt among the Gerarites.
 
-**26:7** And the men of the place asked about Rebekah his wife; and he says, She is my sister, for he was afraid to say, She is my wife, lest the men of the place kill him because of Rebekah; for she was beautiful of face.
+**26:7** And the men of the place asked about Rebekah his wife; and he says: She is my sister, for he was afraid to say: She is my wife, lest the men of the place kill him because of Rebekah; for she was beautiful of face.
 
 **26:8** And he was there a long time. And Abimelech king of the Philistines leaned out through a window, and saw Isaac playing with Rebekah his wife.
 
-**26:9** Abimelech called Isaac, and says to him, So she was your wife; and why did you say, She is my sister? Isaac says to him, Because I said, Lest I die on her account.
+**26:9** Abimelech called Isaac, and says to him: So she was your wife; and why did you say: She is my sister? Isaac says to him: Because I said: Lest I die on her account.
 
-**26:10** Abimelech says to him, Why did you do that to us? A little more, and someone of my nation would have gone in to your wife, and you would have brought ignorance upon us. And Abimelech commanded all his people and says,
+**26:10** Abimelech says to him: Why did you do that to us? A little more, and someone of my nation would have gone in to your wife, and you would have brought ignorance upon us. And Abimelech commanded all his people and says:
 
 **26:11** Everyone who touches that man or his wife shall be liable to death.
 
@@ -32,7 +32,7 @@
 
 **26:15** And all the wells that his servants had dug in the times of Abraham his father, the Philistines stopped up, and filled them with earth.
 
-**26:16** And Abimelech says to Isaac, Go, depart from us; for you have become far stronger than we.
+**26:16** And Abimelech says to Isaac: Go, depart from us; for you have become far stronger than we.
 
 **26:17** And Isaac went from there, and settled in the valley of the Gerarites, and dwelt there.
 
@@ -44,19 +44,19 @@
 
 **26:21** He set out from there, and dug yet another well of water. They were quarrelling over that one too. And he called its name Enmity.
 
-**26:22** He set out from there, and dug another well, and they did not fight over it; and he called its name Rest. He says, For now the Lord has made broad room for us, and has increased us on the earth.
+**26:22** He set out from there, and dug another well, and they did not fight over it; and he called its name Rest. He says: For now the Lord has made broad room for us, and has increased us on the earth.
 
 **26:23** And he went up from there to the Well of the Oath.
 
-**26:24** And the Lord appeared to him that night, and says, I am the God of your father; do not fear, for I am with you; and I will bless you, and multiply your offspring, because of Abraham your father.
+**26:24** And the Lord appeared to him that night, and says: I am the God of your father; do not fear, for I am with you; and I will bless you, and multiply your offspring, because of Abraham your father.
 
 **26:25** And he built there an altar, and called there on the name of the Lord; and he pitched his tent there. Isaac's servants dug a well there.
 
 **26:26** And Abimelech went to him, to Gerar, and Ochozath his chamberlain, and Phikol the commander of his forces.
 
-**26:27** And Isaac says to them, Why have you come to me? For you hated me, and drove me out from you.
+**26:27** And Isaac says to them: Why have you come to me? For you hated me, and drove me out from you.
 
-**26:28** And they say, Seeing we saw that the Lord was with you; and we say, Let there be a pact with one another, between us and you, and let us set a covenant with you
+**26:28** And they say: Seeing we saw that the Lord was with you; and we say: Let there be a pact with one another, between us and you, and let us set a covenant with you
 
 **26:29** not to do us any evil, as we also did you no sin; and in the manner that we did you good, and sent you away in peace. And now you are blessed by the Lord.
 

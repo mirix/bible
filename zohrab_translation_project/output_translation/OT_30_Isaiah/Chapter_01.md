@@ -2,7 +2,7 @@
 
 ## Translation
 
-**1:1** The vision of Isaiah son of Amovs, which he saw over Judea and over Jerusalem, in the reign of Ozia and Yovat'am and Ak'az and Ezekia, who reigned over Judea.
+**1:1** The vision of Isaiah son of Amoz, which he saw over Judea and over Jerusalem, in the reign of Uzziah and Jotham and Ahaz and Hezekiah, who reigned over Judea.
 
 **1:2** Hear, O heaven, and give ear, O earth, for the Lord has spoken: Sons I bore and raised on high, and they dishonoured me.
 
@@ -16,9 +16,9 @@
 
 **1:7** Your land is a waste, your cities burned with fire; your country, strangers shall eat it before you, laid waste and overthrown by foreign nations.
 
-**1:8** The daughter of Sion shall be left forsaken like a booth in a vineyard, and like a fruit-watcher's shelter in the middle of a cucumber field, and like a besieged city.
+**1:8** The daughter of Zion shall be left forsaken like a booth in a vineyard, and like a fruit-watcher's shelter in the middle of a cucumber field, and like a besieged city.
 
-**1:9** And if the Lord of hosts had not left us offspring, we should have been like Sodom, and should have resembled Gomorrah.
+**1:9** And if the Lord of powers had not left us offspring, we should have been like Sodom, and should have resembled Gomorrah.
 
 **1:10** Hear the word of the Lord, rulers of the Sodomites; give ear to the law of God, people of the Gomorrans.
 
@@ -42,17 +42,17 @@
 
 **1:20** but if you will not hear me, the sword shall eat you; for the mouth of the Lord has spoken this.
 
-**1:21** How did the faithful city Sion become a harlot, she who was full of faith, in whom righteousness had lodged? And now they are murderers.
+**1:21** How did the faithful city Zion become a harlot, she who was full of faith, in whom righteousness had lodged? And now they are murderers.
 
 **1:22** Your silver is not proved; your traders mix water with wine;
 
 **1:23** your rulers are rebels; they are partners of thieves; they love bribes, seekers of revenge. They do not do justice to orphans, and to the cause of widows they give no ear.
 
-**1:24** Therefore thus says the Lord, the Lord of hosts, the Mighty One of Israel: Woe to you, mighty ones of Israel; for my wrath shall no longer cease against my adversaries; and with judgments I will judge my enemies.
+**1:24** Therefore thus says the Lord, the Lord of powers, the Mighty One of Israel: Woe to you, mighty ones of Israel; for my wrath shall no longer cease against my adversaries; and with judgments I will judge my enemies.
 
 **1:25** And I will lay my hand upon you, and bring upon you a seething for the cleansing of the rebels; and the rebels I will destroy, and I will take away from you all the lawless, and all the haughty I will humble.
 
-**1:26** And I will set judges over you as at first, and your counsellors as from the beginning. And then you shall be called city of righteousness, faithful mother of cities, Sion.
+**1:26** And I will set judges over you as at first, and your counsellors as from the beginning. And then you shall be called city of righteousness, faithful mother of cities, Zion.
 
 **1:27** For with justice and righteousness her captivity shall be saved, and with mercy.
 

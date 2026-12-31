@@ -15,11 +15,11 @@
 **12:11** Every correction, for the time, does not seem to be of joy, but of sorrow; but later it repays the fruit of peace in righteousness to those who are trained by it.
 **12:12** Therefore make firm the slack hands and the feeble knees;
 **12:13** and make straight paths for your feet, that what is lame may not stumble, but rather be healed.
-**12:14** Go after peace with one another, and holiness, without which no one shall see the Lord.
+**12:14** Go after peace with all, and holiness, without which no one shall see the Lord.
 **12:15** Take care, lest anyone be found fallen behind from the graces of God; that no root of bitterness, appearing above, may trouble, and many be defiled by it;
 **12:16** that no one be a fornicator and unclean, like Esau, who for one food sold his birthrights.
 **12:17** You know that although he afterwards wanted to inherit the blessings, he was found rejected; for he did not find a place of repentance, although he sought it even with tears.
-**12:18** For you have not come near to a [mountain] that can be touched, which was kindled with fire, and with mist, and with fog, and with darkness, and with gloom;
+**12:18** For you have not come near to a mountain that can be touched, which was kindled with fire, and with mist, and with fog, and with darkness, and with gloom;
 **12:19** where the trumpet sounded, and the voice of the words; from which those who heard begged off, that the word might not be repeated to them;
 **12:20** for they could not bear the command. Even if a beast came near to the mountain, it was stoned.
 **12:21** And so dreadful was the sight, that Moses too said: I am struck with fear, and I tremble.
@@ -43,11 +43,11 @@
 - **12:11** [4857] gives small differences.
 - **12:12** Isaiah 35:3.
 - **12:13** Proverbs 4:26. [4858] gives small differences.
-- **12:14** Others: "with *all*", as the Greek and the Peshitta. [4859] gives also a small difference.
+- **12:14** Others: "with *all*", as the Greek and the Peshitta. [4859] gives also a small difference. The other copies are followed; the base manuscript has "with one another".
 - **12:15** Chapter 18 of the old list. Deuteronomy 29:18.
 - **12:16** [4860] gives small differences.
 - **12:17** Some: "to inherit the *birthright*". [4861] gives also a small difference.
-- **12:18** Chapter 19 of the old list. "[*Mountain*]" is in the later Greek text; SBLGNT and the Peshitta lack it. This is probably a later revision (*Arm2*). [4862] is a small difference.
+- **12:18** Chapter 19 of the old list. "*Mountain*" is in the later Greek text; SBLGNT and the Peshitta lack it. This is probably a later revision (*Arm2*). [4862] is a small difference.
 - **12:20** Exodus 19:12–13. [4863] is a small difference.
 - **12:21** Deuteronomy 9:19. [4864] is a small difference.
 - **12:22** "To Jerusalem, to the *heavens*": the Greek has "to the heavenly Jerusalem", the Peshitta "to Jerusalem which is in the heavens". "The *camps* of angels": the Greek has "to ten thousands of angels, a festival", the Peshitta "the gathering of ten thousands of angels". [4865] is a small difference.

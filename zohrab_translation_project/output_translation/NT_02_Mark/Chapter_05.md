@@ -13,17 +13,17 @@
 **5:9** And he asked him: What is your name? And he said to him: Legion is my name, for we are many.
 **5:10** And they begged him greatly that he would not send them out of the land.
 **5:11** And there was there, by the mountain, a great herd of swine feeding.
-**5:12** [All] the demons begged him, and say: Send us into the swine, that we may enter into them.
+**5:12** All the demons begged him, and say: Send us into the swine, that we may enter into them.
 **5:13** And he gave them leave. And when the unclean spirits went out, they entered into the swine, and the herd rushed from the steep place into the sea; there were about two thousand, and they were choked in the sea.
 **5:14** And the swineherds fled, and told it in the city and in the fields; and they went out to see what it was that had been done.
 **5:15** They come to Jesus, and see the man struck by demons, who was sitting, clothed and in his right mind, he who had had the legion; and they were afraid.
 **5:16** And those who had seen it told them what had come to the man struck by the spirit, and about the swine.
 **5:17** And they began to beg him to go away from their borders.
 **5:18** And when he went into the boat, the man who had been struck by demons begged him that he might be with him.
-**5:19** And [Jesus] did not allow him, but says to him: Go to your house, to your own, and tell them all that the Lord has done for you, and that he had mercy on you.
+**5:19** And Jesus did not allow him, but says to him: Go to your house, to your own, and tell them all that the Lord has done for you, and that he had mercy on you.
 **5:20** And he went, and began to proclaim in Decapolis what Jesus had done for him; and they all marvelled.
 **5:21** And when Jesus passed once more to the other side, a great crowd gathered to him, and he was by the edge of the sea.
-**5:22** And [behold,] one of the rulers of the gathering came, whose name was Jairus; when he saw him, he fell at his feet,
+**5:22** And behold, one of the rulers of the gathering came, whose name was Jairus; when he saw him, he fell at his feet,
 **5:23** begged him greatly, and said that his daughter was near to death, that he should come and lay a hand on her, that she might be saved and live.
 **5:24** And he went with him; and a great crowd went after him, and they pressed upon him.
 **5:25** And there was a woman with an issue of blood for twelve years,
@@ -32,7 +32,7 @@
 **5:28** for she thought in her mind: If only I touch his garments, I shall be saved.
 **5:29** And at once the fountain of her blood dried up, and she knew in her body that she was healed of the torment.
 **5:30** And at that very moment Jesus knew in himself the power that went out of him, turned to the crowd, and says: Who touched my garments?
-**5:31** And the disciples say to him: You see that the crowd presses upon you, and you say, Who touched my garments?
+**5:31** And the disciples say to him: You see that the crowd presses upon you, and you say: Who touched my garments?
 **5:32** And he looked round to see who had done that.
 **5:33** And the woman, frightened and trembling because of what she had done in secret, for she knew what had come to her, came, fell before him, and told him the whole matter in truth.
 **5:34** And Jesus says to her: Daughter, your faith has made you live; go in peace, and be whole from your torment.
@@ -40,9 +40,9 @@
 **5:36** But when Jesus heard the word that was said, he says to the ruler of the gathering: Do not be afraid, but only believe.
 **5:37** And he let no one go with him, but only Peter, and James, and John the brother of James.
 **5:38** He comes to the house of the ruler of the gathering, and sees a great crowd, and mourners, and great crying.
-**5:39** And he went in, says to them: Why are you troubled and weep? The child is not dead, but is sleeping.
+**5:39** And he went in and says to them: Why are you troubled and weep? The child is not dead, but is sleeping.
 **5:40** And they laughed at him. And he put them all out, takes with him the father of the child, and the mother, and those who were with him, and enters where the child lay.
-**5:41** And he took the child by the hand, says to her: Talitha kumi, which is interpreted: Girl, I say to you, arise.
+**5:41** And he took the child by the hand and says to her: Talitha kumi, which is interpreted: Girl, I say to you, arise.
 **5:42** And at once the girl arose, and walked; for she was about twelve years old; and they marvelled with great marvelling.
 **5:43** And he commanded them greatly that no one should know it; and he said to give her to eat.
 

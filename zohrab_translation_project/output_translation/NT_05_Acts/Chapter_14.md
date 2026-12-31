@@ -2,7 +2,7 @@
 
 ## Translation
 
-**14:1** And it came to be in Iconium that they went together into the gathering of the Jews, and spoke in the same way, until very many of the Jews and Greeks were persuaded.
+**14:1** And it came to be in Iconium that they went together into the gathering of the Jews, and spoke in the same way, until very many of the Jews and Greeks believed.
 **14:2** But the Jews who were not persuaded roused and embittered the souls of the heathen against the brothers.
 **14:3** For a long time they went about, made bold by the witness of the Lord, by the word of his grace, and by his giving signs and wonders to come to be by their hands.
 **14:4** And there came to be divisions in the multitude of the city: some for the Jews, and some for the apostles.
@@ -30,7 +30,7 @@
 **14:26** They came, and gathered the assembly, and told how much God had done with them, and that he had opened to the heathen the door of faith.
 **14:27** They went about for no little time with the disciples.
 ## Textual & Philological Apparatus
-- **14:1** Chapter 21 of the old list. "Were *persuaded*": others have "believed", [2456] as the Greek and the Peshitta. One copy: "of the Jews and of the *heathen*".
+- **14:1** Chapter 21 of the old list. "Were *persuaded*": others have "believed", [2456] as the Greek and the Peshitta. One copy: "of the Jews and of the *heathen*". The other copies are followed; the base manuscript has "were persuaded"; the two Armenian verbs are close (*hawanel*, *hawatal*).
 - **14:3** [2457] gives small differences.
 - **14:4** [2458] gives small differences: many "there *were* divisions".
 - **14:5** [2459] gives small differences.

@@ -2,33 +2,33 @@
 
 ## Translation
 
-**24:1** And he says to Moses, Come up to the Lord, you, and Aaron, and Nabad, and Abiud, and seventy men of the elders of Israel; and they shall bow down to the Lord from far off.
+**24:1** And he says to Moses: Come up to the Lord, you, and Aaron, and Nadab, and Abihu, and seventy men of the elders of Israel; and they shall bow down to the Lord from far off.
 
 **24:2** And Moses alone shall draw near to God; and they, let them not draw near; and let the people not go up with them.
 
-**24:3** And Moses came in, and told the people all the words of God, and all the rights. All the people answered with one voice, and say, All the words that the Lord spoke we will do and hear.
+**24:3** And Moses came in, and told the people all the words of God, and all the rights. All the people answered with one voice, and say: All the words that the Lord spoke we will do and hear.
 
 **24:4** And Moses wrote all the words of the Lord. And Moses, rising early in the morning, built an altar at the foot of the mountain, and set up twelve stones for the twelve tribes of Israel.
 
-**24:5** And he sent the young men of the sons of Israel, and they offered burnt offerings, and sacrificed calves as a sacrifice of salvation to God.
+**24:5** And he sent the young men of the sons of Israel, and they offered whole burnt offerings, and sacrificed calves as a sacrifice of salvation to God.
 
 **24:6** And Moses took half of the blood, and put it into the mixing bowls; and half of the blood he poured before the altar.
 
-**24:7** And he took the writing of the covenant, and read it in the ears of the people. And they say, Everything that the Lord spoke we will do and hear.
+**24:7** And he took the writing of the covenant, and read it in the ears of the people. And they say: Everything that the Lord spoke we will do and hear.
 
-**24:8** And Moses took the blood, and sprinkled the people, and says, See, this is the blood of the covenant that the Lord made with you, concerning all these words.
+**24:8** And Moses took the blood, and sprinkled the people, and says: Behold, this is the blood of the covenant that the Lord made with you, concerning all these words.
 
-**24:9** And Moses went up, and Aaron, and Nabad, and Abiud, and seventy of the elders of Israel;
+**24:9** And Moses went up, and Aaron, and Nadab, and Abihu, and seventy of the elders of Israel;
 
 **24:10** and they saw the place where the God of Israel stood; and under his feet as it were a work of sapphire brick, and as it were the look of the firmament of the heavens in purity.
 
 **24:11** And of the chosen of Israel not even one was lost; and they appeared in the place of God, and ate and drank.
 
-**24:12** And the Lord says to Moses, Come up to me onto the mountain, and be there; and I will give you tablets of stone, and the laws and commands that I wrote, to be a lawgiver to them.
+**24:12** And the Lord says to Moses: Come up to me onto the mountain, and be there; and I will give you tablets of stone, and the laws and commands that I wrote, to be a lawgiver to them.
 
 **24:13** Moses rose, and Joshua his minister, and they went up onto the mountain of God.
 
-**24:14** And he says to the elders, Stay quiet there until we return to you; and see, Aaron and Hur are with you; if anyone has some judgment, let them go to them.
+**24:14** And he says to the elders: Stay quiet there until we return to you; and behold, Aaron and Hur are with you; if anyone has some judgment, let them go to them.
 
 **24:15** And Moses went up onto the mountain; and the cloud covered the mountain.
 

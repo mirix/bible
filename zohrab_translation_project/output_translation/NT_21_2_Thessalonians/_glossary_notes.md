@@ -17,7 +17,7 @@
 
 **Traces of the Syriac (*Arm1*):** probably 3:1 "in all places".
 
-**From the later Greek text, in [brackets]:** none.
+**Words shared with the later Greek text, not in SBLGNT or the Peshitta:** none.
 
 **Order of the letters:** Hebrews follows here, before 1 Timothy (note [4655]).
 

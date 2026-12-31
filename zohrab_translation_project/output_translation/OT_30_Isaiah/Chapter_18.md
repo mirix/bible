@@ -14,7 +14,7 @@
 
 **18:6** And he shall leave them together to the birds of heaven and to the beasts of the earth; and the birds of heaven shall gather upon them, and all the beasts of the earth shall come upon them.
 
-**18:7** At that time offerings shall be brought to the Lord of hosts from a people afflicted and lowly, and from a great people, from then on and for everlasting time: a nation that hopes and is trampled, which is on the side of the river of their country, at the place where the name of the Lord of hosts was called, upon Mount Sion.
+**18:7** At that time offerings shall be brought to the Lord of powers from a people afflicted and lowly, and from a great people, from then on and for everlasting time: a nation that hopes and is trampled, which is on the side of the river of their country, at the place where the name of the Lord of powers was called, upon Mount Zion.
 
 ## Textual & Philological Apparatus
 

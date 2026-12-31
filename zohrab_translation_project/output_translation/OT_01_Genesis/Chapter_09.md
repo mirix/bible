@@ -2,7 +2,7 @@
 
 ## Translation
 
-**9:1** And God blessed Noah and his sons, and says to them, Increase and multiply, and fill the earth, and be lords of it.
+**9:1** And God blessed Noah and his sons, and says to them: Increase and multiply, and fill the earth, and be lords of it.
 
 **9:2** And the terror and the fear of you shall be upon all the beasts of the earth, and upon all the birds of the heavens, and upon all the creeping things of the earth, and upon all the fishes of the sea, which I have given under your hands.
 
@@ -16,7 +16,7 @@
 
 **9:7** But you, increase and multiply, and fill the earth, and multiply upon it.
 
-**9:8** And the Lord God spoke with Noah, and with his sons who were with him, and says,
+**9:8** And the Lord God spoke with Noah, and with his sons who were with him, and says:
 
 **9:9** And here I am confirming my covenant with you, and with your offspring after you,
 
@@ -24,7 +24,7 @@
 
 **9:11** And I will confirm my covenant with you; and all flesh shall not die any more from a flood, and there shall not be any more a flood of waters to destroy all the earth.
 
-**9:12** And the Lord God says to Noah, This is the sign of the covenant that I give between me and you, and among every living breath that is with you, to everlasting generations.
+**9:12** And the Lord God says to Noah: This is the sign of the covenant that I give between me and you, and among every living breath that is with you, to everlasting generations.
 
 **9:13** I will set my bow in the clouds, and it shall be for a token of the everlasting covenant between me and all the earth.
 
@@ -34,7 +34,7 @@
 
 **9:16** And my bow shall be in the clouds, and I will see it, to remember the everlasting covenant between me and between every living breath in all flesh that is upon the earth.
 
-**9:17** And God says to Noah, This is the sign of the covenant that I covenanted between me and you, and among all flesh that is upon the earth.
+**9:17** And God says to Noah: This is the sign of the covenant that I covenanted between me and you, and among all flesh that is upon the earth.
 
 **9:18** And the sons of Noah who went out of the ark were Shem, Ham, Japheth. Ham was the father of Canaan.
 
@@ -50,9 +50,9 @@
 
 **9:24** And Noah became sober from his wine, and knew what his younger son had done to him.
 
-**9:25** And he says, Cursed be the child Canaan, and he shall be a servant to his brothers.
+**9:25** And he says: Cursed be the child Canaan, and he shall be a servant to his brothers.
 
-**9:26** And he says, Blessed be the Lord God, the God of Shem; and Canaan shall be his servant.
+**9:26** And he says: Blessed be the Lord God, the God of Shem; and Canaan shall be his servant.
 
 **9:27** May God make room for Japheth, and may he dwell in the house of Shem; and Canaan shall be their servant.
 

@@ -2,7 +2,7 @@
 
 ## Translation
 
-**5:1** The Lord spoke with Moses, and says,
+**5:1** The Lord spoke with Moses, and says:
 
 **5:2** Give a command to the sons of Israel, and they shall send away out of the camp every leper, and everyone with a flow of seed, and everyone made unclean by a soul,
 
@@ -10,9 +10,9 @@
 
 **5:4** And the sons of Israel did so, and sent them away out of the camp; as the Lord spoke with Moses, so the sons of Israel did.
 
-**5:5** The Lord spoke with Moses, and says,
+**5:5** The Lord spoke with Moses, and says:
 
-**5:6** Speak with the sons of Israel, and you shall say, A man or a woman who does any of all the sins of men, and despising despises, and that person transgresses,
+**5:6** Speak with the sons of Israel, and you shall say: A man or a woman who does any of all the sins of men, and despising despises, and that person transgresses,
 
 **5:7** shall confess the sins that he did; and he shall pay for the transgression the principal, and shall add to it a fifth part besides, and give it to him against whom he transgressed.
 
@@ -22,9 +22,9 @@
 
 **5:10** And each man's hallowed things shall be his; and if any man gives to the priest, it shall be his.
 
-**5:11** The Lord spoke with Moses, and says,
+**5:11** The Lord spoke with Moses, and says:
 
-**5:12** Speak with the sons of Israel, and you shall say to them, Any man at all, if his wife transgresses, and despises him,
+**5:12** Speak with the sons of Israel, and you shall say to them: Any man at all, if his wife transgresses, and despises him,
 
 **5:13** and someone lies with her with a flow of seed, and it escapes the eyes of her husband, and she hides it, and she is made unclean, and there is no witness against her, and she is not with child;
 
@@ -38,13 +38,13 @@
 
 **5:18** And the priest shall set the woman before the Lord, and shall uncover the woman's head, and shall put into her hands the sacrifice of memorial, the sacrifice of jealousy; and in the priest's hand shall be the water of the rebuke of that curse.
 
-**5:19** And the priest shall make her swear, and shall say to the woman, If no man has lain with you, if you have not transgressed and been made unclean, being under your husband, be acquitted by this water of the rebuke of this curse.
+**5:19** And the priest shall make her swear, and shall say to the woman: If no man has lain with you, if you have not transgressed and been made unclean, being under your husband, be acquitted by this water of the rebuke of this curse.
 
 **5:20** But if you have transgressed, being under your husband, or have been made unclean, and someone other than your husband has given his emission into you,
 
-**5:21** then the priest shall make the woman swear with the oath of this curse; and the priest shall say to the woman, May the Lord give you for a curse and for an oath in the midst of your people, when the Lord gives your thighs to dissolving, and your belly to swelling;
+**5:21** then the priest shall make the woman swear with the oath of this curse; and the priest shall say to the woman: May the Lord give you for a curse and for an oath in the midst of your people, when the Lord gives your thighs to dissolving, and your belly to swelling;
 
-**5:22** and this cursed water shall enter into your belly, to make your middle swell, and to dissolve your thighs. And the woman shall say, Let it be, let it be.
+**5:22** and this cursed water shall enter into your belly, to make your middle swell, and to dissolve your thighs. And the woman shall say: Let it be, let it be.
 
 **5:23** And the priest shall write these curses in a book, and wash them off into the water of the rebuke of the curses;
 

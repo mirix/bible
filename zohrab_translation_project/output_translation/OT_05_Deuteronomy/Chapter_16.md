@@ -22,13 +22,13 @@
 
 **16:10** and you shall make a feast of weeks to the Lord your God, as much as your hand is able, according to the thing that he gives you, in the way that the Lord your God blesses you.
 
-**16:11** And you shall be glad before the Lord your God, you, and your son, and your daughter, your servant, and your handmaid, and the Levite who is in your cities, and the incomer, and the orphan, and the widow who are among you, in the place that the Lord God shall choose, to name his name there.
+**16:11** And you shall be glad before the Lord your God, you, and your son, and your daughter, your servant, and your maidservant, and the Levite who is in your cities, and the incomer, and the orphan, and the widow who are among you, in the place that the Lord God shall choose, to name his name there.
 
 **16:12** And you shall remember that you were a servant in the land of the Egyptians; and you shall be careful, and do these commandments.
 
 **16:13** The feast of the pitching of booths you shall make for seven days, at your gathering from your threshing floor and from your winepress.
 
-**16:14** And you shall be glad in your feast, you, and your son, and your daughter, your servant, and your handmaid, and the Levite, and the incomer, and the orphan, and the widow who are in your cities.
+**16:14** And you shall be glad in your feast, you, and your son, and your daughter, your servant, and your maidservant, and the Levite, and the incomer, and the orphan, and the widow who are in your cities.
 
 **16:15** Seven days you shall keep the feast to the Lord your God, in the place that the Lord your God shall choose for it. And if the Lord your God blesses you in all your crops, and in all the works of your hands, then you shall be glad.
 

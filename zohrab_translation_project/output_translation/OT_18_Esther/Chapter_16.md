@@ -6,13 +6,13 @@
 
 *(Follows 8:12.)*
 
-**16:1** [8:12b] Artashēs the great king. To you who are in the regions of the Indians and of the Ethiopians, of a hundred and twenty-seven provinces, to the *nakharars* and rulers, who are of our mind and of our counsel, greeting.
+**16:1** [8:12b] Artashes the great king. To you who are in the regions of the Indians and of the Ethiopians, of a hundred and twenty-seven provinces, to the *nakharars* and rulers, who are of our mind and of our counsel, greeting.
 
 **16:2** [8:12c] Many, honoured many times, again and again, by the sweetness of benefactors, have thought something too much, and very great counsels.
 
 **16:3** [8:12c] And not only do they seek to torment those who obey us; but, not being able to bear their own boldness and greatness, they also scheme to lay hand on their own benefactors.
 
-**16:4** [8:12d] And not only do they take away the praises from men here; but, lifted up and sated, they seek praises from the wicked also. They do not know for whom God is for ever the overseer of all; and they reckon that a certain hatred of evil will flee from the judgement.
+**16:4** [8:12d] And not only do they take away the praises from men here; but, lifted up and sated, they seek praises from the wicked also. They do not know for whom God is for ever the overseer of all; and they reckon that a certain hatred of evil will flee from the judgment.
 
 **16:5** [8:12e] Many times many who are set in authority, by whose faithfulness the work has been taken in hand, reckon it rest and comfort for themselves to shed blameless blood.
 
@@ -30,7 +30,7 @@
 
 **16:12** [8:12m] And he was not at rest in his arrogance; he strove to scheme to put us away from this dominion, and from this our breath;
 
-**16:13** [8:12n] and our saviour and benefactor, Murdk'ē, and the wonderful and spotless one, the equal of my kingdom, Esther the lady of ladies, with all their nation: laying many harms upon them for nothing, in vain, without cause, he asked for them, for destruction.
+**16:13** [8:12n] and our saviour and benefactor, Mordecai, and the wonderful and spotless one, the equal of my kingdom, Esther the lady of ladies, with all their nation: laying many harms upon them for nothing, in vain, without cause, he asked for them, for destruction.
 
 **16:14** [8:12o] For in this manner he thought to take this dominion of the Persians, desolate and in ruins, and to turn it over to the Macedonians.
 
@@ -40,7 +40,7 @@
 
 **16:17** [8:12r] And now, do well, and put your hand to nothing according to the command of the writing of the edicts of Haman, which was sent to you;
 
-**16:18** [8:12r] because he himself also, who worked these things of himself, near the doors of this city of the Siseans, with all his household, has gone up on the tree; the deserved recompense of vengeance he has received back upon himself from God almighty, who repaid him the judgement quickly.
+**16:18** [8:12r] because he himself also, who worked these things of himself, near the doors of this city of the Siseans, with all his household, has gone up on the tree; the deserved recompense of vengeance he has received back upon himself from God Almighty, who repaid him the judgment quickly.
 
 **16:19** [8:12s] And the copy of this edict has been brought forward, set up and spread with all care, that the Jews may use their own laws.
 

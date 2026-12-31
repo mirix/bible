@@ -15,7 +15,7 @@
 **3:11** where there is neither Jew, nor heathen, circumcision and uncircumcision, savage, barbarian, Scythian, servant, free; but Christ is all and in all.
 **3:12** Put on then, as chosen ones of God, holy and beloved, compassion, mercy, sweetness, lowliness, meekness, long-suffering;
 **3:13** to forbear one another, to forgive each other, if anyone has any complaint against anyone; as God by Christ forgave you, so you too.
-**3:14** And over everything, love, which is the bond of perfection;
+**3:14** And over all these things, love, which is the bond of perfection;
 **3:15** and let the peace of Christ be made firm in your hearts, to which you were also called in one body. And be thankful;
 **3:16** that the word of Christ may dwell in you abundantly; with all wisdom to teach and to counsel one another; with psalms, and with blessings, and with spiritual songs, and with graces to bless God in your hearts.
 **3:17** And everything that you do, by words and by deeds, do it all in the name of the Lord Jesus; be thankful to God and the Father by him.
@@ -39,7 +39,7 @@
 - **3:11** "Neither *Jew*, nor *heathen*": the order of the Peshitta ("Jew and Aramean"); the Greek has "Greek and Jew". Possibly *Arm1*. "Savage, barbarian" (*xuž, duž*): two words for the one Greek "barbarian". [4523] is a small difference.
 - **3:12** "*Compassion, mercy*": so the Peshitta; the Greek has "bowels of mercy".
 - **3:13** "*God by Christ*": SBLGNT has "the Lord", the later Greek text and the Peshitta "Christ"; compare Ephesians 4:32. Some: "forgave *us*". [4524] gives also small differences.
-- **3:14** Some: "which is the *ornament* of perfection". [4525] gives also a small difference.
+- **3:14** Some: "which is the *ornament* of perfection". [4525] gives also a small difference. Many copies are followed in the text; the base manuscript has "over everything". This is the Greek and the Peshitta.
 - **3:15** "Of *Christ*": with SBLGNT and the Peshitta; the later Greek text has "of God", and so some Armenian copies. "*Made firm*": the Greek has "rule", the Peshitta "lead". [4526]
 - **3:16** "*God*": with SBLGNT and the Peshitta; the later Greek text has "the Lord". [4527] gives small differences.
 - **3:17** "God *and* the Father": as the later Greek text; SBLGNT and the Peshitta have "God the Father". [4528] is a small difference.

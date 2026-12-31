@@ -4,13 +4,13 @@
 
 **18:1** And the word of the Lord came to me, and says:
 **18:2** Son of man, what is this proverb of yours in the midst of the sons of Israel, that they say: The fathers ate unripe grapes, and the teeth of the children were set on edge?
-**18:3** As I live, says Adovnay the Lord, this proverb shall not be, that is said in the midst of Israel.
+**18:3** As I live, says Adonai the Lord, this proverb shall not be, that is said in the midst of Israel.
 **18:4** For all souls are mine; as the soul of the father, so also the soul of the son. The soul that sins, the same shall die.
 **18:5** But the man who is righteous, and does what is lawful and righteousness;
 **18:6** who does not eat what is sacrificed on the mountains, and does not lift his eyes to the idols of the house of Israel, and does not corrupt the wife of his companion, and does not come near to his wife in her separation;
 **18:7** and does no violence to a man; gives back the pledge of the debtor; robs no robbery; gives his bread to the hungry, and clothes the naked;
-**18:8** does not give his silver for hire, and does not demand it back with usury; turns back his hands from iniquity; does righteous judgement between a man and his companion;
-**18:9** goes according to my commands, keeps my judgements, and does them: he is righteous; living he shall live, says Adovnay the Lord.
+**18:8** does not give his silver for hire, and does not demand it back with usury; turns back his hands from iniquity; does righteous judgment between a man and his companion;
+**18:9** goes according to my commands, keeps my judgments, and does them: he is righteous; living he shall live, says Adonai the Lord.
 **18:10** And if he beget a son of disordered ways, a shedder of blood, and one who does sins;
 **18:11** who did not go in the ways of his righteous father, but ate what is sacrificed on the mountains, and defiled the wife of his companion,
 **18:12** and overpowered the poor and the needy, and robbed robbery, and did not give back the pledge, and lifted his eyes to the worship of the gods, worked lawlessness,
@@ -31,9 +31,9 @@
 **18:27** And when the lawless man turns from his lawlessness that he did, and does what is lawful and righteousness, he has saved his own soul;
 **18:28** for he saw, and turned from all his impieties that he did; living he shall live, and shall not die.
 **18:29** And the house of Israel say: The way of the Lord is not upright. Is *my* way not upright, house of Israel? Is it not your ways that are not upright?
-**18:30** Therefore I will judge each one according to his way, house of Israel, says Adovnay the Lord. Turn, and be turned back from all your impieties, and they shall not be to you for torments of iniquity.
+**18:30** Therefore I will judge each one according to his way, house of Israel, says Adonai the Lord. Turn, and be turned back from all your impieties, and they shall not be to you for torments of iniquity.
 **18:31** Cast away from your souls all your impieties with which you did impiously against me, and make for yourselves a new heart and a new spirit, and do all my commandments. And why do you die, house of Israel? says the Lord.
-**18:32** For I do not will the death of the sinner, says Adovnay the Lord, but that he turn from his evil ways, and make his soul live. Now come, be turned, and live!
+**18:32** For I do not will the death of the sinner, says Adonai the Lord, but that he turn from his evil ways, and make his soul live. Now come, be turned, and live!
 
 ## Textual & Philological Apparatus
 - **18:1** The letters ŽD in the margin mark chapter 14 of the old list.

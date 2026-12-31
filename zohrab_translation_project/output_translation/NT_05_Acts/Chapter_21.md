@@ -11,7 +11,7 @@
 **21:7** And we brought the ship out from Tyre, and arrived at Ptolemais; and we gave greeting to the brothers, and were one day with them.
 **21:8** And on the next day we went out from there, and came to Caesarea; and we went into the house of Philip the evangelist, who was one of the seven, and lodged with him.
 **21:9** He had four daughters, virgins, prophetesses.
-**21:10** And while we were there for many days, someone came down from Judaea named Agabus;
+**21:10** And while we were there for many days, someone came down from Judea named Agabus;
 **21:11** and he came to us, took Paul's belt, bound his own feet and hands, and says: Thus says the Holy Spirit: The man whose belt this is, so shall the Jews bind in Jerusalem, and shall hand him over into the hands of the heathen.
 **21:12** And when we heard this, we begged him, and those who were of the place, not to go up to Jerusalem.
 **21:13** Then Paul answered, and says: What are you doing, that you weep, and crush my heart? For I am ready not only to be bound, but also to die in Jerusalem, for the name of the Lord Jesus Christ.
@@ -26,7 +26,7 @@
 **21:22** Now what will come to be? Surely they hear that you have come.
 **21:23** Now do this that we say to you. There are with us four men, under a vow upon themselves;
 **21:24** take them, and be purified with them, and spend something on them, that they may shave their heads; and all will know that the things they were informed of about you are nothing, but that you too agree to keep the laws.
-**21:25** But about the heathen who have believed, we have sent, as we chose, [that they should keep nothing of such a kind, but only] that they should beware of what is sacrificed to idols, and of blood, and of what is strangled, and of fornication.
+**21:25** But about the heathen who have believed, we have sent, as we chose, that they should keep nothing of such a kind, but only that they should beware of what is sacrificed to idols, and of blood, and of what is strangled, and of fornication.
 **21:26** Then Paul took the men, and on the next day was purified with them, and went into the temple, to make known the completing of the days of purification, until the offering was brought for each one of them.
 **21:27** And when the seven days were near to completion, the Jews of Asia, seeing him in the temple, poured out all the crowd upon him; and they laid hands on him, and cried out:
 **21:28** Men of Israel, help! This is the man who teaches all, everywhere, against the people, and the laws, and this place; and he has even brought heathen into the temple, and has defiled the holy places.
@@ -59,7 +59,7 @@
 - **21:16** [2683] gives small differences.
 - **21:18** Many lack "but". [2684]
 - **21:19** [2685] is a small difference of the form.
-- **21:20** "God": with SBLGNT and the Peshitta; the later Greek text has "the Lord". "Of the Jews": with the later Greek text; SBLGNT has "among the Jews", the Peshitta "in Judaea".
+- **21:20** "God": with SBLGNT and the Peshitta; the later Greek text has "the Lord". "Of the Jews": with the later Greek text; SBLGNT has "among the Jews", the Peshitta "in Judea".
 - **21:21** "The customs *of the laws*": so the Peshitta; the Greek has "the customs". Probably *Arm1*. [2686] gives small differences.
 - **21:22** "Surely they hear": with SBLGNT and the Peshitta, in substance; the later Greek text has "a multitude must by all means come together, for they will hear". [2687] is a small difference.
 - **21:24** [2688] gives small differences.

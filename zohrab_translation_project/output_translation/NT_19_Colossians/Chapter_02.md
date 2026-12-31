@@ -17,7 +17,7 @@
 **2:13** And you, who once were dead in sins, and in the uncircumcision of your flesh, he made alive in himself; he forgave us all our transgressions;
 **2:14** and he wiped out the handwriting of our opposition by his commands; which stood against us, he took it from the midst, and nailed it to the wood of the cross;
 **2:15** he stripped the principalities and the authorities; openly he put them to shame, making a show of them in himself, in his rising.
-**2:16** So then let no one judge you by eating, or by drinking, or in the matter of feasts, or by new moons, or by Sabbaths;
+**2:16** So then let no one judge you by eating, or by drinking, or in the matter of feasts, or by new moons, or by sabbaths;
 **2:17** which are the shadow of what is to come; but the body is Christ.
 **2:18** Let no one deceive you, who may wish, by lowliness and by the worship of angels, to tread a path which he has not seen, needlessly made proud by the mind of his flesh;
 **2:19** and who does not hold the head, Christ, from whom the whole body, by its bonds and by its joints moved and mingled, grows the growth of God.

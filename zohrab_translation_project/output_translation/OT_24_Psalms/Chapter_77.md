@@ -108,7 +108,7 @@
 
 **77:53** He led them with hope, and they were not afraid, and the sea covered their enemies.
 
-**77:54** He brought them up to the mountain of his holiness, that mountain which his right hand had gained. He cast out the gentiles from before them; he gave them by lot the lot of his inheritance,
+**77:54** He brought them up to the mountain of his holiness, that mountain which his right hand had gained. He cast out the heathen from before them; he gave them by lot the lot of his inheritance,
 
 **77:55** and made the tribe of Israel dwell in their dwellings.
 

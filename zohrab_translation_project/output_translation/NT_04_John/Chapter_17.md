@@ -10,10 +10,10 @@
 **17:6** I made your name known to the men whom you gave me out of the world. They were yours, and you gave them to me; and they kept your word.
 **17:7** Now they knew that everything that you gave me,
 **17:8** I gave to them; and they received it, and knew in truth that I came out from you, and believed that you sent me.
-**17:9** Now I beg for them, and I do not beg for the world, but for them whom you gave me; for they were yours.
+**17:9** Now I beg for them, and I do not beg for the world, but for them whom you gave me; for they are yours.
 **17:10** And whatever is mine, all is yours; and what is yours, that is mine; and I am glorified in them.
 **17:11** And I am no longer in the world, and they are in the world, and I come to you. Father! Keep them holy in your name, by which you gave them to me, that they may be one, as we too are one.
-**17:12** While I was [in the world] with them, I kept them in your name, by which you gave them to me; and I kept watch, and none of them was lost, but the son of loss, that the writing may be fulfilled.
+**17:12** While I was in the world with them, I kept them in your name, by which you gave them to me; and I kept watch, and none of them was lost, but the son of loss, that the writing may be fulfilled.
 **17:13** But now I come to you; and this I speak in the world, that they may have my joy in full in themselves.
 **17:14** I gave them your word, and this world hated them; for they are not of the world, as I too am not of the world.
 **17:15** I do not beg this, that you take them out of the world, but that you keep them from evil.
@@ -34,7 +34,7 @@
 - **17:4** "I *finished*": with the later Greek text and the Syriac; SBLGNT has "having finished". [1971] is a small difference.
 - **17:5** [1972] is a small difference of the order.
 - **17:7, 8** "Everything that you gave me, I gave to them": the Greek has "everything that you gave me *is from you; for the words that you gave me* I gave to them", and so the Syriac. A line has fallen out of the Armenian between the two "you gave me". Oskan puts it back: "is from you; for the word that you gave me I gave to them". [1973]
-- **17:9** "They *were* yours": the Greek and the Syriac have "they *are* yours", and so many of Zohrab's copies. [1974] "*Now* I": only in the Armenian.
+- **17:9** "They *were* yours": the Greek and the Syriac have "they *are* yours", and so many of Zohrab's copies. [1974] "*Now* I": only in the Armenian. Many copies are followed; the base manuscript has "were".
 - **17:11** "*Father! Keep them holy*": the Greek and the Syriac have "*Holy Father*, keep them". In the base manuscript the full stop after "Father" bears a mark, which perhaps means that it should be changed to a lighter stop, as many copies have it, or taken away altogether, so as to read "Holy Father, keep them", as some of the newer copies write. [1975] "By which you gave them to me": SBLGNT and the later Greek text have "your name, *which* you have given me". The Old Syriac has only "keep them in thy name".
 - **17:12** "In the world": in the later Greek text, the Old Syriac and the Peshitta; SBLGNT lacks it. Since the Old Syriac has it, it need not be late. "*By which* you gave them to me": SBLGNT has "your name, which you gave me"; the later Greek text and the Peshitta "those whom you gave me". The Old Syriac lacks the words.
 - **17:14** Some: "your word*s*". [1976]

@@ -16,7 +16,7 @@
 **4:12** Child, wisdom raised its children high,
 **4:13** and those who love it love life; and he who goes early to it shall be filled with all goodness.
 **4:14** He who receives it inherits glory, and where he enters, the Lord blesses him;
-**4:16** and he who listens to it judges the nations.
+**4:16** and he who listens to it judges the heathen.
 **4:17** If you believe, you shall inherit it, and its possessions shall be in your inheritance.
 **4:23** Keep the things of the time, and fear evil;
 **4:24** and do not bear shame upon yourself.

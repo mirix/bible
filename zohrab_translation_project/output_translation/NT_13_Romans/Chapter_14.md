@@ -25,8 +25,8 @@
 **14:21** It is better not to eat meat, and not to drink wine, nor anything by which your brother stumbles, or trips, or grows weak.
 **14:22** You have faith indeed; keep it by yourself before God. Blessed is he who shall not judge himself in that by which he tests his neighbour.
 **14:23** But he who has a scruple, even if he eats, is condemned; for it is not by faith; for everything that is not from faith is sin.
-**14:24** [But to him who is able to make you firm by this my good news, and by the preaching of Jesus Christ, by the revealing of the mystery that was kept silent through eternal times,
-**14:25** and now made plain through the prophetic writings, by the command of the everlasting God, for the obedience of faith made known to all the heathen; to God, the only wise, through Jesus Christ, to whom be glory for ever. Amen.]
+**14:24** But to him who is able to make you firm by this my good news, and by the preaching of Jesus Christ, by the revealing of the mystery that was kept silent through eternal times,
+**14:25** and now made plain through the prophetic writings, by the command of the everlasting God, for the obedience of faith made known to all the heathen; to God, the only wise, through Jesus Christ, to whom be glory for ever. Amen.
 ## Textual & Philological Apparatus
 - **14:1** [3560] is a small difference.
 - **14:2** [3561] is a small difference.

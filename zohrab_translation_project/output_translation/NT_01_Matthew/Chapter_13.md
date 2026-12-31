@@ -36,27 +36,27 @@
 **13:32** which is smaller than all seeds; and when it grows, it is greater than all herbs, and becomes a tree, so that the birds of heaven come and rest in its branches.
 **13:33** He spoke another parable with them, and says: The kingdom of heaven is like leaven, which a woman took and hid in three measures of flour, until all was leavened.
 **13:34** All this Jesus spoke in parables with the crowds, and without a parable he spoke nothing with them;
-**13:35** that what was said by the prophet might be fulfilled: I will open my mouth in parables; I will pour out what was hidden from the beginning [of the world].
-**13:36** Then [Jesus] left the crowds, came into the house; the disciples came near to him, and say: Explain to us the parable of the tares of the field.
-**13:37** He answered, and says [to them]: He who sows good seed is the Son of Man;
+**13:35** that what was said by the prophet might be fulfilled: I will open my mouth in parables; I will pour out what was hidden from the beginning of the world.
+**13:36** Then Jesus left the crowds and came into the house; the disciples came near to him, and say: Explain to us the parable of the tares of the field.
+**13:37** He answered, and says to them: He who sows good seed is the Son of Man;
 **13:38** and the field is the world; the good seed, those are the sons of the kingdom; and the tares are the sons of the evil one;
 **13:39** and the enemy who sowed them is Satan; and the harvest is the end of the world, and the reapers are angels.
 **13:40** As the tares are gathered and burned in the fire, so shall it be at the end of the world.
 **13:41** The Son of Man shall send his angels, and they shall gather out of his kingdom all stumbling-blocks, and those who work lawlessness,
 **13:42** and shall cast them into the furnace of fire; there shall be weeping and gnashing of teeth.
 **13:43** Then the righteous shall shine forth like the sun in the kingdom of heaven. He who has ears to hear, let him hear.
-**13:44** [Again,] the kingdom of heaven is like a treasure hidden in a field, which a man found, and hid; and out of his joy he goes, sells all that he has, and buys that field.
+**13:44** Again, the kingdom of heaven is like a treasure hidden in a field, which a man found, and hid; and out of his joy he goes, sells all that he has, and buys that field.
 **13:45** Again, the kingdom of heaven is like a merchant who seeks fair pearls.
 **13:46** And when he found one precious pearl, he went, sold all that he had, and bought that pearl.
 **13:47** Again, the kingdom of heaven is like a net cast into the sea, and gathering of all kinds;
 **13:48** which, when it was full, they drew out on the dry land, and sat, gathered the good among the good into vessels, and the worthless they threw away.
 **13:49** So shall it be at the end of the world: the angels shall go out, and shall part the evil from the midst of the righteous,
 **13:50** and shall cast them into the furnace of fire; there shall be weeping and gnashing of teeth.
-**13:51** Jesus says to them: Have you understood all this? They say to him: Yes, [Lord].
+**13:51** Jesus says to them: Have you understood all this? They say to him: Yes, Lord.
 **13:52** And he says to them: For this every scribe who has become a disciple of the kingdom of heaven is like a householder, who brings out of his treasure the new and the old.
 **13:53** And it came to pass, when Jesus had finished these parables, he removed from there.
 **13:54** And he came to his own country, taught them in their gathering, so that they marvelled, and said: From where has this man this wisdom and mighty works?
-**13:55** Is not this the carpenter's son? Is not his mother called Mary, and his brothers James and [Joses] and Simon and Judas?
+**13:55** Is not this the carpenter's son? Is not his mother called Mary, and his brothers James and Joses and Simon and Judas?
 **13:56** And are not his sisters all with us? And now, from where has this man all this?
 **13:57** And they stumbled in him. And Jesus says to them: There is no prophet without honour, except in his own country and in his own house.
 **13:58** And he did not do many mighty works there, because of their unbelief.
@@ -92,7 +92,7 @@
 - **13:44** "*Again*": the Byzantine text and the Peshitta; not in SBLGNT, C or S. Some copies: "*having gone*, sells all that he *had*" [254].
 - **13:46** Many copies have a small difference in the order of words [255].
 - **13:47** One copy has a small difference of form [256].
-- **13:48** "The good *among the good*", *zbari barin*, literally "the good good": C has "chose out the fishes, the good as good", and Ephrem "the good good". Burkitt, the editor of the Old Syriac, names the Armenian beside them. The Greek and the Peshitta have only "the good". Probably *Arm1*. "Sat, *gathered*". Oskan has a small difference of form [257].
+- **13:48** "The good *among the good*", *zbari barin*, literally "the good good": C has "chose out the fishes, the good as good", and Ephraim "the good good". Burkitt, the editor of the Old Syriac, names the Armenian beside them. The Greek and the Peshitta have only "the good". Probably *Arm1*. "Sat, *gathered*". Oskan has a small difference of form [257].
 - **13:51** "*Jesus says to them*": the Byzantine text, the Peshitta and C ("Saith to them Jesus, to the disciples"); not in SBLGNT or S. "*Lord*": the Byzantine text and the Peshitta; not in SBLGNT or C.
 - **13:54** Some copies: "and *might*", singular [258].
 - **13:55** "*Joses*": the Byzantine text and the Peshitta; SBLGNT and C have "*Joseph*", as has one Armenian copy [259].

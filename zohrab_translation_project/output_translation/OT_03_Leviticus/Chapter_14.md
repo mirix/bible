@@ -2,7 +2,7 @@
 
 ## Translation
 
-**14:1** The Lord spoke with Moses, and says,
+**14:1** The Lord spoke with Moses, and says:
 
 **14:2** This shall be the law for the leper, on the day on which he is cleansed. He shall be brought to the priest;
 
@@ -26,7 +26,7 @@
 
 **14:12** And the priest shall kill the one lamb, and bring it for trespasses, and the cup of oil; and he shall dedicate it as a dedicated gift before the Lord.
 
-**14:13** And he shall kill the other lamb in the place where they kill the burnt offering and that for sins, in a holy place; for as that for sins is, so is that for trespasses; and it shall be the priest's, for it is holy of holies.
+**14:13** And he shall kill the other lamb in the place where they kill the whole burnt offering and that for sins, in a holy place; for as that for sins is, so is that for trespasses; and it shall be the priest's, for it is holy of holies.
 
 **14:14** And the priest shall take of the blood of that which is for trespasses; and the priest shall put of the blood on the lobe of the right ear of the one who is being cleansed, and on the tip of his right hand, and on the tip of his right foot.
 
@@ -38,13 +38,13 @@
 
 **14:18** And the oil that is left in the priest's hand the priest shall put on the head of the cleansed one;
 
-**14:19** and the priest shall make propitiation for him before the Lord. And the priest shall do that for sins; and the priest shall make propitiation for the one who is to be cleansed from his sins. And then the priest shall kill the burnt offering;
+**14:19** and the priest shall make propitiation for him before the Lord. And the priest shall do that for sins; and the priest shall make propitiation for the one who is to be cleansed from his sins. And then the priest shall kill the whole burnt offering;
 
-**14:20** and the priest shall offer up the burnt offering and the sacrifice before the Lord on the altar; and the priest shall make propitiation for him, and he shall be cleansed.
+**14:20** and the priest shall offer up the whole burnt offering and the sacrifice before the Lord on the altar; and the priest shall make propitiation for him, and he shall be cleansed.
 
 **14:21** And if he is poor, and his hand does not find it, he shall take one lamb, for the trespass that he trespassed, as a dedicated gift, to make propitiation for him; and a tenth of fine flour kneaded with oil for a sacrifice, and one cup of oil;
 
-**14:22** and two turtledoves or two young pigeons, whatever his hand has found; and the one shall be for sins, and the one for a burnt offering.
+**14:22** and two turtledoves or two young pigeons, whatever his hand has found; and the one shall be for sins, and the one for a whole burnt offering.
 
 **14:23** And he shall bring them on the eighth day to the priest, for his cleansing, by the door of the tent of testimony, before the Lord.
 
@@ -62,15 +62,15 @@
 
 **14:30** And he shall offer one of the turtledoves, or of the young pigeons, according to what his hand has found,
 
-**14:31** the one for sins, and the one a burnt offering before the Lord, together with the sacrifice; and the priest shall make propitiation for the cleansed one before the Lord.
+**14:31** the one for sins, and the one a whole burnt offering before the Lord, together with the sacrifice; and the priest shall make propitiation for the cleansed one before the Lord.
 
 **14:32** This shall be the law for him in whom there is a mark of leprosy, and in whose hand there is not found enough for his cleansing.
 
-**14:33** The Lord spoke with Moses and with Aaron, and says,
+**14:33** The Lord spoke with Moses and with Aaron, and says:
 
 **14:34** When you enter into the land of the Canaanites, which I shall give you for a possession, and I give a mark of leprosy in the houses of the land of your possession,
 
-**14:35** he whose house it is shall come, and tell the priest, and say, Something like a mark has appeared in my house.
+**14:35** he whose house it is shall come, and tell the priest, and say: Something like a mark has appeared in my house.
 
 **14:36** The priest shall give command to empty the house, before the priest has gone in to see the house; and the priest shall not make unclean everything that is in the house. And then the priest shall go in to search the house.
 
@@ -108,7 +108,7 @@
 
 **14:53** and he shall send away the living bird outside the city into the field; and he shall make propitiation for the house, and it shall be purified, and be clean.
 
-**14:54** This shall be the law for every mark, and leprosy, and scall,
+**14:54** This shall be the law for every mark of leprosy, and scall,
 
 **14:55** and for the leprosy of a garment, and of a house,
 
@@ -125,7 +125,7 @@
 - **14:42** "Other **scraped** stones", with the LXX; the Syriac has only "other stones".
 - **14:45** The Syriac adds "and they shall burn it with fire"; the Armenian does not, with the LXX.
 - **14:53** "And it shall be **purified**, and be clean": the LXX and the Syriac have one verb.
-- **14:54** "Every mark, **and** leprosy"; Zohrab [1039]: others, "every mark **of** leprosy", with the LXX and the Syriac.
+- **14:54** "Every mark, **and** leprosy"; Zohrab [1039]: others, "every mark **of** leprosy", with the LXX and the Syriac. The other copies are followed in the text; the base manuscript has "every mark, and leprosy".
 - "Living water" is running water. "Trespass(es)" is *յանցանք*.
 - **14:2** Zohrab [1021]; **14:3** [1022]; **14:8** [1023]; **14:17** [1026]; **14:21** [1027]; **14:22** [1028]; **14:25** [1029]; **14:26** [1030]; **14:30–31** [1031]; **14:34** [1032]; **14:37** [1034]; **14:41** [1035]; **14:44** [1036]; **14:48** [1037]; **14:52** [1038]: differences of form.
 - **Verse numbers.** "And the priest shall make propitiation for him" opens v. 19 here and closes v. 18 in Rahlfs.

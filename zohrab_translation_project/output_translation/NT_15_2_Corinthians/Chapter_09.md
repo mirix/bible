@@ -6,7 +6,7 @@
 **9:2** For I know your readiness, about which I have boasted for you among the Macedonians, that the Achaeans have been ready since last year; and your zeal has stirred up many.
 **9:3** And I sent the brothers, that our boasting which is about you may not become vain in this part; but, as I said, that you may be found ready;
 **9:4** lest perhaps, when the Macedonians come with us, and find you unready, we too be ashamed; that we may not say, you, in this part of the boasting.
-**9:5** So I counted it needful to beg the brothers to come to you beforehand, and to tell beforehand your blessing, which was promised before, to have it ready; thus, as a blessing, and not as greed.
+**9:5** So I counted it needful to beg the brothers to come to you beforehand, and to prepare beforehand your blessing, which was promised before, to have it ready; thus, as a blessing, and not as greed.
 **9:6** For this: he who sows sparingly shall also reap sparingly; and he who sows with abundance shall also reap with abundance;
 **9:7** each one as he is ready in heart; not by need and sorrow; for God loves gifts given cheerfully.
 **9:8** But God is able to make all graces abound in you, that in everything, at every hour, having received every sufficiency, we may abound in all works of goodness;
@@ -22,7 +22,7 @@
 - **9:2** [4092] is a small difference.
 - **9:3** [4093] gives small differences.
 - **9:4** "With *us*": the Greek and the Peshitta have "with me", some have "to me" (or "to us"). "Of the *boasting*": in the later Greek text and the Peshitta; SBLGNT lacks it. The Peshitta has it, so it need not be late. [4094] gives small differences.
-- **9:5** "To *tell* beforehand" (*patmescʻen*): the Greek and the Peshitta have "prepare", and so many copies (*patrastescʻen*). [4095] gives also a small difference.
+- **9:5** "To *tell* beforehand" (*patmescʻen*): the Greek and the Peshitta have "prepare", and so many copies (*patrastescʻen*). [4095] gives also a small difference. Many copies are followed; the base manuscript has "to tell beforehand".
 - **9:6** "*With abundance*": the Greek and the Peshitta have "with blessings". Oskan lacks "this". Some have another word in place of "sparingly". [4096]
 - **9:7** Proverbs 22:8. "Need and sorrow": the Greek and the Peshitta have "sorrow … need". "*Gifts* given cheerfully": the Greek and the Peshitta have "a cheerful *giver*". [4097] gives small differences.
 - **9:8** "*We* may abound": the Greek and the Peshitta have "you". [4098] gives small differences.

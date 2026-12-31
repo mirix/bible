@@ -3,7 +3,7 @@
 ## Translation
 
 **4:1** *Aleph.* How has the gold grown dim, and the white silver changed its colour! Their gems were melted and poured out at the head of the crossings of their roads.
-**4:2** *Beth.* The precious sons of Sion, who were above precious gems, how have they been counted like earthen vessels, the handwork of the sons of potters!
+**4:2** *Beth.* The precious sons of Zion, who were above precious gems, how have they been counted like earthen vessels, the handwork of the sons of potters!
 **4:3** *Gimel.* Like dragons they laid bare their breasts, and suckled their young. The sons of my people came into torments of blows, for there is no healing for them; and they suffered like ostriches in the desert.
 **4:4** *Daleth.* The tongues of suckling infants stuck to their palates in their thirst; children asked for bread, and there was no one to break it for them.
 **4:5** *He.* Those who ate food were blotted out upon the crossings of the roads; those who had been cherished and fondled in the arms, embracing dunghills, besmeared, they wallowed.
@@ -12,7 +12,7 @@
 **4:8** *Heth.* Their appearance grew darker than coal, and no one knew them; for they lay at the crossings of the roads. Their skin stuck to their bones; they grew hard, and became like dried wood.
 **4:9** *Teth.* Fairer were the wounded, the corpses of those fallen by the sword, than those fallen by famine; the wounded went, tribe by tribe, from among men.
 **4:10** *Yod.* The hands of merciful women cooked their own infants, and it became food for them, at the breaking of the daughter of my people.
-**4:11** *Kaph.* The Lord brought on and completed the wrath of his anger; he poured out the wrath of his anger, and kindled a fire in Sion, and it ate her foundations.
+**4:11** *Kaph.* The Lord brought on and completed the wrath of his anger; he poured out the wrath of his anger, and kindled a fire in Zion, and it ate her foundations.
 **4:12** *Lamed.* The kings of all the earth, who were dwelling in the world, did not believe that an enemy would enter by the gates of Jerusalem.
 **4:13** *Mem.* For the sins of their prophets and for the sins of their priests, who poured out the blood of the righteous in their midst.
 **4:14** *Nun.* Their forces were shaken and tottered at the goings out of the roads; they were defiled, besmeared with the blood of the dead, for they could not bring their garments spotless away from them.
@@ -23,7 +23,7 @@
 **4:19** *Qoph.* Our pursuers were light upon the mountains; like eagles of heaven they soared upon the high mountains; and in the desert, entering into ambush, they besieged us.
 **4:20** *Resh.* The breath of our faces, the Lord Christ: they wrapped him about in their destruction, while we were thinking that under his shadow we should sit and live in the midst of the heathen.
 **4:21** *Shin.* Rejoice, and be glad, daughter of the Edomites, you who dwell in the land of the Austites. This cup shall come upon you; you shall rise up and drink, you shall be drunk, and shall pour it back.
-**4:22** *Taw.* Your lawless acts have come to an end, Sion, and he will chasten you no more. He has made visitation of your lawlessness, daughter of Edom; he has revealed all your ungodliness.
+**4:22** *Taw.* Your lawless acts have come to an end, Zion, and he will chasten you no more. He has made visitation of your lawlessness, daughter of Edom; he has revealed all your ungodliness.
 
 ## Textual & Philological Apparatus
 - **Division:** the number 4 (Դ) of the lament stands in the margin.

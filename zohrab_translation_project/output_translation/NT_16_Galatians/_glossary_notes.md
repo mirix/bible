@@ -17,7 +17,7 @@
 
 **Traces of the Syriac (*Arm1*):** probably 5:25, 6:16 "agree with"; 6:1 "of you … yourselves". Possibly 3:1 "envied"; 1:16 "made nothing known"; 4:12 "I too was"; 4:19 "pictured"; 5:13 "your freedom".
 
-**From the later Greek text, in [brackets]:** 1:15 "God"; 4:26 "all"; 5:19 "adultery". The name "Peter" in 1:18 is kept in the text and noted.
+**Words shared with the later Greek text, not in SBLGNT or the Peshitta:** 1:15 "God"; 4:26 "all"; 5:19 "adultery". The name "Peter" in 1:18 is kept in the text and noted.
 
 **Peculiar to the Armenian:** 1:22 "of the circumcision"; 2:18 "what they took down"; 4:28 "the promise of Isaac"; 6:12 "go after the cross"; 6:17 "the sufferings of Christ".
 

@@ -2,7 +2,7 @@
 
 ## Translation
 
-**18:1** And the Lord spoke with Aaron, and says, You and your sons, and the house of your patriarchs with you, shall take the sins of the holy things; and you and your sons shall take the sins of your priesthood.
+**18:1** And the Lord spoke with Aaron, and says: You and your sons, and the house of your patriarchs with you, shall take the sins of the holy things; and you and your sons shall take the sins of your priesthood.
 
 **18:2** And your brothers, the tribe of Levi, the company of your father, you shall bring near to you, and they shall be added to you, and shall serve you; and you, and your sons with you, before the tent of testimony.
 
@@ -16,7 +16,7 @@
 
 **18:7** And you, and your sons with you, shall keep your priesthood, by all the terms of the altar, and what is inside the veil; and you shall serve the service of your priesthood. And one of another nation who comes near shall die.
 
-**18:8** The Lord spoke with Aaron, and says, Behold, I gave you the keeping of my fruits; of everything dedicated to me from the sons of Israel, I gave it to you for an honour, and to your sons after you, an everlasting law.
+**18:8** The Lord spoke with Aaron, and says: Behold, I gave you the keeping of my fruits; of everything dedicated to me from the sons of Israel, I gave it to you for an honour, and to your sons after you, an everlasting law.
 
 **18:9** And this shall be yours of the dedicated holy gifts: of all their offerings, and of all their sacrifices, and of everything for their transgressions, and of everything for their sins, whatever they give me of all the holy things, it shall be yours and your sons'.
 
@@ -40,7 +40,7 @@
 
 **18:19** Every due from the holy things that the sons of Israel take out for the Lord, I gave to you and to your sons, and to your male children and your daughters with you, an everlasting law; for it is a covenant of salt before the Lord, for you and for your offspring after you.
 
-**18:20** And the Lord spoke with Aaron, and says, In their land you shall not inherit, and there shall be no portion for you with them; for I am your portion and inheritance in the midst of the sons of Israel.
+**18:20** And the Lord spoke with Aaron, and says: In their land you shall not inherit, and there shall be no portion for you with them; for I am your portion and inheritance in the midst of the sons of Israel.
 
 **18:21** And to the sons of Levi, behold, I gave all the tithes of Israel for an inheritance, in return for their service that they serve in the tent of testimony.
 
@@ -48,11 +48,11 @@
 
 **18:23** And the Levite shall serve the service of the tent of testimony, and they shall take their sins: an everlasting law for their generations. In the midst of the sons of Israel they shall not inherit an inheritance.
 
-**18:24** The tithes of the sons of Israel, which they set apart to the Lord as a due, I gave to the Levites for an inheritance; for this I said to them, In the midst of the sons of Israel they shall not inherit a lot.
+**18:24** The tithes of the sons of Israel, which they set apart to the Lord as a due, I gave to the Levites for an inheritance; for this I said to them: In the midst of the sons of Israel they shall not inherit a lot.
 
-**18:25** The Lord spoke with Moses, and says,
+**18:25** The Lord spoke with Moses, and says:
 
-**18:26** With the Levites you shall speak, and you shall say to them, If you take from the sons of Israel the tithes that I gave you, you also shall take out from there a due for the Lord, the tenth of the tenth;
+**18:26** With the Levites you shall speak, and you shall say to them: If you take from the sons of Israel the tithes that I gave you, you also shall take out from there a due for the Lord, the tenth of the tenth;
 
 **18:27** and your due shall be reckoned to you like wheat from the threshing floor, and like fruit from the wine press.
 
@@ -60,7 +60,7 @@
 
 **18:29** of all your gifts you shall take out the due, and of all the fruits what is dedicated of it.
 
-**18:30** And you shall say to them, When you take out the fruit of it, it shall be reckoned to the Levites like produce from the threshing floor, and like fruit from the wine press.
+**18:30** And you shall say to them: When you take out the fruit of it, it shall be reckoned to the Levites like produce from the threshing floor, and like fruit from the wine press.
 
 **18:31** And you shall eat it in every place, you and your houses; for it is your wages, in return for your services in the tent of testimony.
 

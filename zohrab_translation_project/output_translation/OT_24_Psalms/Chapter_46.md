@@ -4,11 +4,11 @@
 
 **46:1** *To the end. For the sons of Korah. Psalm to David. 46.*
 
-**46:2** Clap your hands, all nations; cry out to God with a voice of exultation.
+**46:2** Clap your hands, all heathen; cry out to God with a voice of exultation.
 
 **46:3** The Lord is most high and terrible, a great King over all the earth.
 
-**46:4** He made the peoples obedient to us, and the nations beneath our feet.
+**46:4** He made the peoples obedient to us, and the heathen beneath our feet.
 
 **46:5** He chose us as his inheritance, the beauties of Jacob, which he also loved.
 
@@ -18,7 +18,7 @@
 
 **46:8** A great King over all the earth is God; say a psalm to him with a hymn.
 
-**46:9** God reigned over the nations; God sat upon the throne of his holiness.
+**46:9** God reigned over the heathen; God sat upon the throne of his holiness.
 
 **46:10** The princes of the peoples were gathered to the God of Abraham, for the powers of God were greatly raised up from the earth.
 

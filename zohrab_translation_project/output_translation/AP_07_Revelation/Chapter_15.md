@@ -4,9 +4,9 @@
 
 **15:1** And I saw another sign, great and wonderful: seven angels, who had seven plagues after these; for with them the anger of God was completed.
 **15:2** And I saw as it were a sea of glass mixed with fire; and those who overcame the beast, and the number of its name, and its image, and its stamp, stood upon the sea of glass; and they had the harps of God.
-**15:3** And they sang the songs of Moses before God, and the songs of the Lamb, saying: "Great and wonderful are your works, Lord God Almighty; righteous and true are your ways, King of all the heathen.
-**15:4** And who shall not fear, and glorify your name, Lord? For you alone are holy, and worthy to be worshipped. For all the heathen shall come and bow down before you, Lord, when your righteousness is made known."
-**15:5** And after this I saw, and the temple of the tabernacle of witness, that was in heaven, was opened.
+**15:3** And they sang the songs of Moses before God, and the songs of the Lamb, saying: Great and wonderful are your works, Lord God Almighty; righteous and true are your ways, King of all the heathen.
+**15:4** And who shall not fear, and glorify your name, Lord? For you alone are holy, and worthy to be worshipped. For all the heathen shall come and bow down before you, Lord, when your righteousness is made known.
+**15:5** And after this I saw, and the temple of the tent of witness, that was in heaven, was opened.
 **15:6** And seven angels came out, who had seven blows; and they were clothed in the temple in clean and shining linen; and they were girded at their breasts with golden girdles.
 **15:7** And from the four living creatures were given to the seven angels seven bowls, full of the wrath of the God who lives for ever and ever.
 **15:8** And the temple was filled with the smoke of the glory of God, and of his power; and no one can enter the temple until the seven blows are completed by the seven angels.

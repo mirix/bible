@@ -26,7 +26,7 @@
 
 **4:12** Now, O men, how is the king not mighty, the word of whose command, so mighty, rules over all? And having said this he was silent.
 
-**4:13** And the third, who had spoken about the power of women and about truth — this is Zorobabel — began to speak, and says:
+**4:13** And the third, who had spoken about the power of women and about truth — this is Zerubbabel — began to speak, and says:
 
 **4:14** O men, if the king is great, or many other people, or if wine is mighty, who is it that has conquered, and is lord over all?
 
@@ -66,7 +66,7 @@
 
 **4:32** Now, O men, how are women not mighty, who do all this?
 
-**4:33** And then the king and his great men began to look each at his companion. And Zorobabel began to speak about truth, and says:
+**4:33** And then the king and his great men began to look each at his companion. And Zerubbabel began to speak about truth, and says:
 
 **4:34** O men, are not women mighty? Great is the earth, high are the heavens, and swift-running is the sun; for it has its courses through the vaulted tent of heaven, and again, flying at once, it reaches its place in one day.
 
@@ -82,11 +82,11 @@
 
 **4:40** and in its judgment there is no injustice; for truth is the power of kings, and rule, and greatness. And blessed is the Lord God of truth.
 
-**4:41** And having said this, he fell silent from speaking. And all the assembly then cried out with a loud voice, and say, Great is truth, and victorious and mighty.
+**4:41** And having said this, he fell silent from speaking. And all the assembly then cried out with a loud voice, and say: Great is truth, and victorious and mighty.
 
-**4:42** Then the king says to him, Ask whatever you wish, and I will give even more than what is written; for you have been found wise above all; and sit second to my throne, and be named my kinsman.
+**4:42** Then the king says to him: Ask whatever you wish, and I will give even more than what is written; for you have been found wise above all; and sit second to my throne, and be named my kinsman.
 
-**4:43** Then Zorobabel says to the king, Remember the vow that you vowed about the building of Jerusalem, on the day in which you took your kingdom; and you said
+**4:43** Then Zerubbabel says to the king: Remember the vow that you vowed about the building of Jerusalem, on the day in which you took your kingdom; and you said
 
 **4:44** that you would return all the furnishings and vessels of Jerusalem, which Cyrus set apart and singled out when he struck Babylon; and he vowed to return the vessels of the Lord.
 
@@ -94,11 +94,11 @@
 
 **4:46** And now I beg you, my lord and king, and I ask of you: and grant me this great gift; and for this I beg you, complete the vow that you vowed to the heavenly king; do according to what has gone out of your mouth.
 
-**4:47** Then Darius the king rose and kissed Zorobabel; and he wrote letters for him to all the governors of provinces, and deputies, and heads of troops, and to the lords, that they should send on their way him and those who were with him, to go up and build Jerusalem.
+**4:47** Then Darius the king rose and kissed Zerubbabel; and he wrote letters for him to all the governors of provinces, and deputies, and heads of troops, and to the lords, that they should send on their way him and those who were with him, to go up and build Jerusalem.
 
-**4:48** And to all the deputies of the parts of the Assyrians and the Phoenicians, and those who are in the parts of Lebanon, he wrote a letter, that they should bring down cedar wood from Lebanon to Jerusalem, and should build the city together with Zorobabel.
+**4:48** And to all the deputies of the parts of the Assyrians and the Phoenicians, and those who are in the parts of Lebanon, he wrote a letter, that they should bring down cedar wood from Lebanon to Jerusalem, and should build the city together with Zerubbabel.
 
-**4:49** And it was written to all the Jews who had gone up out of his kingdom, and he freed them from taxes; and he says to all the mighty ones and lords, and deputies, and governors of provinces, Let no one come near their doors about taxes.
+**4:49** And it was written to all the Jews who had gone up out of his kingdom, and he freed them from taxes; and he says to all the mighty ones and lords, and deputies, and governors of provinces: Let no one come near their doors about taxes.
 
 **4:50** And all the places that they hold shall be untaxed and free; and all the Edomites shall give back the villages and the places that they hold of the Jews.
 
@@ -116,9 +116,9 @@
 
 **4:57** And he sent all the furnishings and the vessels of the temple which Cyrus had set apart from Babylon; and all that Cyrus had said, Darius did the same and completed it, and had all the vessels of the Lord carried.
 
-**4:58** And when Zorobabel went out from the king, he lifted up his hands to heaven, toward Jerusalem, and blessed the Lord, the king of heaven,
+**4:58** And when Zerubbabel went out from the king, he lifted up his hands to heaven, toward Jerusalem, and blessed the Lord, the king of heaven,
 
-**4:59** and says, From you is victory, and from you is wisdom, and glory befits you; and I am your servant;
+**4:59** and says: From you is victory, and from you is wisdom, and glory befits you; and I am your servant;
 
 **4:60** and I bless you, who gave me wisdom; and I give you thanks, God of our fathers.
 
@@ -147,7 +147,7 @@ Zohrab numbers the verses as the Latin Bible does; Greek numbers in brackets are
 - **4:50** "The Edomites": as Rahlfs; Vaticanus "the Chaldeans".
 - **4:52** "The sevenths; and the tenths": the Greek is "seventeen" (offerings), written as "seven and ten" in Vaticanus. The Armenian took the two numbers separately, and as ordinals. The Lucianic text and the Syriac leave the number out.
 - **4:57** "Darius did the same": Greek "he too commanded to do, and to send to Jerusalem".
-- **4:58** "Zorobabel", "his hands": Greek "the youth", "his face".
+- **4:58** "Zerubbabel", "his hands": Greek "the youth", "his face".
 - **4:63** The Greek says plainly that they "drank".
-- **Zohrab's other notes.** **4:2** others "people, and they hold the sea … and everything that is in them" [4813]. **4:7** the base manuscript repeats "to let live" [4814]. **4:13** "In our base manuscript, as in other manuscripts in many places, the name Zorababel is written Zawrababel, perhaps through the ignorance of scribes; from here on it is set everywhere in the usual form" [4815]. **4:15** some copies "who bore kings" [4816]. **4:16** Oskan "and they bore and nourished" [4817]. **4:20** some copies "and went after a woman" [4818]. **4:31** others "was not angry at all" [4820]. **4:35** some copies "is great and is mighty" [4821]. **4:38** others "for ever" in the plural; Oskan "and has the rule for ever" [4822]. **4:41** some copies "all the people … and victorious and mighty is it" [4823]. **4:46** Oskan "and for that"; others "according as has gone out" [4824]. **4:49** others "and **he wrote** to all the Jews", as the Greek, and another form of "doors" [4825]. **4:50** Oskan "every place that"; some copies "that they held" [4826]. **4:52** some copies another word for "tenths"; Oskan's margin "ten talents, year by year" [4827]. **4:53** some copies "who were going up" [4828]. **4:55** some copies "pay **for the soldiers**" (*zawrawors* for *zawurs*, "daily") [4829].
+- **Zohrab's other notes.** **4:2** others "people, and they hold the sea … and everything that is in them" [4813]. **4:7** the base manuscript repeats "to let live" [4814]. **4:13** "In our base manuscript, as in other manuscripts in many places, the name Zerubbabel is written Zawrababel, perhaps through the ignorance of scribes; from here on it is set everywhere in the usual form" [4815]. **4:15** some copies "who bore kings" [4816]. **4:16** Oskan "and they bore and nourished" [4817]. **4:20** some copies "and went after a woman" [4818]. **4:31** others "was not angry at all" [4820]. **4:35** some copies "is great and is mighty" [4821]. **4:38** others "for ever" in the plural; Oskan "and has the rule for ever" [4822]. **4:41** some copies "all the people … and victorious and mighty is it" [4823]. **4:46** Oskan "and for that"; others "according as has gone out" [4824]. **4:49** others "and **he wrote** to all the Jews", as the Greek, and another form of "doors" [4825]. **4:50** Oskan "every place that"; some copies "that they held" [4826]. **4:52** some copies another word for "tenths"; Oskan's margin "ten talents, year by year" [4827]. **4:53** some copies "who were going up" [4828]. **4:55** some copies "pay **for the soldiers**" (*zawrawors* for *zawurs*, "daily") [4829].
 - **Scan:** printed pp. 292–293 read, enlarged, against the digital text. The digital text numbers verse 34 a second time as 33; the page has 34. No other difference.

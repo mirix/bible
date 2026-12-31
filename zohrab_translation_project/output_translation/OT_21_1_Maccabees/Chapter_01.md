@@ -2,7 +2,7 @@
 
 ## Translation
 
-**1:1** And after the blows of Aghek'sandr, emperor of the Macedonians, son of P'ilippeay, who set out and went from the land of the Kitians, at the time when he was striking Dareh, king of the Persians and of the Parthians; and who indeed reigned after him over the land of the Greeks and of the Romans:
+**1:1** And after the blows of Alexander, emperor of the Macedonians, son of Philip, who set out and went from the land of the Kitians, at the time when he was striking Darius, king of the Persians and of the Parthians; and who indeed reigned after him over the land of the Greeks and of the Romans:
 
 **1:2** and he was gathering forces with great war, striking strongholds, slaying many kings with the edge of his sword;
 
@@ -12,17 +12,17 @@
 
 **1:5** [1:4b] and set all the lands under tribute.
 
-**1:6** [1:5] And after this he fell upon his bed, and was burning with the sicknesses of death. And when he saw, "I am dying,"
+**1:6** [1:5] And after this he fell upon his bed, and was burning with the sicknesses of death. And when he saw: I am dying,
 
 **1:7** [1:6] he called his servants, his foster-brothers, the four who had been glorified by him, who had also been brought up with him from childhood; and he divided and gave them his kingdom, while he himself was alive.
 
-**1:8** [1:7] And Aghek'sandros reigned twelve years, and died.
+**1:8** [1:7] And Alexander reigned twelve years, and died.
 
 **1:9** [1:8] After him his foster-brothers were set apart and established; they stood each in his own lordship;
 
 **1:10** [1:9] they bound on crowns, each one, after his death; and their sons after them, for many years; they multiplied lawless deeds, and filled the earth with their evils.
 
-**1:11** [1:10] From them sprang a root of evil, a shoot of bitterness, the lawless Antiok', son of Antiok'os the king, who had been left as hostage in the city of Rome. And he reigned in the hundred and thirty-seventh year of the kingdom of the Greeks.
+**1:11** [1:10] From them sprang a root of evil, a shoot of bitterness, the lawless Antioch, son of Antiochus the king, who had been left as hostage in the city of Rome. And he reigned in the hundred and thirty-seventh year of the kingdom of the Greeks.
 
 **1:12** [1:11] In the days of those times lawless men went out, separated, from the sons of Israel; they threw many into deceiving words, into words of enticement, and say: Come, let us go, let us set a covenant and forge a treaty with all the nations of the heathen who dwell around us; for since the days of the times when we parted and withdrew from them, many weighty evils have come and reached us.
 
@@ -34,15 +34,15 @@
 
 **1:16** [1:15] and they established for themselves laws of uncircumcision, and rebelled from the covenant of the testaments of holiness; they yoked themselves with the heathen; they were willing, they hastened to do evil.
 
-**1:17** [1:16] And when the kingdom prospered before Antiok'os, he set it in his mind to reign also over the land of the Egyptians, to unite the two kingdoms.
+**1:17** [1:16] And when the kingdom prospered before Antiochus, he set it in his mind to reign also over the land of the Egyptians, to unite the two kingdoms.
 
 **1:18** [1:17] He made for, he set out and went against the land of the Egyptians with many troops, with chariots and with elephants, and with many ships,
 
-**1:19** [1:18] to give battle with Ptghomeos the king of the Egyptians. Ptghomeos was given over to defeat before him, and was a fugitive before him. In that battle many fell wounded.
+**1:19** [1:18] to give battle with Ptolemy the king of the Egyptians. Ptolemy was given over to defeat before him, and was a fugitive before him. In that battle many fell wounded.
 
-**1:20** [1:19] Antiok'os spread raids through the whole land; quickly they arrived, swiftly, swiftly they gathered the spoil, and took the strongholds of the whole land of the Egyptians.
+**1:20** [1:19] Antiochus spread raids through the whole land; quickly they arrived, swiftly, swiftly they gathered the spoil, and took the strongholds of the whole land of the Egyptians.
 
-**1:21** [1:20a] And after the blows of the Egyptians Antiok'os returned. In the hundred and forty-third year
+**1:21** [1:20a] And after the blows of the Egyptians Antiochus returned. In the hundred and forty-third year
 
 **1:22** [1:20b] he came and arrived against the city of the Jerusalemites with great war.
 
@@ -60,11 +60,11 @@
 
 **1:29** [1:28] and the earth shook over its inhabitants; and all the house of Jacob put on the shame of contempt.
 
-**1:30** [1:29] After two years of those times, king Antiok'os sent a ruler, a tribute-taker, to the cities of Judea; and he came to Jerusalem with many troops;
+**1:30** [1:29] After two years of those times, king Antiochus sent a ruler, a tribute-taker, to the cities of Judea; and he came to Jerusalem with many troops;
 
 **1:31** [1:30a] he began to speak words of peace with treachery; and they believed him.
 
-**1:32** [1:30b] And he fell upon the city suddenly, and struck them with very great blows; and he slew many gatherings from Israel.
+**1:32** [1:30b] And he fell upon the city suddenly, and struck them with very great blows; and he slew many people from Israel.
 
 **1:33** [1:31] And he took the spoil of the city, and burned with fire all the woodwork of its palaces; he tore down and laid waste round about the walls of the city, and all the built walls of its palaces.
 
@@ -72,7 +72,7 @@
 
 **1:35** [1:33] And they built the fortress side, the head of the city, with strong walls, with mighty towers; and that became for them like a fortress within the fortress of the fortified city.
 
-**1:36** [1:34–35a] And there they brought in a sinful nation, lawless men; they made them strong, they filled them with arms; they equipped them, they filled them with stores; and all the army of Jerusalem
+**1:36** [1:34–35a] And there they brought in a sinful nation, lawless men; they made them strong, they filled them with arms; they equipped them, they filled them with stores; and all the spoil of Jerusalem
 
 **1:37** [1:35b] they heaped up inside; and they became a great snare,
 
@@ -130,7 +130,7 @@
 
 **1:64** [1:61] and the children they hung from the necks of the mothers according to the royal command; and the circumcisers and their sons in the same manner.
 
-**1:65** [1:62–63a] And many of the Jerusalemites were made firm, they braced themselves not to eat of the defilement; they accepted with willingness to die, and not to defile themselves with common food,
+**1:65** [1:62–63a] And many of the Israelites were made firm, they braced themselves not to eat of the defilement; they accepted with willingness to die, and not to defile themselves with common food,
 
 **1:66** [1:63b] that the holy testaments might not be defiled. And many of them died;
 
@@ -158,10 +158,10 @@ The verse numbers are those printed by Zohrab, taken from the Latin Bible; the n
 - **1:23** Margin [5580]: "over *Great* is marked: *much*; as also some: there with much pride." The table of the bread is "the table of the offerings".
 - **1:25** Some [5581] have another form of "shed".
 - **1:28** Others [5582]: "*were being* filled". The Greek has "she who sat in the bridal chamber mourned".
-- **1:32** Others [5583]: "many *peoples*", as in the Greek.
+- **1:32** Others [5583]: "many *peoples*", as in the Greek. The other copies are followed in the text; the base manuscript has "many gatherings".
 - **1:33** "the woodwork" and "palaces": *aparank'* is often only "houses" in this book.
 - **1:35** The Greek has "the city of David … and it became their citadel (*akra*)".
-- **1:36** Some [5584]: "they filled with arms … and all the *spoil* of Jerusalem". This agrees with the Greek ("gathering the spoil of Jerusalem they stored it there") and is certainly right; "army" is a slip.
+- **1:36** Some [5584]: "they filled with arms … and all the *spoil* of Jerusalem". This agrees with the Greek ("gathering the spoil of Jerusalem they stored it there") and is certainly right; "army" is a slip. Some copies are followed in the text; the base manuscript has "all the army".
 - **1:38** Oskan [5585]: "a satan" in another form. The word translates *diabolos*, "accuser, enemy".
 - **1:40** Some [5586]: "the inhabitants *from* Jerusalem".
 - **1:41** Others [5587] have another verb for "was despised".
@@ -174,7 +174,7 @@ The verse numbers are those printed by Zohrab, taken from the Latin Bible; the n
 - **1:57** Some [5591] add: "in the month *Kasghew*, which was the twenty-*seventh* day". The Greek has "on the fifteenth day of Chaseleu"; the second Syriac version has "twenty-fifth", as the Armenian. The twenty-fifth is the day named in 4:52, and also in 1:62 (Greek 1:59). "Of the desert" for "of desolation": the Greek word can be taken so.
 - **1:62** "On the twenty-fifth, and the twenty-fifth": note [5592]: "So all the manuscripts repeat it, except Oskan, who has: And on the twenty-fifth day of the month." The repetition means "every twenty-fifth". The Greek is "sacrificing on the altar which was upon the altar of burnt offering".
 - **1:64** The Greek has "their houses, and those who had circumcised them".
-- **1:65** Many [5593]: "many of the *Israelites*", as in the Greek.
+- **1:65** Many [5593]: "many of the *Israelites*", as in the Greek. Many copies are followed in the text; the base manuscript has "the Jerusalemites".
 - **1:67** "a feast of gladness": the Greek has "great *wrath*". The translator, or his Greek copy, has read *heortē* "feast" for *orgē* "wrath".
 - **Sections:** the marginal letters 1 (at 1:11) and 2 (at 1:30) belong to the old chapter division.
 - **Scan:** pages 340 and 341 of the printed edition were read. No difference from the digital text was found.

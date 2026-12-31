@@ -4,9 +4,9 @@
 
 **7:1** Then Sisin the great commander, who was over the regions of the Assyrians and Phoenicians, and Sat'rabuzan, and their other companions, who had been preventing the work of the temple, when they received the command from Darius the king,
 
-**7:2** began to be overseers and to take care of the work; and they became fellow workers with the elders of the Jews, and with the chief priests;
+**7:2** began to be overseers and to take care of the work; and they became fellow workers with the elders of the Jews, and with the high priests;
 
-**7:3** and the work of the temple prospered, for Ange and Zak'aria were prophesying.
+**7:3** and the work of the temple prospered, for Ange and Zechariah were prophesying.
 
 **7:4** And the temple was completed by the command of the Lord God of Israel, and by the command of the will of Cyrus and of Darius.
 
@@ -39,7 +39,7 @@ In the sixth year of Darius the king,
 Zohrab numbers the verses as the Latin Bible does; Greek numbers in brackets are those of Rahlfs. The Cambridge edition does not quote the Armenian for this book. Its Lucianic manuscripts here are b (= 19 and 108). The Syriac is the later version (Syro-Hexaplaric type), made from Greek, and is not evidence for *Arm1*.
 
 - **7:1** "The great commander" and "who had been preventing the work of the temple" are not in the Greek. The second links this verse with 5:72 and 6:3.
-- **7:2** "Chief priests": the Greek is *hierostatai*, "wardens of the temple".
+- **7:2** "High priests": the Greek is *hierostatai*, "wardens of the temple".
 - **7:4** Oskan adds "and of Artaxerxes king of the Persians" [4880], as the Greek and the Syriac. Zohrab's manuscripts are without him.
 - **7:5** "**Twentieth**": the Greek and the Syriac have "twenty-third". Parallel (Ezra 6:15): the third. The sixth year is named twice, before and after; so too in A, N and the Syriac.
 - **7:9** "Before the Lord God": Greek "over the works of the Lord God".

@@ -43,7 +43,7 @@
 ## Names
 Usual English forms, except where the Armenian name is clearly a different one. Variants go in the notes.
 - Early chapters: Naid, Gaeridad, Mahiel, Adda, Sella, Jobel, Noema, Cainan.
-- Families: Sarra, Ishmael, Hagar, Rebekah, Laban, Bathuel, Esau, Edom, Phikol; Leah, Rachel, Zelpha, Balla; Reuben, Simeon, Levi, Judah, Dan, Nephthalim, Gad, Aser, Issachar, Zebulun, Dinah, Joseph, Benjamin; Shechem, Hamor, Hiras, Shaua, Er, Onan, Selom, Thamar, Phares, Zara; Petaphre(s), Asaneth, Manasseh, Ephrem, Machir.
+- Families: Sarah, Ishmael, Hagar, Rebekah, Laban, Bathuel, Esau, Edom, Phikol; Leah, Rachel, Zelpha, Balla; Reuben, Simeon, Levi, Judah, Dan, Naphtali, Gad, Asher, Issachar, Zebulun, Dinah, Joseph, Benjamin; Shechem, Hamor, Hiras, Shaua, Er, Onan, Shelah, Tamar, Perez, Zerah; Petaphre(s), Asaneth, Manasseh, Ephraim, Machir.
 - Places: Well of the Oath (Beer-sheba), Bethel, Tents (Succoth), Camps (Mahanaim), Vision of God (Penuel), Mesopotamia of the Syrians, Goshen, Rameses, Masis (10:30).
 
 ## Verse numbers that differ from Rahlfs

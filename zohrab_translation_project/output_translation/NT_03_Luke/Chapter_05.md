@@ -18,7 +18,7 @@
 **5:14** And he commanded him to tell no one; but: Go, show yourself to the priest, and bring an offering for your cleansing, as Moses commanded, for a witness to them.
 **5:15** And the word about him ran out the more; and many crowds gathered to hear, and to be healed of their sickness.
 **5:16** And he withdrew to desert places, and stood in prayer.
-**5:17** And it came to pass on one of the days that he was teaching, and the Pharisees and the teachers of the law were sitting, who had gathered from all the cities of the Galileans, and of Judaea, and of Jerusalem; and the power of the Lord was there to heal [them].
+**5:17** And it came to pass on one of the days that he was teaching, and the Pharisees and the teachers of the law were sitting, who had gathered from all the cities of the Galileans, and of Judea, and of Jerusalem; and the power of the Lord was there to heal them.
 **5:18** And behold, men brought on a bed a man who was paralysed; and they sought to bring him in, and to lay him before him.
 **5:19** And when they did not find which way to bring him in, because of the crowd, they went up on the roof, and hung him from the eaves, and let him down with the bed into the midst before Jesus.
 **5:20** And when he saw their faith, he says to him: Man, your sins shall be forgiven you.
@@ -29,17 +29,17 @@
 **5:25** And at that moment he rose before them all, took up that on which he had been lying, went to his house, and glorified God.
 **5:26** Wonder took hold of them all, and they glorified God; they were filled with fear, and say: Today we have seen a new sign.
 **5:27** And after this he went out from there, and saw a tax-gatherer, whose name was Levi, who was sitting at the tax office; and he says to him: Come after me.
-**5:28** And he left everything, rose, went after him.
+**5:28** And he left everything, rose and went after him.
 **5:29** And Levi made a great feast for him in his house; and there was a great crowd of tax-gatherers, and of others who were reclining with them.
 **5:30** And the Pharisees and their scribes grumbled about him to his disciples, and said: Why do you eat and drink with tax-gatherers and with sinners?
 **5:31** Jesus answered, and says to them: The healthy have no need of physicians, but the sick.
 **5:32** I have not come to call the righteous, but sinners to repentance.
-**5:33** And they say to him: [Why] do the disciples of John fast often, and make petitions, and likewise those of the Pharisees, but yours eat and drink?
+**5:33** And they say to him: Why do the disciples of John fast often, and make petitions, and likewise those of the Pharisees, but yours eat and drink?
 **5:34** And he says to them: Can you order the children of the bridal chamber to fast, while the bridegroom is with them?
 **5:35** Days shall come when the bridegroom shall be taken away from them; then they shall fast in those days.
 **5:36** He told them also a parable: No one puts a piece from a new garment on an old cloak; otherwise he both tears the new, and the patch from the new does not agree with the old.
 **5:37** And no one puts new wine into old skins; otherwise the new wine bursts the old skins, and itself is spilt, and the skins are lost.
-**5:38** But new wine is to be put into new skins[, and both are preserved].
+**5:38** But new wine is to be put into new skins, and both are preserved.
 **5:39** And no one drinks the old and wants the new; for he says: The old is sweeter.
 
 ## Textual & Philological Apparatus

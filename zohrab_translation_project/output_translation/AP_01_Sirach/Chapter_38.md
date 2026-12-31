@@ -27,7 +27,7 @@
 **38:35** All these have trusted in their hands, and have become wise in their works;
 **38:36** and without them cities shall not be built with their inhabitants.
 **38:37** But they shall not sit on the seats of judges,
-**38:38** and they shall not make known judgements and instruction;
+**38:38** and they shall not make known judgments and instruction;
 **38:39** but their prayers are in the work of their craft.
 
 ## Textual & Philological Apparatus

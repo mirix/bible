@@ -6,11 +6,11 @@
 **8:13** The Pharisees say to him: You bear witness about yourself, and your witness is not true.
 **8:14** Jesus answered, and says to them: Even if I bear witness about myself, my witness is true; for I know from where I came, and where I go; but you do not know from where I come, or where I go.
 **8:15** You judge according to the flesh; I do not judge, not anyone.
-**8:16** And even if I do judge someone, my judgement is true; for I am not alone, but I, and the Father who sent me.
+**8:16** And even if I do judge someone, my judgment is true; for I am not alone, but I, and the Father who sent me.
 **8:17** And in your own law it is written that the witness of two men is true.
 **8:18** I am the one who bears witness about me; and the Father who sent me bears witness about me.
 **8:19** They said to him: Where is your Father? Jesus answered, and says to them: You know neither me, nor my Father. If you knew me, perhaps you would know my Father too.
-**8:20** These words [Jesus] spoke with them in the house of the treasury, when he was teaching in the temple; and no one took hold of him, for his hour had not yet come.
+**8:20** These words he spoke in the house of the treasury, when he was teaching in the temple; and no one took hold of him, for his hour had not yet come.
 **8:21** Jesus says to them again: I go, and you will seek me, and you will die in your sins; for where I go, you cannot come.
 **8:22** The Jews said: Will he make away with himself, that he says: Where I go, you cannot come?
 **8:23** And he says to them: You are from here below, and I am from there above. You are from this world; I am not from this world.
@@ -18,7 +18,7 @@
 **8:25** They say to him: Who are you? Jesus says to them: First of all, that I am even speaking with you.
 **8:26** I have many things to speak about you, and to judge; but he who sent me is true, and I – what I heard from him, that I speak in the world.
 **8:27** And they did not know that he was speaking to them of the Father.
-**8:28** Jesus says [to them]: When you lift up the Son of man, then you will know that I am; and of myself I do nothing, but as [my] Father taught me, that I speak.
+**8:28** Jesus says to them: When you lift up the Son of man, then you will know that I am; and of myself I do nothing, but as my Father taught me, that I speak.
 **8:29** And he who sent me is with me; he did not leave me alone, for I always do what is pleasing to him.
 **8:30** When he spoke these things, many believed in him.
 **8:31** And Jesus said to the Jews who had believed: If you stay in my word, you are truly my disciples;
@@ -49,7 +49,7 @@
 **8:56** Abraham your father longed to see my day; he saw it, and was glad.
 **8:57** The Jews say to him: You are not yet fifty years old, and have you seen Abraham?
 **8:58** Jesus says to them: Amen, amen, I say to you: Before Abraham came to be, I am.
-**8:59** The Jews took stones, to throw at him; and Jesus drew aside, and went out of the temple.
+**8:59** They took stones, to throw at him; and Jesus drew aside, and went out of the temple.
 
 ## Textual & Philological Apparatus
 
@@ -59,7 +59,7 @@
 - **8:15** "I do not judge, not anyone": some have "I do not judge anyone *according to the flesh*". [1766]
 - **8:16** "The Father who sent me": with SBLGNT; the Old Syriac has only "he that sent me".
 - **8:19** "And says to them": in the Syriac; the Greek has only "Jesus answered". "Perhaps" is the Armenian way of giving the Greek "would". Some: "You do not know me, and perhaps you know the Father". [1767]
-- **8:20** "Jesus" is in the later Greek text, not in SBLGNT or the Syriac. "With them" is only in the Armenian. Many copies lack the words "Jesus with them", [1768] and so agree with SBLGNT and the Syriac. "When he was teaching": so the Peshitta; the Greek has "teaching".
+- **8:20** "Jesus" is in the later Greek text, not in SBLGNT or the Syriac. "With them" is only in the Armenian. Many copies lack the words "Jesus with them", [1768] and so agree with SBLGNT and the Syriac. "When he was teaching": so the Peshitta; the Greek has "teaching". Many copies are followed; the base manuscript has "Jesus spoke with them".
 - **8:21** "Jesus" stands in the later Greek text, and also in the Old Syriac and the Peshitta; SBLGNT has "he". "Sin*s*": with the Syriac; the Greek has "in your sin". Probably *Arm1*. "*For* where I go": only in the Armenian. [1769] is a small difference of the form.
 - **8:22** "Make away with himself": literally "go by his own will"; the Greek and the Syriac have "kill himself". [1770] is a small difference.
 - **8:23** [1771] is a small difference.
@@ -89,5 +89,5 @@
 - **8:56** "*Longed* to see my day": so the Peshitta; the Greek has "rejoiced that he should see my day", the Old Syriac "was delighted to see". Probably *Arm1*.
 - **8:57** "*Have you seen* Abraham?": with the Greek; the Old Syriac has "has Abraham seen you?" One copy: "fifty years are not yet *fulfilled* for you". [1793]
 - **8:58** [1794] is a small difference.
-- **8:59** Many copies lack "the Jews", [1795] as do the Greek and the Syriac. The Armenian ends with "out of the temple", as do SBLGNT and the Old Syriac; the later Greek text adds "going through the midst of them, and so passed by", and the Peshitta has something like it.
+- **8:59** Many copies lack "the Jews", [1795] as do the Greek and the Syriac. The Armenian ends with "out of the temple", as do SBLGNT and the Old Syriac; the later Greek text adds "going through the midst of them, and so passed by", and the Peshitta has something like it. Many copies are followed; the base manuscript has "The Jews".
 - **Scan:** pp. 712–713 read. The digital text agrees with the pages. That only "Jesus with them" is meant in note [1768], only "me" in [1781] and only "we" in [1787] can be seen from the small type of the printed notes.

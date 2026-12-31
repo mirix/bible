@@ -11,9 +11,9 @@
 **12:7** And there was war in heaven: Michael and his angels fought with the dragon; and the dragon made war with his armies.
 **12:8** And they could not stand against them, and no place was found for them in heaven.
 **12:9** And the great dragon fell, the first serpent, which is called by the name Beelzebul and Satan, which led astray the whole world of the earth; and his angels fell with him.
-**12:10** And I heard a great voice from heaven, which said: "Now has come the power and the salvation and the kingdom of our God, and the authority of his Anointed; for the accuser of our brothers has fallen, who spoke evil of them before God day and night.
+**12:10** And I heard a great voice from heaven, which said: Now has come the power and the salvation and the kingdom of our God, and the authority of his Anointed; for the accuser of our brothers has fallen, who spoke evil of them before God day and night.
 **12:11** And they overcame him by the blood of the Lamb, and by the word of his witness; and they were not pleased with the dragon, even to death.
-**12:12** Because of this let the heavens be glad, and all who dwell in them. Woe to the earth and the sea, for the Slanderer has fallen to you, who has great wrath; and he shall stay for a little time."
+**12:12** Because of this let the heavens be glad, and all who dwell in them. Woe to the earth and the sea, for the Slanderer has fallen to you, who has great wrath; and he shall stay for a little time.
 **12:13** And when the dragon saw that he had fallen to the earth, he went after the woman who had borne the male child.
 **12:14** And two wings of a great eagle were given to the woman, that she might fly to the desert, to her place, where she was fed a time and times and half a time, away from the face of the serpent.
 **12:15** And the serpent poured water out of his mouth after the woman, that he might drown her.

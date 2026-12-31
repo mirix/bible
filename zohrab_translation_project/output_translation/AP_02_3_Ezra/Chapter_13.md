@@ -15,12 +15,12 @@
 **13:11** And it rushed, rushing upon the multitude ready to fight, and suddenly burned them all together, so that nothing at all was found from so great a multitude, but I saw only dust of ashes and a smell of smoke; and I was amazed in my mind.
 **13:12** And after this I saw a man coming down from a mountain, and he called to himself yet another multitude, of peace.
 **13:13** And many of mankind came to him to see. Some of them were in gladness, and some in sadness, and some of them were bringing men bound. And I awoke from the multitude of the crowd, and entreated the Most High, and say:
-**13:14** "You, Lord, from the beginning have shown to your servant these wonders of yours, and have counted me worthy that my requests be received.
+**13:14** You, Lord, from the beginning have shown to your servant these wonders of yours, and have counted me worthy that my requests be received.
 **13:15** Now then, reveal to me the interpretation of this dream too.
 **13:16** As I think in my mind, if these are they who shall remain in those days, then woe to those who remain in those days!
 **13:19** I see very great griefs and many sufferings, as this dream also shows.
-**13:20** Now surely it were profitable to come to that time, if only to pass by like a cloud, and not to see what is to come at the end of the time." The angel answered and says to me:
-**13:21** "I will tell you the interpretation of this dream too, and also about those who remain;
+**13:20** Now surely it were profitable to come to that time, if only to pass by like a cloud, and not to see what is to come at the end of the time. The angel answered and says to me:
+**13:21** I will tell you the interpretation of this dream too, and also about those who remain;
 **13:22** and as for those about whom he spoke, up to the end of the times, this is the matter:
 **13:23** Blessed shall they be who reach those days, and who keep in endurance the faith and the truth and the mercy.
 **13:24** Know then that those who remain are more blessed than those who have passed away.
@@ -39,13 +39,13 @@
 **13:37** And he shall rebuke the ungodly deeds of the others, and their most evil works, and shall show them the judgment by which he shall judge them.
 **13:38** And after that, without labour, he shall destroy them.
 **13:39** And as you saw that he was gathering another multitude, of peace:
-**13:40** these are they who were gathered and driven away from the dishonoured heathen, and who from the seed of Abraham were mingled with them. This is the multitude gathered and peaceful. And to those of them who endure, the Most High shall show more signs, and shall protect them." And I said: "Blessed shall that nation be, more than this people of now!" And he says to me: "So shall it be, as you saw, and as it was interpreted to you."
-**13:51** And I say to him: "Lord, reveal this too to me: why did I see a man, made manifest, coming from the sea?"
-**13:52** And he says to me: "As no one is able to see, or to search, or to know the depths of the deep, so now no one upon the earth will be able to recognise or to know the counsels of the Most High, except in the time of his glorious revealing.
+**13:40** these are they who were gathered and driven away from the dishonoured heathen, and who from the seed of Abraham were mingled with them. This is the multitude gathered and peaceful. And to those of them who endure, the Most High shall show more signs, and shall protect them. And I said: Blessed shall that nation be, more than this people of now! And he says to me: So shall it be, as you saw, and as it was interpreted to you.
+**13:51** And I say to him: Lord, reveal this too to me: why did I see a man, made manifest, coming from the sea?
+**13:52** And he says to me: As no one is able to see, or to search, or to know the depths of the deep, so now no one upon the earth will be able to recognise or to know the counsels of the Most High, except in the time of his glorious revealing.
 **13:53** This is the interpretation of the dream that you saw. And because of this it was revealed to you alone on the earth:
 **13:54** you left your own cares, for you took care about his name and about his laws; you asked for his people, and entreated.
 **13:55** For you have led your life with wisdom and with knowledge.
-**13:56** Because of this he showed you all this; for after another three days I shall speak to you, and wonderful things shall appear to you."
+**13:56** Because of this he showed you all this; for after another three days I shall speak to you, and wonderful things shall appear to you.
 **13:57** And I was going about in the place of the plain, and was glorifying the God of great might,
 **13:58** that he so provides and guides, and does not despise the nations of men. And I stayed there three days.
 

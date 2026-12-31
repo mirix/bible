@@ -11,14 +11,14 @@
 **7:7** Therefore I did not count myself worthy to come to you either. But say it with a word, and my child shall be healed.
 **7:8** For I too am a man set under authority; I have soldiers under me, and I say to this one: Go, and he goes; and to another: Come, and he comes; and to my servant: Do this, and he does it.
 **7:9** And when Jesus heard this, he marvelled, turned to the people who were going after him, and says: Amen I say to you, not even in Israel have I found such faith.
-**7:10** And the messengers returned to the house, and found the [sick] servant healed.
+**7:10** And the messengers returned to the house, and found the sick servant healed.
 **7:11** And it came to pass on the next day that he was going to a city, whose name was Nain; and his disciples were going with him, and a great crowd.
 **7:12** When he came near to the gate of the city, behold, a dead man was being carried out, the only son of his mother, and she was a widow; and a great crowd of the city was with her.
 **7:13** When the Lord saw her, he had pity on her, and says: Do not weep.
 **7:14** And he came near, and touched the coffin; and those who carried it stood still. And he says: Young man, to you I say: Rise.
 **7:15** The dead man rose up, sat, and began to speak; and he gave him to his mother.
 **7:16** And fear took hold of them all, and they glorified God, and said: A great prophet has risen in our midst; and: God has visited his people for good.
-**7:17** And this report about him went out through all Judaea, and through all the regions of the land.
+**7:17** And this report about him went out through all Judea, and through all the regions of the land.
 **7:18** And his disciples told John about all this.
 **7:19** And John called to him two of his disciples, sent them to the Lord, and says: Are you he who is to come, or shall we wait for another?
 **7:20** And the men came to him, and say: John the baptist sent us to you, and says: Are you he who is to come, or shall we wait for another?
@@ -43,7 +43,7 @@
 **7:39** And when the Pharisee who had invited him saw it, he said in his mind: If this man were a prophet, he would know who, or what kind of woman, is touching him; for she is a sinner.
 **7:40** Jesus answered, and says to him: Simon, I have something to say to you. And he says: Say it, Teacher. And he says:
 **7:41** A certain money-lender had two debtors: one owed five hundred dahekans, and the other fifty.
-**7:42** And when they had nothing to repay, he forgave them both. Now [say,] which will love him more?
+**7:42** And when they had nothing to repay, he forgave them both. Now say, which will love him more?
 **7:43** Simon says: It seems to me, he whom he forgave the most. And he says to him: You have judged rightly.
 **7:44** And he turned toward the woman, and says to Simon: Do you see this woman? I came into your house; you did not give water for my feet, but she has washed my feet with her tears, and wiped them with her hair.
 **7:45** You did not give me one kiss; behold, she, since I came in, has not ceased from kissing my feet.

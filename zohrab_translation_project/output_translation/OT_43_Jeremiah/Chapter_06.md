@@ -2,10 +2,10 @@
 
 ## Translation
 
-**6:1** Be strong, sons of Benjamin, in the midst of Jerusalem! Sound the trumpet in T'ekue, and raise a sign over Bet'ak'arma; for evils are coming, stretched out from the north, and a great breaking
-**6:2** shall come to the beautiful and the pampered one. And your height shall be taken away, daughter of Sion.
+**6:1** Be strong, sons of Benjamin, in the midst of Jerusalem! Sound the trumpet in Tekoa, and raise a sign over Bet'ak'arma; for evils are coming, stretched out from the north, and a great breaking
+**6:2** shall come to the beautiful and the pampered one. And your height shall be taken away, daughter of Zion.
 **6:3** Shepherds shall come to her, and their flocks, and shall pitch their tents round about her; and each one shall pasture with his hand.
-**6:4** Make ready against them for war! Rise, and let us go up against her at midday! Woe to us, for the day grew short, and the shadows of evening reached us!
+**6:4** Make ready against her for war! Rise, and let us go up against her at midday! Woe to us, for the day grew short, and the shadows of evening reached us!
 **6:5** Rise, and let us go up by night, and ruin her foundations!
 **6:6** For thus says the Lord of powers: Cut down her timbers, throw a force against Jerusalem; for she is a city altogether false; oppression is within her.
 **6:7** As a pit makes its water cold, so she makes her evils cold. Impiety and evil shall be heard within her, always before her face. By pains and by torments
@@ -15,16 +15,16 @@
 **6:11** And I filled up my wrath, and held it back, and did not bring them to an end. I will pour it out upon the children outside, and upon the gatherings of young men together; for man and woman alike shall be seized; the old man shall fall back together with him who is full of days.
 **6:12** And their houses shall be seized by the hands of strangers, their fields and their wives together; for I will stretch out my hand over the inhabitants of that land, says the Lord.
 **6:13** For from their little ones to the great, all accomplished lawless acts; from priest to false prophet, all did falsehood.
-**6:14** And they healed the wounds of the daughter of my people with contempt, and said: "Peace, peace." And where is peace?
+**6:14** And they healed the wounds of the daughter of my people with contempt, and said: Peace, peace. And where is peace?
 **6:15** They were put to shame, for they failed; and they were not ashamed as those who are ashamed, and did not take their dishonour to mind. Because of this they shall fall in their overthrow, and at the time of their visitation they shall be slaughtered, says the Lord.
-**6:16** Thus says the Lord: Stand in the ways and look, and ask for the everlasting paths of the Lord; and see which is the good way, and go in it; and you shall find holiness for your souls. And they said: "We will not go."
-**6:17** I set watchmen over you: "Hear the sound of the trumpet." And they say: "We will not hear."
+**6:16** Thus says the Lord: Stand in the ways and look, and ask for the everlasting paths of the Lord; and see which is the good way, and go in it; and you shall find holiness for your souls. And they said: We will not go.
+**6:17** I set watchmen over you: Hear the sound of the trumpet. And they say: We will not hear.
 **6:18** Because of this the nations heard, and those who shepherded the flocks among them.
 **6:19** Hear, O earth! Behold, I will bring evils upon this people, according to the fruit of their rebellion; for they did not listen to my words, and they rejected my laws.
 **6:20** Why is it that you bring me incense from Saba, and cinnamon from a distant land? Your whole burnt offerings are not acceptable, and your sacrifices were not sweet to me.
 **6:21** Because of this thus says the Lord: Behold, I will give sickness upon this people, and they shall be sick in it, fathers and sons together; the neighbour and his companion shall perish.
 **6:22** Thus says the Lord: Behold, a force comes from the north, a great nation; many kings shall awake from the ends of the earth,
-**6:23** archers and spearmen, a shameless and merciless nation. Its voice is like the voice of the risen sea. With chariots and steeds it shall draw up its line, and shall spread like fire for war against you, daughter of Sion.
+**6:23** archers and spearmen, a shameless and merciless nation. Its voice is like the voice of the risen sea. With chariots and steeds it shall draw up its line, and shall spread like fire for war against you, daughter of Zion.
 **6:24** We heard the report of them, and our hands grew slack; afflictions seized us, like the pains of a woman in labour.
 **6:25** Do not go out to the fields, and do not walk on the ways; for the sword of the enemies has closed round about.
 **6:26** Daughter of my people, put on sackcloth, spread ashes; take up the mourning for a loved one, and beat your breast with pitiful beating; for misery shall come upon you suddenly.
@@ -38,7 +38,7 @@
 - **6:1** "*In* the midst": with the Lucianic copies; Rahlfs "out of the midst".
 - **6:2** "*To the beautiful and the pampered one*": from the Hebrew, with the Lucianic copies (asterisk in MS 88), and the Syriac; not in Rahlfs.
 - **6:3** "*Their* tents": as the Syriac.
-- **6:4** "Against *them*": [11026] many have "against *her*", as the Greek. Some: "the shadows of evening *reached*", without "us"; small differences of form.
+- **6:4** "Against *them*": [11026] many have "against *her*", as the Greek. Some: "the shadows of evening *reached*", without "us"; small differences of form. Many copies are followed in the text; the base manuscript has "against them".
 - **6:5** [11027] Some: a small difference of form.
 - **6:6** "The Lord *of powers*": with most Greek copies, the Hebrew and the Syriac; not in Rahlfs. So also in verse 9. "*For she is* a city": Greek "O false city". [11028] Some: "*forces*".
 - **6:7** "Impiety and *evil*": [11029] some have "and *misery*", as the Greek. "She makes *her evils* cold": with the Lucianic copies.

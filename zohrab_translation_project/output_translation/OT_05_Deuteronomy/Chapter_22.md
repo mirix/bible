@@ -28,13 +28,13 @@
 
 **22:13** And if anyone takes a wife, and lives with her, and hates her,
 
-**22:14** and lays upon her pretexts of slanderous words, and brings out an evil name about her, and says, I took this woman, and coming near to her, I did not find her virginity;
+**22:14** and lays upon her pretexts of slanderous words, and brings out an evil name about her, and says: I took this woman, and coming near to her, I did not find her virginity;
 
 **22:15** then the girl's father and mother shall take, and bring out, the girl's virginity to the council of elders, to the gate;
 
-**22:16** and the girl's father shall say to the council of elders, This daughter of mine I gave to that man as a wife;
+**22:16** and the girl's father shall say to the council of elders: This daughter of mine I gave to that man as a wife;
 
-**22:17** and having hated her, he lays upon her pretexts of slanderous words, and says, I did not find your daughter's virginity; and see, here is my daughter's virginity. And they shall open the garment before the elders of that city.
+**22:17** and having hated her, he lays upon her pretexts of slanderous words, and says: I did not find your daughter's virginity; and behold, here is my daughter's virginity. And they shall open the garment before the elders of that city.
 
 **22:18** And the council of elders of that city shall take that man, and instruct him,
 

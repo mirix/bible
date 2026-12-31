@@ -10,7 +10,7 @@
 **14:6** And Jesus says to them: Let her be; why do you trouble her? For she has done a good work to me.
 **14:7** At all times you have the poor with you, and when you wish, you are able to do good to them; but me you do not have with you at all times.
 **14:8** What she had, she did; she has perfumed my body beforehand, as a sign of the burial.
-**14:9** Amen, I say to you, wherever [this] gospel is proclaimed throughout all the world, that also which she did shall be spoken of, in remembrance of her.
+**14:9** Amen, I say to you, wherever this good news is proclaimed throughout all the world, that also which she did shall be spoken of, in remembrance of her.
 **14:10** And Judas Iscariot, one of the twelve, went to the high priests, to deliver him up to them.
 **14:11** When they heard it, they were glad, and promised to give him silver. And he sought how he might deliver him up at a fit time.
 **14:12** And on the first day of the unleavened bread, when they slaughtered the passover, the disciples say to him: Where do you wish that we go, prepare, that you may eat the passover?
@@ -20,7 +20,7 @@
 **14:16** And his disciples went to prepare; they came into the city, and found as he said to them; and they prepared the passover.
 **14:17** And when it was evening, he comes together with the twelve.
 **14:18** And when they had reclined, and were still eating, Jesus says: Amen, I say to you, that one of you is to deliver me up, who indeed eats with me.
-**14:19** And they began to be sad, and to say, one by one: Is it I? [and another: Is it I?]
+**14:19** And they began to be sad, and to say, one by one: Is it I? and another: Is it I?
 **14:20** He answered, and says to them: One of these twelve, who dipped with me in that dish.
 **14:21** But the Son of Man goes, as also it is written about him; but woe to that man in whose hands the Son of Man is delivered up! It were good for him, if that man had not been born.
 **14:22** And while they ate, Jesus took bread, blessed and broke it, gave it to them, and says: Take; that is my body.
@@ -28,14 +28,14 @@
 **14:24** And he says to them: This is my blood of the new covenant, which is shed in exchange for many.
 **14:25** Amen, I say to you, I shall drink no more of the fruit of the vine, until that day when I drink it new in the kingdom of God.
 **14:26** And they gave thanks, and went out to the Mount of Olives.
-**14:27** And Jesus says to them: All of you are to stumble because of me [in this night]; for it is written, I will strike the shepherd, and the sheep shall be scattered.
+**14:27** And Jesus says to them: All of you are to stumble because of me in this night; for it is written: I will strike the shepherd, and the sheep shall be scattered.
 **14:28** But after my resurrection I shall go before you into Galilee.
 **14:29** Peter answered, and says to him: Though all shall stumble, yet I shall not.
 **14:30** And Jesus says to him: Amen, I say to you, that you yourself, in this night, before the cock has crowed, three times shall deny me.
 **14:31** But Peter insisted all the more, and said: Even if it comes to dying with you, I will not deny you. So also they all said.
 **14:32** They come to the village whose name was Gesemani; and he says to the disciples: Sit here, while I pray.
 **14:33** And he takes with him Peter and James and John, and began to be sorrowful and to be anxious.
-**14:34** Then he says to them: My soul is sad unto death; stay here, and keep awake.
+**14:34** Then he says to them: My soul is sad to death; stay here, and keep awake.
 **14:35** And he came forward a little, fell upon his face to the earth, and prayed that, if it were possible, the hour might pass from him.
 **14:36** And he says: Abba, Father, everything is possible to you; make this cup pass from me; but not as I will, but as you will.
 **14:37** And he comes, finds them asleep, and says to Peter: Simon, are you asleep? Could you not keep awake one hour?
@@ -46,7 +46,7 @@
 **14:42** Rise now, let us go; for behold, he who is to deliver me up has drawn near.
 **14:43** And while he was still speaking that, there comes Judas Iscariot, one of the twelve, and with him a crowd with swords and clubs, from the high priests and from the scribes and from the elders.
 **14:44** The betrayer had given a sign, and said: He whom I kiss, it is he; seize him, and lead him away with care.
-**14:45** And he came near at once, says to him: Rabbi, [rabbi]; and he kissed him.
+**14:45** And he came near at once and says to him: Rabbi, rabbi; and he kissed him.
 **14:46** And they laid hands on him, and seized him.
 **14:47** And one of those who stood about him drew a sword, and struck the servant of the high priest, and took off his ear.
 **14:48** Jesus answered, and says to them: As against a robber have you come out with swords and clubs to seize me?
@@ -83,7 +83,7 @@
 - **14:5** Some: "three hundred *denars*". [869]
 - **14:6** "Says to them": so the Old Syriac; the Greek and the Peshitta lack "to them".
 - **14:8** [870] is a small difference of grammar.
-- **14:9** "This gospel": the later Greek text and the Peshitta; SBLGNT has "the gospel"; the Old Syriac "my gospel". [871] has small differences of grammar.
+- **14:9** "This good news": the later Greek text and the Peshitta; SBLGNT has "the good news"; the Old Syriac "my good news". [871] has small differences of grammar.
 - **14:10** [872] is a small difference of grammar.
 - **14:11** [873] is a difference in the order of words.
 - **14:12** Chapter 45 of the old list. Oskan has another word for "passover", *paseks*. [874]

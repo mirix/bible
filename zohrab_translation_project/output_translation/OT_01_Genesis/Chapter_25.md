@@ -2,13 +2,13 @@
 
 ## Translation
 
-**25:1** And Abraham went on to take a wife, whose name was Kettura.
+**25:1** And Abraham went on to take a wife, whose name was Keturah.
 
-**25:2** And she bore him Emran, and Yektan, and Madan, and Madian, and Esbok, and Soviue.
+**25:2** And she bore him Emran, and Joktan, and Madan, and Midian, and Esbok, and Soviue.
 
-**25:3** And Yektan begot Saba, and Theman, and Dadan. And the sons of Dadan were Raguel, and Nabdeel, and Asurim, and Latusim, and Lovomim.
+**25:3** And Joktan begot Saba, and Teman, and Dadan. And the sons of Dadan were Raguel, and Nabdeel, and Asurim, and Latusim, and Lovomim.
 
-**25:4** And the sons of Madian: Gephar, and Apher, and Enoch, and Abiga, and Edraga. All these were the sons of Kettura.
+**25:4** And the sons of Midian: Gephar, and Apher, and Enoch, and Abigail, and Edraga. All these were the sons of Keturah.
 
 **25:5** And Abraham gave all his goods to Isaac his son.
 
@@ -20,11 +20,11 @@
 
 **25:9** And Isaac and Ishmael his sons buried him in the double cave, in the field of Ephron the son of Sahar the Hittite, which is over against Mamre,
 
-**25:10** the field and the cave that Abraham acquired from the sons of Heth. There they buried Abraham and Sarra his wife.
+**25:10** the field and the cave that Abraham acquired from the sons of Heth. There they buried Abraham and Sarah his wife.
 
 **25:11** And it came to be after Abraham's death, God blessed Isaac his son. And Isaac dwelt by the Well of Vision.
 
-**25:12** And these are the generations of Ishmael son of Abraham, whom Hagar the Egyptian, Sarra's maidservant, bore to Abraham.
+**25:12** And these are the generations of Ishmael son of Abraham, whom Hagar the Egyptian, Sarah's maidservant, bore to Abraham.
 
 **25:13** And these are the names of the sons of Ishmael, by the names of his nations. The firstborn of Ishmael, Nabeoth; and Kedar, and Abdeel, and Mabsam,
 
@@ -44,9 +44,9 @@
 
 **25:21** And Isaac was beseeching the Lord for Rebekah his wife, for she was barren. And God heard him, and Rebekah his wife conceived.
 
-**25:22** And the children were leaping within her. And she says, If it is to be so with me, why should this be mine? And she went to ask of the Lord.
+**25:22** And the children were leaping within her. And she says: If it is to be so with me, why should this be mine? And she went to ask of the Lord.
 
-**25:23** And the Lord says to her, Two nations are in your womb, and two peoples from your belly shall be parted; and people shall prevail over people, and the elder shall serve the younger.
+**25:23** And the Lord says to her: Two nations are in your womb, and two peoples from your belly shall be parted; and people shall prevail over people, and the elder shall serve the younger.
 
 **25:24** And when her days of bearing were filled, there were two sons in her belly.
 
@@ -60,13 +60,13 @@
 
 **25:29** And Jacob had cooked a pottage; and Esau came from the plain, faint.
 
-**25:30** And Esau says to Jacob, Give me a taste of that red pottage, for I am faint. Because of this his name was called Edom.
+**25:30** And Esau says to Jacob: Give me a taste of that red pottage, for I am faint. Because of this his name was called Edom.
 
-**25:31** And Jacob says to Esau, Sell me your birthright today.
+**25:31** And Jacob says to Esau: Sell me your birthright today.
 
-**25:32** And Esau says, See, I am going to my end; and what is that birthright to me?
+**25:32** And Esau says: Behold, I am going to my end; and what is that birthright to me?
 
-**25:33** And Jacob says to him, Swear to me today. And he swore to him. And Esau sold his birthright to Jacob.
+**25:33** And Jacob says to him: Swear to me today. And he swore to him. And Esau sold his birthright to Jacob.
 
 **25:34** And Jacob gave Esau bread and lentil pottage; he ate and drank, and rose and went. And Esau despised the birthright.
 

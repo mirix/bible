@@ -10,7 +10,7 @@
 
 **42:4** I will go in before the altar of God, to God who makes my childhood glad. I will give you praise with a hymn, God my God.
 
-**42:5** Now why are you sad, my soul, or why do you trouble me? Hope in God, give praise to him; the saviour of my face is God.
+**42:5** Now why are you sad, my soul, or why do you trouble me? Hope in God, give praise to him; the Saviour of my face is God.
 
 *Lines: 7. Gobghay: 34.*
 

@@ -14,7 +14,7 @@
 
 **21:6** And all the council of elders of that city, which is near to the wounded one, shall wash their hands over the head of the heifer that was hamstrung in the ravine;
 
-**21:7** and answering, they shall say, Our hands did not shed this blood, and our eyes did not see.
+**21:7** and answering, they shall say: Our hands did not shed this blood, and our eyes did not see.
 
 **21:8** Be propitious to your people Israel, whom you redeemed, Lord; that this innocent blood may not come upon your people Israel. And the blood shall be propitiated from them;
 
@@ -40,7 +40,7 @@
 
 **21:19** his father and mother shall take hold of him, and bring him to the council of elders of their city, and to the gate of their place,
 
-**21:20** and say to the men of their city, This son of ours is perverse and shameless, and does not hear our voice; he is a reveller and a drunkard.
+**21:20** and say to the men of their city: This son of ours is perverse and shameless, and does not hear our voice; he is a reveller and a drunkard.
 
 **21:21** And the men of his city shall stone him with stones, and he shall die; and you shall take away the evil one from your midst; and the others, hearing, shall be struck with terror.
 

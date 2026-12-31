@@ -2,7 +2,7 @@
 
 ## Translation
 
-**5:1** Hear this, priests, and listen, house of Israel! And you, house of the king, give ear! For the judgement is with you; for you have become a trap for the watchman, and like a net stretched out on the top of the height,
+**5:1** Hear this, priests, and listen, house of Israel! And you, house of the king, give ear! For the judgment is with you; for you have become a trap for the watchman, and like a net stretched out on the top of the height,
 **5:2** which hunters set up for game. I am your instructor.
 **5:3** I know Ephraim, and Israel is not far off from me; for now Ephraim has whored, and Israel is defiled.
 **5:4** They did not set their counsels to return to their God; for a spirit of whoredom is in them, and they did not know the Lord.
@@ -12,7 +12,7 @@
 **5:8** Sound the trumpet upon the hills! Shout upon the heights! Cry the proclamation in the house of Ovn, that Benjamin has gone mad,
 **5:9** and Ephraim has come to ruin! In the days of rebuke, among the tribes of Israel I showed faithfulness.
 **5:10** The rulers of Judah have become like those who move boundary marks. Upon them I will pour out my onrush like water.
-**5:11** Ephraim wronged his adversary, and trampled on judgement; for he began to go after vain things.
+**5:11** Ephraim wronged his adversary, and trampled on judgment; for he began to go after vain things.
 **5:12** And I became like a turmoil to Ephraim, and like a sting to the house of Judah.
 **5:13** Ephraim saw his sickness, and Judah his pains; and Ephraim went to the Assyrians, and sent messengers to King Yarim. And he could not save you, nor give you rest from pains.
 **5:14** For I am like a panther upon Ephraim, and like a lion upon the house of Judah; and I will rush and seize them; I will take, and there shall be no one to save.

@@ -28,7 +28,7 @@
 
 **20:13** Do not love to speak evil, that you may not be destroyed; open your eyes, and be filled with bread.
 
-**20:14** "Evil, evil," says he who has got it for his own; and when he has brought it home, then he boasts of the same.
+**20:14** Evil, evil, says he who has got it for his own; and when he has brought it home, then he boasts of the same.
 
 **20:15** There is gold, and a multitude of fields; and the precious vessel is the lips of knowledge.
 
@@ -44,7 +44,7 @@
 
 **20:21** A portion hastened at the first shall not be blessed at the end.
 
-**20:22** Do not say, "I have taken vengeance on the enemy"; but wait for the Lord, that he may be a helper to you.
+**20:22** Do not say: I have taken vengeance on the enemy; but wait for the Lord, that he may be a helper to you.
 
 **20:23** A double measure is unclean before the Lord; and the balance of deceit is not good before him.
 

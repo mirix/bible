@@ -14,7 +14,7 @@
 
 **9:5** For those who are alive know that they are to die; and the dead are not knowing, not of anything. And there is no more reward for them, for their memory was forgotten;
 
-**9:6** and their love too, and their hatred, and their envy: see, it perished; and they have no portion for ever in all this that has been made under the sun.
+**9:6** and their love too, and their hatred, and their envy: behold, it perished; and they have no portion for ever in all this that has been made under the sun.
 
 **9:7** Come, eat your bread with gladness, and drink your wine with a cheerful heart; for already God was pleased with your works.
 
@@ -36,7 +36,7 @@
 
 **9:15** And there is found in it a needy man, wise; and he saves the city by his wisdom; and no man remembered that needy man.
 
-**9:16** And I said: "Wisdom is good, above power; and the wisdom of the needy one is despised, and his words are not heard."
+**9:16** And I said: Wisdom is good, above power; and the wisdom of the needy one is despised, and his words are not heard.
 
 **9:17** The words of the wise are heard gently, more than the shout of rulers with foolishness.
 

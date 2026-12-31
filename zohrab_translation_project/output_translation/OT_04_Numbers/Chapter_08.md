@@ -2,15 +2,15 @@
 
 ## Translation
 
-**8:1** And the Lord spoke with Moses, and says,
+**8:1** And the Lord spoke with Moses, and says:
 
-**8:2** Speak with Aaron, and you shall say to him, When you set the lamps on the one side of the face of the lampstand, all seven lamps shall give light.
+**8:2** Speak with Aaron, and you shall say to him: When you set the lamps on the one side of the face of the lampstand, all seven lamps shall give light.
 
 **8:3** And Aaron did so; on the one side, facing the lampstand, he lit its lamps, as the Lord ordered Moses.
 
 **8:4** And this is the make of the lampstand: its shaft of solid gold, and its lilies solid throughout; by the pattern, as the Lord showed Moses, so they made the lampstand.
 
-**8:5** The Lord spoke with Moses, and says,
+**8:5** The Lord spoke with Moses, and says:
 
 **8:6** Take the Levites from the midst of the sons of Israel, and you shall cleanse them;
 
@@ -20,11 +20,11 @@
 
 **8:9** and you shall bring the Levites before the tent of testimony, and gather all the people of the sons of Israel;
 
-**8:10** and they shall offer the Levites before the Lord; and the sons of Israel shall lay their hands on the Levites.
+**8:10** and you shall offer the Levites before the Lord; and the sons of Israel shall lay their hands on the Levites.
 
 **8:11** And Aaron shall set apart the Levites as a return before the Lord from the sons of Israel; and they shall be to do the work of the tent before the Lord.
 
-**8:12** And the Levites shall lay their hands on the heads of the bullocks; and you shall make one for sins, and one for a burnt offering to the Lord, to make propitiation for them.
+**8:12** And the Levites shall lay their hands on the heads of the bullocks; and you shall make one for sins, and one for a whole burnt offering to the Lord, to make propitiation for them.
 
 **8:13** And you shall set the Levites before the Lord, and before Aaron, and before his sons; and you shall give them as a return before the Lord.
 
@@ -46,7 +46,7 @@
 
 **8:22** And then the Levites went in to serve their service in the tent of testimony, before Aaron and before his sons; as the Lord commanded Moses about the Levites, so they did to them.
 
-**8:23** And the Lord spoke with Moses, and says,
+**8:23** And the Lord spoke with Moses, and says:
 
 **8:24** This is what concerns the Levites: from twenty-five years old and upward they shall go in to work in the tent of testimony;
 
@@ -60,7 +60,7 @@
 - **8:21** "And they gave **themselves** to Aaron": the LXX and the Syriac have "and **Aaron gave them**". Armenian only.
 - **8:11** "The work of **the tent before** the Lord": the LXX and the Syriac have "the work of the Lord".
 - **8:4** "So **they** made": Zohrab [1256]: some, "so **he** made", with the LXX and the Syriac; others, "and this **was** the make".
-- **8:10** "**They** shall offer": Zohrab [1257]: others, "**you** shall offer", with the LXX and the Syriac.
+- **8:10** "**They** shall offer": Zohrab [1257]: others, "**you** shall offer", with the LXX and the Syriac. The other copies are followed in the text; the base manuscript has "they shall offer".
 - **8:24** "From **twenty-five** years old", with the LXX and the Syriac. The old list of chapters (no. 13) says "from twenty".
 - **8:15** Zohrab [1258]; **8:21** [1259]: differences of form.
 - **Scan:** printed p. 89 read against the digital text. No difference that affects the translation.

@@ -4,14 +4,14 @@
 
 **4:1** When Jesus learned that the Pharisees had heard that Jesus was making many disciples, and baptizing more than John
 **4:2** – though Jesus himself did not baptize, but his disciples –
-**4:3** he left the land of Judaea, and came once more to Galilee.
+**4:3** he left the land of Judea, and came once more to Galilee.
 **4:4** And he had to pass through Samaria.
 **4:5** He comes to a city of the Samaritans, whose name was Sychar, near the village that Jacob gave to his son Joseph.
 **4:6** And there was there a spring of Jacob. And Jesus, wearied from the journey, sat down upon the spring; and it was about the sixth hour.
 **4:7** A woman comes from Samaria to draw water. Jesus says to her: Give me to drink.
 **4:8** For his disciples had gone into the city, to buy food.
 **4:9** The Samaritan woman says to him: How do you, who are a Jew, ask to drink from me, a Samaritan woman? For the Jews never mix with the Samaritans.
-**4:10** Jesus answered her, and says: If you knew the gifts of God, and who it is that says to you, Give me to drink, you would have asked him, and he would have given you living water.
+**4:10** Jesus answered her, and says: If you knew the gifts of God, and who it is that says to you: Give me to drink, you would have asked him, and he would have given you living water.
 **4:11** The woman says to him: Lord, you do not even have a bucket, and this well is deep. Where then would you have the living water from?
 **4:12** Are you someone greater than our father Jacob, who gave us this well, and himself drank of it, and his sons, and his flocks?
 **4:13** Jesus answered her, and says: Everyone who drinks of that water thirsts again; but he who drinks of the water that I shall give him shall not thirst for ever.
@@ -28,7 +28,7 @@
 **4:24** God is spirit, and his worshippers must bow down in spirit and truth.
 **4:25** The woman says to him: I know that the Messiah is coming, who is named Christ; when he comes, he shall tell us everything.
 **4:26** Jesus says to her: I am he, who am speaking with you.
-**4:27** And at that word his disciples came, and marvelled that he was speaking with the woman; but not one of them said, What do you seek? or, What are you speaking with her?
+**4:27** And at that word his disciples came, and marvelled that he was speaking with the woman; but not one of them said: What do you seek? or: What are you speaking with her?
 **4:28** The woman left her water jar, and went into the city, and says to the men:
 **4:29** Come, see a man who told me everything that I have done. Can he be the Christ?
 **4:30** They went out of the city, and were coming to him.
@@ -44,18 +44,18 @@
 **4:40** And when the Samaritans came to him, they begged him to stay with them; and he was there two days.
 **4:41** And many more believed in him because of his word.
 **4:42** And they said to the woman: No longer do we believe because of your speaking; for we ourselves have heard from him, and we know that he is truly the Saviour of the worlds.
-**4:43** And after two days he went out from there, [and went] to Galilee.
+**4:43** And after two days he went out from there, and went to Galilee.
 **4:44** For Jesus himself bore witness that a prophet has no honour in his own country.
 **4:45** But when he came to Galilee, the Galileans received him; for they had seen all the signs that he did in Jerusalem at the feast; for they too had come to the feast.
 **4:46** He came again to Cana of the Galileans, where he had made the water wine; and he was there. There was a man of the king's kin, whose son lay sick in Capernaum.
-**4:47** When he heard that Jesus had come from Judaea to Galilee, he came to him, and begged him to go down and heal his son; for he was near to dying.
+**4:47** When he heard that Jesus had come from Judea to Galilee, he came to him, and begged him to go down and heal his son; for he was near to dying.
 **4:48** Jesus says to him: Unless you see signs and wonders, you do not believe.
 **4:49** The man of the king's kin says to him: Lord, come down before my child has died.
 **4:50** Jesus says to him: Go, your son is alive. And the man believed the word that Jesus spoke to him, and went.
 **4:51** And while he was going down, his servants met him; they gave him the good news, and say that his child is alive.
 **4:52** He asked them about the hour in which he had recovered; and they say to him: Yesterday at the seventh hour the fever left him.
-**4:53** His father knew that it was at that hour in which Jesus had said to him, Your son is alive; and he believed, he and all his house.
-**4:54** This again was the second sign that Jesus did, when he had come from Judaea to Galilee.
+**4:53** His father knew that it was at that hour in which Jesus had said to him: Your son is alive; and he believed, he and all his house.
+**4:54** This again was the second sign that Jesus did, when he had come from Judea to Galilee.
 
 ## Textual & Philological Apparatus
 - **4:1** "Many": the Old Syriac and the Peshitta too have "many"; the Greek has "more disciples than John".
@@ -80,7 +80,7 @@
 - **4:38** "What you did not *sow*": many have "what you did not *labour* at", [1665] as in the Greek and the Syriac.
 - **4:39** [1666] is a small difference.
 - **4:42** "The world*s*": the Greek and the Syriac have "the world". Zohrab lacks "the Christ", which the later Greek text and the Peshitta add.
-- **4:43** "[and went]": in the later Greek text and the Peshitta; neither SBLGNT nor the Old Syriac has it.
+- **4:43** "and went": in the later Greek text and the Peshitta; neither SBLGNT nor the Old Syriac has it.
 - **4:45** "All the *signs*": so the Peshitta; the Greek has "everything". Probably *Arm1*.
 - **4:46** "And he was there": only in the Armenian. Chapter 12 of the old list begins after these words. Some copies read on without a stop: "and there was there a man of the king's kin"; but many divide as Zohrab does. Some have "the son of a man of the king's kin was sick". [1667] "A man of the king's kin" (*tʻagaworazn*): the Greek has "a king's man", the Syriac "a servant of the king".
 - **4:47, 49** [1668] and [1669] are small differences.

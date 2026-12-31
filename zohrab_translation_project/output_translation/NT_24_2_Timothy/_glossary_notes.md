@@ -15,7 +15,7 @@
 
 **Traces of the Syriac (*Arm1*):** possibly 2:4 "of the world"; 2:7 "wisdom"; 2:18 "of the dead"; 3:13 "astray and leading astray"; 4:22 "with you" (one).
 
-**From the later Greek text, in [brackets]:** none.
+**Words shared with the later Greek text, not in SBLGNT or the Peshitta:** none.
 
 **Peculiar to the Armenian:** 1:15 "parted from us"; 2:10 "heavenly glory"; 2:22 "holiness"; 4:10 "Galilee"; 4:14 "sufferings".
 

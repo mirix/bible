@@ -2,7 +2,7 @@
 
 ## Translation
 
-**11:1** The apostles and the brothers who were in the parts of Judaea heard that among the heathen too they had received the word of God.
+**11:1** The apostles and the brothers who were in the parts of Judea heard that among the heathen too they had received the word of God.
 **11:2** But when Peter went up to Jerusalem, those of the circumcision who believed had scruples about him,
 **11:3** and said: He went in to uncircumcised men, and ate with them.
 **11:4** And Peter began to tell them in order, and says:
@@ -12,7 +12,7 @@
 **11:8** And I say: Far be it, Lord, for nothing common and unclean has ever entered my mouth.
 **11:9** The voice answered me a second time from heaven: What God has cleansed, do not you count common.
 **11:10** This came to be twice; and all the vessel was taken up again to heaven.
-**11:11** And look, there and then three men came, and stood at the house where I was, sent to me from Caesarea.
+**11:11** And behold, there and then three men came, and stood at the house where I was, sent to me from Caesarea.
 **11:12** And the Spirit says to me to go with them, and not to scruple at all; there came with me also these six brothers, and we entered that man's house.
 **11:13** And he told us how he had seen the angel in his house, that he stood, and said to him: Send to Joppa, and call Simon, who is called Peter;
 **11:14** he shall speak words with you, by which you shall live, you and all your house.
@@ -30,7 +30,7 @@
 **11:26** And it came to be that for a whole year they gathered in the assembly, and taught much people; and in Antioch first the disciples were named Christians.
 **11:27** In those days prophets came down from Jerusalem to Antioch.
 **11:28** One of them, named Agabus, rose, and signified by the Spirit that there would be a great famine over all the world; which came to be under Claudius.
-**11:29** But of the disciples, as each was able, they determined, every one of them, to send for the needs of the brothers who dwelt in Judaea;
+**11:29** But of the disciples, as each was able, they determined, every one of them, to send for the needs of the brothers who dwelt in Judea;
 **11:30** which also they did, sending to the elders by the hand of Barnabas and Saul.
 ## Textual & Philological Apparatus
 - **11:1** Chapter 16 of the old list. "*Among* the heathen too they had received": the Greek has "the heathen too received". [2376] is a small difference.

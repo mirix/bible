@@ -14,7 +14,7 @@
 **4:10** Be humble before the Lord, and he shall raise you up.
 **4:11** Do not speak evil of one another, brothers. He who speaks evil of his brother, or judges his brother, judges the law; but if you judge the law, you are not a doer of the law, but a judge.
 **4:12** One is Lawgiver and Judge, who is able to save and to destroy;
-**4:13** who are you, that judge your neighbour? Look, there are those who say: Today and tomorrow let us go to a city of such a name, let us be there for a year, let us trade and make gain;
+**4:13** who are you, that judge your neighbour? Behold, there are those who say: Today and tomorrow let us go to a city of such a name, let us be there for a year, let us trade and make gain;
 **4:14** who do not know tomorrow,
 **4:15** what your life will be; for you are like a vapour, that appears for a little and is gone; instead of saying: If the Lord wishes, let us live, and do this thing or that.
 **4:16** And now you boast in your pride; all such boasting is evil.

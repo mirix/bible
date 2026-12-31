@@ -2,7 +2,7 @@
 
 ## Translation
 
-**8:1** And it came to pass in the sixth year, in the fifth month, which was the fifth day of the month: I was sitting in my house, and the elders of Judah were sitting before me; and there the hand of Adovnay the Lord came upon me.
+**8:1** And it came to pass in the sixth year, in the fifth month, which was the fifth day of the month: I was sitting in my house, and the elders of Judah were sitting before me; and there the hand of Adonai the Lord came upon me.
 **8:2** And I looked, and behold, the likeness of a man: from the waist downward, fire; and from the waist upward, as the look of a flash, as the colour of the many-coloured stone.
 **8:3** And he stretched out the likeness of a hand, and took hold by the crown of my head; and the Spirit lifted me up between heaven and earth, and brought me to Jerusalem in the vision of God, and set me at the forecourt of the inner gate that looks to the north, where the pillar was of the image of the Jealousy of him who gets.
 **8:4** And there was the glory of the God of Israel, according to the vision that I saw in the plain.
@@ -12,10 +12,10 @@
 **8:8** And he says to me: Son of man, dig through the wall. And I dug through the wall, and behold, a door.
 **8:9** And he says to me: Son of man, enter, see the lawless deeds and the evils that these are doing there.
 **8:10** I entered and saw; and behold, every likeness of creeping things and of cattle, vain loathsome things; and I saw all the idols of the house of Israel painted around them.
-**8:11** And seventy men of the elders of the house of Israel, and Yezonia son of Sap'an in the midst of them, was standing before them; and each had a censer in his hand, and the smoke of the incense was going up, heaping itself as a cloud.
+**8:11** And seventy men of the elders of the house of Israel, and Yezonia son of Shaphan in the midst of them, was standing before them; and each had a censer in his hand, and the smoke of the incense was going up, heaping itself as a cloud.
 **8:12** And the Lord says to me: Son of man, do you see what the elders of the house of Israel are doing there in the dark, each one in secret, in his own chamber? For they say: The Lord has forsaken, and does not look on the land.
 **8:13** And he says to me: Again you shall see still greater acts of lawlessness, which these are doing.
-**8:14** And he brought me in before the gate of the house of the Lord that looked to the north; and behold, women were sitting there, and were mourning for T'amuz.
+**8:14** And he brought me in before the gate of the house of the Lord that looked to the north; and behold, women were sitting there, and were mourning for Tammuz.
 **8:15** And he says to me: Do you see that, son of man? Again you shall see still greater deeds than that.
 **8:16** And he brought me into the inner court of the house of the Lord; and behold, at the doors of the temple of the Lord, between the altar and the lattice, about twenty-five men, whose backs were turned to the temple of the Lord, and their faces to the east; and they were bowing down to the sun.
 **8:17** And he says to me: Did you see that, son of man? Is the lawlessness of the house of Israel, which they do here, some small thing? For they filled the land with acts of lawlessness, and turned to provoking me to wrath; and behold, they stretch out the branch of the vine as in contempt.

@@ -24,7 +24,7 @@
 
 **12:11** for it was a seed accursed from the beginning. Nor was it from any fear of anyone that you granted forbearance for the things in which they sinned.
 
-**12:12** For who shall say to you, "What have you done?" Or who is there who shall stand against your judgment? And who shall reproach you for the nations that perished, which you made? Or who shall come against you in opposition, as the avenger of unjust men?
+**12:12** For who shall say to you: What have you done? Or who is there who shall stand against your judgment? And who shall reproach you for the nations that perished, which you made? Or who shall come against you in opposition, as the avenger of unjust men?
 
 **12:13** For there is no other God besides you, who cares for all, that you should show that you did not judge without cause.
 

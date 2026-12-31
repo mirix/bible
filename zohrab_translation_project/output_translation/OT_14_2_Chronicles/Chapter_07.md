@@ -16,7 +16,7 @@
 
 **7:7** And Solomon hallowed the middle of the court that was in the house of the Lord; for there he made the whole burnt offerings and the fat of salvation; because the bronze altar that Solomon made could not take the whole burnt offerings, and the manna, and the fats.
 
-**7:8** And Solomon held the feast at that time for seven days, and all Israel with him, a very great assembly, from the entrance of Emat' as far as the river of Egypt.
+**7:8** And Solomon held the feast at that time for seven days, and all Israel with him, a very great assembly, from the entrance of Hamath as far as the river of Egypt.
 
 **7:9** And on the eighth day he held a closing; for he held the dedication of the altar on the seven days of the feast.
 
@@ -24,7 +24,7 @@
 
 **7:11** And Solomon finished the house of the Lord, and the king's house; and everything that the soul of Solomon wished to do in the house of the Lord and in his own house prospered.
 
-**7:12** And God appeared to Solomon on that night, and says to him, I have heard your prayer; I have chosen this place for myself as a house of sacrifices.
+**7:12** And God appeared to Solomon on that night, and says to him: I have heard your prayer; I have chosen this place for myself as a house of sacrifices.
 
 **7:13** If I shut up heaven, and there is no rain; and if I command the locust to eat the wood; and if I send death on my people;
 
@@ -32,19 +32,19 @@
 
 **7:15** And now my eyes shall be open, and my ears, to hear the prayers in this place.
 
-**7:16** And now, see, I have chosen this house, and have hallowed it, to be for my name here for ever; and my eyes and heart shall be here all the days.
+**7:16** And now, behold, I have chosen this house, and have hallowed it, to be for my name here for ever; and my eyes and heart shall be here all the days.
 
 **7:17** And you, if you go before me like David your father, and do according to all that I commanded you, and keep my commands and my judgments,
 
-**7:18** I will raise up the throne of your kingship, as I covenanted with David your father and said, There shall not be taken from you a man to be leader out of Israel.
+**7:18** I will raise up the throne of your kingship, as I covenanted with David your father and said: There shall not be taken from you a man to be leader out of Israel.
 
 **7:19** But if you turn, and leave my commands and my commandments, which I gave before me, and go and serve strange gods, and bow down to them,
 
 **7:20** I will take you away from this land that I gave you; and this house, which I hallowed to my name, I will turn away from my face, and will make it a proverb and a tale among all the nations,
 
-**7:21** this high house; and everyone who passes by it will wonder, and say, Why has the Lord done this to this land and to this house?
+**7:21** this high house; and everyone who passes by it will wonder, and say: Why has the Lord done this to this land and to this house?
 
-**7:22** And they will say, Because they left the Lord God of their fathers, who brought them out of the land of Egypt, and took to themselves strange gods, bowed down to them and served them; because of that he brought on them all these evils.
+**7:22** And they will say: Because they left the Lord God of their fathers, who brought them out of the land of Egypt, and took to themselves strange gods, bowed down to them and served them; because of that he brought on them all these evils.
 
 ## Textual & Philological Apparatus
 
@@ -53,7 +53,7 @@
 - **7:5** The **sheep** are in A, N, most Greek manuscripts and Rahlfs; Vaticanus and c₂ lack them.
 - **7:6** "Songs of the Lord **and** of King David": with the group i, p–z.
 - **7:7** "**The manna**": the Greek *manaa*, the Hebrew word for the grain offering (*minchah*), confused with the manna of the desert; some copies have "mananay" [4510], nearer the Greek. The Syriac "fine flour".
-- **7:8** The Syriac puts "**Antioch**" for "Emat'"; so again in 8:3.
+- **7:8** The Syriac puts "**Antioch**" for "Hamath"; so again in 8:3.
 - **7:9** "**A closing**" (*els*, literally "a going out"): the Greek *exodion*. The Syriac counts seven days and seven days, fourteen, as 3 Kingdoms 8:65.
 - **7:10** "In **all** the good things": also in the Coptic.
 - **7:11** "Everything that he **wished**": with A, N and most; Vaticanus "that he **did**".

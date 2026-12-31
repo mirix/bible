@@ -12,14 +12,14 @@
 **2:8** for with his eyes and with his ears the righteous man, dwelling among them, day by day tormented his holy soul with their lawless conduct:
 **2:9** the Lord knows how to save the godly from trial, and to keep the lawless in torments for the day of judgment;
 **2:10** above all those who have gone after the flesh, after defiled desires; who despise lordship, insolent, daring, and do not tremble to blaspheme the glories;
-**2:11** where angels, who are greater than they in power and might, do not bring upon them [from the Lord] a judgment of blasphemy.
+**2:11** where angels, who are greater than they in power and might, do not bring upon them from the Lord a judgment of blasphemy.
 **2:12** But these, like speechless beasts, by inborn nature for spoiling and corruption, blaspheme what they do not know, and in their own corruption they will be corrupted,
 **2:13** tormented with the wages of unrighteousness; who count the softness of the day a pleasure; spotted, blemished, pampered in their own deceits; filled, they revel with you.
 **2:14** They have eyes like the eyes of harlots, unceasing from sins; they entice unsteady souls; they have a heart smitten with greed, children of curses.
 **2:15** They left the straight way and went astray; they went after the way of Balaam of Beor; they loved the wages of unrighteousness;
 **2:16** he got the rebuke of his own lawlessness: the speechless donkey, speaking with a human voice, held back the lawlessness of the prophet.
-**2:17** Such men are waterless springs, and mists driven by a whirlwind; for whom the gloom of darkness is kept [for ever].
-**2:18** Speaking big words of vanity, they entice with lewdness, with wanton desires of the flesh, those who have [truly] fled from those who walk in error.
+**2:17** Such men are waterless springs, and mists driven by a whirlwind; for whom the gloom of darkness is kept for ever.
+**2:18** Speaking big words of vanity, they entice with lewdness, with wanton desires of the flesh, those who have truly fled from those who walk in error.
 **2:19** They promise them freedom, and are themselves slaves of corruption; for by whatever one is overcome, that he also serves.
 **2:20** For if, having fled from the defilements of the world by the knowledge of our Lord and Saviour Jesus Christ, they are again mingled and wrapped up in the same, their end will be worse than their first.
 **2:21** For it was better for them if they had never known the way of righteousness, than that they knew it, and drew back from the holy commandment that was handed down to them.

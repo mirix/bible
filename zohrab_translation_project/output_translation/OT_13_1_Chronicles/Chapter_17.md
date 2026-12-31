@@ -2,21 +2,21 @@
 
 ## Translation
 
-**17:1** And it came to be, when David dwelt in his house, that David says to Nathan the prophet, Behold, I am dwelling in a house of cedar wood, and is the ark of the covenant of the Lord under tents?
+**17:1** And it came to be, when David dwelt in his house, that David says to Nathan the prophet: Behold, I am dwelling in a house of cedar wood, and is the ark of the covenant of the Lord under tents?
 
-**17:2** And Nathan says to David, All that is in your soul, do; for God is with you.
+**17:2** And Nathan says to David: All that is in your soul, do; for God is with you.
 
-**17:3** And on that night the word of the Lord came to Nathan and says,
+**17:3** And on that night the word of the Lord came to Nathan and says:
 
-**17:4** Go and say to David my servant, Thus says the Lord: You shall not build me a house to dwell in;
+**17:4** Go and say to David my servant: Thus says the Lord: You shall not build me a house to dwell in;
 
 **17:5** for I have never dwelt in a house, from the day when I brought Israel out of Egypt until this day. I was in a tent, in dwellings of the open field,
 
-**17:6** everywhere, wherever the sons of Israel passed. Did I ever speak, speaking, with one of the tribes of Israel, and of its judges, whom I commanded to shepherd my people, and say, Why have you not built me a house of cedar wood?
+**17:6** everywhere, wherever the sons of Israel passed. Did I ever speak, speaking, with one of the tribes of Israel, and of its judges, whom I commanded to shepherd my people, and say: Why have you not built me a house of cedar wood?
 
 **17:7** And now, thus shall you say to my servant David: Thus says the Lord Almighty: I took you from behind the tents of the shepherds, to be a leader over my people Israel;
 
-**17:8** and I was with you everywhere, wherever you went; and I destroyed all your enemies from before you; and I made you a house, like the name of the great ones who are upon the earth.
+**17:8** and I was with you everywhere, wherever you went; and I destroyed all your enemies from before you; and I made you a name, like the name of the great ones who are upon the earth.
 
 **17:9** And now I will set the place of my people Israel; and you shall plant it, and it shall dwell apart, and shall be anxious for nothing any more; and lawlessness shall no more go on to bring it low as at the first,
 
@@ -32,7 +32,7 @@
 
 **17:15** According to all these words, and according to all this vision, so Nathan spoke with David.
 
-**17:16** And King David came and sat before the Lord, and says, Who am I, Lord God, or what is my house, that you have loved me for ever?
+**17:16** And King David came and sat before the Lord, and says: Who am I, Lord God, or what is my house, that you have loved me for ever?
 
 **17:17** And these things were not made small before you, God. You spoke about the house of your servant for a long time to come, and you looked upon me with the sight of a man; you raised me on high, Lord God.
 
@@ -65,7 +65,7 @@
 - **17:5** "Out of **Egypt**": the Syriac also has it; not in the Greek manuscripts of the Cambridge edition. It is the wording of 2 Kingdoms 7:6, so it is no proof of a Syriac source. "In **dwellings of the open field**" (*vayrabnak*, "one who lives in the open") is the translator's picture for the Greek "in a lodging-place"; some copies "**and** with a tent in the open field" [4321].
 - **17:6** "**The sons of Israel** passed": only the Armenian; in the Greek God says "wherever **I** passed in all Israel"; the Syriac "wherever I walked among all the sons of Israel". "**And of its judges, whom I commanded**": with A, N and most Greek manuscripts and the Hebrew; not in Vaticanus or Rahlfs. "**Why**": with the Lucianic manuscripts.
 - **17:7** "From behind the **tents of the shepherds**": others "the **folds** of the shepherds" [4322]; the Greek "from the fold, from behind the flocks" (one manuscript "shepherds"). In Armenian the two words differ by one letter (*vranats'*, *vanats'*). In the base manuscript the word "Israel" (in "over my people Israel") was missing [4322].
-- **17:8** "I made you a **house**, like the name": some copies "a **name**" [4323], with every other witness. "House" is a slip, perhaps under the influence of 17:10; it is left here because it is the printed text.
+- **17:8** "I made you a **house**, like the name": some copies "a **name**" [4323], with every other witness. "House" is a slip, perhaps under the influence of 17:10. Some copies are followed in the text; the base manuscript has "a house". The two words (*tun*, *anun*) are close in Armenian, and the sense asks for "name".
 - **17:9** "**You** shall plant it": the others "I will plant it".
 - **17:10** "**I the Lord will build you**": Vaticanus and S have "the Lord will build **you**", without "a house". Rahlfs "and the Lord will build you **a house**", with A, N and the Hebrew. The first person is only in the Armenian, though several Greek manuscripts have "I will build you a house".
 - **17:13** "As I rejected **those** who were before you": the Greek has the plural too; the Syriac names Saul, the Hebrew has one person.

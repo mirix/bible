@@ -4,53 +4,53 @@
 
 **13:1** Saul was the son of a year when he became king, and he reigned two years over Israel.
 
-**13:2** And Saul chose for himself three thousand men from the men of Israel; and there were with him two thousand at Mak'mas, and on the mountain of Bethel there were a thousand with Jonathan, at Gabaa of Benjamin; and the rest of the people he sent off, each to his dwelling.
+**13:2** And Saul chose for himself three thousand men from the men of Israel; and there were with him two thousand at Michmash, and on the mountain of Bethel there were a thousand with Jonathan, at Gabaa of Benjamin; and the rest of the people he sent off, each to his dwelling.
 
-**13:3** And Jonathan struck Nasib the foreigner, who was on the hill; and the foreigners heard. And Saul sounded the trumpet through all the land, and says, The servants have despised us.
+**13:3** And Jonathan struck Nasib the foreigner, who was on the hill; and the foreigners heard. And Saul sounded the trumpet through all the land, and says: The servants have despised us.
 
-**13:4** And all Israel heard, they say, Saul has struck Nasib the foreigner; and Israel has put the foreigners to shame. And the people cried out after Saul to Gaghgagha.
+**13:4** And all Israel heard, they say: Saul has struck Nasib the foreigner; and Israel has put the foreigners to shame. And the people cried out after Saul to Gilgal.
 
-**13:5** And the foreigners had gathered for war with Israel; and there went up against Israel thirty thousand chariots, and six thousand horsemen, and people like the sand at the edge of the sea in multitude; they went up and encamped at Mak'mas, opposite Bethrovn, towards the south.
+**13:5** And the foreigners had gathered for war with Israel; and there went up against Israel thirty thousand chariots, and six thousand horsemen, and people like the sand at the edge of the sea in multitude; they went up and encamped at Michmash, opposite Bethrovn, towards the south.
 
 **13:6** And the man of Israel saw that he was in straits to draw near to him, and the people hid in caves, and in pens, and in rocks, and in pits, and in cisterns;
 
-**13:7** and those who were to cross over the Jordan crossed to the land of Gad and Gaghaad.
+**13:7** and those who were to cross over the Jordan crossed to the land of Gad and Gilead.
 
-And Saul was still there at Gaghgagha, and all the people were shaken off from him.
+And Saul was still there at Gilgal, and all the people were shaken off from him.
 
-**13:8** And he waited the seven days of the testimony, as Samuel had said; and Samuel did not come to Gaghgagha, and his people were scattered from him.
+**13:8** And he waited the seven days of the testimony, as Samuel had said; and Samuel did not come to Gilgal, and his people were scattered from him.
 
-**13:9** And Saul says, Bring near, that I may make whole burnt offerings and peace offerings. And he offered up the whole burnt offerings.
+**13:9** And Saul says: Bring near, that I may make whole burnt offerings and peace offerings. And he offered up the whole burnt offerings.
 
 **13:10** And it came to pass, when he had finished bringing the whole burnt offerings, Samuel came; and Saul went out to meet him, to bless him.
 
-**13:11** And Samuel says, What have you done? And Saul says, Because I saw that my people were scattered from me, and you did not come, as you had agreed, at the testimony of the days; and the foreigners gathered at Mak'mas;
+**13:11** And Samuel says: What have you done? And Saul says: Because I saw that my people were scattered from me, and you did not come, as you had agreed, at the testimony of the days; and the foreigners gathered at Michmash;
 
-**13:12** and I said, Now the foreigners will come down upon me to Gaghgagha, and I had not entreated the face of the Lord. I was bold, and brought the whole burnt offerings.
+**13:12** and I said: Now the foreigners will come down upon me to Gilgal, and I had not entreated the face of the Lord. I was bold, and brought the whole burnt offerings.
 
-**13:13** And Samuel says to Saul, It is in vain for you, for you did not keep my commandment that the Lord commanded; for now the Lord would have established your kingdom over Israel for ever;
+**13:13** And Samuel says to Saul: It is in vain for you, for you did not keep my commandment that the Lord commanded; for now the Lord would have established your kingdom over Israel for ever;
 
 **13:14** but now your kingdom shall not stand. The Lord shall seek for himself a man after his heart, and by commandment shall make him prince over his people; for you did not keep what the Lord commanded you.
 
-**13:15** And Samuel rose, and went from Gaghgagha on his way. And the rest of the people went up after Saul to meet the people of war; and when they reached Gaghgagha, to Gabaa of Benjamin,
+**13:15** And Samuel rose, and went from Gilgal on his way. And the rest of the people went up after Saul to meet the people of war; and when they reached Gilgal, to Gabaa of Benjamin,
 
 Saul mustered the people who were found with him, about six hundred men.
 
-**13:16** And Saul and Jonathan his son, and the people who were found with them, stayed at Gabaa of Benjamin; and the foreigners were encamped at Mak'mas.
+**13:16** And Saul and Jonathan his son, and the people who were found with them, stayed at Gabaa of Benjamin; and the foreigners were encamped at Michmash.
 
 **13:17** And the destroyer went out from the field of the foreigners in three companies: one company that looked along the road of Op'era, to the spring of Sogovgh;
 
 **13:18** and one company along the road that looked to Bothoron; and one company along the road that looked to Gabae, that juts out to Gai of the desert of Saba.
 
-**13:19** And a smith of iron was not found in all the land of Israel; for the foreigners were saying, Lest the Hebrews make sword and spear.
+**13:19** And a smith of iron was not found in all the land of Israel; for the foreigners were saying: Lest the Hebrews make sword and spear.
 
 **13:20** And all the Israelites used to go down to the land of the foreigners to forge, each one his scythe and his tool, and each one his axe and his sickle.
 
 **13:21** And the vintage was ready for reaping; and the instruments: three shekels it was for the ploughshare, and for the axe and the sickle the rate was the same.
 
-**13:22** And it came to pass in the days of the war that was at Mak'mas, that sword and spear were not found in the hand of all the people who were with Saul and with Jonathan his son; and they were found for Saul and for Jonathan his son.
+**13:22** And it came to pass in the days of the war that was at Michmash, that sword and spear were not found in the hand of all the people who were with Saul and with Jonathan his son; and they were found for Saul and for Jonathan his son.
 
-**13:23** And he went out to the camp of the foreigners, on the other side of Mak'mas; and to his father he did not bring it up.
+**13:23** And he went out to the camp of the foreigners, on the other side of Michmash; and to his father he did not bring it up.
 
 ## Textual & Philological Apparatus
 

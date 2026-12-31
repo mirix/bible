@@ -6,29 +6,29 @@
 
 **1:2** And the earth was unseen and unprepared; and darkness was upon the deep; and the Spirit of God was moving about upon the waters.
 
-**1:3** And God said, Let there be light. And there was light.
+**1:3** And God said: Let there be light. And there was light.
 
 **1:4** And God saw the light, that it is good. And God divided between the light and between the darkness.
 
 **1:5** And God called the light day, and the darkness he called night. And there was evening and there was morning, one day.
 
-**1:6** And God said, Let there be a firmament in the midst of the waters, and let it divide between waters and waters. And it was so.
+**1:6** And God said: Let there be a firmament in the midst of the waters, and let it divide between waters and waters. And it was so.
 
 **1:7** And God made the firmament. And God set a parting between the water that was beneath the firmament and between the water that was above the firmament.
 
 **1:8** And God called the firmament heaven. And God saw that it is good. And there was evening and there was morning, a second day.
 
-**1:9** And God said, Let the waters that are beneath the heavens be gathered into one gathering, and let the dry land appear. And it was so. And the waters that were beneath the heavens were gathered into their gatherings, and the dry land appeared.
+**1:9** And God said: Let the waters that are beneath the heavens be gathered into one gathering, and let the dry land appear. And it was so. And the waters that were beneath the heavens were gathered into their gatherings, and the dry land appeared.
 
 **1:10** And God called the dry land earth, and the gatherings of the waters he called seas. And God saw that it is good.
 
-**1:11** And God said, Let the earth put forth herbage of grass, seeding seed according to kind and according to likeness, and fruit-bearing tree making fruit according to its kind, whose seed is in it according to kind, in likeness, upon the earth. And it was so.
+**1:11** And God said: Let the earth put forth herbage of grass, seeding seed according to kind and according to likeness, and fruit-bearing tree making fruit according to its kind, whose seed is in it according to kind, in likeness, upon the earth. And it was so.
 
 **1:12** And the earth brought out herbage of grass, seeding seed that is upon all the earth, and fruit-bearing tree making fruit, whose seed is in it according to kind, upon the earth. And God saw that it is good.
 
 **1:13** And there was evening and there was morning, a third day.
 
-**1:14** And God said, Let there be lights in the firmament of the heavens, for lighting upon the earth, and to divide between the day and between the night; and let them be for signs, and for seasons, and for days, and for years.
+**1:14** And God said: Let there be lights in the firmament of the heavens, for lighting upon the earth, and to divide between the day and between the night; and let them be for signs, and for seasons, and for days, and for years.
 
 **1:15** And let them be for lighting in the firmament of the heavens, to shine on the earth. And it was so.
 
@@ -40,29 +40,29 @@
 
 **1:19** And there was evening and there was morning, a fourth day.
 
-**1:20** And God said, Let the waters bring out creeping things of living breath, and winged birds upon the earth along the firmament of the heavens. And it was so.
+**1:20** And God said: Let the waters bring out creeping things of living breath, and winged birds upon the earth along the firmament of the heavens. And it was so.
 
 **1:21** And God made the great sea monsters, and every breath of living creeping things, which the waters brought out according to their kinds, and all winged birds according to kind. And God saw that they are good.
 
-**1:22** And God blessed them and says, Increase and multiply, and fill the waters that are in the seas; and let the birds multiply upon the earth.
+**1:22** And God blessed them and says: Increase and multiply, and fill the waters that are in the seas; and let the birds multiply upon the earth.
 
 **1:23** And there was evening and there was morning, a fifth day.
 
-**1:24** And God said, Let the earth bring out living breath according to kind: four-footed things, and creeping things, and beasts of the earth according to kind. And it was so.
+**1:24** And God said: Let the earth bring out living breath according to kind: four-footed things, and creeping things, and beasts of the earth according to kind. And it was so.
 
 **1:25** And God made the beasts of the earth according to kind, and the cattle according to kind, and all the creeping things of the earth according to their kind. And God saw that they are good.
 
-**1:26** And God said, Let us make man according to our image and according to likeness; and let them rule the fishes of the sea, and the birds of the heavens, and the cattle, and all the earth, and all the creeping things that creep upon the earth.
+**1:26** And God said: Let us make man according to our image and according to likeness; and let them rule the fishes of the sea, and the birds of the heavens, and the cattle, and all the earth, and all the creeping things that creep upon the earth.
 
 **1:27** And God made man in his image; according to the image of God he made him; male and female he made them.
 
-**1:28** And God blessed them and says, Increase and multiply, and fill the earth, and be lords of it; and rule the fishes of the sea, and the birds of the heavens, and all the cattle, and all the earth, and all the creeping things that creep upon the earth.
+**1:28** And God blessed them and says: Increase and multiply, and fill the earth, and be lords of it; and rule the fishes of the sea, and the birds of the heavens, and all the cattle, and all the earth, and all the creeping things that creep upon the earth.
 
-**1:29** And God said, See, I have given you all seed-bearing grass, to seed seed according to kind and according to likeness, that is upon all the earth; and every tree that has in itself fruit of seed for sowing shall be food for you,
+**1:29** And God said: Behold, I have given you all seed-bearing grass, to seed seed according to kind and according to likeness, that is upon all the earth; and every tree that has in itself fruit of seed for sowing shall be food for you,
 
 **1:30** and for all the beasts of the earth, and all the birds of the heavens, and all the creeping things that creep upon the earth, that have living breath; and all green grass for food. And it was so.
 
-**1:31** And God saw all that he had made, and see, they are very good. And there was evening and there was morning, a sixth day.
+**1:31** And God saw all that he had made, and behold, they are very good. And there was evening and there was morning, a sixth day.
 
 ## Textual & Philological Apparatus
 

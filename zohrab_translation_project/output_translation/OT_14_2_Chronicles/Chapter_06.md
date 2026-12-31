@@ -6,17 +6,17 @@
 
 **6:2** And I have built a house to your name, your holy place, and have prepared it, for you to dwell in it for ever.
 
-**6:3** And the king turned his face, and blessed all the assembly of Israel; and all the assembly of Israel stood round about. And he says,
+**6:3** And the king turned his face, and blessed all the assembly of Israel; and all the assembly of Israel stood round about. And he says:
 
 **6:4** Blessed is the Lord God of Israel, who spoke with his mouth with David my father, and with his hands fulfilled it.
 
-**6:5** And he says, From the day that I brought my people up from the land of Egypt, I did not choose any one city out of all the tribes of Israel to build me a house, that my name should be there; and I did not choose any man to be leader over my people Israel.
+**6:5** And he says: From the day that I brought my people up from the land of Egypt, I did not choose any one city out of all the tribes of Israel to build me a house, that my name should be there; and I did not choose any man to be leader over my people Israel.
 
 **6:6** And now, I have chosen Jerusalem to be for my name here, and I have chosen David to be over my people Israel.
 
 **6:7** And it came into the heart of David my father to build a house to the name of the Lord God of Israel.
 
-**6:8** And the Lord said to David my father, Because it came into your heart to build a house to my name, you did well that this came into your heart.
+**6:8** And the Lord said to David my father: Because it came into your heart to build a house to my name, you did well that this came into your heart.
 
 **6:9** But you shall not build me a house; but your son who comes out of your belly, he shall build a house to my name.
 
@@ -28,11 +28,11 @@
 
 **6:13** For Solomon had made a base of bronze, and set it in the middle of the court of the temple: of five cubits its length, and of five cubits the width, and of three cubits its height. And he stood on it, and fell on his knees before all the assembly of Israel, and lifted up his hands to heaven,
 
-**6:14** and says, Lord God of Israel, there is none like you, God, in heaven, nor on earth, who keep covenant and mercy for all who go before you with all their hearts.
+**6:14** and says: Lord God of Israel, there is none like you, God, in heaven, nor on earth, who keep covenant and mercy for all who go before you with all their hearts.
 
 **6:15** For you have kept for your servant David my father what you spoke to him and said; you spoke with your mouth, and with your hands you have fulfilled it today.
 
-**6:16** And now, Lord God of Israel, keep for your servant David my father what you spoke to him and said, There shall not fail you a man from my face, to sit on the throne of Israel, if only your sons keep their ways, to go before me, as you went before me.
+**6:16** And now, Lord God of Israel, keep for your servant David my father what you spoke to him and said: There shall not fail you a man from my face, to sit on the throne of Israel, if only your sons keep their ways, to go before me, as you went before me.
 
 **6:17** And now, Lord God of Israel, let your word to David be made faithful:
 
@@ -74,7 +74,7 @@
 
 **6:36** For they will sin against you, since there is no man who does not sin; and you will strike them, and give them up before the face of enemies, and they will take them captive to the enemies' land, a land far or near;
 
-**6:37** and they shall turn in their hearts in the land to which they were removed; they shall turn and plead with you in their captivity, and say, We have sinned, we have acted lawlessly.
+**6:37** and they shall turn in their hearts in the land to which they were removed; they shall turn and plead with you in their captivity, and say: We have sinned, we have acted lawlessly.
 
 **6:38** And they shall return to you with all their heart, and with their whole soul, in the land of captivity, and stand in prayer on the way of this land that you gave to our fathers, and of the city that you chose, and of this house that I built to your name;
 

@@ -2,7 +2,7 @@
 
 ## Translation
 
-**9:1** And Saul, still filled with threats and killing against the disciples of the Lord, went to the chief priests,
+**9:1** And Saul, still filled with threats and killing against the disciples of the Lord, went to the high priests,
 **9:2** and asked from them letters to Damascus, to the gatherings, that if he found any of that way, men or women, he might bring them bound to Jerusalem.
 **9:3** And as he went, it came to be that he drew near to Damascus; suddenly a light from heaven flashed round about him.
 **9:4** And he fell to the earth, and heard a voice that said to him: Saul, Saul, why do you persecute me?
@@ -14,24 +14,24 @@
 **9:11** And the Lord says to him: Stand up, and go along the street that is called Straight, and seek in the house of Judas one named Saul, of Tarsus; for he is even now standing in prayer.
 **9:12** And he has seen in a vision a man named Ananias, who came in, and laid his hand on him, that he might see.
 **9:13** Ananias answered: Lord, I have heard from many about that man, how much evil he did to your holy ones in Jerusalem;
-**9:14** and here he has authority from the chief priests, to bind all who call on your name.
+**9:14** and here he has authority from the high priests, to bind all who call on your name.
 **9:15** The Lord says to him: Go, for he is to me a chosen vessel, to carry my name before the heathen, and kings, and the sons of Israel.
 **9:16** For I myself will show him how much he must suffer for my name.
 **9:17** And Ananias went, and came into the house, and laid his hands on him, and says: Saul, brother, look up; the Lord sent me, Jesus, who appeared to you on the road by which you came, that you may see, and be filled with the Holy Spirit.
 **9:18** And at once there fell from his eyes something like scales; he saw, and rose, and was baptized;
 **9:19** and he took food, and grew strong. And he was in Damascus with the disciples for some days.
 **9:20** And at once in the gatherings he preached Jesus, that this is the Son of God.
-**9:21** All who heard were astonished, and said: Is not this he who made havoc in Jerusalem of those who called on the name of Jesus? And here he had come for this very thing, to bring them bound to the chief priests.
+**9:21** All who heard were astonished, and said: Is not this he who made havoc in Jerusalem of those who called on the name of Jesus? And here he had come for this very thing, to bring them bound to the high priests.
 **9:22** But Saul grew all the stronger, and defeated the Jews who dwelt in Damascus, and made them understand that this is the Christ.
 **9:23** When many days were completed, the Jews took counsel to kill him.
 **9:24** Their plot became known to Saul; for they watched the gates by day and by night, that they might kill him.
 **9:25** And the disciples took him by night, hung him down along the wall, and let him down in a basket.
-**9:26** When [Saul] came to Jerusalem, he sought to join himself to the disciples; and they were all afraid of him, and did not believe that he was a disciple.
+**9:26** When Saul came to Jerusalem, he sought to join himself to the disciples; and they were all afraid of him, and did not believe that he was a disciple.
 **9:27** But Barnabas took him, and brought him to the apostles, and told them how on the road he had seen the Lord, and that he had spoken with him, and that in Damascus he had been bold in the name of Jesus.
 **9:28** And he was with them, going in and going out in Jerusalem, bold in the name of the Lord;
 **9:29** he spoke and disputed with the Greeks; and they plotted to kill him.
 **9:30** And when the brothers learned of it, they brought him down to Caesarea, and sent him to Tarsus.
-**9:31** But the assembly throughout all Judaea, and in Samaria, and in Galilee, had peace; it was built up, and went after the fear of the Lord, and grew by the comfort of the Holy Spirit.
+**9:31** But the assembly throughout all Judea, and in Samaria, and in Galilee, had peace; it was built up, and went after the fear of the Lord, and grew by the comfort of the Holy Spirit.
 **9:32** And it came to be, as Peter went about among them all, that he came down also to the holy ones who dwelt in Lydda.
 **9:33** And he found there a man whose name was Aeneas, who for eight years had lain on his bed, paralysed.
 **9:34** And Peter says to him: Aeneas, the Lord Jesus Christ heals you; rise, and shake out your bed yourself. And at once he rose.
@@ -45,7 +45,7 @@
 **9:42** And it became known throughout all Joppa; and many believed in the Lord.
 **9:43** And it came to be that he was many days in Joppa, with a certain Simon, a tanner.
 ## Textual & Philological Apparatus
-- **9:1** Chapter 13 of the old list. "*Filled* with threats and killing": so the Peshitta ("full of threat and of the anger of killing"); the Greek has "breathing". Probably *Arm1*. "The chief priests": some have the singular, as the Greek and the Peshitta. One copy: "threats and *anger*". [2304]
+- **9:1** Chapter 13 of the old list. "*Filled* with threats and killing": so the Peshitta ("full of threat and of the anger of killing"); the Greek has "breathing". Probably *Arm1*. "The high priests": some have the singular, as the Greek and the Peshitta. One copy: "threats and *anger*". [2304]
 - **9:2** "Gatherings": the synagogues. [2305] gives small differences.
 - **9:3** [2306] gives small differences.
 - **9:4** [2307] is a small difference. The Peshitta adds here: "it is hard for you to kick against the goads".

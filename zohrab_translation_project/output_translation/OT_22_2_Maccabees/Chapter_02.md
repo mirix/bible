@@ -2,33 +2,33 @@
 
 ## Translation
 
-**2:1** And this is found written in the earlier books: that Eremia the prophet gave a command to those who came after them to take from that fire, as it shows; and the prophet gave a charge to their seed who were after them.
+**2:1** And this is found written in the earlier books: that Jeremiah the prophet gave a command to those who came after them to take from that fire, as it shows; and the prophet gave a charge to their seed who were after them.
 
 **2:2** And he set laws for them, that they should not forget the commands of the Lord, and should not go astray in their thoughts, when they see carved idols, fashioned images of gold and of silver, and whatever adornment there may be about them.
 
 **2:3** He entreated them with the commandments, not to forget the laws from their hearts.
 
-**2:4** And it was written in those books thus: how the prophet, according to a heavenly command, commanded that the tent of the hour and the ark of the covenants be carried round with them, when Movsēs went up into the mountain to see the inheritance of God.
+**2:4** And it was written in those books thus: how the prophet, according to a heavenly command, commanded that the tent of the hour and the ark of the covenants be carried round with them, when Moses went up into the mountain to see the inheritance of God.
 
-**2:5** Now Eremia the prophet came and reached the place; and there he found strong rocks, thick with trees. The tent of the hour, and the ark of the covenants, and the altar of incense, he carried there and put inside; and he himself stopped up the doors.
+**2:5** Now Jeremiah the prophet came and reached the place; and there he found strong rocks, thick with trees. The tent of the hour, and the ark of the covenants, and the altar of incense, he carried there and put inside; and he himself stopped up the doors.
 
 **2:6** And thereupon those very ones who were with him drew near to mark the place; and they could not at all find a way to that place.
 
-**2:7** When Eremia perceived it, he began to rebuke them, and says: "Do you not know that it is a command to set this place unknown, until the Lord of lords is pleased with his creatures, and God commands that the gatherings of his people be gathered?
+**2:7** When Jeremiah perceived it, he began to rebuke them, and says: Do you not know that it is a command to set this place unknown, until the Lord of lords is pleased with his creatures, and God commands that the gatherings of his people be gathered?
 
-**2:8** And then the Lord will make this known; and the glory of the Lord will appear in a pillar of cloud, as in the times of Movsēs, and as Soghomon entreated that the place should be hallowed greatly to the Lord."
+**2:8** And then the Lord will make this known; and the glory of the Lord will appear in a pillar of cloud, as in the times of Moses, and as Solomon entreated that the place should be hallowed greatly to the Lord.
 
 **2:9** Plainly he was doing it in this way, that with the counsel of wisdom they offered the sacrifices of the dedication and of the completing of the temple.
 
-**2:10** As Movsēs too stood in prayer to the Lord, and fire came down from heaven and consumed the wood and the burnt offerings of the sacrifices, so Soghomon too stood in prayer, and fire came down and consumed the burnt offerings upon the altar.
+**2:10** As Moses too stood in prayer to the Lord, and fire came down from heaven and consumed the wood and the whole burnt offerings of the sacrifices, so Solomon too stood in prayer, and fire came down and consumed the whole burnt offerings upon the altar.
 
-**2:11** For it was not commanded to Movsēs to make eatable that which was for sins: the fire came down and consumed the sacrifices.
+**2:11** For it was not commanded to Moses to make eatable that which was for sins: the fire came down and consumed the sacrifices.
 
-**2:12** So Soghomon too did this for the eight days to the full.
+**2:12** So Solomon too did this for the eight days to the full.
 
-**2:13** And they searched in the old books, in the writings of enquiries, for what had been in the years of Nēemea; and how he set down his own and gathered all these; and other books of kings and of prophets, and of Dawit' himself in person, and other letters of kings, which had been given for one thing or another in honour of the temple: all of it he heaped in one place.
+**2:13** And they searched in the old books, in the writings of enquiries, for what had been in the years of Nehemiah; and how he set down his own and gathered all these; and other books of kings and of prophets, and of David himself in person, and other letters of kings, which had been given for one thing or another in honour of the temple: all of it he heaped in one place.
 
-**2:14** So Yuda too gathered into one place all that had been ruined by the wars, and what was scattered; and now it is kept with us complete.
+**2:14** So Judas too gathered into one place all that had been ruined by the wars, and what was scattered; and now it is kept with us complete.
 
 **2:15** And now, however and whatever may be needful to you, send, and we shall have it brought to you.
 
@@ -40,9 +40,9 @@
 
 **2:19** For indeed he saved us from very great evils, and turned the place to holiness.
 
-**2:20** [2:19] But concerning Yuda of the Maccabees, and his brothers, and the great holiness of the temple, and the dedication of the altar;
+**2:20** [2:19] But concerning Judas of the Maccabees, and his brothers, and the great holiness of the temple, and the dedication of the altar;
 
-**2:21** [2:20] and also concerning the battles with Antiok'os the Manifest, or with his son "of the brave father";
+**2:21** [2:20] and also concerning the battles with Antiochus the Manifest, or with his son "of the brave father";
 
 **2:22** [2:21] or whatever manifestations there were from heaven; what was done for bravery and firmness in the laws, and how they set bravery in their minds, and with a few chased the many who had cast their eyes upon the lands, the barbarous nations;
 
@@ -81,12 +81,12 @@ The verse numbers are those printed by Zohrab, taken from the Latin Bible; the n
 - **2:7** Some [6054]: "*As if* you did not know that"; Oskan: "that *from an unknown* command". The Greek is a statement: "the place shall be unknown until God gathers the gathering of the people and becomes gracious".
 - **2:8** Some [6055]: "in *the* pillar of cloud, as *also* in the times … should be hallowed to the Lord" (without "greatly"). The Greek has "and the cloud, as it was shown in the time of Moses".
 - **2:11** "To make eatable": the Greek is "because that which was for sin was not eaten, it was consumed", with "Moses said".
-- **2:13** Others [6056]: "and of Dawit' *himself in person*" (another case). Some: "letters *from* kings … in honour *of kings had been set in the temple*". In the margin: "*was paid out* to the temple", like some copies of the text, which have "had been paid out". The Greek says that Nehemiah "founded a library" and gathered "letters of kings about votive gifts".
+- **2:13** Others [6056]: "and of David *himself in person*" (another case). Some: "letters *from* kings … in honour *of kings had been set in the temple*". In the margin: "*was paid out* to the temple", like some copies of the text, which have "had been paid out". The Greek says that Nehemiah "founded a library" and gathered "letters of kings about votive gifts".
 - **2:14** Some [6057]: "and *those* scattered … and now it is kept complete" (without "with us").
 - **2:16** Some [6058] have another form of "you shall do".
 - **2:18** Some [6059]: "as *he* promised through". The Greek has "through the law". It goes on "that he will soon have mercy on us and gather us from (every land) under heaven", which the Armenian shortens. "Evils" (2:19) agrees with most Greek copies and the Syriac; the L copies have "dangers".
 - **2:20** From here to the end of the chapter Rahlfs' number is one lower.
-- **2:21** "Manifest" (*erewealn*) translates the royal name Epiphanes, and "of the brave father" (*k'ajahayr*) the name Eupator. Some [6060]: "*and* concerning (the battles) with the *appearing* of Antiok'os".
+- **2:21** "Manifest" (*erewealn*) translates the royal name Epiphanes, and "of the brave father" (*k'ajahayr*) the name Eupator. Some [6060]: "*and* concerning (the battles) with the *appearing* of Antiochus".
 - **2:22** Some [6061]: "who had cast their eyes upon *the land*", and "barbarous" in two words. The Greek: "so that, though few, they plundered the whole country and chased the barbarous hosts".
 - **2:23** Some [6062]: "*to bring* to freedom". The Armenian leaves out "and restored the laws that were about to be abolished".
 - **2:25** Some [6063]: "to *one* who wishes to plunge".

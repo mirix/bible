@@ -54,9 +54,9 @@
 
 **105:26** He raised his hand over them, to strike them in the desert,
 
-**105:27** to scatter their seed among the gentiles, to scatter their seed through the lands.
+**105:27** to scatter their seed among the heathen, to scatter their seed through the lands.
 
-**105:28** They were defiled with Belbegovr; they ate what was sacrificed and what was dead.
+**105:28** They were defiled with Beelphegor; they ate what was sacrificed and what was dead.
 
 **105:29** They angered him with their works; he multiplied the breaking upon them.
 
@@ -70,7 +70,7 @@
 
 **105:34** and they did not slay the nations of which the Lord had told them.
 
-**105:35** They mingled with the gentiles and learned their works;
+**105:35** They mingled with the heathen and learned their works;
 
 **105:36** they served their idols, and it became a stumbling-block to them.
 
@@ -82,7 +82,7 @@
 
 **105:40** The Lord was angry with fury at his people, and he greatly loathed his inheritance.
 
-**105:41** He gave them over into the hands of the gentiles; those who hated them ruled them,
+**105:41** He gave them over into the hands of the heathen; those who hated them ruled them,
 
 **105:42** and their enemies afflicted them, and they were made low under their hands.
 
@@ -94,7 +94,7 @@
 
 **105:46** he gave them over to pity before all their captors.
 
-**105:47** The Lord our God redeemed us and gathered us from the gentiles. We will give praise to your holy name, and boast in your praises.
+**105:47** The Lord our God redeemed us and gathered us from the heathen. We will give praise to your holy name, and boast in your praises.
 
 **105:48** Blessed is the Lord God of Israel for ever and ever; and all the people shall say: So be it, so be it.
 
@@ -127,6 +127,6 @@
 - **105:38** Some [7448]: "*their* daughters", with another word. The words "and the earth was murdered with blood" begin verse 39 here.
 - **105:43** Some [7449]: "*he* redeemed them many times".
 - **105:44** Some [7450]: "voice" in another case. "The Lord" is expressed with the Lower Egyptian, the later Greek text and A.
-- **105:47** Some [7451]: "*redeem* us, Lord … and *gather* us from the gentiles", a prayer, as the Greek and the Syriac. Zohrab's text tells it as something that has happened; the two forms differ in one letter.
+- **105:47** Some [7451]: "*redeem* us, Lord … and *gather* us from the heathen", a prayer, as the Greek and the Syriac. Zohrab's text tells it as something that has happened; the two forms differ in one letter.
 - **At the end:** this psalm makes a *gobghay* with 44 lines, though no count is printed. This ends the sixth canon, Psalms 89–105. The *gobghays* (46, 38, 34, 26, 48, 78 and 44) add up to 314.
 - **Scan:** page 422 of the printed edition was read. No difference from the digital text was found.

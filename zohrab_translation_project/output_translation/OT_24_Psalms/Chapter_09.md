@@ -24,13 +24,13 @@
 
 **9:11** Let all who know your name hope in you; for you will not leave those who seek you, Lord.
 
-**9:12** Say a psalm to the Lord who dwells in Sion; tell among the heathen his works.
+**9:12** Say a psalm to the Lord who dwells in Zion; tell among the heathen his works.
 
 **9:13** In seeking their blood he remembered, and the Lord did not forget the prayers of the poor.
 
 **9:14** The Lord had mercy on me; and see my lowliness from my enemies;
 
-**9:15** O, you lifted me up from the gates, from death. So that I may tell all your praises in the gates of the daughter of Sion,
+**9:15** O, you lifted me up from the gates, from death. So that I may tell all your praises in the gates of the daughter of Zion,
 
 **9:16** I will exult in your salvation. The heathen sank in their corruption which they made; the snare which they hid shall take their feet.
 
@@ -54,7 +54,7 @@
 
 **9:26** [5] God is not before his eyes; defiled are his ways at every hour. Judgments are taken away from his face; over all his enemies he shall lord it.
 
-**9:27** [6] He said in his heart, "I will not be shaken from generation to generation, without evil."
+**9:27** [6] He said in his heart: I will not be shaken from generation to generation, without evil.
 
 **9:28** [7] His mouth is full of curse and bitterness and guile; under his tongue are pains and toils.
 
@@ -64,11 +64,11 @@
 
 **9:31** [10] In his snare he shall bring him low; he shall be brought low and fall, when he lords it over the poor.
 
-**9:32** [11] For he said in his heart, "God forgot; he turned away his face, that he may not see, to the uttermost."
+**9:32** [11] For he said in his heart: God forgot; he turned away his face, that he may not see, to the uttermost.
 
 **9:33** [12] Arise, Lord my God, and let your hand be lifted up, and do not forget the poor.
 
-**9:34** [13] But why did the ungodly anger God? For he said in his heart, "He does not search out."
+**9:34** [13] But why did the ungodly anger God? For he said in his heart: He does not search out.
 
 **9:35** [14] You see him in pains and in griefs, and you look; to you the needy is left, and of the orphan you are the helper.
 

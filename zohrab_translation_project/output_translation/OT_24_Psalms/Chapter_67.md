@@ -40,7 +40,7 @@
 
 **67:19** He went up on high, he took the captivity captive; he took spoil, he distributed gifts and gave them to the sons of men; for even of the faithless there shall be a dweller in it.
 
-**67:20** The Lord God is blessed; blessed is the Lord every day; God our saviour shall lead us.
+**67:20** The Lord God is blessed; blessed is the Lord every day; God our Saviour shall lead us.
 
 **67:21** Our God is a God who gives life, and from the Lord are the goings out of death.
 
@@ -52,7 +52,7 @@
 
 **67:25** Your goings appeared, God, the goings of God, our holy king.
 
-**67:26** The princes went in front to offer praise, in the midst of singers and of those who give praise.
+**67:26** The princes went in front to offer praise, in the midst of virgins and of those who give praise.
 
 **67:27** In the assemblies praise God, and the Lord, from the springs of Israel.
 
@@ -62,7 +62,7 @@
 
 **67:30** In your temple in Jerusalem kings shall offer you offerings.
 
-**67:31** Rebuke the beast of the reeds, the assemblies of the bulls and the herds of the heifers. Let those who are chosen for silver be rejected; scatter the nations, and those who want war.
+**67:31** Rebuke the beast of the reeds, the assemblies of the bulls and the herds of the heifers. Let those who are chosen for silver be rejected; scatter the heathen, and those who want war.
 
 **67:32** Messengers shall come from Egypt; the Ethiopians shall be first to stretch out the hand to God.
 
@@ -98,7 +98,7 @@
 - **67:23** Some [7075]: "I will pluck *mine* out of the midst of the teeth". **"Out of the midst of the teeth"**: this is the Syriac, *men bēt shennē apēq*, "from between the teeth I will bring out"; the Greek has "from Bashan", which the Syriac translator took as two words. A clear trace of the older layer (*Arm1*). The order, first the depths and then the teeth, is only in the Armenian.
 - **67:24** "The blood of *your* enemies": with the Syriac; the Greek has "of the enemies, from him".
 - **67:25** "Our": the Greek has "my God", the Syriac "my God and my king".
-- **67:26** Others [7076]: "in the midst of *virgins* and of those who give praise", a change of one letter. The Greek has "in the midst of maidens beating drums", so the reading of the others is older.
+- **67:26** Others [7076]: "in the midst of *virgins* and of those who give praise", a change of one letter. The Greek has "in the midst of maidens beating drums", so the reading of the others is older. The other copies are followed in the text; the base manuscript has "of singers".
 - **67:28** Some [7077]: "*and* his leaders".
 - **67:30** Some [7078]: "*from* your temple, *from* Jerusalem".
 - **67:31** "The beast" (singular) and "assemblies": the singular agrees with the Syriac. "Let those who are chosen for silver be rejected": the Greek has "that those who are tried by silver may not be shut out".

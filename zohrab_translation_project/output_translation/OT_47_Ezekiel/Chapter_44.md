@@ -6,17 +6,17 @@
 **44:2** And the Lord says to me: That gate shall stay shut, and shall not be opened, and let no one pass through it; for the Lord God of Israel shall enter through it; and it shall be shut.
 **44:3** For the leader, the prince, he shall sit in it to eat bread before the Lord; by the way of the arch of the gate he shall go in, and by the same way he shall go out.
 **44:4** And he brought me by the way of the gate that was towards the north, facing the temple; I looked, and behold, the house of the Lord was full of the glory of the Lord; and I fell upon my face.
-**44:5** And the Lord says to me: Son of man, set in your heart, and see with your eyes, and hear with your ears all that I shall speak with you, according to all the commands of the house of the Lord, and according to all its judgements; and you shall set in order in your heart the entrance of the house, according to all its goings out, and according to all the holy places.
-**44:6** And you shall say to the house of Israel, the embittering house: So says the Lord, the Lord: Let it be enough for you with all your lawlessnesses, house of Israel,
+**44:5** And the Lord says to me: Son of man, set in your heart, and see with your eyes, and hear with your ears all that I shall speak with you, according to all the commands of the house of the Lord, and according to all its judgments; and you shall set in order in your heart the entrance of the house, according to all its goings out, and according to all the holy places.
+**44:6** And you shall say to the house of Israel, the embittering house: Thus says the Lord, the Lord: Let it be enough for you with all your lawlessnesses, house of Israel,
 **44:7** that you bring in foreign sons, uncircumcised in heart and uncircumcised in flesh, to be in my holy places and to defile them, when you offer my bread with fat and blood; and you transgress my covenant with all your lawlessnesses,
 **44:8** and you did not keep the watches of my holy places, and you set them to keep the watch of the holy of my holies.
-**44:9** Therefore so says the Lord God: No foreign-born son, uncircumcised in heart and uncircumcised in flesh, shall enter my holy places, of all the sons of the foreigners that are in the house of Israel.
+**44:9** Therefore thus says the Lord God: No foreign-born son, uncircumcised in heart and uncircumcised in flesh, shall enter my holy places, of all the sons of the foreigners that are in the house of Israel.
 **44:10** But the Levites also, who went far from me when the people went astray, who went astray from me after their own thoughts, they too shall receive according to their lawlessnesses.
 **44:11** And they shall be in my holy places ministers, porters of the gates of the house, and servants of the temple; they shall slaughter the whole burnt offerings and the sacrifices of the people; and they shall stand before the people, to be servants to them;
 **44:12** because they were servants before their idols, and that became for the house of Israel torments of iniquity. Therefore I lifted up my hand upon them, says the Lord God, and they shall receive according to their lawlessness.
 **44:13** And they shall not draw near to me to be priests to me, nor touch any of the holy things of the sons of Israel, nor any holy of my holies; and they shall receive their dishonours by the straying with which they went astray.
 **44:14** And they shall set them to keep the watches of the house, in all its works, and in all that they shall work there.
-**44:15** And the priests, the Levites, the sons of Sadovk, who kept the watches of my holy places when the house of Israel went astray from me, they shall draw near to me to serve me, and shall stand before my face to offer me sacrifices and fat and blood, says the Lord God.
+**44:15** And the priests, the Levites, the sons of Zadok, who kept the watches of my holy places when the house of Israel went astray from me, they shall draw near to me to serve me, and shall stand before my face to offer me sacrifices and fat and blood, says the Lord God.
 **44:16** They shall enter my holy places, and they shall draw near to my table to serve me, and shall keep my watches.
 **44:17** And it shall be, when they go in through the gate of the inner court, they shall put on linen robes; and they shall not put on woollen ones in their service, from the gate of the inner court.
 **44:18** And they shall have linen mitres on their heads, and linen breeches on their loins, and shall not put on violence.
@@ -25,7 +25,7 @@
 **44:21** And none of the priests shall drink wine when they go into the inner court.
 **44:22** And they shall not take for themselves as wives a widow or a woman put away, but virgins from the seed of the house of Israel; and a widow, if she is left by a priest, they shall take.
 **44:23** And they shall teach my people to choose between the holy and the defiled, and between the unblemished and the blemished.
-**44:24** And over a judgement of blood they shall stand to examine; my righteousnesses they shall hold righteous, and my judgements they shall judge; and my laws and my commands in all the feasts they shall declare, and my sabbaths they shall keep holy.
+**44:24** And over a judgment of blood they shall stand to examine; my righteousnesses they shall hold righteous, and my judgments they shall judge; and my laws and my commands in all the feasts they shall declare, and my sabbaths they shall keep holy.
 **44:25** And to a dead body of a man they shall not go in, to be defiled; but for a father or for a mother, and for sons and for daughters, and for a brother and for a sister who has not been given to a man, he may be defiled.
 **44:26** And after he is made clean, he shall count seven days for himself.
 **44:27** And on the day when he goes into the holy place of the inner court to serve in the holy place, he offers an atonement, says the Lord God.

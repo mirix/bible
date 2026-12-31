@@ -4,17 +4,17 @@
 
 **8:1** And it came to pass, when Samuel grew old, he made his sons judges of Israel.
 
-**8:2** And these are the names of his sons: of the firstborn, Joel; and the name of the second, Abia; judges in Bersabee.
+**8:2** And these are the names of his sons: of the firstborn, Joel; and the name of the second, Abijah; judges in Beersheba.
 
 **8:3** And his sons did not go by his ways, and swerved after greed; and they took bribes, and swerved the rights.
 
 **8:4** And all the men of Israel gathered, and came to Samuel at Arimathem,
 
-**8:5** and say to him, Behold, you have grown old, and your sons do not go by your way; and now, set up over us a king to judge us, like the other nations.
+**8:5** and say to him: Behold, you have grown old, and your sons do not go by your way; and now, set up over us a king to judge us, like the other nations.
 
-**8:6** And the word seemed evil in the eyes of Samuel, that they said, Give us a king to judge us. And Samuel stood in prayer to the Lord.
+**8:6** And the word seemed evil in the eyes of Samuel, that they said: Give us a king to judge us. And Samuel stood in prayer to the Lord.
 
-**8:7** And the Lord says to Samuel, Hear the voice of the people, as they have spoken with you; for it is not you whom they have scorned, but me they have rejected, from reigning over them.
+**8:7** And the Lord says to Samuel: Hear the voice of the people, as they have spoken with you; for it is not you whom they have scorned, but me they have rejected, from reigning over them.
 
 **8:8** According to all the deeds that they have done with me, from the day that I brought them out of Egypt until today; and they left me and served strange gods; so they do also with you.
 
@@ -22,7 +22,7 @@
 
 **8:10** And Samuel spoke all the words of the Lord to the people who asked of him a king,
 
-**8:11** and says, These shall be the rights of the king who shall reign over you: your sons he will take, and will make them charioteers, and horsemen, and runners before his chariots;
+**8:11** and says: These shall be the rights of the king who shall reign over you: your sons he will take, and will make them charioteers, and horsemen, and runners before his chariots;
 
 **8:12** and he will set them as his captains of thousands, and captains of hundreds; and to reap his harvest, and to gather his vintage, and to make his weapons and the vessels of his chariots.
 
@@ -32,19 +32,19 @@
 
 **8:15** And your seeds and your vineyards he will tithe, and will give to his eunuchs and to his slaves.
 
-**8:16** And your servants, and your maids, and your choice herds, and your asses he will take, and will tithe them for his work.
+**8:16** And your servants, and your maidservants, and your choice herds, and your asses he will take, and will tithe them for his work.
 
 **8:17** And your flocks he will tithe; and you shall be servants to him.
 
 **8:18** And you shall cry out on that day from the face of your king, whom you chose for yourselves; and the Lord will not hear you in those days; for you yourselves chose a king for yourselves.
 
-**8:19** And the people was not willing to listen to Samuel; and they say to him, Not so, but he shall reign over us;
+**8:19** And the people was not willing to listen to Samuel; and they say to him: Not so, but he shall reign over us;
 
 **8:20** and we too shall be like the other nations; and our king shall judge us, and shall go out before us, and shall fight our war.
 
 **8:21** And Samuel heard all the words of the people, and spoke them in the ears of the Lord.
 
-**8:22** And the Lord says to Samuel, Hear their voice, and make a king reign for them. And Samuel says to the men of Israel, Let each one go to his own city.
+**8:22** And the Lord says to Samuel: Hear their voice, and make a king reign for them. And Samuel says to the men of Israel: Let each one go to his own city.
 
 ## Textual & Philological Apparatus
 

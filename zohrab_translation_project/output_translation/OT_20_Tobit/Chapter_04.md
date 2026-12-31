@@ -2,7 +2,7 @@
 
 ## Translation
 
-**4:1** [4:1–2] And on that day he remembered the silver which he had put with Gabayel in the city of Hragiws, in the land of the Medes. And he says in his mind: I have asked for death for myself; why do I not call Tubia my son, and show him everything before I am dead?
+**4:1** [4:1–2] And on that day he remembered the silver which he had put with Gabayel in the city of Raga, in the land of the Medes. And he says in his mind: I have asked for death for myself; why do I not call Tobias my son, and show him everything before I am dead?
 
 **4:2** [4:3a] And he called him and says to him: My child,
 
@@ -42,7 +42,7 @@
 
 **4:20** [4:19] And at every time bless the Lord your God, and ask from him that your ways may be made straight, and all your counsels and your goings may prosper; for all the counsel of man is nothing, but the Lord himself gives counsels of good things, and whomever he wills he brings low, as also it is pleasing to him. And now, my child, remember all my commandments which I command you; let them not be wiped out from your heart.
 
-**4:21** [4:20] And now I show you the ten talents of silver which I put in keeping with Gabayel, son of Gabria, at Hragaw in the land of the Medes.
+**4:21** [4:20] And now I show you the ten talents of silver which I put in keeping with Gabayel, son of Gabria, at Raga in the land of the Medes.
 
 **4:23** [4:21] And do not fear, child, because we have become very poor. There are yours many goods and possessions, if you fear God, and stay away from all sins, and do what is pleasing before him.
 

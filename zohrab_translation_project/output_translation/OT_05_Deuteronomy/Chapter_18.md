@@ -2,7 +2,7 @@
 
 ## Translation
 
-**18:1** And the priests, the Levites, the sons of Levi, shall have no portion and inheritance with the sons of Israel. The firstfruits of the Lord are their lot; those they shall eat.
+**18:1** And the priests, the Levites, the sons of Levi, shall have no portion and inheritance with Israel. The firstfruits of the Lord are their lot; those they shall eat.
 
 **18:2** And they shall have no lot in the midst of their brothers; for the Lord is their lot, as he said to them.
 
@@ -32,9 +32,9 @@
 
 **18:15** A prophet, from your brothers, like me, the Lord your God will raise up for you; him you shall hear,
 
-**18:16** according to everything that you asked of the Lord your God in Horeb, on the day of the assembly, when you said, We will not go on to hear the voice of the Lord our God any more, and that great fire we will not see any more, that we may not die.
+**18:16** according to everything that you asked of the Lord your God in Horeb, on the day of the assembly, when you said: We will not go on to hear the voice of the Lord our God any more, and that great fire we will not see any more, that we may not die.
 
-**18:17** And the Lord says to me, Right is everything that they spoke.
+**18:17** And the Lord says to me: Right is everything that they spoke.
 
 **18:18** A prophet I will raise up for them from their brothers, like you; and I will give my words in his mouth, and he shall speak with them as I command him.
 
@@ -42,7 +42,7 @@
 
 **18:20** But the prophet, if he is so impious as to speak in my name any word that I did not command to be spoken, or if he speaks in the name of foreign gods, that prophet shall die.
 
-**18:21** But if you say in the heart, How shall we know the word that the Lord did not speak?
+**18:21** But if you say in the heart: How shall we know the word that the Lord did not speak?
 
 **18:22** whatever the prophet speaks in the name of the Lord, and the word does not come to be and does not happen, that is the word that the Lord did not speak; with impiety the prophet spoke; you shall not let him go.
 
@@ -50,7 +50,7 @@
 
 - **18:18** "I will give my **words** in his mouth", with the Syriac; Rahlfs has "my **word**". "Words" is *պատգամք*, as in "the ten words" (4:13).
 - **18:5** "He and his sons, **all the days**", with the Syriac; Rahlfs has "he and his sons **among the sons of Israel**". "To **bless**", with Rahlfs; not in the Syriac. "The Lord **your God** chose him" of both is shortened to "the Lord".
-- **18:1** "**The sons of Levi**": the LXX has "the **whole tribe** of Levi"; the Syriac lacks the phrase. "With the **sons** of Israel", with the Syriac; Zohrab [1887]: others, "with Israel", with Rahlfs. "**Firstfruits**" (*երախայրիք*): the LXX has "burnt gifts", the Syriac "offerings".
+- **18:1** "**The sons of Levi**": the LXX has "the **whole tribe** of Levi"; the Syriac lacks the phrase. "With the **sons** of Israel", with the Syriac; Zohrab [1887]: others, "with Israel", with Rahlfs. "**Firstfruits**" (*երախայրիք*): the LXX has "burnt gifts", the Syriac "offerings". The other copies are followed in the text; the base manuscript has "with the sons of Israel".
 - **18:2** "**Their** lot, as he said to **them**": the LXX and the Syriac have "his" and "him".
 - **18:8** "But each in the selling of his family" is as obscure as its Greek, "except the sale by family". Zohrab [1891]: the margin of the base manuscript has "**from** the selling", as other copies do.
 - **18:10** "Leads … **through flame**" stands near the Syriac, "makes pass through fire"; the LXX has "**purifies** in fire".

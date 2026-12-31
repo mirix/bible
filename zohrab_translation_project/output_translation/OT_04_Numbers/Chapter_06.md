@@ -2,9 +2,9 @@
 
 ## Translation
 
-**6:1** And the Lord spoke with Moses, and says,
+**6:1** And the Lord spoke with Moses, and says:
 
-**6:2** Speak with the sons of Israel, and you shall say, A man or a woman who vows a great vow, to hallow a holiness to the Lord,
+**6:2** Speak with the sons of Israel, and you shall say: A man or a woman who vows a great vow, to hallow a holiness to the Lord,
 
 **6:3** shall be hallowed from wine and from strong drink; and vinegar of strong drink he shall not drink, and its grape and its raisin he shall not eat.
 
@@ -22,17 +22,17 @@
 
 **6:10** and on the eighth day he shall bring two turtledoves, or two young of pigeons, to the priest, at the door of the tent of testimony.
 
-**6:11** And the priest shall make one for sins, and one for a burnt offering; and the priest shall make propitiation for him, for the sins that he sinned by a soul; and he shall hallow his head on that day,
+**6:11** And the priest shall make one for sins, and one for a whole burnt offering; and the priest shall make propitiation for him, for the sins that he sinned by a soul; and he shall hallow his head on that day,
 
 **6:12** for on that day he hallowed to the Lord the days of his vow. And he shall bring a lamb of a year old for the transgression; and the former days shall not be counted, for the head of his vow was made unclean.
 
 **6:13** And this shall be the law of the man of the vow: on the day on which he completes the days of his vow, he shall bring to the door of the tent of testimony,
 
-**6:14** and offer his offering to the Lord, one lamb of a year old without blemish for a burnt offering, and one ewe lamb of a year old without blemish for sins, and one ram without blemish for salvation,
+**6:14** and offer his offering to the Lord, one lamb of a year old without blemish for a whole burnt offering, and one ewe lamb of a year old without blemish for sins, and one ram without blemish for salvation,
 
 **6:15** and a basket of unleavened bread of fine flour; and loaves kneaded with oil, and unleavened cakes anointed with oil, and their sacrifices, and their dedicated gifts.
 
-**6:16** And the priest shall offer it before the Lord, and make what is for their sins, and his burnt offering;
+**6:16** And the priest shall offer it before the Lord, and make what is for their sins, and his whole burnt offering;
 
 **6:17** and the ram he shall make a sacrifice of salvation to the Lord, with the basket of unleavened bread; and the priest shall make his sacrifice, and his dedicated gifts.
 
@@ -44,9 +44,9 @@
 
 **6:21** This shall be the law of the man of the vow, who makes a vow to the Lord, and of his offering for the vow, besides whatever his hand may find, by the power of his vow that he vows, according to the law of holiness of the Lord.
 
-**6:22** The Lord spoke with Moses, and says,
+**6:22** The Lord spoke with Moses, and says:
 
-**6:23** Speak with Aaron and with his sons, and you shall say, So shall you bless the sons of Israel, and you shall say to them,
+**6:23** Speak with Aaron and with his sons, and you shall say: So shall you bless the sons of Israel, and you shall say to them,
 
 **6:27** (and they shall put my name upon the sons of Israel, and I the Lord will bless them):
 

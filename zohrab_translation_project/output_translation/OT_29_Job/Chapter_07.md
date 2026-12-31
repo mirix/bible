@@ -18,7 +18,7 @@
 
 **7:8** ※ And the eye of him who sees me shall not look on me; your eyes are on me, and I am no more,
 
-**7:9** like a cloud wiped away from the heavens. For if a man goes down to hell, he shall not come up any more;
+**7:9** like a cloud wiped away from the heavens. For if a man goes down to Hades, he shall not come up any more;
 
 **7:10** and he shall not return to his house, nor shall his place know him any more.
 

@@ -10,7 +10,7 @@
 
 **12:4** Look, and hear me, Lord my God. Give light, Lord, to my eyes, that I may never slumber unto death.
 
-**12:5** Let my enemy not say, "I overcame him", or let my afflicters exult because I was shaken.
+**12:5** Let my enemy not say: I overcame him, or let my afflicters exult because I was shaken.
 
 **12:6** I, Lord, hoped in your mercies; my heart exulted in your salvation. I will bless the Lord, my benefactor.
 

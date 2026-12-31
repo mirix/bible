@@ -15,10 +15,10 @@
 **2:11** Judah was forsaken; abominations were done in Israel and in Jerusalem. For Judah defiled the holy things of the Lord by the hands of those whom he loved, and clung to strange gods.
 **2:12** The Lord shall destroy the man who does this, until he is brought low from the tents of Jacob, and from those who offer sacrifices to the Lord Almighty.
 **2:13** And what I hated, you were doing. You covered my table with tears, and with weeping and sighing from toils. Is there anything worthy, that I should look again at your sacrifices, or take an acceptable gift from your hands?
-**2:14** And you said: "But why?" Because the Lord set a covenant between you and between the wife of your youth, whom you left; and she was your companion, and the wife of your covenant.
-**2:15** And no one else made her; and she is a piece of his spirit. And you said: "What else does God seek, if not offspring?" Take care in your spirits, and do not leave the wife of your youth.
+**2:14** And you said: But why? Because the Lord set a covenant between you and between the wife of your youth, whom you left; and she was your companion, and the wife of your covenant.
+**2:15** And no one else made her; and she is a piece of his spirit. And you said: What else does God seek, if not offspring? Take care in your spirits, and do not leave the wife of your youth.
 **2:16** But if out of hatred you send her away, says the Lord God of Israel, impiety shall cover your thoughts, says the Lord Almighty. Take care in your spirits, and do not leave them.
-**2:17** You who make God angry with your words, and say: "In what did we make him angry?" When you say: "Everyone who does evil seems good before the Lord, and with that he was pleased; and where is the God of righteousness?"
+**2:17** You who make God angry with your words, and say: In what did we make him angry? When you say: Everyone who does evil seems good before the Lord, and with that he was pleased; and where is the God of righteousness?
 
 ## Textual & Philological Apparatus
 - **Division:** the letter 2 stands inside verse 13, beside "Is there anything worthy".

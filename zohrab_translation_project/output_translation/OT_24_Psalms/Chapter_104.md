@@ -2,7 +2,7 @@
 
 ## Translation
 
-**104:1** *Alleluia. 104.* Give praise to the Lord and call on his name; tell his works among the gentiles.
+**104:1** *Alleluia. 104.* Give praise to the Lord and call on his name; tell his works among the heathen.
 
 **104:2** Praise him and say psalms to him; tell all his wonders,
 
@@ -88,7 +88,7 @@
 
 **104:43** He brought out his people with exultation, and his chosen ones with gladness.
 
-**104:44** He gave them the lands of the gentiles; he made them inherit the labours of the peoples,
+**104:44** He gave them the lands of the heathen; he made them inherit the labours of the peoples,
 
 **104:45** that they may keep his testimonies and seek his laws.
 

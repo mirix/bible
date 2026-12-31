@@ -30,9 +30,9 @@
 
 **48:14** This way is a stumbling to them themselves; after this they shall be pleased with their mouths.
 
-**48:15** Like a flock they shall be delivered to hell, and death shall shepherd them, and the upright shall rule over them in the morning. Their help shall wear away in hell, and from their glory they shall fall.
+**48:15** Like a flock they shall be delivered to Hades, and death shall shepherd them, and the upright shall rule over them in the morning. Their help shall wear away in Hades, and from their glory they shall fall.
 
-**48:16** But yet God shall save my soul from the hands of hell, when they receive me.
+**48:16** But yet God shall save my soul from the hands of Hades, when they receive me.
 
 **48:17** Do not fear when a man becomes great, and when the glory of his house becomes much.
 
@@ -56,7 +56,7 @@
 - **48:12** Some [6926]: "*their* graves shall be their houses … and shall be called", with small differences. "Upon *their* lands": S, A and B; the later Greek text leaves "their" out.
 - **48:13** Some [6927]: "the *senseless* beasts", as the Greek; the same in verse 21 [6930].
 - **48:14** Some [6928]: the same words in another order. "They shall be pleased": with R, the Gallican psalter, the later Greek text and A; B, S and the Latin have "they shall bless". "Pause", at the end in the Greek, is missing here and in verse 16.
-- **48:15** "They shall be delivered to hell": with the Syriac; the Greek has "they set them in hell". "They shall fall": the Syriac has "they shall be driven out"; the later Greek text also adds a verb here, "they were cast out".
+- **48:15** "They shall be delivered to Hades": with the Syriac; the Greek has "they set them in Hades". "They shall fall": the Syriac has "they shall be driven out"; the later Greek text also adds a verb here, "they were cast out".
 - **48:16** Some [6929]: "when *he* receives me", as the Greek.
 - **48:18** "Of his *house*": as in verse 17.
 - **48:21** See 48:13 and [6930].

@@ -5,8 +5,8 @@
 *About death, and instructions of various kinds.*
 
 **41:1** O death, how bitter is the memory of you to a man at peace upon his possessions!
-**41:3** O death, how beautiful are your judgements to a man in want and failing in strength!
-**41:5** This is the judgement from the Lord for all flesh.
+**41:3** O death, how beautiful are your judgments to a man in want and failing in strength!
+**41:5** This is the judgment from the Lord for all flesh.
 **41:6** Now then, why do you hold back from the will of the Most High?
 **41:8** Foul and polluted are the offspring of sinners.
 **41:9** The inheritance of the sons of sinners shall perish;

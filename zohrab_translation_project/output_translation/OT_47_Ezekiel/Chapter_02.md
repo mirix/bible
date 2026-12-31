@@ -3,9 +3,9 @@
 ## Translation
 
 **2:1** And this was the vision of the likeness of the glory of the Lord. When I saw it, I fell on my face, and I heard a voice that was speaking with me, and was saying: Son of man, stand upon your feet, and I will speak with you.
-**2:2** And the Spirit came upon me, lifted me and raised me, set me upon my feet; and I heard that he was speaking with me,
+**2:2** And the Spirit came upon me, lifted me and raised me and set me upon my feet; and I heard that he was speaking with me,
 **2:3** and was saying: Son of man, I will send you to the embittering house of Israel, who embittered me, they themselves and their fathers; they have dishonoured me until this day.
-**2:4** They are stiff-horned sons and hard of heart, to whom I send you. And you shall say to them: So says the Lord, the Lord,
+**2:4** They are stiff-horned sons and hard of heart, to whom I send you. And you shall say to them: Thus says the Lord, the Lord,
 **2:5** whether they will hear or will tremble, for they are an embittering house; and they shall at the least know that you are a prophet in the midst of them.
 **2:6** And you, son of man, do not fear them, and do not shrink from their faces; for raging they will rage, and will rise up against you, for you are dwelling in the midst of scorpions. Do not fear their words, and do not shrink from their faces, for they are an embittering house.
 **2:7** And you shall speak with them these words, whether they will hear or will tremble, for they are an embittering house.

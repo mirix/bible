@@ -24,8 +24,8 @@
 **23:23** and a man who is a fornicator with the members of his flesh does not cease until a fire blazes up;
 **23:24** for his flesh is sweet, and he does not cease from evils until he dies.
 **23:25** For he said in his lifetime:
-**23:26** "Of whom am I afraid?
-**23:27** And where shall the Most High remember my sins?"
+**23:26** Of whom am I afraid?
+**23:27** And where shall the Most High remember my sins?
 **23:28** He did not know that the eyes of the Lord see the hidden things, and that he has determined his end.
 **23:30** In the midst of the cities such a man shall be condemned,
 **23:31** and where he does not expect it they shall seize him.

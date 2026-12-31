@@ -36,9 +36,9 @@
 
 **29:17** I shattered the jaw-teeth of the unrighteous, and from the midst of their fangs I drew out the prey.
 
-**29:18** I said, "Perhaps my stature shall grow old, and like a palm tree I shall live a long time;
+**29:18** I said: Perhaps my stature shall grow old, and like a palm tree I shall live a long time;
 
-**29:19** a root spread out upon the waters; and dew shall rest upon my harvests."
+**29:19** a root spread out upon the waters; and dew shall rest upon my harvests.
 
 **29:20** My expectation became empty for me; ※ my tools and my bow went into his hand.
 

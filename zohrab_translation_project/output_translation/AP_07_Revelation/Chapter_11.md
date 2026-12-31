@@ -2,7 +2,7 @@
 
 ## Translation
 
-**11:1** And a reed like a rod was given to me; and the angel stood and said to me: "Rise, and measure the temple of God, and the altar, and those who worship in it.
+**11:1** And a reed like a rod was given to me; and the angel stood and said to me: Rise, and measure the temple of God, and the altar, and those who worship in it.
 **11:2** And the court that is outside the temple, leave it, and do not measure it; for it has been given to the heathen; and they shall tread the holy city for forty-two months.
 **11:3** And I will give to my two witnesses, and they shall prophesy a thousand two hundred and sixty days, clothed in sackcloth.
 **11:4** These are the two olive trees and the two lamps that stand before God on the earth.
@@ -12,14 +12,14 @@
 **11:8** And their corpse shall lie fallen in the midst of the squares of the great city of them, which is called by the name, according to the spirit, Sodom and Egypt, where their Lord also was crucified.
 **11:9** And all tribes and peoples and all tongues and heathen shall see it; for their corpse shall lie fallen three days, and they shall not allow their bones to be buried in graves.
 **11:10** And those who dwell on the earth are glad and rejoice over them, so that they bring gifts and presents to one another; because these two prophets shall torment the dwellers of the earth.
-**11:11** And after three days and a half a living spirit from God shall enter into them, and they shall rise and stand on their feet." And dread and great fear fell upon all who killed them.
-**11:12** And I heard a great voice, which said to them: "Go up, come up here." And they were taken up and went up to heaven in clouds; and their enemies saw them.
+**11:11** And after three days and a half a living spirit from God shall enter into them, and they shall rise and stand on their feet. And dread and great fear fell upon all who killed them.
+**11:12** And I heard a great voice, which said to them: Go up, come up here. And they were taken up and went up to heaven in clouds; and their enemies saw them.
 **11:13** And in that hour there was a great earthquake, and the tenth part of the city sank, and seven thousand men died in the earthquake; and after that there was great dread among all, and they gave glory to the God of heaven.
 **11:14** Behold, the second woe has passed, and the third woe is to come quickly.
-**11:15** And when the seventh angel sounded the trumpet, there was a voice in heaven, and it said: "The kingdom of the whole world has become our Lord's and his Jesus Christ's; and he shall reign over all for ever and ever."
+**11:15** And when the seventh angel sounded the trumpet, there was a voice in heaven, and it said: The kingdom of the whole world has become our Lord's and his Jesus Christ's; and he shall reign over all for ever and ever.
 **11:16** And the twenty-four elders who sat on their thrones before God fell upon their faces and bowed down to the Lord God, and said:
-**11:17** "We give you thanks, Lord God Almighty, He Who Is, and you are, that you have taken your great power and have become king.
-**11:18** And the heathen were angry; and your anger came, and the time of the dead, that they should be judged; and you give wages to your servants the prophets, and to the saints who fear your name, small and great; and you destroy the destroyers of the earth."
+**11:17** We give you thanks, Lord God Almighty, He Who Is, and you are, that you have taken your great power and have become king.
+**11:18** And the heathen were angry; and your anger came, and the time of the dead, that they should be judged; and you give wages to your servants the prophets, and to the saints who fear your name, small and great; and you destroy the destroyers of the earth.
 **11:19** And the temple of God that is in heaven was opened, and the ark of God appeared in his temple; and there were lightnings and voices and thunders and an earthquake, and very great hail.
 
 ## Textual & Philological Apparatus

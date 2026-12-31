@@ -11,8 +11,8 @@
 | Գեղեցկութիւն, Վիճակ | Beauty, Lot | the two staffs of ch. 11 |
 | հազարապետ | captain of thousands | |
 | այլազգիք; հեթանոսք; ազգք | foreigners; heathen; nations | |
-| Զորաբաբէլ; Յեսու Յովսեդեկեայ | Zorobabel; Yesu of Yovsedek | as in Haggai |
-| Հռամ | Ram | 14:10; Greek *Rama* |
+| Զորաբաբէլ; Յեսու Յովսեդեկեայ | Zerubbabel; Joshua of Jozadak | as in Haggai |
+| Հռամ | Ram | 14:10; Greek *Ramah* |
 | պճղնաւոր | robe down to the feet | 3:4 |
 
 - **Division:** the letters 1–14: 1:2; 2:1; 5:1; 6:9; 7:1; 8:3; 8:20; 9:1; 9:9; 11:4; 11:15; 12:1; 13:7; inside 14:5.

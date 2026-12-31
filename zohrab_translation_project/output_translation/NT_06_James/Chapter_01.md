@@ -13,7 +13,7 @@
 **1:9** Let the lowly brother boast in his height,
 **1:10** and he who is rich, in his lowliness; for he shall pass like the flower of the grass.
 **1:11** For the sun rose with the scorching heat, and dried the grass, and its flower fell off, and the beauty of its face was lost; so too the rich man shall wither with his gains.
-**1:12** Blessed is the man who bears trials; for when he is found chosen, he shall receive the crown of life, which [the Lord] promised to those who love him.
+**1:12** Blessed is the man who bears trials; for when he is found chosen, he shall receive the crown of life, which he promised to those who love him.
 **1:13** Let no one who is in trial say: I am tried by God. For God is untried by evils; and he himself tries no one.
 **1:14** Each one is tried, drawn and lured by his own desires.
 **1:15** Then after that, desire conceives, and gives birth to sin; and sin, when it is completed, gives birth to death.
@@ -40,7 +40,7 @@
 - **1:8** [2895] is a small difference.
 - **1:10** [2896] is a small difference of the form.
 - **1:11** "With his *gains*": the Greek has "in his goings". The two words are alike in Greek (*poreiais*, *poriais*), and the second is also found in Greek copies; the Peshitta has "in his ways". One copy: "the beauty of its *looks*". [2897]
-- **1:12** "*The Lord*": in the later Greek text; SBLGNT lacks it, and so do many of Zohrab's copies. [2898] The Peshitta has "God".
+- **1:12** "*The Lord*": in the later Greek text; SBLGNT lacks it, and so do many of Zohrab's copies. [2898] The Peshitta has "God". Many copies are followed; the base manuscript has "the Lord".
 - **1:13** [2899] gives small differences.
 - **1:14** [2900] is a small difference.
 - **1:15** [2901] is a small difference.

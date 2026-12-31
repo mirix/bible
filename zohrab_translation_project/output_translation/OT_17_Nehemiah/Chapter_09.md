@@ -8,9 +8,9 @@
 
 **9:3** and stood in their order. And Ezra read the book of the laws of the Lord God; and the people worshipped the Lord their God.
 
-**9:4** And there stood in a high place Ezra and the Levites, and Yesu, son of Yavsedek, and the sons of Kadmel, Sak'ania, son of Sareria, the sons of Anania; and they cried with a loud voice to the Lord their God.
+**9:4** And there stood in a high place Ezra and the Levites, and Joshua, son of Jozadak, and the sons of Kadmel, Sak'ania, son of Sareria, the sons of Anania; and they cried with a loud voice to the Lord their God.
 
-**9:5** And the Levites Yesu and Kadmiel say: Brothers, bless the Lord our God, from eternity to eternity. And blessed be the glory of the Lord, and let his blessing and thanksgiving be exalted. And Ezra began to bless the Lord God, and says:
+**9:5** And the Levites Joshua and Kadmiel say: Brothers, bless the Lord our God, from eternity to eternity. And blessed be the glory of the Lord, and let his blessing and thanksgiving be exalted. And Ezra began to bless the Lord God, and says:
 
 **9:6** You yourself are the Lord God alone. You made the heavens, and the heavens of heavens, and all their orders; and the earth and all its orders, and everything that is in it; the sea and all that is in it. And you gave life to all; and the powers of heaven worship you, and the heavens of heavens glorify you.
 
@@ -28,7 +28,7 @@
 
 **9:13** And on Mount Sinai you came down, and spoke with them from heaven; and you gave them right judgments, and true laws, good commands and commandments.
 
-**9:14** And your holy Sabbaths you made known to them; and the commandments and the commands and the laws you gave them by the hand of Moses your servant.
+**9:14** And your holy sabbaths you made known to them; and the commandments and the commands and the laws you gave them by the hand of Moses your servant.
 
 **9:15** And the bread of heaven you gave them for food; and you made water gush from the rock, and gave them to drink. And you opened for them to enter, to inherit the land over which you raised your hand to give it to them.
 
@@ -44,7 +44,7 @@
 
 **9:21** And forty years you led them about in the wilderness; their garments did not wear out, and their shoes did not grow old.
 
-**9:22** And you struck before them the kings and the peoples; and they divided and held their land for an inheritance, the land of Sehon, king of Esebon, and the land of Ovg, king of Basan.
+**9:22** And you struck before them the kings and the peoples; and they divided and held their land for an inheritance, the land of Sihon, king of Heshbon, and the land of Og, king of Basan.
 
 **9:23** And their sons you multiplied like the stars of heaven; and you brought them to the land which you promised to their fathers, and they inherited it.
 
@@ -85,7 +85,7 @@ Where Zohrab numbers a verse differently, the number of Rahlfs stands in bracket
 - **9:1** The ashes: Vaticanus, A and Sinaiticus do not have them; most Greek manuscripts, the Lucianic and the Syriac do.
 - **9:2** "Made expiation for" (*k'awets'in*): Greek "confessed".
 - **9:3** Ezra is not named here in the Greek. The confession "to the Lord" is missing.
-- **9:4** "Ezra" is not in the Greek here. "Yesu, son of **Yavsedek**": the Levite is confused with the high priest. "Sareria" on the page (Greek *Sarabia*). The sons of Anania: with A and most.
+- **9:4** "Ezra" is not in the Greek here. "Joshua, son of **Jozadak**": the Levite is confused with the high priest. "Sareria" on the page (Greek *Sarabia*). The sons of Anania: with A and most.
 - **9:5** "**Brothers**, bless": Greek "**rise up**, bless". The rest is recast as a wish; the Greek is a prophecy in the second person.
 - **9:6** "The heavens, and the heavens of heavens": with Sinaiticus and most; Vaticanus "the heaven of heaven" only. "The heavens of heavens glorify you" is found only in the Armenian.
 - **9:10** "He was proud over **your people**": Greek "they were proud over them". "Signs" alone, with A, Sinaiticus and most; Vaticanus "signs and wonders". "Great" is added to "name".
@@ -94,7 +94,7 @@ Where Zohrab numbers a verse differently, the number of Rahlfs stands in bracket
 - **9:17** "Turned their backs… wished to go back": Greek "gave a beginning (a leader) to return".
 - **9:20** "Holy… beneficent": Greek "your good Spirit"; one Lucianic manuscript (b) has "holy". "From the thirsty rock": Greek "for their thirst".
 - **9:21** "Led them about": Greek "fed them"; "they lacked nothing" is missing. "**Shoes**": with A and most, also Sinaiticus; Vaticanus "feet".
-- **9:22** "You **struck** before them the kings": Greek "you gave them kings (kingdoms) and peoples". "King of Esebon": with A and most.
+- **9:22** "You **struck** before them the kings": Greek "you gave them kings (kingdoms) and peoples". "King of Heshbon": with A and most.
 - **9:24** "As you willed, according to their wills": Greek "to do to them as was pleasing before them".
 - **9:26** "Went far off": from *ēllaxan* "they changed", with A; Vaticanus "they shouted". "Turned back from your laws": Greek "cast your law behind their body".
 - **9:27** "Gave them saviours" is missing.

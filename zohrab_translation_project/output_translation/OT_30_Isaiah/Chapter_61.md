@@ -4,7 +4,7 @@
 
 **61:1** The spirit of the Lord is upon me, because of which he also anointed me. He sent me to bring good news to the poor, to heal those broken in heart, to proclaim release to the captives, and to the blind that they shall see;
 **61:2** to call an acceptable year of the Lord,※ and the day of repayment of our God; to comfort all who mourn,
-**61:3** to give glory to the mourners of Sion: instead of ashes an anointing of gladness, and to the mourners a garment of glory instead of spirits of despondency. And they shall be called races of righteousness, a planting of the Lord for glory.
+**61:3** to give glory to the mourners of Zion: instead of ashes an anointing of gladness, and to the mourners a garment of glory instead of spirits of despondency. And they shall be called races of righteousness, a planting of the Lord for glory.
 **61:4** And they shall build the ruins of old, and raise up what was laid waste before; and they shall make new the ruined cities, for races upon races.
 **61:5** And those of foreign birth shall come as shepherds of your flocks, and those of other races shall be your ploughmen and vinedressers.
 **61:6** But you shall be called priests of the Lord; you shall be named ministers of our God. You shall eat the strength of the nations, and be wondered at for their greatness.

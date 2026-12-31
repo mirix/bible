@@ -2,7 +2,7 @@
 
 ## Translation
 
-**27:1** And Moses commanded, and the council of elders of Israel, and they say, Keep all the commandments that I command you today.
+**27:1** And Moses commanded, and the council of elders of Israel, and they say: Keep all the commandments that I command you today.
 
 **27:2** And it shall be, on the day on which you cross the Jordan into the land that the Lord your God will give you, you shall set up great stones there, and lime them with lime.
 
@@ -12,45 +12,45 @@
 
 **27:5** And you shall build there an altar of the Lord your God, an altar of stones; and iron shall not touch them;
 
-**27:6** of whole rocks you shall build the altar of the Lord your God; and you shall offer upon it burnt offerings to the Lord your God.
+**27:6** of whole rocks you shall build the altar of the Lord your God; and you shall offer upon it whole burnt offerings to the Lord your God.
 
 **27:7** And you shall slaughter there a slaughtering of salvation to the Lord your God; and you shall eat and be filled there, and be glad before the Lord your God;
 
 **27:8** and you shall write upon the stones all these laws, very plainly.
 
-**27:9** And Moses, and the priests, and the Levites, spoke with all Israel, and they say, Be silent and hear, Israel. On this day you became the people of the Lord your God;
+**27:9** And Moses, and the priests, and the Levites, spoke with all Israel, and they say: Be silent and hear, Israel. On this day you became the people of the Lord your God;
 
 **27:10** and you shall hear the voice of the Lord your God, and do all his commandments, and his rights, which I command you today.
 
-**27:11** And Moses commanded the people on that day, and says,
+**27:11** And Moses commanded the people on that day, and says:
 
 **27:12** These shall stand to bless the people on Mount Garizin, when you cross the Jordan: Simeon, Levi, Judah, Issachar, Joseph, and Benjamin.
 
-**27:13** And these shall stand over the curses on Mount Gebal: Reuben, Gad, Aser, Zebulun, Dan, and Nephthalim.
+**27:13** And these shall stand over the curses on Mount Gebal: Reuben, Gad, Asher, Zebulun, Dan, and Naphtali.
 
 **27:14** And the Levites, answering, shall say with a loud voice to all Israel:
 
-**27:15** Cursed be the man who makes carved things and a molten thing, for unclean to the Lord is the handwork of a craftsman, and puts it in hiding. And the people, answering, shall say, So be it.
+**27:15** Cursed be the man who makes carved things and a molten thing, for unclean to the Lord is the handwork of a craftsman, and puts it in hiding. And the people, answering, shall say: So be it.
 
-**27:16** Cursed is he who dishonours his father or his mother. And all the people shall say, So be it.
+**27:16** Cursed is he who dishonours his father or his mother. And all the people shall say: So be it.
 
-**27:17** Cursed is he who turns aside the rights of the incomer, and of the orphan, and of the widow. And all the people shall say, So be it.
+**27:17** Cursed is he who turns aside the rights of the incomer, and of the orphan, and of the widow. And all the people shall say: So be it.
 
-**27:18** Cursed is he who moves the borders of his fellow. And all the people shall say, So be it.
+**27:18** Cursed is he who moves the borders of his fellow. And all the people shall say: So be it.
 
-**27:19** Cursed is he who leads the blind astray on the way. And all the people shall say, So be it.
+**27:19** Cursed is he who leads the blind astray on the way. And all the people shall say: So be it.
 
-**27:20** Cursed is he who sleeps with his father's wife, for he uncovered his father's unseen things. And all the people shall say, So be it.
+**27:20** Cursed is he who sleeps with his father's wife, for he uncovered his father's unseen things. And all the people shall say: So be it.
 
-**27:21** Cursed is he who sleeps with any beast. And all the people shall say, So be it.
+**27:21** Cursed is he who sleeps with any beast. And all the people shall say: So be it.
 
-**27:22** Cursed is he who sleeps with his sister, whether she is of his father or of his mother. And all the people shall say, So be it.
+**27:22** Cursed is he who sleeps with his sister, whether she is of his father or of his mother. And all the people shall say: So be it.
 
-**27:24** Cursed is he who strikes his fellow with deceit. And all the people shall say, So be it.
+**27:24** Cursed is he who strikes his fellow with deceit. And all the people shall say: So be it.
 
-**27:25** Cursed is he who takes a bribe to strike the soul of righteous blood. And all the people shall say, So be it.
+**27:25** Cursed is he who takes a bribe to strike the soul of righteous blood. And all the people shall say: So be it.
 
-**27:26** Cursed is every man who does not stand by all the words of these laws, to do them. And all the people shall say, So be it.
+**27:26** Cursed is every man who does not stand by all the words of these laws, to do them. And all the people shall say: So be it.
 
 ## Textual & Philological Apparatus
 

@@ -4,37 +4,37 @@
 
 **9:1** And it came to pass, when Solomon had finished building the house of the Lord, and the king's house, and all the preparations of Solomon that he wished to make,
 
-**9:2** that the Lord appeared to Solomon a second time, as he had appeared to him in Gabavon.
+**9:2** that the Lord appeared to Solomon a second time, as he had appeared to him in Gibeon.
 
-**9:3** And the Lord says to him, I have heard the voice of your prayers and of the pleading that you pleaded before me; I have done for you according to all your prayers. I have hallowed the house that you built, to put my name there for ever; and my eyes and my heart shall be there all the days.
+**9:3** And the Lord says to him: I have heard the voice of your prayers and of the pleading that you pleaded before me; I have done for you according to all your prayers. I have hallowed the house that you built, to put my name there for ever; and my eyes and my heart shall be there all the days.
 
 **9:4** And you, if you go before me as David your father went, with holiness of heart and with uprightness, to do according to all that I commanded him, and keep my precepts and my commandments,
 
-**9:5** I will set up the throne of your kingdom over Israel for ever, as I spoke to David your father and said, There shall not fail you a man, a leader out of Israel.
+**9:5** I will set up the throne of your kingdom over Israel for ever, as I spoke to David your father and said: There shall not fail you a man, a leader out of Israel.
 
 **9:6** But if turning you turn away, you and your sons, from me, and you do not keep my commandments and my precepts that Moses gave before you, and you go and serve foreign gods, and bow down to them,
 
 **9:7** I will take Israel away from the land that I gave them; and that house which I hallowed for my name I will cast away from my face; and Israel shall be a ruin and a byword among all the peoples.
 
-**9:8** And that exalted house shall be a tale; everyone who passes by it shall be amazed, and shall hiss, and shall say, Why did the Lord do so to this land and to this house?
+**9:8** And that exalted house shall be a tale; everyone who passes by it shall be amazed, and shall hiss, and shall say: Why did the Lord do so to this land and to this house?
 
-**9:9** And they shall say, Because they forsook the Lord their God, who brought their fathers out of Egypt, out of the house of slavery, and laid hold of foreign gods, and bowed down to them and served them; therefore the Lord brought on them all these evils. Then Solomon brought up Pharaoh's daughter from the city of David into his house, which he had built for himself.
+**9:9** And they shall say: Because they forsook the Lord their God, who brought their fathers out of Egypt, out of the house of slavery, and laid hold of foreign gods, and bowed down to them and served them; therefore the Lord brought on them all these evils. Then Solomon brought up Pharaoh's daughter from the city of David into his house, which he had built for himself.
 
 **9:10** And it came to pass in those days, in the twenty years in which Solomon built the two houses, the house of the Lord and the king's house,
 
-**9:11** that K'iram king of Tyre was a helper to Solomon, with cedar wood and pine wood, and with gold, and with all his goodwill. Then King Solomon gave K'iram twenty cities in Galilee.
+**9:11** that Hiram king of Tyre was a helper to Solomon, with cedar wood and pine wood, and with gold, and with all his goodwill. Then King Solomon gave Hiram twenty cities in Galilee.
 
-**9:12** And K'iram went out from Tyre, and went to Galilee to see the cities that Solomon had given him; and it did not please him.
+**9:12** And Hiram went out from Tyre, and went to Galilee to see the cities that Solomon had given him; and it did not please him.
 
-**9:13** And he says, What are these cities that you have given me, brother? And he called them his borders, to this day.
+**9:13** And he says: What are these cities that you have given me, brother? And he called them his borders, to this day.
 
-**9:14** And K'iram brought Solomon a hundred and twenty talents of gold.
+**9:14** And Hiram brought Solomon a hundred and twenty talents of gold.
 
-**9:15** And these are the preparations of the spoil which King Solomon brought up to build the house of the Lord, and the king's house, and Melon, and the height, to stop the ditches of the city of David, and Asur, and Mayidan, and the wall of Jerusalem, and Eser, and Makeddov, and Gazer,
+**9:15** And these are the preparations of the spoil which King Solomon brought up to build the house of the Lord, and the king's house, and Melon, and the height, to stop the ditches of the city of David, and Hazor, and Mayidan, and the wall of Jerusalem, and Eser, and Megiddo, and Gazer,
 
 **9:16** of Pharaoh king of the Egyptians; for he went up and took Gazer, and burned it with fire, and the Canaanite who sat in the city he killed, and gave it as a sending-gift to his daughter, the wife of Solomon.
 
-**9:17** And Solomon built Gazer, and the lower Bet'oron,
+**9:17** And Solomon built Gazer, and the lower Bethoron,
 
 **9:18** and Baghat', and T'ermot' in the desert, and in the land there,
 
@@ -52,9 +52,9 @@
 
 **9:25** And Solomon offered three times in the year whole burnt offerings and peace offerings on the altar that he had built to the Lord, and cast incense before the Lord; and he completed the house.
 
-**9:26** And King Solomon made a ship in Gasiongaber, which is near Eghat', on the shore of the last sea, in the land of Edom.
+**9:26** And King Solomon made a ship in Gasiongaber, which is near Elath, on the shore of the last sea, in the land of Edom.
 
-**9:27** And K'iram sent with the ships, from among his servants, sailors skilled in sailing the sea, with the servants of Solomon;
+**9:27** And Hiram sent with the ships, from among his servants, sailors skilled in sailing the sea, with the servants of Solomon;
 
 **9:28** and they went to Sovp'era, and took from there gold, four hundred and twenty talents, and brought it to King Solomon.
 

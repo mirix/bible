@@ -24,7 +24,7 @@
 
 **14:11** The houses of the ungodly shall be overthrown; the dwellings of the righteous shall be made firm.
 
-**14:12** There are ways that seem to men to be straight; but their end goes to the depth of hell.
+**14:12** There are ways that seem to men to be straight; but their end goes to the depth of Hades.
 
 **14:13** With gladness grief is not mingled; but afterwards gladness comes to mourning.
 
@@ -80,7 +80,7 @@
 - **14:9** "Shall be in debt for holiness": the Greek "shall owe purification". "To him" is only in the Armenian.
 - **14:10** [8049] Some: "is not mingled into insults".
 - **14:11** [8050] Some: "the dwellings of the righteous shall be blessed" (compare 3:33). "Righteous": Holmes–Parsons, "of ten codices of Sergius"; the Greek has "of those who go straight".
-- **14:12** [8051] Oskan: "there is a way that seems in the eyes of men to be straight ... its (end) goes to the depths of hell".
+- **14:12** [8051] Oskan: "there is a way that seems in the eyes of men to be straight ... its (end) goes to the depths of Hades".
 - **14:14** [8052] Some: "with his own ways", with the preposition written. "Shall be set straight" is only in the Armenian.
 - **14:15** [8053] Oskan adds: "to a deceitful son there shall be nothing good; but to a wise servant fitting works shall be, and his ways shall be made straight" (from the Latin; compare 13:13).
 - **14:18** [8054] Oskan: "the ungodly divide". "Ungodly": the Greek and the Syriac have "foolish"; Holmes–Parsons find "ungodly" in eleven of the Armenian codices.

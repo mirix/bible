@@ -2,7 +2,7 @@
 
 ## Translation
 
-**29:1** And David the king says to all the assembly, Solomon my son, whom the Lord has chosen for himself, is a small child, and the work is great; for the building is not a man's, but the Lord God's.
+**29:1** And David the king says to all the assembly: Solomon my son, whom the Lord has chosen for himself, is a small child, and the work is great; for the building is not a man's, but the Lord God's.
 
 **29:2** According to all my power I have prepared materials for the house of my God: gold, and silver; bronze, and iron; wood, and stones for corners and for vaults, and choice stones, and precious gems, and much other preparation.
 
@@ -16,11 +16,11 @@
 
 **29:7** and they gave for the work of the house of the Lord: of gold, five thousand talents, and ten thousand dahekans; and of silver, ten thousand talents; and of bronze, eighteen thousand talents; and of iron, a hundred thousand talents.
 
-**29:8** And whoever was found to have a precious stone, they gave it to the storehouses of the house of the Lord, into the hands of Yeriel son of Esrovm.
+**29:8** And whoever was found to have a precious stone, they gave it to the storehouses of the house of the Lord, into the hands of Yeriel son of Hezron.
 
 **29:9** And the people were glad because of their eagerness; for with a full heart they were eager for the Lord. And David the king rejoiced greatly.
 
-**29:10** And King David blessed the Lord before the assembly, and says, Blessed is the Lord God of Israel, of our fathers, from everlasting and to the ages.
+**29:10** And King David blessed the Lord before the assembly, and says: Blessed is the Lord God of Israel, of our fathers, from everlasting and to the ages.
 
 **29:11** Yours, Lord, is the greatness, and the power, and the boast, and the victory, and the might; for you rule over all that are in the heavens and upon the earth. Before your face all kings and nations tremble.
 
@@ -40,11 +40,11 @@
 
 **29:19** And to Solomon my son give a good heart, to do your commandments, and your testimonies, and your orders; and to bring to completion the preparation of your house.
 
-**29:20** And David says to all the assembly, Bless the Lord your God. And all the assembly blessed the Lord God of their fathers; and bending their knees they bowed down to the Lord, and to the king.
+**29:20** And David says to all the assembly: Bless the Lord your God. And all the assembly blessed the Lord God of their fathers; and bending their knees they bowed down to the Lord, and to the king.
 
 **29:21** And David sacrificed sacrifices to the Lord, and brought whole burnt offerings to God on the morrow of the first day: a thousand bullocks, a thousand rams, a thousand lambs, and their gifts; and sacrifices in abundance for all Israel.
 
-**29:22** They ate and drank before the Lord on that day with joy. And they made Solomon son of David king a second time; and they anointed him to the Lord as king, and Sadovk to the priesthood.
+**29:22** They ate and drank before the Lord on that day with joy. And they made Solomon son of David king a second time; and they anointed him to the Lord as king, and Zadok to the priesthood.
 
 **29:23** And Solomon sat on the throne of David his father, and he prospered; and all Israel obeyed him.
 
@@ -72,7 +72,7 @@
 - **29:5** "**Whoever is willing … let him fill**": a question in Greek ("who is willing?").
 - **29:6** "**Governors of districts**" (*gavarrapet*): Greek *oikonomoi*, with A and others; Vaticanus "builders".
 - **29:7** "Ten thousand **dahekans**": coins; Rahlfs "gold pieces". One Lucianic manuscript (e₂) has "drachmas".
-- **29:8** "A **precious** stone": "precious" is also in c₂ and in the Coptic. "**Yeriel son of Esrovm**": only the Armenian; Rahlfs "Iiel the **Gersonite**". The name was taken for the Hezron of the line of Judah.
+- **29:8** "A **precious** stone": "precious" is also in c₂ and in the Coptic. "**Yeriel son of Hezron**": only the Armenian; Rahlfs "Iiel the **Gersonite**". The name was taken for the Hezron of the line of Judah.
 - **29:10** "Blessed **is** the Lord God of Israel, **of our fathers**": Rahlfs "Blessed **are you**, Lord God of Israel, **our father**". The Coptic too has "is"; "of our fathers" is only in the Armenian (compare 29:18).
 - **29:12** "In your hand, **almighty**, is greatness": Rahlfs in the same sense; A and most manuscripts add "mercy", which the Armenian does not have.
 - **29:14** "**Your** people": with Vaticanus, A and others; Rahlfs "**my** people", with the Lucianic manuscripts and the Syriac.

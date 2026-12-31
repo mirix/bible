@@ -18,12 +18,12 @@
 **16:15** Jesus says to them: But you, who do you say of me that I am?
 **16:16** Simon Peter answered him, and says: You are the Christ, the Son of the living God.
 **16:17** Jesus answered, and says to him: Blessed are you, Simon son of Jonah; for flesh and blood did not reveal it to you, but my Father who is in heaven.
-**16:18** And I say to you, that you are a rock, and on this rock I will build my assembly, and the gates of hell shall not overcome it.
-**16:19** [And] I will give you the keys of the kingdom of heaven; and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven.
+**16:18** And I say to you, that you are a rock, and on this rock I will build my assembly, and the gates of Hades shall not overcome it.
+**16:19** And I will give you the keys of the kingdom of heaven; and whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven.
 **16:20** Then he rebuked the disciples, that they should say to no one that he is the Christ.
 **16:21** From then on Jesus began to show the disciples that he must go to Jerusalem, and suffer many sufferings, and be despised by the high priests and by the scribes and by the elders of the people, and be killed, and on the third day rise.
 **16:22** And Peter took him aside, began to contend with him, and to say: Far be it from you, Lord; this shall not be to you.
-**16:23** And he turned to Peter, says: Go behind me, Satan; you are a stumbling-block to me; for you do not think the things of God, but the things of men.
+**16:23** And he turned to Peter and says: Go behind me, Satan; you are a stumbling-block to me; for you do not think the things of God, but the things of men.
 **16:24** Then Jesus says to his disciples: If anyone wishes to come after me, let him deny himself, and take up his cross, and come after me.
 **16:25** For he who wishes to make his life live shall lose it; and he who loses his life for my sake shall find it.
 **16:26** What is a man profited, if he gains this whole world, and forfeits his life? Or what shall a man give as ransom for his life?
@@ -43,7 +43,7 @@
 - **16:15** "*Jesus*" is not in the Greek or the Syriac. Some copies lack "Jesus", and a small word in "who do you say" [300].
 - **16:16** Many copies lack "him" after "answered"; Oskan: "and says *to him*" [301].
 - **16:17** Some copies have a small difference of form [302].
-- **16:18** "You are a *rock*, *vēm*, and on this *rock*, *vēm*": the Armenian uses one word both times, as the Syriac does (*kepha*); the Greek has *Petros* and *petra*. "Hell", *džoxkʻ*: the Greek has "Hades", the Syriac "Sheol".
+- **16:18** "You are a *rock*, *vēm*, and on this *rock*, *vēm*": the Armenian uses one word both times, as the Syriac does (*kepha*); the Greek has *Petros* and *petra*. "Hades", *džoxkʻ*: the Greek has "Hades", the Syriac "Sheol".
 - **16:19** "*And*": the Byzantine text; not in SBLGNT or the Syriac. Some copies have a small difference of form [303].
 - **16:20** "*Rebuked*": C, and other old Greek copies; SBLGNT and the Byzantine text have "charged". "The Christ": SBLGNT and the Syriac; the Byzantine text has "Jesus the Christ". Some copies have a small difference of form [304].
 - **16:21** "*And be despised*" is not in the Greek or the Syriac; the margin of the base manuscript has the same word in another form. The order "high priests, scribes, elders of the people" is also the Armenian's own. Oskan: "*his* disciples". Some copies: "and *that he must* suffer many sufferings from the high priests", without "be despised" [305].

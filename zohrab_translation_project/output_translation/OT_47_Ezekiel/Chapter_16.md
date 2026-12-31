@@ -4,52 +4,52 @@
 
 **16:1** And the word of the Lord came to me, and says:
 **16:2** Son of man, set testimony before Jerusalem of its lawless deeds,
-**16:3** and you shall say: So says Adovnay the Lord to Jerusalem: Your root and your birth are from the land of the Canaanites; and your father was an Amorite, and your mother a Hittite.
+**16:3** and you shall say: Thus says Adonai the Lord to Jerusalem: Your root and your birth are from the land of the Canaanites; and your father was an Amorite, and your mother a Hittite.
 **16:4** And your birth: on the day on which you were born no one cut your navel, and they did not bind your breasts, and you were not washed with water for salvation, and you were not salted with salt, and you were not wrapped in swaddling clothes.
 **16:5** And my eye did not spare you, and I did not do for you any one of all these things, to take care lest something should come upon you; and you lay cast out on the face of the plain, for the crookedness of your mind. On the day on which you were born
 **16:6** I passed by you, and saw you wallowing in blood, and said to you: Live from your blood; and let your life be multiplied from the blood.
 **16:7** For as a shoot of the field I have made you. And you were multiplied, and grew great, and came and entered into cities of cities. Your breasts were set, and your hair came forth; and you were naked, bare to shame.
-**16:8** And I came and arrived over you, and saw you, that your time had come, and the time of those who loosen you. I spread my wings over you, and covered your shame; and I swore an oath to you, and entered into a covenant with you, says Adovnay the Lord. And you became mine.
+**16:8** And I came and arrived over you, and saw you, that your time had come, and the time of those who loosen you. I spread my wings over you, and covered your shame; and I swore an oath to you, and entered into a covenant with you, says Adonai the Lord. And you became mine.
 **16:9** And I washed you with water, and cleansed you from your blood, and anointed you with oil.
 **16:10** And I clothed you in many colours, and shod you with the sky-blue, and put fine linen about your waist, and threw silk over you.
 **16:11** And I adorned you with ornament, and put bracelets on your hands, and a chain on your neck.
 **16:12** I put on you a ring, and drops on your ears, and a crown of boasting on your head.
 **16:13** And you were adorned with ornament of gold and silver. And your clothing was fine linen, and gold-woven, and bright-woven; and you ate fine flour and oil and honey, and became beautiful, very, very much; and you were made delicate in the delights of a kingdom.
-**16:14** And the name of your beauty went out among all nations; for the comeliness of your beauty, which I fashioned upon you, was perfect, says Adovnay the Lord.
+**16:14** And the name of your beauty went out among all nations; for the comeliness of your beauty, which I fashioned upon you, was perfect, says Adonai the Lord.
 **16:15** And you grew vain in your beauty, and fornicated with your lovers, and spread your fornication before all passers-by, to whom there was no such thing.
 **16:16** And you took of your clothes, and made for yourself patched idols, and fornicated with them; and you shall not enter there, for they were not, and shall not be.
 **16:17** And you took the vessels of your boasting, of my gold and of the silver that I gave you, and made for yourself images of males, and fornicated with them.
 **16:18** And you took your beautiful clothing, and threw it over them; and my oil and my incense you set before their faces.
-**16:19** And my bread that I gave you, and the fine flour and oil and honey with which I fed you, you set before their faces for a sweet savour. And it came to pass after this, says Adovnay the Lord,
+**16:19** And my bread that I gave you, and the fine flour and oil and honey with which I fed you, you set before their faces for a sweet savour. And it came to pass after this, says Adonai the Lord,
 **16:20** you took your sons and your daughters, whom you bore to me; you sacrificed them to them for destruction. As a small thing you reckoned the fornication;
 **16:21** and you slaughtered my children, and made them for them offerings of cleansing.
 **16:22** And that was more dreadful than all your fornications and abominations. And you did not remember the days of your infancy, the time in which you were naked and put to shame, and rolling in your blood, from which you came to life.
-**16:23** And it came to pass after all your evils: woe, woe to you, says Adovnay the Lord!
+**16:23** And it came to pass after all your evils: woe, woe to you, says Adonai the Lord!
 **16:24** And you built for yourself a house of fornication, and made for yourself altars in all your squares.
 **16:25** And at the heads of all your ways you built your brothels, and corrupted the beauty of your face, and opened yourself wide to all who passed by on the way, and multiplied your fornications.
 **16:26** And you fornicated with the sons of the Egyptians, your neighbours, with those great of limb; and you fornicated manifold, to provoke me to wrath.
 **16:27** Now I will stretch out my hand upon you, and will take away your rights, and will deliver you into the hands of those who hate you, the daughters of the foreigners, who used to turn you aside from your way.
 **16:28** You did impiously, and fornicated with the sons of the Assyrians, and even so you were not satisfied; you multiplied in your fornications, and even so you were not satisfied.
 **16:29** You multiplied covenants with the land of Canaan and of the Chaldeans, and with it all, even so you were not satisfied.
-**16:30** What shall I do with your daughters, says Adovnay the Lord, after your working all these works of a woman who is a harlot? For you fornicated manifold with your daughters.
+**16:30** What shall I do with your daughters, says Adonai the Lord, after your working all these works of a woman who is a harlot? For you fornicated manifold with your daughters.
 **16:31** And you built brothels at the heads of all ways, and set up pillars in all squares; and you were not like a harlot who gathers her hire.
 **16:32** For every harlot woman like you, who commits adultery against her husband, does not take treasures from her husband and give payments to her lovers.
 **16:33** All harlots take hire for themselves; and you gave payments to your paramours, and brought them gifts to come to you from all sides in your fornications.
 **16:34** And it was with you contrary to all women in your fornication; and after you they did not fornicate; for they take hire from men, and you gave payments to paramours; and that was with you contrary.
 **16:35** Therefore, harlot, hear the oracles of the Lord.
-**16:36** So says Adovnay the Lord: Because you poured out your copper: the shame of your fornication shall also be uncovered before your lovers, and in all the thoughts of your lawless deeds, and in the blood of your children whom you gave to them.
+**16:36** Thus says Adonai the Lord: Because you poured out your copper: the shame of your fornication shall also be uncovered before your lovers, and in all the thoughts of your lawless deeds, and in the blood of your children whom you gave to them.
 **16:37** Therefore, behold, I will gather against you all your lovers with whom you mingled, and will raise up against you all whom you love and whom you hate; and I will gather them and set them round about you, and will uncover your evils before them, and they shall see all your shames.
 **16:38** And I will seek from you the vengeance of an adulteress and of a shedder of blood; and I will set you in your blood, and will set you in the blood of fury and jealousy.
 **16:39** And I will deliver you into their hands; and they shall throw down your brothels, and break up your pillars, and strip your clothes from you, and take the crowns of your boasting, and leave you naked, put to shame.
 **16:40** And they shall bring a crowd upon you, and stone you with stones, and cut you in pieces with their swords.
 **16:41** And they shall burn your houses with fire, and do vengeance on you before many women; and I will turn you back from your fornication, and you shall give them payments no more.
 **16:42** And I will let loose my fury upon you, and my jealousy shall be taken away from you; and I will rest, and will be troubled no more.
-**16:43** Because you no more remembered the day of your infancy, and grieved me over all this, behold, I also have given according to your ways upon your head, says Adovnay the Lord; and thus you did impieties on top of all your lawless deeds.
+**16:43** Because you no more remembered the day of your infancy, and grieved me over all this, behold, I also have given according to your ways upon your head, says Adonai the Lord; and thus you did impieties on top of all your lawless deeds.
 **16:44** This is all that they murmured of you in proverbs, and said: As the mother, so also the daughter.
 **16:45** Now you are the daughter of the mother who rejected her husband and her children, and the sister of your sisters who rejected their husbands and their children. Your mother was a Hittite, and your father an Amorite;
 **16:46** and your elder sister was Samaria, she and her daughters, who dwells at your left; and your younger sister, who dwells at your right, was Sodom and her daughters.
 **16:47** Yet you did not go merely according to their ways, nor do according to their lawless deeds; for by a little you were found worse than they in all your ways.
-**16:48** As I live, says Adovnay the Lord, Sodom your sister, she and her daughters, did not do anything more than what you did, you and your daughters.
+**16:48** As I live, says Adonai the Lord, Sodom your sister, she and her daughters, did not do anything more than what you did, you and your daughters.
 **16:49** But this is the lawlessness of Sodom your sister: haughtiness. In fulness of bread and in surfeit of wine she lived delicately, she and her daughters; in this she abounded, she and her daughters; and they did not reach out a hand to the poor man and the needy.
 **16:50** They were high-minded, and worked lawlessness before me; when I saw that, I took them away.
 **16:51** And Samaria too did not commit half of your transgressions; and you multiplied your lawless deeds more than they, and justified your sisters by all your lawless deeds that you did.
@@ -60,11 +60,11 @@
 **16:56** And was not Sodom your sister a report in your mouth in the days of your pride,
 **16:57** before your evils were uncovered; as now you have become the reproach of the daughters of Syria, and of all the daughters of foreigners who were round about her, and who have encircled you round about?
 **16:58** Now bear your impieties and your lawless deeds, says the Lord.
-**16:59** For so says Adovnay the Lord: I will also do with you as you did, as you despised it all, to transgress my covenant.
+**16:59** For thus says Adonai the Lord: I will also do with you as you did, as you despised it all, to transgress my covenant.
 **16:60** And I will remember my covenant that was with you in the days of your infancy, and will establish for myself an eternal covenant.
 **16:61** And I will remember your ways, and you shall be dishonoured, when you call to mind your sisters, the elder ones together with the younger; and I will give them to you for a trial, and not as partners of the covenant.
 **16:62** And I will establish my covenant that is with you, and you shall know that I am the Lord;
-**16:63** that you may remember and be ashamed, and that it may no more be yours to open your mouth before your dishonours, when I make atonement for all your works that you worked, says Adovnay the Lord.
+**16:63** that you may remember and be ashamed, and that it may no more be yours to open your mouth before your dishonours, when I make atonement for all your works that you worked, says Adonai the Lord.
 
 ## Textual & Philological Apparatus
 - **16:1** The letters ŽB in the margin mark chapter 12 of the old list.
@@ -96,7 +96,7 @@
 - **16:37** Some copies: "with whom you yourself mingled, I will raise up … and I will gather and will set round" [12513].
 - **16:38** "I will set you in your blood": also in the Greek 26, 106, 238, 239, 306 and Alex.
 - **16:39** "The crowns of your boasting": the Greek and the Syriac have "the vessels", and so Oskan (*spas* for *psak*, the same letters in another order). Some copies: "the crown … and put to shame" [12514].
-- **16:43** Many copies: "for you did not remember the day"; some: "and behold, I have given your ways upon your heads, says Adonay the Lord, the Lord … impiety on top of all" [12515].
+- **16:43** Many copies: "for you did not remember the day"; some: "and behold, I have given your ways upon your heads, says Adonai the Lord, the Lord … impiety on top of all" [12515].
 - **16:45** Some copies add "your": "of your mother" [12516], with the Greek and the Syriac.
 - **16:46** Many copies have "Samaria" in the nominative form; some add: "and your younger sister, the Hittite" [12517].
 - **16:47** Some copies: "yet not even according to their ways" [12518].

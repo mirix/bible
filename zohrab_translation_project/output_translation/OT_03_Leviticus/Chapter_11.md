@@ -2,9 +2,9 @@
 
 ## Translation
 
-**11:1** The Lord spoke with Moses and with Aaron, and says,
+**11:1** The Lord spoke with Moses and with Aaron, and says:
 
-**11:2** Speak with the sons of Israel, and say, These are the beasts that you shall eat, of all the beasts that are upon the earth.
+**11:2** Speak with the sons of Israel, and say: These are the beasts that you shall eat, of all the beasts that are upon the earth.
 
 **11:3** Every beast with a split foot and with hooves, whose feet are divided in two, and which chews the cud, among the beasts: that you shall eat.
 

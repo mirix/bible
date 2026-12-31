@@ -3,19 +3,19 @@
 ## Translation
 
 **7:1** And there gathered to him the Pharisees, and some of the scribes, who had come from Jerusalem.
-**7:2** And when they saw some of the disciples eating bread with common, that is, unwashed, hands, [they found fault].
+**7:2** And when they saw some of the disciples eating bread with common, that is, unwashed, hands, they found fault.
 **7:3** For the Pharisees and all the Jews, unless they wash their hands with the full hand, do not eat bread, for they hold the tradition of the elders;
 **7:4** and when they come in from the square, unless they first baptize themselves, they do not eat; and there are many other things that they have received to hold: baptisms of cups, and pots, and copper vessels, and beds.
 **7:5** Then the Pharisees and scribes ask him: Why do your disciples not walk according to the tradition of the elders, but eat bread with common hands?
 **7:6** He answered, and says to them: Well did Isaiah prophesy about you hypocrites, as he said: This people honours me with the lips, and their hearts are gone far away from me.
 **7:7** In vain they worship me; they teach as teachings the commandments of men.
-**7:8** You have left the commandment of God, hold the tradition of men.
+**7:8** You have left the commandment of God, and hold the tradition of men.
 **7:9** And he says to them: Well do you reject the commandment of God, that you may establish your own tradition.
 **7:10** For Moses says: Honour your father and mother; and: He who speaks evil of father or mother shall end in death.
 **7:11** And you say: If anyone says to father or to mother, Corban, which is, an offering, is whatever you should be profited from me;
 **7:12** and you no longer allow him to do anything for his father or mother.
 **7:13** And you slight the word of God by your tradition, which you have handed down; and you do many other things that are like this.
-**7:14** And he called to himself all the crowd, says to them: Hear me, all of you, and take it to mind.
+**7:14** And he called to himself all the crowd and says to them: Hear me, all of you, and take it to mind.
 **7:15** There is nothing that enters into a man from outside that can defile him; but what goes out of him, that is what defiles the man.
 **7:16** He who has ears to hear, let him hear.
 **7:17** And when he entered the house from the crowd, the disciples asked him about the parable.
@@ -25,8 +25,8 @@
 **7:21** For from within, from the heart of men, go out thoughts of evil: adulteries, fornications,
 **7:22** thefts, murders, covetings, evil deeds, deceits, lewdness, an evil eye, blasphemy, pride, folly.
 **7:23** All these evils go out from within, and defile a man.
-**7:24** And from there he arose, came to the borders of Tyre [and Sidon]; and he entered a house, wished to make it known to no one, and could not be hidden.
-**7:25** A woman heard about him, whose daughter was distressed by an unclean spirit; she came, fell down before him.
+**7:24** And from there he arose and came to the borders of Tyre and Sidon; and he entered a house, wished to make it known to no one, and could not be hidden.
+**7:25** A woman heard about him, whose daughter was distressed by an unclean spirit; she came and fell down before him.
 **7:26** And the woman was a heathen, a Phoenician, a Syrian by race; and she begged him that he would cast the demon out of her daughter.
 **7:27** And Jesus says to her: Let be; first let the children be filled; for it is not good to take the children's bread and throw it to dogs.
 **7:28** She answered, and says: Lord, the dogs also are fed from the crumbs of the children's table.
@@ -35,7 +35,7 @@
 **7:31** And he went out once more from the borders of Tyre and Sidon, and came to the edge of the sea of the Galileans, in the midst of the borders of Decapolis.
 **7:32** And they brought before him a deaf and mute man, and begged him that he would lay a hand upon him.
 **7:33** And he took him aside from the crowd, put his fingers into his ears, and spat there, and took hold of his tongue;
-**7:34** he looked up to heaven, sighed, and says: Ephphatha, which is, Be opened.
+**7:34** he looked up to heaven, sighed, and says: Ephphatha, which is: Be opened.
 **7:35** And at once his hearing was opened, and the bonds of his tongue were loosed, and he spoke rightly.
 **7:36** And he commanded them that they should tell no one. And the more he commanded them, the more they proclaimed it;
 **7:37** and they marvelled more and more, and said: He has done everything well; for he makes the deaf hear, and the mute speak.

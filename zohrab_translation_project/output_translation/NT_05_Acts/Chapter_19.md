@@ -33,10 +33,10 @@
 **19:29** And the city was filled with trouble; they rushed all together into the theatre, and seized Gaius and Aristarchus, Macedonians, Paul's fellow travellers.
 **19:30** And when Paul wished to go in to the crowd, the disciples did not let him.
 **19:31** Some too of the chiefs of Asia, who were his friends, sent to him, and begged him not to give himself to the theatre.
-**19:32** Some cried one thing and some another in the crowd; for their gathering was in trouble, and many of them did not know why they had gathered.
+**19:32** Some cried one thing and some another; for their gathering was in trouble, and many of them did not know why they had gathered.
 **19:33** And out of the multitude of the crowd they held forward Alexander; and when the Jews had brought him forward, Alexander moved his hand, and wished to make answer to the crowd.
 **19:34** When they knew that the man was a Jew, there came to be one voice from all, crying out for about two hours: Great is Artemis of the Ephesians.
-**19:35** The chief scribe silenced the crowd, and says: Men of Ephesus, and who is there of mankind who does not know that this city of the Ephesians is temple-keeper of the great [goddess] Artemis, and of what fell from Zeus?
+**19:35** The chief scribe silenced the crowd, and says: Men of Ephesus, and who is there of mankind who does not know that this city of the Ephesians is temple-keeper of the great goddess Artemis, and of what fell from Zeus?
 **19:36** And since this is so without doubt, you ought to be quiet, and to do nothing rashly.
 **19:37** You have brought these men here, who are neither robbers of temples nor blasphemers of our goddess.
 **19:38** For if Demetrius and the craftsmen who are with him have words against anyone, let them go to the judgment seat; and there are judges; and let them accuse one another.
@@ -68,7 +68,7 @@
 - **19:29** "The city": with SBLGNT; the later Greek text and the Peshitta have "the whole city". [2624] gives small differences.
 - **19:30** [2625] is a small difference.
 - **19:31** [2626] is a small difference.
-- **19:32** Many lack "in the crowd"; some have "cried about him". [2627]
+- **19:32** Many lack "in the crowd"; some have "cried about him". [2627] Many copies are followed in the text; the base manuscript has "in the crowd". The words are in neither the Greek nor the Peshitta.
 - **19:33** "They *held forward*": with the later Greek text; SBLGNT has "they instructed". [2628] is a small difference.
 - **19:34** [2629] gives small differences.
 - **19:35** "*Goddess* Artemis": in the later Greek text; SBLGNT and the Peshitta have "the great Artemis". As the Armenian adds the word of itself in verse 24, it need not come from the Greek here. "What fell from Zeus": the text keeps the Greek word as if it were a name, *Diopeteay*; the Peshitta has "her image that came down from heaven". Oskan: "men, *brothers*". [2630]

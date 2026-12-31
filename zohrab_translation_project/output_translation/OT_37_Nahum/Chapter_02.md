@@ -14,7 +14,7 @@
 **2:10** Shaking and tugging, and shuddering of heart, and loosening of knees! And birth-pangs upon every loin, and the faces of all like a burnt pot!
 **2:11** Where are the lairs of the lions, and the hunting-grounds of their whelps, where the lion went to go in, the lion's whelp, and there was no one to terrify?
 **2:12** The lion hunted enough for his whelps, and strangled for his whelps; and he filled his lairs with prey, and his dwelling with plunder.
-**2:13** "Behold, I am against you", says the Lord Almighty; "and I will burn up your multitude in smoke, and the sword shall eat your lions; and I will take away your prey from the earth, and your works shall be heard no more."
+**2:13** Behold, I am against you, says the Lord Almighty; and I will burn up your multitude in smoke, and the sword shall eat your lions; and I will take away your prey from the earth, and your works shall be heard no more.
 
 ## Textual & Philological Apparatus
 - **Numbering:** 2:1–13 = 2:2–14 in Rahlfs.

@@ -8,7 +8,7 @@
 **12:4** And when he had taken him, he put him in prison, and handed him over to four fours of soldiers to guard him; and he wished to bring him out to the people after the Passover.
 **12:5** And Peter was under guard in the prison; and prayers were made without ceasing by the assembly to God for him.
 **12:6** When Herod wished to bring him out, on that night Peter was asleep between two soldiers, bound with two chains; and the guards before the door guarded the prison.
-**12:7** And look, an angel of the Lord came and stood over him, and light shone in the house; and he struck Peter's side, raised him, and says: Rise quickly. And the chains fell from his hands.
+**12:7** And behold, an angel of the Lord came and stood over him, and light shone in the house; and he struck Peter's side, raised him, and says: Rise quickly. And the chains fell from his hands.
 **12:8** And the angel says to him: Put on your belt, and bind the sandals on your feet. And he did so. And he says to him: Throw your clothes about you, and come after me.
 **12:9** And he went out, and followed him; and he did not know that what came to be from the angel was true, for he thought he was seeing a dream.
 **12:10** And when they had passed the first guard and the second, they came to the iron door that led out to the city, which opened to them of itself; and they went in, and passed along one street, and at once the angel stood away from him.
@@ -20,8 +20,8 @@
 **12:16** And Peter kept on knocking. When they opened, they saw him, and wondered.
 **12:17** And he showed them with his hand to be silent, and told how the Lord too had led him out of the prison, and says: Tell this to James and to the brothers. And he went out, and went to another place.
 **12:18** And when it was dawn, there was a great tumult among the soldiers, what then had become of Peter.
-**12:19** And Herod, when he had sought him and not found him, questioned the guards, and commanded to kill them; and he went down from Judaea to Caesarea, and stayed there.
-**12:20** And [Herod] was in anger with the Tyrians and with the Sidonians. And they came to him all together, and won over Blastus, the king's chamberlain, and asked for peace, because their land was fed from the king's.
+**12:19** And Herod, when he had sought him and not found him, questioned the guards, and commanded to kill them; and he went down from Judea to Caesarea, and stayed there.
+**12:20** And Herod was in anger with the Tyrians and with the Sidonians. And they came to him all together, and won over Blastus, the king's chamberlain, and asked for peace, because their land was fed from the king's.
 **12:21** On an appointed day Herod put on the clothing of kingship, and sat on the judgment seat, and spoke with them publicly.
 **12:22** And the crowd cried out: It is the voice of God, and not of man.
 **12:23** And there and then an angel of the Lord struck him, because he had not given glory to God; and he became full of worms, and perished.
@@ -44,7 +44,7 @@
 - **12:16** [2410] is a small difference.
 - **12:17** "The Lord *too*": some lack "too", as the Greek and the Peshitta. [2411]
 - **12:18** "A *great* tumult": so the Peshitta; the Greek has "no small tumult". Others lack a small word ("that"). [2412]
-- **12:19** "Commanded to *kill* them": the Peshitta has "that they should die"; the Greek "that they should be led away". Probably *Arm1*. One copy: "*Peter* went down from Judaea to *Galilee*". [2413]
+- **12:19** "Commanded to *kill* them": the Peshitta has "that they should die"; the Greek "that they should be led away". Probably *Arm1*. One copy: "*Peter* went down from Judea to *Galilee*". [2413]
 - **12:20** "Herod": in the later Greek text; SBLGNT and the Peshitta lack it. "Won over": the Armenian has "took into the word", that is, made him speak for them. [2414] gives small differences.
 - **12:21** "Appointed": the Armenian word means "conspicuous", "notable" (*erewelwoǰ*). One copy has in the margin another word, which seems to mean "at a time that arrived". [2415]
 - **12:25** "*From* Jerusalem": so the Peshitta ("from Jerusalem to Antioch") and many Greek copies; SBLGNT and the later Greek text used here have "to Jerusalem". "Also John": with the later Greek text; [2416] some lack "also", as SBLGNT and the Peshitta.

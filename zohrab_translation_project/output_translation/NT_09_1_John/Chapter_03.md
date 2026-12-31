@@ -21,7 +21,7 @@
 **3:17** Whoever has some livelihood of this world, and sees his brother in need of something, and shuts his compassion from him, how would the love of God be dwelling in him?
 **3:18** Children, let us not love with words and with tongues, but with deeds and with truth.
 **3:19** And by this we shall be known, that we are from the truth; and before him we shall put our hearts to the proof.
-**3:20** If our hearts find fault with us, yet God is greater than the heart, and knows all.
+**3:20** If our hearts find fault with us, yet God is greater than our heart, and knows all.
 **3:21** Beloved, if our hearts do not find fault with us, we have boldness before God;
 **3:22** and whatever we ask, we receive from him; for we keep his commandments, and do what is pleasing before him.
 **3:23** And this is his commandment, that we should believe in the name of his Son Jesus Christ, and love one another, as he also gave us a command.
@@ -45,7 +45,7 @@
 - **3:17** [3176] gives small differences.
 - **3:18** "Children": with SBLGNT; the later Greek text and the Peshitta have "my children". Some add "only" after "tongue". [3177]
 - **3:19** "*And* by this": in the later Greek text and the Peshitta; SBLGNT lacks "and". "*We shall* be known": with SBLGNT; the later Greek text has "we know". "*Put to the proof*": the Greek has "persuade". [3178] is a small difference of the article.
-- **3:20** [3179] gives small differences: many have "than *our* heart".
+- **3:20** [3179] gives small differences: many have "than *our* heart". Many copies are followed in the text; the base manuscript has "than the heart". This is the Greek and the Peshitta.
 - **3:21** [3180] is a small difference.
 - **3:22** [3181] gives small differences.
 - **3:23** "Gave *us* a command": with SBLGNT and the Peshitta; the later Greek text lacks "us". Some: "the name of his *only-born* Son". [3182]

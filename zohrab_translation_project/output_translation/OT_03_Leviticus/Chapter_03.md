@@ -4,13 +4,13 @@
 
 **3:1** And if his offering to the Lord is a sacrifice of salvation, if he brings it of the cattle, whether it is male or female, he shall bring one without blemish before the Lord.
 
-**3:2** And he shall put his hands on the head of the offering, and kill it by the door of the tent of testimony; and the sons of Aaron, the priests, shall pour the blood on the altar of burnt offerings round about.
+**3:2** And he shall put his hands on the head of the offering, and kill it by the door of the tent of testimony; and the sons of Aaron, the priests, shall pour the blood on the altar of whole burnt offerings round about.
 
 **3:3** And he shall bring from the sacrifice of salvation a fruit offering of the Lord: the fat of the caul of the belly, and all the fat of the inwards,
 
 **3:4** and the two kidneys, and the fat that is on them, that is by the flanks; and the lobe of the liver with the kidneys they shall take out.
 
-**3:5** And the sons of Aaron, the priests, shall offer it up on the altar as a burnt offering, on the wood and the fire, a fruit offering of sweetness to the Lord.
+**3:5** And the sons of Aaron, the priests, shall offer it up on the altar as a whole burnt offering, on the wood and the fire, a fruit offering of sweetness to the Lord.
 
 **3:6** And if his offering is of the sheep, a sacrifice of salvation to the Lord, male or female, he shall bring it without blemish.
 

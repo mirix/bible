@@ -12,7 +12,7 @@
 
 **39:5** Who let the wild ass go free? Who loosed his bonds?
 
-**39:6** ※ He set the wilderness as bonds for him, and the salt marshes as his dwelling.
+**39:6** ※ He set the wilderness as lodgings for him, and the salt marshes as his dwelling.
 
 **39:7** He laughs at the great crowd of cities, and does not hear the reproaches of tax-gatherers.
 
@@ -50,7 +50,7 @@
 
 **39:24** and with wrath he lays waste the earth. And he does not believe, until a trumpet sounds.
 
-**39:25** And when the trumpet is struck, he calls, "Well done! Well done!" From afar he takes the scent of war, leaping and snorting.
+**39:25** And when the trumpet is struck, he calls: Well done! Well done! From afar he takes the scent of war, leaping and snorting.
 
 **39:26** Is it by your wisdom that the hawk stands with wings spread, looking unmoved toward the south?
 
@@ -80,7 +80,7 @@
 - **39:3** [9516] Many have another form of "send away".
 - **39:4** [9517] Some have other forms of "in their births" and "turn back"; Oskan: "they shall multiply in".
 - **39:5** [9518] Some: "Who *is it that* let".
-- **39:6** [9519] Some: "he set for him the wilderness as *lodgings*", by one letter (*kayans* for *kapans*); this is the Greek ("his abode"). So "bonds" is a slip, helped by "bonds" in verse 5. The Greek has "*I* set".
+- **39:6** [9519] Some: "he set for him the wilderness as *lodgings*", by one letter (*kayans* for *kapans*); this is the Greek ("his abode"). So "bonds" is a slip, helped by "bonds" in verse 5. The Greek has "*I* set". Some copies are followed in the text; the base manuscript has "as bonds".
 - **39:8** [9520] Some: "after everything green".
 - **39:9** [9521] Some have other forms of "unicorn".
 - **39:10** [9522] Some have other forms of "bind", "straps" and "draw".

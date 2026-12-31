@@ -14,7 +14,7 @@
 
 **45:6** God is in the midst of them, and they shall not be shaken; God shall help them from dawn to dawn.
 
-**45:7** The nations were troubled, and the kingdoms were bowed down; the Most High gave his voice, and the earth was troubled.
+**45:7** The heathen were troubled, and the kingdoms were bowed down; the Most High gave his voice, and the earth was troubled.
 
 **45:8** The Lord of powers is with us; our receiver is the God of Jacob.
 
@@ -22,7 +22,7 @@
 
 **45:10** He did away with war from end to end of the earth; he broke the bows, shattered the weapons, and burned the shields with fire.
 
-**45:11** Make haste and know that I am God; I will be high among the nations, and I will be raised high upon the earth.
+**45:11** Make haste and know that I am God; I will be high among the heathen, and I will be raised high upon the earth.
 
 **45:12** The Lord of powers is with us; our receiver is the God of Jacob.
 

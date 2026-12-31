@@ -2,9 +2,9 @@
 
 ## Translation
 
-**19:1** The Lord spoke with Moses and with Aaron, and says,
+**19:1** The Lord spoke with Moses and with Aaron, and says:
 
-**19:2** This is the ruling of the laws that the Lord commanded Moses, and says, Speak with the sons of Israel, and they shall take to you a red heifer without blemish, in which there is no spot, and which has not gone under a yoke.
+**19:2** This is the ruling of the laws that the Lord commanded Moses, and says: Speak with the sons of Israel, and they shall take to you a red heifer without blemish, in which there is no spot, and which has not gone under a yoke.
 
 **19:3** And you shall give it to Eleazar the priest; and they shall bring it outside the camp to a clean place, and shall kill it before him.
 

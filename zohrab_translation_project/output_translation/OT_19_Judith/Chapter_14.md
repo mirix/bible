@@ -2,31 +2,31 @@
 
 ## Translation
 
-**14:1** And Yudit' says to them, "Hear me, brothers, what I say to you. Take this head, and hang it before the battlements of the walls of this city.
+**14:1** And Judith says to them: Hear me, brothers, what I say to you. Take this head, and hang it before the battlements of the walls of this city.
 
-**14:2** And it shall be, when the morning grows clear and the sun rises on the earth, arm yourselves, all you men mighty in war, and set commanders over you, and go outside the city, as if you were going down into the plain, to one wing of the guards of the sons of Asur; and do not go down there,
+**14:2** And it shall be, when the morning grows clear and the sun rises on the earth, arm yourselves, all you men mighty in war, and set commanders over you, and go outside the city, as if you were going down into the plain, to one wing of the guards of the sons of Asshur; and do not go down there,
 
-**14:3** [14:3a] but strike alarm into them. And they will take their weapons, and go to their main camp, and rouse the commanders of Asur; and they will gather and make for the tent of Hoghop'eṙn, and will not find him;
+**14:3** [14:3a] but strike alarm into them. And they will take their weapons, and go to their main camp, and rouse the commanders of Asshur; and they will gather and make for the tent of Holofernes, and will not find him;
 
 **14:4** [14:3b] and dread will fall upon them, and they will turn to flight from your face.
 
-**14:5** [14:4] And you go in after them, you and all the inhabitants of the borders of Israel, and strew them down and rout them in all their roads. [14:5] And now, before doing this, call to me Ak'iovr the Ammonite, that he may see this man who trod under foot the houses of Israel, who bound him and had him brought here to death." [14:6] And they called Ak'iovr from the house of Ozia. And when he came, he saw the head of Hoghop'eṙn in the hand of one man of the people; he fell upon his face and rolled over. [14:7] And when he there grew strong, he fell at the feet of Yudit' and bowed down to her, and says, "Blessed are you in all the dwellings of Judah; and among all nations, wherever they hear your name, they shall marvel. [14:8] And now, tell me how you did it in this day." And Yudit' told him, before all her people, what she had done from that day on which she went out until that hour. [14:9] And when Yudit' ceased from her speaking, the people cried with a great voice, to glorify God in their city.
+**14:5** [14:4] And you go in after them, you and all the inhabitants of the borders of Israel, and strew them down and rout them in all their roads. [14:5] And now, before doing this, call to me Achior the Ammonite, that he may see this man who trod under foot the houses of Israel, who bound him and had him brought here to death. [14:6] And they called Achior from the house of Uzziah. And when he came, he saw the head of Holofernes in the hand of one man of the people; he fell upon his face and rolled over. [14:7] And when he there grew strong, he fell at the feet of Judith and bowed down to her, and says: Blessed are you in all the dwellings of Judah; and among all nations, wherever they hear your name, they shall marvel. [14:8] And now, tell me how you did it in this day. And Judith told him, before all her people, what she had done from that day on which she went out until that hour. [14:9] And when Judith ceased from her speaking, the people cried with a great voice, to glorify God in their city.
 
-**14:6** [14:10] And when Ak'iovr saw all that which the God of Israel had done, he believed in God with all his heart, and was circumcised in the flesh of his uncircumcision, and was added to the house of Israel until this day.
+**14:6** [14:10] And when Achior saw all that which the God of Israel had done, he believed in God with all his heart, and was circumcised in the flesh of his uncircumcision, and was added to the house of Israel until this day.
 
-**14:7** [14:11] And when the morning rose, they hung the head of Hoghop'eṙn from the wall; and every man armed himself with his weapon, and they went out to do that by the passes of the side, on the mountain. [14:12] And when the sons of Asur saw them, they gave notice to their leaders; and these came to the commanders, and to the rulers, and to their captains of thousands,
+**14:7** [14:11] And when the morning rose, they hung the head of Holofernes from the wall; and every man armed himself with his weapon, and they went out to do that by the passes of the side, on the mountain. [14:12] And when the sons of Asshur saw them, they gave notice to their leaders; and these came to the commanders, and to the rulers, and to their captains of thousands,
 
-**14:8** [14:13] and they made for the tent of Hoghop'eṙn, and say to his chamberlain, "Now go in, rouse our lord; for the servants have dared against us, to war; that we may destroy them to the end."
+**14:8** [14:13] and they made for the tent of Holofernes, and say to his chamberlain: Now go in, rouse our lord; for the servants have dared against us, to war; that we may destroy them to the end.
 
-**14:13** [14:14] And Bagu went in and knocked at the doors of the chamber; for he thought that he was asleep with Yudit'.
+**14:13** [14:14] And Bagu went in and knocked at the doors of the chamber; for he thought that he was asleep with Judith.
 
 **14:14** [14:15] When no one gave him an answer, he took courage and went inside into the chamber, and saw that he lay fallen upon the ground, naked, and his head was taken from him. [14:16] And Bagu cried out with a great voice, with much weeping and wailing, and tore his robe;
 
-**14:15** [14:17] and he went into the chamber of Yudit' and did not find her; and he went out, ran to the armies, and says,
+**14:15** [14:17] and he went into the chamber of Judith and did not find her; and he went out, ran to the armies, and says:
 
-**14:16** [14:18] "The servants have rebelled! For one Hebrew woman has brought the shame of reproach on the house of king Nabuk'odonosor; for see, Hoghop'eṙn is thrown to the ground, and his head is not with him."
+**14:16** [14:18] The servants have rebelled! For one Hebrew woman has brought the shame of reproach on the house of king Nebuchadnezzar; for behold, Holofernes is thrown to the ground, and his head is not with him.
 
-**14:17** [14:19a] And when the rulers of the armies of Asur heard these words, they all tore their robes, and were very much afraid,
+**14:17** [14:19a] And when the rulers of the armies of Asshur heard these words, they all tore their robes, and were very much afraid,
 
 **14:18** [14:19b] and they cried out in the midst of the camp.
 

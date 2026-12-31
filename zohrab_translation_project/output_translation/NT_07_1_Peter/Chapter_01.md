@@ -23,9 +23,9 @@
 **1:19** but with the precious blood of Christ, as of a lamb without blemish and undefiled;
 **1:20** who was foreknown before the beginning of the world, and appeared at the end of the times for your sake;
 **1:21** who through him believed in God, who raised him from the dead, and gave him glory; so that your faith and hope might be in God.
-**1:22** Make yourselves holy by obedience to the truth [of the Spirit], to love of the brothers without hypocrisy; from a pure heart love one another earnestly;
+**1:22** Make yourselves holy by obedience to the truth, to love of the brothers without hypocrisy; from a pure heart love one another earnestly;
 **1:23** born again, not of corruptible seed, but of incorruptible, by the living and ever-abiding word of God.
-**1:24** For all flesh is as grass, and all the glory [of man] as the flower of grass. The grass dried up, and the flower fell off;
+**1:24** For all flesh is as grass, and all the glory of man as the flower of grass. The grass dried up, and the flower fell off;
 **1:25** but the word of the Lord stays for ever. That is the word which was brought to you as good news.
 ## Textual & Philological Apparatus
 - **1:1** Two copies have in the title "First Catholic letter of the apostle Peter". [2981] [2982] gives small differences.
@@ -47,7 +47,7 @@
 - **1:18** Oskan lacks "know". [2998] gives also a small difference.
 - **1:20** "*Foreknown*": the word of the text can be read "of old known" or, with a slight change, "before unknown"; one group of copies has plainly "who before was *unknown*". The Greek has "foreknown". [2999]
 - **1:21** [3000] gives small differences.
-- **1:22** "*Of the Spirit*": the later Greek text has "through the Spirit"; SBLGNT and the Peshitta lack it, and so do some of Zohrab's copies. [3001] "From a *pure* heart": in the later Greek text and the Peshitta; SBLGNT has "from the heart". The Peshitta has it, so it need not be late.
+- **1:22** "*Of the Spirit*": the later Greek text has "through the Spirit"; SBLGNT and the Peshitta lack it, and so do the others of Zohrab's copies. [3001] "From a *pure* heart": in the later Greek text and the Peshitta; SBLGNT has "from the heart". The Peshitta has it, so it need not be late. The other copies are followed; the base manuscript has "of the Spirit".
 - **1:23** With SBLGNT, the Armenian lacks "for ever" of the later Greek text and the Peshitta. [3002] gives small differences.
 - **1:24, 25** Isaiah 40:6–8.
 - **1:24** "The glory *of man*": in the later Greek text and in the Greek Isaiah; SBLGNT and the Peshitta have "its glory". "The flower": with SBLGNT and the Peshitta; the later Greek text has "its flower". Some lack "as". [3003]

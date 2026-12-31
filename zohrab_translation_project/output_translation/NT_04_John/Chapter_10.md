@@ -15,10 +15,10 @@
 **10:11** I am the good shepherd. The good shepherd lays down his life for the sheep.
 **10:12** But the hired man, who is not a shepherd, whose own the sheep are not, when he sees the wolf, that it is coming, leaves the sheep and flees; and the wolf snatches them and scatters them;
 **10:13** because he is a hired man, and has no care for the sheep.
-**10:14** I am the good shepherd; and I know my own, and [I am known by] my own.
+**10:14** I am the good shepherd; and I know my own, and I am known by my own.
 **10:15** As the Father knows me, I too know the Father; and I lay down my life for the sheep.
 **10:16** And I have other sheep also, that are not of this fold; and them too I must bring here; and they will hear my voice, and there will be one flock, and one shepherd.
-**10:17** For this reason [my] Father loves me, that I lay down my life, that I may take it another time.
+**10:17** For this reason my Father loves me, that I lay down my life, that I may take it another time.
 **10:18** No one takes it from me, but I lay it down of myself. I have authority to lay it down, and I have authority to take it another time. This command I received from my Father.
 **10:19** Again there was a division among the Jews because of these words.
 **10:20** And many of them said: There is a demon in him, and he is mad. Why do you listen to him at all?
@@ -30,10 +30,10 @@
 **10:26** But you do not believe, for you are not of my sheep.
 **10:27** My sheep hear my voice, and I know them, and they come after me.
 **10:28** And I give them eternal life, and they shall not be lost for ever, and no one shall snatch them from my hands.
-**10:29** My Father, who gave them to me, is greater than all; and no one can snatch from the hands of [my] Father.
+**10:29** My Father, who gave them to me, is greater than all; and no one can snatch from the hands of my Father.
 **10:30** I and my Father are one.
 **10:31** The Jews took stones, to stone him.
-**10:32** Jesus answered them: Many good works I showed you from [my] Father. For which work of them do you stone me?
+**10:32** Jesus answered them: Many good works I showed you from my Father. For which work of them do you stone me?
 **10:33** The Jews answered him: For a good work we do not stone you, but for blasphemy, and because you are a man, and make yourself God.
 **10:34** Jesus answered them: Is it not written in your law: I said that you are gods?
 **10:35** Now if he calls them gods, to whom the word of God came – and the writing cannot be undone –
@@ -55,9 +55,9 @@
 - **10:10** "Still more": the Greek has "in abundance"; the Peshitta "and what is more".
 - **10:11** Chapter 21 of the old list. "Good" is *kʻaj*, "good, brave, able".
 - **10:13** "Because he is a hired man": with SBLGNT and the Old Syriac; the later Greek text and the Peshitta first repeat "the hired man flees".
-- **10:14** "I am known by my own": in the later Greek text and the Peshitta; SBLGNT has "my own know me". The Old Syriac has both. The words are bracketed only because SBLGNT has the other form.
+- **10:14** "I am known by my own": in the later Greek text and the Peshitta; SBLGNT has "my own know me". The Old Syriac has both.
 - **10:16** "*One flock, and one shepherd*": so the Syriac, with "and"; the Greek has no "and". In the margin, with some copies, a small difference. [1818]
-- **10:17** "*My* Father": in the Syriac, the Old Syriac included; the Greek has "the Father". So the brackets mark only that the Greek lacks the word. [1819] is a small difference.
+- **10:17** "*My* Father": in the Syriac, the Old Syriac included; the Greek has "the Father". [1819] is a small difference.
 - **10:20** "At all": only in the Armenian.
 - **10:22** Chapter 22 of the old list. The word for the feast (*nawakatikʻ*) means "dedication". "Then": with SBLGNT; "and" before "it was winter": with the later Greek text and the Syriac. [1820] is a small difference.
 - **10:24** "Drain our souls": the Greek has "lift up our soul", that is, "keep us in doubt"; the Peshitta has "take our soul", the Old Syriac "take up our breath".

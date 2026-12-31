@@ -56,7 +56,7 @@
 **15:52** suddenly, in the twinkling of an eye, at the last trumpet; for the trumpet sounds, and the dead shall rise without corruption, and we shall be renewed.
 **15:53** For this corruption must put on incorruption, and this mortal must put on immortality.
 **15:54** But when this mortal puts on immortality, and this corruption incorruption, then shall come to be the word that was written: Death was swallowed, your victory.
-**15:55** Where, death, is your victory? Where, hell, is your sting?
+**15:55** Where, death, is your victory? Where, Hades, is your sting?
 **15:56** The sting of death is sins, and the power of sins is the law.
 **15:57** But thanks be to God, who gave us the victory by our Lord Jesus Christ.
 **15:58** So then, my beloved brothers, become firm, stand unmoved, abound in the work of the Lord at every hour; know that your labours are not vain before the Lord.
@@ -104,7 +104,7 @@
 - **15:52** "*Suddenly*": the Greek has "in an instant" ("in an atom"), the Peshitta "swiftly". Possibly *Arm1*. [3944] gives small differences.
 - **15:53–54** "*Corruption*": the Greek and the Peshitta have "what is corruptible", and so Oskan in verse 54. In verse 54 they have the corruptible first and the mortal after it.
 - **15:54** Isaiah 25:8. "Death was swallowed, *your victory*": the Greek and the Peshitta have "death was swallowed up in victory"; some: "death *in* your victory", or "death *in victory*". Some: "then the word shall *be fulfilled*". [3945]
-- **15:55** Hosea 13:14. "Death … victory" stands first, with SBLGNT; "*hell*" in the second question is that of the later Greek text and the Peshitta (SBLGNT has "death" twice), which have "sting" with death and "victory" with hell. [3946] gives small differences.
+- **15:55** Hosea 13:14. "Death … victory" stands first, with SBLGNT; "*Hades*" in the second question is that of the later Greek text and the Peshitta (SBLGNT has "death" twice), which have "sting" with death and "victory" with Hades. [3946] gives small differences.
 - **15:57** [3947] is a small difference of the article.
 - **15:58** "*Before* the Lord": the Greek and the Peshitta have "in the Lord"; some: "before *God*". [3948] gives also small differences.
 - **Scan:** pp. 784–785 read (the second is misnumbered "485" in the print). In note [3935] only "is" (*en*) stands in the small type of what Oskan lacks; the digital text does not show it.

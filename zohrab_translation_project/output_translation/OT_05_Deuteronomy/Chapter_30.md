@@ -6,7 +6,7 @@
 
 **30:2** and you turn to the Lord your God, and hear his voice, according to all that I command you today, with all your heart and with all your soul,
 
-**30:3** the Lord will heal your sins, and have mercy on you, and gather you again from all the nations where the Lord shall scatter you.
+**30:3** the Lord will heal your sins, and have mercy on you, and gather you again from all the nations where the Lord has scattered you.
 
 **30:4** If your scattering is from the ends of the earth to the ends of the earth, from there too the Lord your God will gather you;
 
@@ -24,13 +24,13 @@
 
 **30:11** For these commandments that I command you today are not a heavy burden, nor far from you.
 
-**30:12** Not in heaven, that you should say, Who will go up for us to heaven, and take it, and we will hear and do it?
+**30:12** Not in heaven, that you should say: Who will go up for us to heaven, and take it, and we will hear and do it?
 
-**30:13** And it is not beyond the sea, that you should say, Who will cross for us beyond the sea, and take it to us, and make it heard by us, and we will do it?
+**30:13** And it is not beyond the sea, that you should say: Who will cross for us beyond the sea, and take it to us, and make it heard by us, and we will do it?
 
 **30:14** The word is very near to you, in your mouth and in your heart, and it is in your hands to do it.
 
-**30:15** See, I have given today before your face life and death, good and evil.
+**30:15** Behold, I have given today before your face life and death, good and evil.
 
 **30:16** And if you hear the commandments of the Lord our God, which I command you today, to love the Lord your God, to go in his ways, to keep his rights, and his commandments, and his judgments, you shall live and be many; and the Lord your God will bless you in all the land into which you are going to enter, to inherit it.
 
@@ -44,7 +44,7 @@
 
 ## Textual & Philological Apparatus
 
-- **30:3** "The Lord will **heal your sins**", with the LXX; the Syriac has "will turn back your captivity". Zohrab [2033]: others, "where the Lord **scattered** you", with both.
+- **30:3** "The Lord will **heal your sins**", with the LXX; the Syriac has "will turn back your captivity". Zohrab [2033]: others, "where the Lord **scattered** you", with both. The other copies are followed in the text; the base manuscript has "shall scatter you".
 - **30:4** "From the ends of the **earth**": the LXX and the Syriac have "of heaven".
 - **30:6** "Will **wrap round** your heart" (*պարուրեսցէ*): the LXX has "will cleanse round", the Syriac "will circumcise". The Armenian keeps the "round" of the Greek verb. "**You and your offspring**": Rahlfs and the Syriac have only "you".
 - **30:9** "Will **increase** you": Rahlfs has "will take great care of you", the Syriac "will make you abound".

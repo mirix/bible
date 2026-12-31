@@ -2,18 +2,18 @@
 
 ## Translation
 
-**1:1** And these are the words of the letter that Baruch wrote, son of Nerea, son of Maasa, son of Sedekia, son of Asada, son of K'eghkea, in Babylon,
+**1:1** And these are the words of the letter that Baruch wrote, son of Nerea, son of Maasa, son of Zedekiah, son of Asada, son of K'eghkea, in Babylon,
 **1:2** in the fifth year, on the seventh day of the month, at the time when the Chaldeans took Jerusalem and burned it with fire.
-**1:3** And Baruch read the words of this letter in the ears of Yek'onia son of Yovakim, king of Judah, and in the ears of all the people who came to the book,
+**1:3** And Baruch read the words of this letter in the ears of Jeconiah son of Jehoiakim, king of Judah, and in the ears of all the people who came to the book,
 **1:4** and in the ears of the mighty, and of the sons of the kings, and in the ears of the elders, and in the ears of all the people, from small to great, of all who were dwelling in Babylon, by the river Sud.
 **1:5** And they wept and fasted, and stood in prayer before the Lord.
 **1:6** And they gathered silver, each according to his means,
-**1:7** and sent it to Jerusalem to Yovakim son of K'eghkea, son of Sałovm the priest, and to the other priests found with him in Jerusalem,
-**1:8** when he received the vessels of the house of the Lord that had gone out from the temple, to bring them back to the land of Judah, on the tenth of the month Siwan: the silver vessels that Sedekia had made, son of Yovsia, king of Judah,
-**1:9** after Nabuk'odonosor, king of the Babylonians, had led captive Yek'onia and the commanders and the keepers of prisoners and the mighty and the people of the land from Jerusalem, and had taken them to Babylon.
+**1:7** and sent it to Jerusalem to Joakim son of K'eghkea, son of Shallum the priest, and to the other priests found with him in Jerusalem,
+**1:8** when he received the vessels of the house of the Lord that had gone out from the temple, to bring them back to the land of Judah, on the tenth of the month Sivan: the silver vessels that Zedekiah had made, son of Josiah, king of Judah,
+**1:9** after Nebuchadnezzar, king of the Babylonians, had led captive Jeconiah and the commanders and the keepers of prisoners and the mighty and the people of the land from Jerusalem, and had taken them to Babylon.
 **1:10** And they said: Behold, we have sent you silver; and with that silver buy whole burnt offerings, and offerings for sins, and frankincense; and make *manna*, and offer them up on the altar of the Lord our God.
-**1:11** And make prayers for the life of Nabuk'odonosor, king of the Babylonians, and for the life of Bałtasar his son, that their days may be as the days of heaven upon the earth.
-**1:12** And the Lord shall give us strength, and shall make our eyes light; and we shall live under the shadow of Nabuk'odonosor, king of the Babylonians, and under the shadow of Bałtasar his son; and we shall serve them many days, and find grace before them.
+**1:11** And make prayers for the life of Nebuchadnezzar, king of the Babylonians, and for the life of Baltasar his son, that their days may be as the days of heaven upon the earth.
+**1:12** And the Lord shall give us strength, and shall make our eyes light; and we shall live under the shadow of Nebuchadnezzar, king of the Babylonians, and under the shadow of Baltasar his son; and we shall serve them many days, and find grace before them.
 **1:13** Make prayers for us also to the Lord our God; for we have sinned against the Lord our God, and the wrath of the Lord and his anger have not turned from us until this day.
 **1:14** And you shall read this letter that we have sent to you, to be placed in the house of the Lord, on the days of the feast and on the days of the season.
 **1:15** And you shall say: To the Lord our God belongs righteousness; and to us, shame of faces, as in these days, to the man of Judah and to the inhabitants of Jerusalem,
@@ -31,7 +31,7 @@
 - **1:4** "*Sud*": as the Greek; the Syriac "Ṣur". [11809] The base manuscript: "by the river *Sug*"; and in some a small difference of form.
 - **1:5** [11810] Oskan: "who *heard* and wept".
 - **1:7** "To the *other* priests": the Greek and the Syriac "to the priests and to all the people".
-- **1:8** "*Siwan*": as the Greek. [11811] Some: "*Nisan*", as the Syriac; and a small difference of form. "Son of Yovsia, *king* of Judah": the Armenian ties "king" to Yovsia, with the Lucianic copies; Rahlfs ties it to Sedekia.
+- **1:8** "*Siwan*": as the Greek. [11811] Some: "*Nisan*", as the Syriac; and a small difference of form. "Son of Josiah, *king* of Judah": the Armenian ties "king" to Josiah, with the Lucianic copies; Rahlfs ties it to Zedekiah.
 - **1:9** "The *keepers of prisoners*": the Greek "the prisoners"; the same word as at Jeremiah 24:1. "Took *them*": as the Syriac; the Greek "him".
 - **1:10** "*Manna*": the Greek *manna*, for the Hebrew *minḥah*, the meal offering; the Syriac "an offering". [11812] Some: a small difference of form.
 - **1:11** *Bałtasar* is Belshazzar.

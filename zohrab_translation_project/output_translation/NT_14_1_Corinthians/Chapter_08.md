@@ -2,7 +2,7 @@
 
 ## Translation
 
-**8:1** But about the sacrifices of the idols, we know that you all have knowledge. Knowledge makes proud, but love builds.
+**8:1** But about the sacrifices of the idols, we know that we all have knowledge. Knowledge makes proud, but love builds.
 **8:2** If anyone wishes to know anything, he has not yet known as it is right to know.
 **8:3** But he who loves God, he is known by him.
 **8:4** But about the foods that are sacrificed, we know that idols are nothing in the world; for there is no one who is God, except the one.
@@ -16,7 +16,7 @@
 **8:12** And he who so transgresses against the brothers, and provokes the scruple of mind of the weak, sins against Christ.
 **8:13** Therefore if food makes my brother stumble, I will not eat meat for ever, that I may not make my brother stumble.
 ## Textual & Philological Apparatus
-- **8:1** Chapter 5 of the old list. "*You* all have": the Greek and the Peshitta have "we all have", and so many copies. [3757] gives also a small difference.
+- **8:1** Chapter 5 of the old list. "*You* all have": the Greek and the Peshitta have "we all have", and so many copies. [3757] gives also a small difference. Many copies are followed; the base manuscript has "you all have".
 - **8:2** "*Wishes* to know": the Greek and the Peshitta have "thinks that he knows"; see 3:18. [3758] is a small difference.
 - **8:3** "*Known*" (*tełekacʻeal*): the word can also mean "informed". One copy: "informed *of everything*". [3759]
 - **8:4** "The foods that are *sacrificed*": the Greek and the Peshitta have "the eating of the sacrifices of idols". "No one who is God": with SBLGNT; the later Greek text and the Peshitta have "no *other* God". [3760] gives small differences.

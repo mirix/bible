@@ -4,11 +4,11 @@
 
 **9:1** Hear, Israel: today you cross the Jordan, to go in, to inherit nations very great and mightier than you, and cities very great, and walled up to heaven;
 
-**9:2** a people great and many and huge of body, the sons of Enak, whom you yourself know; and you have heard, Who shall stand against the sons of Enak?
+**9:2** a people great and many and huge of body, the sons of Enak, whom you yourself know; and you have heard: Who shall stand against the sons of Enak?
 
 **9:3** And you shall know today that the Lord your God himself will go before you, who is a consuming fire. He shall destroy them, and he shall overthrow them before your face; and he shall destroy them and make them perish quickly, as the Lord also said to you.
 
-**9:4** Do not say in your heart, when the Lord your God consumes them from before you, Because of my righteousness the Lord led me to inherit this good land; for not because of your righteousness, but because of the impiety of those nations will the Lord your God destroy them from before you.
+**9:4** Do not say in your heart, when the Lord your God consumes them from before you: Because of my righteousness the Lord led me to inherit this good land; for not because of your righteousness, but because of the impiety of those nations will the Lord your God destroy them from before you.
 
 **9:5** For not because of your righteousness, and not because of the blamelessness of your heart, do you enter to inherit their land; but because of the lawlessness of those nations the Lord your God will destroy them from before your face; and that he may establish the covenant that the Lord swore to our fathers, to Abraham and Isaac and Jacob.
 
@@ -24,9 +24,9 @@
 
 **9:11** And it came to pass after forty days and forty nights, the Lord gave me the two tables of stone, the tables of the covenant;
 
-**9:12** and the Lord says to me, Rise, go down quickly from here; for your people, whom you brought out of the land of the Egyptians, has acted lawlessly; they have at once passed off the way that you commanded them, and have made for themselves a molten thing.
+**9:12** and the Lord says to me: Rise, go down quickly from here; for your people, whom you brought out of the land of the Egyptians, has acted lawlessly; they have at once passed off the way that you commanded them, and have made for themselves a molten thing.
 
-**9:13** And the Lord says to me, I have spoken with you once and twice, and say, I have seen this people, and behold, it is a stiff-necked people.
+**9:13** And the Lord says to me: I have spoken with you once and twice, and say: I have seen this people, and behold, it is a stiff-necked people.
 
 **9:14** Let me destroy them, and I will wipe out their name from under heaven; and I will make you into a nation great and mighty and many, more than that one.
 
@@ -46,17 +46,17 @@
 
 **9:22** And at the Burnings, and at the Temptation, and at the Graves of desire, you angered the Lord your God.
 
-**9:23** And when the Lord sent you from Kades Barnea, he says, Go up, inherit the land that I am going to give you; you disobeyed the word of the Lord your God, and did not believe him, and did not hear the voice of the Lord.
+**9:23** And when the Lord sent you from Kadesh Barnea, he says: Go up, inherit the land that I am going to give you; you disobeyed the word of the Lord your God, and did not believe him, and did not hear the voice of the Lord.
 
 **9:24** For you were disobedient toward the Lord from the day on which he was made known to you.
 
 **9:25** And I entreated before the Lord the forty days and the forty nights that I entreated; for the Lord had said that he would destroy you.
 
-**9:26** And I stood in prayer to the Lord, and say, Lord, Lord, king of the gods, do not destroy your people and your portion, whom you redeemed with your great power, whom you brought out of Egypt with your great power, and with a strong hand, and with a high arm.
+**9:26** And I stood in prayer to the Lord, and say: Lord, Lord, king of the gods, do not destroy your people and your portion, whom you redeemed with your great power, whom you brought out of Egypt with your great power, and with a strong hand, and with a high arm.
 
 **9:27** Remember Abraham and Isaac and Jacob, your servants, to whom you swore by yourself; do not look at the hardness of this people, and at their impieties, and at their sins.
 
-**9:28** Lest the dwellers of the land out of which you brought us speak, and say, Because the Lord was not able to bring them into the land that he promised them, and because the Lord hated them, he brought them out, to cut them down in the desert.
+**9:28** Lest the dwellers of the land out of which you brought us speak, and say: Because the Lord was not able to bring them into the land that he promised them, and because the Lord hated them, he brought them out, to cut them down in the desert.
 
 **9:29** And these are your people and your inheritance, whom you brought out of the land of the Egyptians with your great power, and with a high arm.
 
@@ -69,7 +69,7 @@
 - **9:12** "**At once**" (*անդրէն*): Zohrab [1769], others, "**already**" (*արդէն*). The LXX and the Syriac have "quickly".
 - **9:28** Zohrab [1778]: some, "because the Lord was **not willing**" (*չկամելոյ* for *չկարելոյ*). "**Promised**": the LXX and the Syriac have "spoke".
 - **9:26** "Lord, Lord, **king of the gods**", with the LXX; the Syriac has "Lord God". Zohrab [1776]: some, "Lord **God**, king of the gods". "To **the Lord**", with the Syriac; Rahlfs has "to God". "Out of **Egypt**", with the Syriac; Rahlfs has "out of the land of Egypt".
-- **9:23** "**From** Kades Barnea": the Armenian can also be read "to"; the LXX and the Syriac have "from". "The voice **of the Lord**": the LXX and the Syriac have "his voice".
+- **9:23** "**From** Kadesh Barnea": the Armenian can also be read "to"; the LXX and the Syriac have "from". "The voice **of the Lord**": the LXX and the Syriac have "his voice".
 - **9:11** Zohrab [1768]: others lack the word *awur*, "day", in "**after forty days**". **9:22** [1773]: some, "**our** God". **9:4** [1765]: some, "the Lord **God** led me".
 - **9:1** Zohrab [1764]; **9:5** [1766]; **9:9** [1767]; **9:14** [1770]; **9:15** [1771]; **9:19** [1772] (some, "**and** at that time", with the LXX and the Syriac); **9:23** [1774]; **9:24** [1775]; **9:27** [1777]: differences of form.
 - **Scan:** printed pp. 116–117 read against the digital text. No difference that affects the translation.

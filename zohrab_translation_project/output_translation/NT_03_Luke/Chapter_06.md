@@ -2,7 +2,7 @@
 
 ## Translation
 
-**6:1** And it came to pass on a sabbath[, the second after the first,] that he was passing through the grainfields; and his disciples plucked ears, rubbed them in their palms, and ate.
+**6:1** And it came to pass on a sabbath, the second after the first, that he was passing through the grainfields; and his disciples plucked ears, rubbed them in their palms, and ate.
 **6:2** And some of the Pharisees say to them: What are you doing, which is not lawful on the sabbath?
 **6:3** Jesus answered them, and says: Have you not read what David did, when he himself was hungry, and those who were with him?
 **6:4** How he went into the house of God, and ate the bread of the setting forth, and gave to those who were with him; which it was not lawful to eat, but only for the high priests.
@@ -11,14 +11,14 @@
 **6:7** And the scribes and Pharisees watched him, whether he would heal on the sabbath, that they might find an evil thing to say of him.
 **6:8** And he knew their reasonings. He says to the man whose hand was withered: Rise, come into the midst. And he rose, and stood.
 **6:9** Jesus says to them: I will ask you something: What is right on the sabbath, to do some good, or to do evil; to save a soul alive, or to destroy it?
-**6:10** And he looked round on them all with anger, and says to him: Stretch out your hand. And he stretched it out, and his hand was made firm [like the other].
+**6:10** And he looked round on them all with anger, and says to him: Stretch out your hand. And he stretched it out, and his hand was made firm like the other.
 **6:11** They were filled with madness, and spoke with one another, what they should do to Jesus.
 **6:12** And it came to pass in those days that he went out to the mountain to stand in prayer; and he passed the whole night in the prayer of God.
 **6:13** And when it was morning, he called his disciples, and chose twelve of them, whom he also named apostles:
 **6:14** Simon, whom he also named Peter, and Andrew his brother, and James, and John, and Philip, and Bartholomew,
 **6:15** and Matthew, and Thomas, and James of Alphaeus, and Simon who was called the Zealous,
 **6:16** and Judas of James, and Judas Iscariot, who became the betrayer.
-**6:17** And he went down together with them to a level place; and there was a gathering of his disciples, and a very great multitude of the people from all Judaea, and from Jerusalem, and from the other side, and from the seacoast of Tyre and Sidon,
+**6:17** And he went down together with them to a level place; and there was a gathering of his disciples, and a very great multitude of the people from all Judea, and from Jerusalem, and from the other side, and from the seacoast of Tyre and Sidon,
 **6:18** who came to hear him, and to be healed of their sickness; and those who were distressed by unclean spirits were healed.
 **6:19** And all the people sought to come near to him; for much power went out from him, and healed them all.
 **6:20** And he lifted up his eyes upon his disciples, and says: Happy are you, the poor in spirit, for yours is the kingdom of God.
@@ -49,7 +49,7 @@
 **6:45** A good man from the good treasures of his heart pours out good; and an evil man from the evil pours out evil. For from the overflow of the heart his mouth speaks.
 **6:46** Why do you call me: Lord, Lord, and do not do what I say?
 **6:47** Everyone who comes to me, and hears my words, and does them, I will show you whom he is like.
-**6:48** He is like a man building a house, who dug, and went deep, and laid the foundation upon the rock. When floods arose, the river beat upon the house, and could not shake it; [for its foundation was set firm upon the rock].
+**6:48** He is like a man building a house, who dug, and went deep, and laid the foundation upon the rock. When floods arose, the river beat upon the house, and could not shake it; for its foundation was set firm upon the rock.
 **6:49** But he who hears my words, and does not do them, is like a man building a house upon the earth, without a foundation; upon which the river beat, and at once it fell; and the ruin of that house was great.
 
 ## Textual & Philological Apparatus

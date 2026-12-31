@@ -22,7 +22,7 @@
 
 **6:10** And he built the bonds of the whole house, of five cubits its height, and he covered the bonds with cedar.
 
-**6:11** And the word of the Lord came to Solomon, and says,
+**6:11** And the word of the Lord came to Solomon, and says:
 
 **6:12** This house that you are building: if you go by my commands, and do my judgments, and keep all my commandments, to walk in them, I will establish my word with you, which I spoke with David your father;
 
@@ -76,7 +76,7 @@
 
 **6:37** In the fourth year he laid the foundation of the house of the Lord, in the month of Ziu,
 
-**6:38** in the second month; and in the eleventh year, in the month, in Bul, that is the seventh month, the house was completed according to its every word, and according to its whole order; and he built it in seven years.
+**6:38** in the second month; and in the eleventh year, in the month, in Bul, that is the eighth month, the house was completed according to its every word, and according to its whole order; and he built it in seven years.
 
 ## Textual & Philological Apparatus
 
@@ -96,6 +96,7 @@
 - **6:10** "Bonds": *kozak*, for the Greek *endesmoi*, "bindings". The building term is obscure in every language; the Hebrew means side-buildings.
 - **6:23** "Of ten cubits the greatness of **the one**, by weight": "of the one" is Armenian only. "By weight" renders a Greek word for "measured out".
 - **6:31–35** "Juniper", "pine": as in the Greek; the Hebrew has oil-wood and cypress.
+- **6:38** Some copies are followed in the text; the base manuscript has "the seventh month".
 - *Dabir* is the Hebrew name of the inmost room, left untranslated in the Greek and in the Armenian. The Syriac has "place of atonement" and "holy place".
 - **Zohrab's other notes.** 6:6 some "of six cubits" [3485]. 6:8 others "the door of the side-chamber… by a round way" [3486]. 6:9 some *pahan* [3487]. 6:12 some "and do my commands"; Oskan "to go in them, I will establish my words" [3488]. 6:18 some "and the vaults" [3489]. 6:20 others "and twenty cubits in width"; some "in its height" [3490]. 6:24 some a different pronoun [3491]. 6:29 some a different spelling, "and on the outer parts" [3492]. 6:30 some "the floors" [3493]. 6:31, 6:33 some a different spelling [3494, 3495]. 6:35 others "with gold going down" [3496]. 6:36 some "of three cubits" [3497]. 6:37 Oskan "the foundation was laid" [3498]. 6:38 some "and in the second month, in the eleventh year" [3499].
 - **Scan:** printed pp. 214–215 read against the digital text. No difference; the asterisk at 6:5 is on the page. Section letter 17 stands at 6:11.

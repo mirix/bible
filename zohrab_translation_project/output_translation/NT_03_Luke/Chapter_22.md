@@ -15,7 +15,7 @@
 **22:11** and say to the householder of the house: The Teacher says to you: Where is my lodging, in which I may eat the passover together with my disciples?
 **22:12** And he will show you a large upper room, adorned; and there prepare.
 **22:13** And they went, and found it as he had told them; and they prepared the passover.
-**22:14** And when the hour came, he reclined, and the [twelve] apostles with him.
+**22:14** And when the hour came, he reclined, and the twelve apostles with him.
 **22:15** And he says to them: With longing I have longed to eat this passover with you before I suffer.
 **22:16** But I say to you, that I shall no longer eat of it, until it is fulfilled in the kingdom of God.
 **22:17** And he received a cup, gave thanks, and says: Take this, and divide it among you.
@@ -46,7 +46,7 @@
 **22:42** and said: Father, if you will, make this cup pass from me; but not my will, but yours be done.
 **22:43** And there appeared to him an angel from heaven, and strengthened him. And he was in agony, and stood in prayer still more earnestly.
 **22:44** And sweat flowed from him like drops of blood, poured out bead by bead on the ground.
-**22:45** And he rose from prayer, came to the disciples, found them asleep from grief,
+**22:45** And he rose from prayer, came to the disciples and found them asleep from grief,
 **22:46** and says to them: Why do you sleep? Rise, stand in prayer, that you may not enter into temptation.
 **22:47** And while he was speaking, behold, a crowd; and he who was called Judas, one of the twelve, was leading them. When he drew near to Jesus, he kissed him; for he had given them that sign: The one whom I kiss, it is he; seize him.
 **22:48** Jesus says to him: Judas, do you betray the Son of God with a kiss?
@@ -65,7 +65,7 @@
 **22:61** The Lord turned, and looked at Peter. And Peter remembered the word of the Lord, which he had said to him: Before the cock crows, you will deny three times that you know me.
 **22:62** And he went outside, and wept bitterly.
 **22:63** And the men who were guarding him mocked him, and struck him;
-**22:64** they covered his face, [and tormented him,] and asked him, and said: Prophesy, who is it that struck you?
+**22:64** they covered his face, and tormented him, and asked him, and said: Prophesy, who is it that struck you?
 **22:65** And they spoke many other things against him, blaspheming.
 **22:66** And when it was day, the council of elders of the people was gathered, high priests and scribes; and they led him out, brought him to their assembly, and say: If you are the Christ, tell us.
 **22:67** He says to them: If I tell you, still you do not believe;

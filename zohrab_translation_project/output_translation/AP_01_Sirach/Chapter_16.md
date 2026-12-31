@@ -13,8 +13,8 @@
 **16:12** for from him are righteousness and mercy. He is able to atone,
 **16:13** and to repay with manifold rebukes.
 **16:15** Everyone who is merciful shall find mercy, for he who repays shall judge righteously according to works. The Lord hardened the heart of Pharaoh, that his works might appear under the heavens. Child, his mercy is manifest to all his creatures, so that he divided the light and the darkness among men.
-**16:16** Do not say: "I shall hide from the Lord; and who from on high shall remember me?
-**16:17** Or what is my self among so many creatures?"
+**16:16** Do not say: I shall hide from the Lord; and who from on high shall remember me?
+**16:17** Or what is my self among so many creatures?
 **16:18** Know this, that the heavens, and the heavens of heavens, and all the earth with the establishing of the depths,
 **16:19** together at his looking tremble and move. For many are his works by his will alone, which are in secret with great wonders; so that the blessing also is wonderfully blessed from himself, for by our lowly blessing he is neither lacking nor filled.
 **16:24** Child, hear me, and receive my instruction;

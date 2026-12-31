@@ -2,7 +2,7 @@
 
 ## Translation
 
-**6:1** And he went out from there, came to his own country; and his disciples went after him.
+**6:1** And he went out from there and came to his own country; and his disciples went after him.
 **6:2** And it came to pass on the sabbath, he began to teach in the gathering. And many, when they heard, marvelled at his teaching, and said: From where has this man these things, or what is the wisdom that is given to him, that such mighty works are done by his hands?
 **6:3** Is not this the carpenter's child, and the son of Mary, the brother of James and of Joses and of Judas and of Simon? And are not his sisters here with us? And they stumbled in him.
 **6:4** And Jesus says to them: There is no prophet without honour, except in his own country, and among his kindred, and in his own house.
@@ -17,7 +17,7 @@
 **6:13** And they cast out many demons, and anointed many sick with oil, and healed them.
 **6:14** And King Herod heard, for his name had become known; and he said: John the baptizer has risen from the dead, and for this the mighty works are done through him.
 **6:15** Others said: It is Elijah. And others: He is a prophet, or, like one of the prophets.
-**6:16** When Herod heard it, he says: John, whose head I cut off, this is [he]; he has risen [from the dead].
+**6:16** When Herod heard it, he says: John, whose head I cut off, this is he; he has risen from the dead.
 **6:17** For Herod himself had sent, seized John, and bound him, and put him in prison, because of Herodias the wife of Philip his brother, for he had made her his wife.
 **6:18** For John said to Herod: It is not lawful for you to have your brother's wife.
 **6:19** And Herodias held a grudge against him, and wished to kill him, and was not able.
@@ -25,11 +25,11 @@
 **6:21** When there was a day of leisure, when Herod made a supper on the day of his birth for his nobles and for the captains of thousands and for the great men of the Galileans,
 **6:22** and when the daughter of Herodias came in and danced, she pleased Herod and those who were reclining with him. The king says to the girl: Ask of me whatever you will, and I will give it to you.
 **6:23** And he swore to her many times: Whatever you ask of me, I will give you, up to half of my kingdom.
-**6:24** She went out, says to her mother: What shall I ask? And she says: The head of John the baptizer.
-**6:25** And she came in again in haste to the king, says: I will that you give me now, at once, upon a dish, the head of John the baptizer.
+**6:24** She went out and says to her mother: What shall I ask? And she says: The head of John the baptizer.
+**6:25** And she came in again in haste to the king and says: I will that you give me now, at once, upon a dish, the head of John the baptizer.
 **6:26** And the king was very sorrowful, but because of the oaths and the guests he would not slight her.
 **6:27** And the king at once sent an executioner, and commanded him to bring his head. And he went, beheaded him in the prison,
-**6:28** and brought his head on a dish, and gave it to the girl; and the girl carried it, gave it to her mother.
+**6:28** and brought his head on a dish, and gave it to the girl; and the girl carried it and gave it to her mother.
 **6:29** When his disciples heard it, they came, took up the body, and laid it in a tomb.
 **6:30** The apostles gathered to Jesus, and told him everything, what they had done and what they had taught.
 **6:31** And Jesus says to them: Come, you by yourselves, to a desert place, and rest a little. For there were many who went and came, and they had no time even to eat bread.
@@ -37,7 +37,7 @@
 **6:33** And they saw them going, and many knew it; and on foot, from all the cities, they ran there together, and came near to them.
 **6:34** And he went out, saw a great crowd, and had compassion on them, for they were like sheep that have no shepherd; and he began to teach them greatly.
 **6:35** And when many hours had passed, the disciples came near, and said: This place is desert; while there is still day,
-**6:36** send the crowds away, that they may go into the fields and into the villages round about, and buy for themselves what they may eat; [for here they have nothing to eat].
+**6:36** send the crowds away, that they may go into the fields and into the villages round about, and buy for themselves what they may eat; for here they have nothing to eat.
 **6:37** He answered, and says to them: You give them to eat. They say to him: Shall we go and buy bread for two hundred dahekans, and give them to eat?
 **6:38** He says to them: How many loaves have you? Go, see. When they knew, they say to him: Five, and two fishes.
 **6:39** And he commanded them to make them recline company by company upon the green grass.
@@ -47,16 +47,16 @@
 **6:43** and they took up the fragments, twelve baskets full, and of the fishes.
 **6:44** And those who ate were about five thousand men.
 **6:45** And at once he pressed the disciples to go into the boat, and to go before him to the other side, to Bethsaida, while he himself should send the crowds away.
-**6:46** And he took leave of them, went up into the mountain to be at prayer.
+**6:46** And he took leave of them and went up into the mountain to be at prayer.
 **6:47** And when it was evening, the boat was in the midst of the sea, and he himself on the land.
 **6:48** And he saw them tossed by the wind as they rowed, for the wind was against them. And in the fourth watch of the night he comes to them, walking upon the sea; and he wished to pass by them.
 **6:49** When they saw that he was walking upon the sea, they thought that it was some apparition, and cried aloud.
 **6:50** For they all saw him, and were troubled. And he at once spoke with them, and says: Take courage, it is I; do not be afraid.
-**6:51** And he went up into the boat to them, and the wind ceased. And they were still more amazed in their minds, [and marvelled greatly;]
+**6:51** And he went up into the boat to them, and the wind ceased. And they were still more amazed in their minds, and marvelled greatly;
 **6:52** for even over the bread they had not understood, because their heart was numbed.
 **6:53** And when they had passed to the other side, they came to the land of Gennesaret.
 **6:54** And when they went out of the boat, straightway the men of that place knew him;
-**6:55** and they ran here and there through all the region, began to bring the sick on beds, wherever they heard that he was.
+**6:55** and they ran here and there through all the region and began to bring the sick on beds, wherever they heard that he was.
 **6:56** And wherever he entered, into villages, or into cities, or into fields, they laid the sick in the squares, and begged him that they might touch at least the fringe of his garments; and as many as touched were saved.
 
 ## Textual & Philological Apparatus

@@ -7,7 +7,7 @@
 **9:3** Jesus answered: It is not this man's fault, nor his father's and mother's; but that the works of God may be made known in him.
 **9:4** And I must do the works of him who sent me, while it is day. Night comes, when no one can work.
 **9:5** While I am in the world, I am the light of the world.
-**9:6** When he said this, he spat on the ground, and made clay of the spittle, and smeared the clay on the eyes [of the blind man];
+**9:6** When he said this, he spat on the ground, and made clay of the spittle, and smeared the clay on the eyes of the blind man;
 **9:7** and he says to him: Go, wash in the pool of Siloam – which is translated: Sent. He went, washed, came, and could see.
 **9:8** Now the neighbours, and those who had seen him before, that he was a beggar, said: Was not this the one who sat and begged? Some said: It is he.
 **9:9** Others said: No, but he is like him. And he himself said: I am he.
@@ -27,7 +27,7 @@
 **9:23** For this reason his parents said: He himself has come of age; ask him.
 **9:24** Again, a second time, they called the man who had been blind, and say to him: Give glory to God. We know that that man is a sinner.
 **9:25** And he says: Whether he is a sinner, I do not know; but this I know, that I was blind, and now I see.
-**9:26** [Again] they say to him: What did he do to you? How did he open your eyes?
+**9:26** Again they say to him: What did he do to you? How did he open your eyes?
 **9:27** He answered them: I have now told you, and you did not listen. Why do you want to hear another time? Do you too want to become his disciples?
 **9:28** They reviled him, and said: You be his disciple! We are Moses' disciples.
 **9:29** We know that God spoke with Moses; this man – we do not know from where he is.
@@ -36,11 +36,11 @@
 **9:32** From of old no one has heard that anyone opened the eyes of a blind man, one born blind from birth.
 **9:33** If that man were not from God, he could do nothing.
 **9:34** They answered, and say to him: You were born altogether in sins, and do you become our teacher? And they put him outside.
-**9:35** Jesus heard that they had put him outside; and when he found him, he says to him: Do you believe in the Son of [God]?
+**9:35** Jesus heard that they had put him outside; and when he found him, he says to him: Do you believe in the Son of God?
 **9:36** He answered, and says: Lord, who is he, that I may believe in him?
 **9:37** Jesus says to him: You have seen him, and he who speaks with you, he it is.
 **9:38** And he says: I believe, Lord. And he bowed down to him.
-**9:39** And Jesus says: For judgements I came into this world, that those who do not see may see, and those who see may become blind.
+**9:39** And Jesus says: For judgments I came into this world, that those who do not see may see, and those who see may become blind.
 **9:40** Some of the Pharisees who were with him heard, and say to him: Are we too blind?
 **9:41** Jesus says to them: If you were blind, you would have no sin; but now you say: We see; and your sins are set fast in you.
 
@@ -71,7 +71,7 @@
 - **9:35** "Son of *God*": the Armenian (*Ordi Astucoy*) goes with the later Greek text and the Peshitta. SBLGNT and the Old Syriac have "Son of *Man*". This is a clear place where the Armenian has the later reading (*Arm2*), and Zohrab has no note.
 - **9:36** "Lord, who is he": the order is as in the Old Syriac only in part ("Who is he, my Lord").
 - **9:37** "You have seen him": the Greek has "*both* have you seen him, *and* …"; the Armenian keeps the "and" (*ew*).
-- **9:39** "For judgement*s*": the Greek has "for judgement"; the Syriac has "for the judgement of this world I came". Some: "for judgement", as in the Greek. [1812]
+- **9:39** "For judgment*s*": the Greek has "for judgment"; the Syriac has "for the judgment of this world I came". Some: "for judgment", as in the Greek. [1812]
 - **9:40** [1813] is a small difference.
 - **9:41** "*And* your sins are set fast in you": the Greek has "your sin stays". The plural is also in the Old Syriac ("your sins stand"). Probably *Arm1*. The base manuscript had a slip of one letter in the word "blind"; some have a small difference in "sin". [1814]
 - **Scan:** pp. 713–714 read. The digital text agrees with the pages.

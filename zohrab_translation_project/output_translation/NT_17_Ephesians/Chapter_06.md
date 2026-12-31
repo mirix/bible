@@ -23,7 +23,7 @@
 **6:19** and for me, that a word may be given to me at the opening of my mouth, to show with boldness the mystery of the good news;
 **6:20** for which I am an envoy in these bonds; that by the same I may be bold, as I ought to speak.
 **6:21** But that you too may know about me, what I do, Tychicus, the beloved brother and faithful servant in the Lord, will show you everything;
-**6:22** whom I sent to you for this very thing, that you may know about us, and be comforted.
+**6:22** whom I sent to you for this very thing, that you may know about us, and that he may comfort your hearts.
 **6:23** Peace to the brothers, and love with the faith, from God the Father, and from the Lord Jesus Christ.
 **6:24** Graces to all who love our Lord Jesus Christ with incorruption.
 
@@ -48,7 +48,7 @@
 - **6:19** [4397] is a small difference.
 - **6:20** [4398] is a small difference of the order.
 - **6:21** Some spell the name Tikʻikos. [4399] gives also a small difference.
-- **6:22** "And *be comforted*": others: "and he may *comfort your hearts*", as the Greek and the Peshitta. [4400]
+- **6:22** "And *be comforted*": others: "and he may *comfort your hearts*", as the Greek and the Peshitta. [4400] The other copies are followed; the base manuscript has "and be comforted".
 - **6:23** [4401] is a small difference.
 - **6:24** "Amen" at the end is in the later Greek text, the Peshitta and some Armenian copies; SBLGNT and Zohrab's text lack it. [4402]
 - **Scan:** pp. 799–800 read. The digital text agrees with the pages.

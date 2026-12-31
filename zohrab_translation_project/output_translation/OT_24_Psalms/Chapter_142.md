@@ -2,7 +2,7 @@
 
 ## Translation
 
-**142:1** *Psalm to David, at the time when Abisolom his son persecuted him. 142.* Lord, hear my prayers; give ear to my requests in your truth. Hear in your righteousness,
+**142:1** *Psalm to David, at the time when Absalom his son persecuted him. 142.* Lord, hear my prayers; give ear to my requests in your truth. Hear in your righteousness,
 
 **142:2** and do not come in as an accuser with your servant, for no flesh is justified before you.
 
@@ -30,7 +30,7 @@
 
 ## Textual & Philological Apparatus
 
-- **142:1** Some [7724]: "*was persecuting* him" and "hear *me*". "Abisolom": so spelled here. The son's name is not in Rahlfs' text.
+- **142:1** Some [7724]: "*was persecuting* him" and "hear *me*". "Absalom": so spelled here. The son's name is not in Rahlfs' text.
 - **142:2** Some [7725]: "do not enter *into judgment* with your servant … no *living one*", as the Greek and the Syriac. "As an accuser" (*osokh*, an opponent at law) and "flesh" are only in the Armenian.
 - **142:4** Some [7726]: "*and* he made me sit".
 - **142:5** Some [7727]: "I *thought* on all your works".

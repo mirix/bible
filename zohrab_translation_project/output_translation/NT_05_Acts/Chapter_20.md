@@ -20,13 +20,13 @@
 **20:16** For Paul had set in his mind to sail past Ephesus, that there might be no time for him to delay in Asia; for he hurried, if there should be any means for him, to go to Jerusalem for the day of Pentecost.
 **20:17** And from Miletus he sent to Ephesus, and called the elders of the assembly.
 **20:18** And when they came to him, he says to them: You yourselves know, from the first day that I came to Asia, how I was with you all the time,
-**20:19** serving the Lord with all lowliness, and with [many] tears, and trials that met me from the plots of the Jews;
+**20:19** serving the Lord with all lowliness, and with many tears, and trials that met me from the plots of the Jews;
 **20:20** how I shunned nothing of what was useful, not to tell it to you, and to teach you, in public and from house to house;
 **20:21** bearing witness to Jews and heathen of repentance toward God, and of faith in our Lord Jesus Christ.
-**20:22** And now, look, bound in the spirit, I go to Jerusalem; and what is to pass over me there, I do not know;
+**20:22** And now, behold, bound in the spirit, I go to Jerusalem; and what is to pass over me there, I do not know;
 **20:23** only that the Holy Spirit bears witness to me in every city, and says that bonds and distresses wait for you.
-**20:24** But I count myself in nothing precious, so as to complete my course [with joy], and the service that I received from the Lord Jesus Christ, to be a witness of the good news of the grace of God.
-**20:25** And now, look, I know that you shall see my face no more, all you among whom I went about preaching the kingdom [of God].
+**20:24** But I count myself in nothing precious, so as to complete my course with joy, and the service that I received from the Lord Jesus Christ, to be a witness of the good news of the grace of God.
+**20:25** And now, behold, I know that you shall see my face no more, all you among whom I went about preaching the kingdom.
 **20:26** Therefore I also bear you witness this day, that I am clean of the blood of all.
 **20:27** For I did not shrink from telling you all the will of God.
 **20:28** Take care for yourselves, and for all the flock, in which the Holy Spirit has set you as overseers, to shepherd the people of the Lord, whom he saved with his own blood.
@@ -63,7 +63,7 @@
 - **20:22** [2655] gives small differences.
 - **20:23** "Wait for *you*" (one person): so the Peshitta ("are prepared for you"); the Greek has "wait for me". Probably *Arm1*. [2656] gives small differences.
 - **20:24** "*With joy*": in the later Greek text; SBLGNT and the Peshitta lack it. "Jesus *Christ*": SBLGNT, the later Greek text and the Peshitta have "Jesus". Some have only "from the Lord *Jesus*". [2657] gives also small differences.
-- **20:25** "*Of God*": in the later Greek text; SBLGNT and the Peshitta have "the kingdom", and so some copies. [2658]
+- **20:25** "*Of God*": in the later Greek text; SBLGNT and the Peshitta have "the kingdom", and so some copies. [2658] Some copies are followed; the base manuscript has "of God".
 - **20:26** [2659] gives small differences; some "of the blood of you all".
 - **20:27** [2660] is a small difference.
 - **20:28** "The *people of the Lord*": SBLGNT and the Peshitta have "the assembly of God", the later Greek text "the assembly of the Lord and God". "Of the Lord" is also the reading of a number of old Greek copies, among them the codices A, C and D, and is not a late one. "People" (*žołovurd*) is the Armenian word for a gathering, and could stand for "assembly" in its old sense. "*Saved*": literally "made to live"; the Greek and the Peshitta have "acquired". "Overseers": *tesučʻs*, those who look to; the Peshitta keeps the Greek word. [2661] is a small difference.

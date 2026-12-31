@@ -13,7 +13,7 @@
 **8:9** His disciples asked him what the parable was.
 **8:10** And he says: To you it is given to know the mysteries of the kingdom of God, but to the others in parables; that they may see, and not see, and hear, and not understand.
 **8:11** But the parable is this. The seed is the word of God.
-**8:12** And those beside the way are they who hear, and then Satan comes, takes the word out of their hearts, that they may not believe and live.
+**8:12** And those beside the way are they who hear, and then Satan comes and takes the word out of their hearts, that they may not believe and live.
 **8:13** And those on the rocky ground are they who, when they hear, receive the word with joy, and have no root; who believe for a time, and in the time of trial fall away.
 **8:14** But that which fell in the midst of thorns, these are they who, when they hear the word, being busied in the cares and in the riches and in the desires of this world, are choked, and become unfruitful.
 **8:15** But that which fell on the rich earth are they who, having heard the word well and with a cheerful heart, receive it, and give fruit with endurance.
@@ -34,7 +34,7 @@
 **8:30** Jesus asked him, and says: What is your name? And he says: Legion; for many demons had gone into him.
 **8:31** And they begged him not to command them to go into the abyss.
 **8:32** And there was there a herd of many swine, at pasture on the mountain; and they begged him to give them leave to go into them. And he gave them leave.
-**8:33** And the demons came out of the man, went into the swine; and the herd rushed from the steep place into the lake, and was drowned.
+**8:33** And the demons came out of the man and went into the swine; and the herd rushed from the steep place into the lake, and was drowned.
 **8:34** When the swineherds saw what had come to pass, they fled, and told it in the city and in the fields.
 **8:35** And when they went out to see what had been done, and came to Jesus, they found the man from whom the demons had gone out, sitting clothed and sober at the feet of Jesus; and they were afraid.
 **8:36** Those who had seen it told them how the demoniac had been saved.
@@ -42,20 +42,20 @@
 **8:38** The man from whom the demons had gone out begged him that he might go about with him. He sent him away, and says:
 **8:39** Return to your house, and tell all that God has done for you. He went into the city, and proclaimed what Jesus had done for him.
 **8:40** And when Jesus returned, the people received him; for they were all waiting for him.
-**8:41** And behold, there came a man, whose name was Jairus, and he was a ruler of the gathering. He fell at the feet of Jesus, begged him to come into his house;
+**8:41** And behold, there came a man, whose name was Jairus, and he was a ruler of the gathering. He fell at the feet of Jesus and begged him to come into his house;
 **8:42** for he had one only daughter, about twelve years old, and she was near to death. And as he went, the crowds pressed him.
 **8:43** And a woman had had an issue of blood for twelve years, for whom there had been no means of being healed by anyone.
-**8:44** She came near from behind, touched the hem of his garment; and that very moment the flow of her blood stood still.
-**8:45** And Jesus says: Who is it that touched me? When they all denied it, Peter [and those who were with him] says: Teacher, the crowds hem you in and press you.
+**8:44** She came near from behind and touched the hem of his garment; and that very moment the flow of her blood stood still.
+**8:45** And Jesus says: Who is it that touched me? When they all denied it, Peter and those who were with him says: Teacher, the crowds hem you in and press you.
 **8:46** And Jesus says: Someone touched me; for I know that power has gone out from me.
 **8:47** When the woman saw that it was not hidden from him, she came trembling, and fell before him; and she told before all the people for what cause she had touched him, and how she had been healed at that moment.
-**8:48** And he says: [Take courage,] daughter; your faith has made you live; go in peace.
+**8:48** And he says: Take courage, daughter; your faith has made you live; go in peace.
 **8:49** And while he was speaking, someone comes from the house of the ruler of the gathering, and says to him: Your daughter is dead; do not trouble him.
 **8:50** But when Jesus heard it, he answered him, and says: Do not fear; only believe, and she shall live.
 **8:51** And when he came into the house, he let no one go in, but only Peter and James and John, and the father of the child, and her mother.
 **8:52** They were all weeping, and bewailing her. And he says: Do not weep; for she is not dead, but she sleeps.
 **8:53** And they mocked him, for they knew that she was dead.
-**8:54** And he [put them all outside,]
+**8:54** And he put them all outside,
 **8:55** took her by the hand, spoke, and says: Rise, stand, child.
 **8:56** And her spirit returned, and she stood up at once. And he commanded to give her to eat.
 **8:57** And her parents marvelled; and he commanded them to tell no one what had come to pass.

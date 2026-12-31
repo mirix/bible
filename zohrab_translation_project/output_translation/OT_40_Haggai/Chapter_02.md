@@ -4,9 +4,9 @@
 
 **2:1** on the twenty-fourth of the sixth month. In the second year of King Darius,
 **2:2** in the seventh month, on the twenty-first day of the month, the Lord spoke by the hand of the prophet Haggai, and says:
-**2:3** Say to Zorobabel, the son of Saghat'iel, of the race of Judah, and to Yesu of Yovsedek, the high priest, and to all the remnant of the people:
+**2:3** Say to Zerubbabel, the son of Shealtiel, of the race of Judah, and to Joshua of Jozadak, the high priest, and to all the remnant of the people:
 **2:4** Who among you has seen this house in its former glory? And how do you see it now? As nothing before you.
-**2:5** And now be strong, Zorobabel, says the Lord; and be strong, Yesu of Yovsedek, high priest; and let all the people of the land be strong, says the Lord; and work! For I am with you, says the Lord Almighty,
+**2:5** And now be strong, Zerubbabel, says the Lord; and be strong, Joshua of Jozadak, high priest; and let all the people of the land be strong, says the Lord; and work! For I am with you, says the Lord Almighty,
 **2:6** and the word that I covenanted with you when you came out of the land of the Egyptians, and my Spirit which stands in your midst. Take heart!
 **2:7** For thus says the Lord Almighty: Yet once more I will shake the heavens and the earth, and the sea and the dry land;
 **2:8** and I will shake all the nations together, and the choicest of the goods of all the nations shall come; and I will fill this house with glory, says the Lord Almighty.
@@ -14,8 +14,8 @@
 **2:10** For great shall be the glory of this house, the last more than the first, says the Lord Almighty. And in this place I will give peace, says the Lord Almighty, and peace of souls, salvation to everyone who works to raise up this temple.
 **2:11** On the twenty-fourth of the ninth month, in the second year of Darius, the word of the Lord came to the prophet Haggai, and says:
 **2:12** Thus says the Lord Almighty: Ask the priests for the law, and say:
-**2:13** If a man takes holy meat in the hem of his garment, and his clothes touch bread, or broth, or wine, or oil, or any food, shall it be made holy? The priests gave answer, and say: "No."
-**2:14** And Haggai says: "If one who is defiled, or unclean in soul, touches anything of such things, shall it be defiled?" The priests gave answer, and say: "It is defiled."
+**2:13** If a man takes holy meat in the hem of his garment, and his clothes touch bread, or broth, or wine, or oil, or any food, shall it be made holy? The priests gave answer, and say: No.
+**2:14** And Haggai says: If one who is defiled, or unclean in soul, touches anything of such things, shall it be defiled? The priests gave answer, and say: It is defiled.
 **2:15** Haggai gave answer, and says: So too is this people, and so too is this nation before me, says the Lord; and so too are all the works of their hands. Whatever comes near there shall be defiled, because of their early takings; and they shall be in pain because of their evils; and you hated those who rebuke in the gates.
 **2:16** And now set it in your heart, from this day on and onwards, before stone was laid upon stone in the temple of the Lord:
 **2:17** who were you, when you put twenty kor of barley into your vessels, and there were ten kor of barley; and you went into your winepresses to draw fifty measures, and there were twenty?
@@ -23,9 +23,9 @@
 **2:19** Set your hearts from this day and beyond, from the twenty-fourth of the ninth month, and from the day when the foundation of the temple of the Lord was laid. Set it in your hearts:
 **2:20** shall anything be known upon the threshing floor, and on the vine, and on the fig tree, and on the pomegranate, and on the oil tree, which gave no fruit? From this day I will bless.
 **2:21** And the word of the Lord came a second time to the prophet Haggai, on the twenty-fourth of the month, and says:
-**2:22** Say to Zorobabel of Saghat'iel, of the race of Judah: Yet once more I shake the heavens and the earth, the sea and the dry land;
+**2:22** Say to Zerubbabel of Shealtiel, of the race of Judah: Yet once more I shake the heavens and the earth, the sea and the dry land;
 **2:23** and I will overthrow the thrones of kings, and destroy the powers of kings, and overthrow chariots and riders; and horses and their riders shall come down, each one by the sword against his brother.
-**2:24** On that day, says the Lord Almighty, I will take you, Zorobabel of Saghat'iel, my servant, and I will set you like a seal. For I was pleased with you, says the Lord Almighty.
+**2:24** On that day, says the Lord Almighty, I will take you, Zerubbabel of Shealtiel, my servant, and I will set you like a seal. For I was pleased with you, says the Lord Almighty.
 
 The prophecy of Haggai is ended.
 

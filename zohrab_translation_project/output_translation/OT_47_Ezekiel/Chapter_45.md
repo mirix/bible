@@ -10,7 +10,7 @@
 **45:6** according to the dwelling of the city you shall give, five thousand in breadth, and twenty-five thousand in length, according to the benefits of the holy places; from all the house of Israel it shall be.
 **45:7** And to the leader, on this side and on that, among the firstfruits of the holy things, at the seat of the city, facing the firstfruits of the holy places, over against the dwelling of the city towards the sea side; and from the sea towards the east; and the length according to one of the lots, from the bounds that are towards the sea side, and the breadth according to the bounds of the land that are towards the east;
 **45:8** and it shall be for him for a possession in the midst of Israel. And the princes of the sons of Israel shall no more be violent against my people; and the land, shared by lot, the house of Israel shall inherit according to their tribes.
-**45:9** So says the Lord, the Lord: Let it be enough for you, princes of Israel; now put away injustice and wretchedness; do judgement and righteousness; drive away violence from my people, says the Lord God.
+**45:9** Thus says the Lord, the Lord: Let it be enough for you, princes of Israel; now put away injustice and wretchedness; do judgment and righteousness; drive away violence from my people, says the Lord God.
 **45:10** Just weights, and a just measure, and a just kapič shall there be of your measures.
 **45:11** And the kapič shall be the same for giving and for taking. The tenth of a griw shall be a kapič; and the kapič, the tenth of a griw, shall be in balance according to the griw and according to the ardu.
 **45:12** And the weight: twenty dang; and twenty sikł, and twenty-five sikł; and of twenty-five sikł there shall be for you one mnas.
@@ -19,10 +19,10 @@
 **45:15** And one sheep out of ten sheep, offerings from all the families of Israel, for sacrifices and for whole burnt offerings of your atonement and salvation, says the Lord God.
 **45:16** And all the people of the land shall give the firstfruits to the leaders of Israel.
 **45:17** And by the hand of the leader shall be the whole burnt offerings, and the sacrifices, and the slaughterings, on the feasts and on the heads of the months and on the sabbaths; and on all the feasts of the house of Israel he shall offer those for sins, and the sacrifices, and the whole burnt offerings, and those for salvation, to make atonement for the house of Israel.
-**45:18** So says the Lord God: In the first month, which is day one of the month, take one bullock from the herd, unblemished, to make atonement for the holy place.
+**45:18** Thus says the Lord God: In the first month, which is day one of the month, take one bullock from the herd, unblemished, to make atonement for the holy place.
 **45:19** And the priest shall take of the blood of the atonement, and shall sprinkle it upon the thresholds of the house, and upon the four corners of the temple, and upon the altar, and upon the thresholds of the gate of the inner court.
 **45:20** And so shall he do, which is day seven of the month, from everyone who transgresses in ignorance, and from the children, to make atonement for the house.
-**45:21** And in the first month, which is day fourteen of the month, you shall have the feast of pasek'; seven days you shall eat unleavened bread.
+**45:21** And in the first month, which is day fourteen of the month, you shall have the feast of Passover; seven days you shall eat unleavened bread.
 **45:22** And the leader shall make on that day, for himself, and for the house, and for all the people of the land, one bullock from the oxen for sins.
 **45:23** And the seven days of the feast they shall make whole burnt offerings to the Lord, seven bullocks and seven rams, unblemished, day by day for the seven days; and for sins one he-goat of the goats day by day;
 **45:24** and a sacrifice, and fine flour made according to the bullock, and bread made according to the ram, and one k'sēst of oil according to the bread.

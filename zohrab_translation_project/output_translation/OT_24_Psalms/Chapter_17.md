@@ -4,7 +4,7 @@
 
 **17:1** *To the end, over the war-loving champion, the servant of the Lord, David; which words of blessing he spoke with the Lord, on the day on which the Lord saved him from the hands of all the enemies and from the hands of Saul. And he says: 17.*
 
-**17:2** I will love you, Lord, my strength; Lord, my foundation, my refuge and my saviour.
+**17:2** I will love you, Lord, my strength; Lord, my foundation, my refuge and my Saviour.
 
 **17:3** God is my helper, and I hope in him; my refuge, the horn of my salvation, is acceptable to me.
 
@@ -22,7 +22,7 @@
 
 **17:10** He bowed the heavens and came down, and mist was under his feet.
 
-**17:11** He mounted on cherubs and flew, and he soared on the wings of winds.
+**17:11** He mounted on cherubim and flew, and he soared on the wings of winds.
 
 **17:12** He set the darkness for his covering, and round about him are his tents; and dark waters, as far as the clouds of the airs.
 
@@ -96,7 +96,7 @@
 
 **17:47** The Lord is living, and blessed is God, and let the God of my salvation be exalted;
 
-**17:48** God, who seeks my vengeance, and makes the peoples subject under me. My saviour from my angry enemies,
+**17:48** God, who seeks my vengeance, and makes the peoples subject under me. My Saviour from my angry enemies,
 
 **17:49** from those who had risen against me you lifted me up, and from the unjust man you saved me.
 

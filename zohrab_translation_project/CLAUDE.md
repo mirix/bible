@@ -132,3 +132,27 @@ Save each translated chapter to `output_translation/<Book_Name>/Chapter_<XX>.md`
 
 ### E. Material Zohrab doubted
 - Everything he considered suspicious goes at the end of the appendix (`AP_*`) with a flag at the top of the file: `> **Flag:** ...reason...`. The user has decided to keep all of it (31 December 2026). This includes Revelation (his place for it: after Philemon) and Sirach.
+
+---
+
+## 10. Revision of 31 December 2026 (takes precedence over everything above)
+
+The checklist and its state are in `REVISION_PLAN.md`. Follow it in order.
+
+### A. What is translated
+1. The reference is the Classical Armenian Bible, as early as its own copies let us see it. Zohrab's printed text is the way to it, not the authority.
+2. **The Armenian text is never replaced by the Greek or the Syriac.** §4B.2 is cancelled: a reading shared with the Byzantine text is translated like any other. No brackets in the text.
+3. Where the Armenian copies differ, the Greek and the Syriac help to tell the older Armenian reading. Take the reading of the other copies when it has good support among them (*Այլք*: all the others against the base manuscript; *Բազումք*: more than half) **and** the base manuscript stands alone against the Greek and the Syriac, or has an addition they lack.
+4. With only *Ոմանք* (some) behind it, take the other reading only if the base has an evident slip (one or two letters, or no sense), or an addition that neither SBLGNT nor the Syriac has.
+5. **Agreement with the Greek is not enough.** Where the base agrees with the Syriac, or is hard but makes sense, the other copies may have been corrected to the Greek: keep the base (Psalm 15:2).
+6. One copy, or Oskan alone, is not enough. Keep the base manuscript in Revelation unless it has an evident slip. When in doubt, keep the base.
+7. Read the Armenian of the verse and of the note before changing anything (our English notes sometimes say "some" where Zohrab has "others").
+8. Every change is noted in the chapter: "Many copies are followed; the base manuscript has …".
+
+### B. Style (one for the whole Bible)
+- Speech: a colon and a capital letter, no quotation marks ("And he says: Come"), as in the gospels. The Armenian has no quotation marks.
+- Close to the Armenian, but English: mend what is only clumsy ("they left the nets, went after him" -> "they left the nets and went after him"). Keep "And", the historic present, doubled verbs and concrete words.
+- One form for each name and each recurring term: the list is made before the style work begins, in `output_translation/00_Front_Matter/_style_list.md`.
+
+### C. The text-only edition
+- `scriptures/` is made from `output_translation/` by `python3 tools/distil.py`. Correct the academic text and run the script again; never edit the book files in `scriptures/`. Only `scriptures/Postface.md` is written by hand.

@@ -16,7 +16,7 @@
 **1:12** for I did not receive it from a man, nor did I learn it from anyone, but from the revelation of Jesus Christ.
 **1:13** For you have heard of my conduct that was once in Judaism, that beyond measure I persecuted the assembly of God, and laid it waste.
 **1:14** And I was going forward in Judaism more than many of my own age who were of my nation; I was more zealous for the traditions of my fathers.
-**1:15** But when [God] was pleased, he set me apart from my mother's womb, and called me by his graces,
+**1:15** But when God was pleased, he set me apart from my mother's womb, and called me by his graces,
 **1:16** to reveal his Son by me, that I might bring the good news of him to the heathen, at once I made nothing known to flesh and blood;
 **1:17** nor did I go up to Jerusalem to those who were apostles before me; but I went away to Arabia, and again I returned to Damascus.
 **1:18** Then after three years I went up to Jerusalem to see Peter, and I was with him fifteen days.

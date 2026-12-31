@@ -2,11 +2,11 @@
 
 ## Translation
 
-**2:1** And an angel of the Lord went up from Galgala to the Place of Weeping, and to Bethel, and to the house of Israel, and says to them, So says the Lord, The Lord brought you up out of Egypt, and brought you into the land that he swore to your fathers to give you, and said to you, I will not scatter my covenant that is with you for ever.
+**2:1** And an angel of the Lord went up from Gilgal to the Place of Weeping, and to Bethel, and to the house of Israel, and says to them: Thus says the Lord: The Lord brought you up out of Egypt, and brought you into the land that he swore to your fathers to give you, and said to you: I will not scatter my covenant that is with you for ever.
 
 **2:2** And you shall not make a covenant with the inhabitants of this land, nor with their gods, and you shall not bow down to them; but you shall break their carved images and throw down their altars. And you did not listen to my voice, for you did that.
 
-**2:3** And I said, I will no more go on to remove the people that I went on to destroy, and I will not take them away from your faces; and they shall be a danger to you, and their gods shall be a stumbling block to you.
+**2:3** And I said: I will no more go on to remove the people that I went on to destroy, and I will not take them away from your faces; and they shall be a danger to you, and their gods shall be a stumbling block to you.
 
 **2:4** And it came to pass, when the angel of the Lord spoke these words to all the sons of Israel, the people lifted up their voices and wept;
 
@@ -18,7 +18,7 @@
 
 **2:8** And Joshua son of Nave, servant of the Lord, died, a son of a hundred and ten years.
 
-**2:9** And they buried him in the mountain of his inheritance, in Thamnathares, in the mountain of Ephrem, on the north of Mount Gayas.
+**2:9** And they buried him in the mountain of his inheritance, in Thamnathares, in the mountain of Ephraim, on the north of Mount Gayas.
 
 **2:10** And all that generation was added to their fathers. Another generation arose, who did not know the Lord, nor the works that he did in the midst of Israel.
 
@@ -40,7 +40,7 @@
 
 **2:19** And it would be, when the judge died, they would turn back again to corrupt themselves more than their fathers, going after foreign gods, serving them and bowing down to them; and they did not cast away their practices, and did not cease from their hard ways.
 
-**2:20** And the Lord was angry with wrath against Israel and says, Because this nation has left my covenant that I commanded their fathers, and they did not listen to my voice,
+**2:20** And the Lord was angry with wrath against Israel and says: Because this nation has left my covenant that I commanded their fathers, and they did not listen to my voice,
 
 **2:21** I also will no more go on to take away a man from their faces, from the nations that Joshua son of Nave left.
 
@@ -53,7 +53,7 @@
 Judges has two Greek forms: **A** (Rahlfs's text of the Alexandrinus group) and **B** (Vaticanus). "Cambridge" is the large Cambridge Septuagint (Brooke and McLean, 1917). "(asterisk)" means that Greek witnesses mark the words with Origen's asterisk, as added from the Hebrew, even where Zohrab prints no sign; such words are not *Arm1* evidence.
 
 - **2:3** The verse follows form A: "**I will no more go on to remove the people** …". It then adds "**and I will not take them away**", which is form B and the Hebrew: Greek manuscripts also join the two. "That I **went on** to destroy" (for "that I **said** to destroy") is an Armenian slip; Cambridge records it for the Armenian alone. One copy reads "I said to destroy" [2463].
-- **2:1** "**So says the Lord, The Lord brought you up**": B has "so says the Lord", A has "the Lord, the Lord brought you up"; the Armenian joins them. The third person ("**he swore**", "**said to you**") is that of A; the Syriac has "I brought you up … I swore". "**To Bethel, and to the house of Israel**" is LXX only, under the obelus.
+- **2:1** "**Thus says the Lord, The Lord brought you up**": B has "Thus says the Lord", A has "the Lord: the Lord brought you up"; the Armenian joins them. The third person ("**he swore**", "**said to you**") is that of A; the Syriac has "I brought you up … I swore". "**To Bethel, and to the house of Israel**" is LXX only, under the obelus.
 - **2:1, 5** "**Place of Weeping**" (*Laletgh*) and "**Weepings**" (*Lalonk'*) translate the Hebrew *Bochim*.
 - **2:9** "In the **mountain** of his inheritance", with many Greek manuscripts (*orei*); Rahlfs has "border" (*horiō*). *Thamnathares* with the LXX; some, "his inheritance, which is in Thamnasachar" [2467].
 - **2:10** Some add, "after them" [2468], as the Greek and the Syriac.

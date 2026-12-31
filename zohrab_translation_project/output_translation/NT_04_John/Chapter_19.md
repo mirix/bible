@@ -5,24 +5,24 @@
 **19:1** Then Pilate took Jesus, and scourged him.
 **19:2** And the soldiers made a crown of thorns, and set it on his head, and dressed him in a purple garment,
 **19:3** and came to him, and said: Hail, king of the Jews! And they gave him slaps.
-**19:4** Pilate went out again, and says to them: Look, I bring him out to you, that you may know that I find no harm in him.
+**19:4** Pilate went out again, and says to them: Behold, I bring him out to you, that you may know that I find no harm in him.
 **19:5** Jesus went out, and he had a crown of thorns, and a purple garment. And he says to them: Here is the man for you!
-**19:6** When the chief priests and the attendants saw him, they raised a cry, and say: Raise him on the cross, raise him on the cross! Pilate says to them: Take him to yourselves, and raise him on the cross yourselves; for I find no harm in him.
+**19:6** When the high priests and the attendants saw him, they raised a cry, and say: Raise him on the cross, raise him on the cross! Pilate says to them: Take him to yourselves, and raise him on the cross yourselves; for I find no harm in him.
 **19:7** The Jews answered him: We have laws, and according to our laws he ought to die; for he made himself the Son of God.
 **19:8** When Pilate heard these words, he was still more afraid.
 **19:9** He went again back into the palace, and says to Jesus: Where are you from? And Jesus gave him no answer.
 **19:10** Pilate says to him: Do you not speak with me? Do you not know that I have authority to raise you on the cross, and I have authority to release you?
 **19:11** Jesus answered: You would have no authority at all over me, if it were not given to you from above. For this reason, he who handed me over to you has great sin.
 **19:12** And from then on Pilate sought to release him. And the Jews cried out, and said: If you release this one, you are not a friend of Caesar. Everyone who calls himself king is against Caesar.
-**19:13** And when Pilate heard these words, he brought Jesus out, and sat on the judgement seat, in the place that was called Stone Pavement, and in Hebrew Kap-patʻa.
+**19:13** And when Pilate heard these words, he brought Jesus out, and sat on the judgment seat, in the place that was called Stone Pavement, and in Hebrew Kap-patʻa.
 **19:14** It was the Friday of the passover, and it was about the sixth hour. And he says to the Jews: Here is your king for you!
-**19:15** And they cried out: Take him away from us, take him away from us, and raise him on the cross! Pilate says to them: Shall I raise your king on the cross? The chief priests answered: We have no king, but Caesar.
+**19:15** And they cried out: Take him away from us, take him away from us, and raise him on the cross! Pilate says to them: Shall I raise your king on the cross? The high priests answered: We have no king, but Caesar.
 **19:16** Then he gave him into their hands, that he might be raised on the cross.
 **19:17** And they took him, and led him away; and he himself was carrying the wood of the cross. And he went out to the place that was named Of the Skull, and was called in Hebrew Golgotha;
 **19:18** where they also raised him on the cross, and with him two others, on this side and on that, and Jesus in the middle.
 **19:19** Pilate also wrote a board, and put it on the cross; and it was written: Jesus the Nazarene, king of the Jews.
 **19:20** Many of the Jews read that board, because the place where Jesus was crucified was near the city; and it was written in Hebrew, in Latin, and in Greek.
-**19:21** The chief priests of the Jews say to Pilate: Do not write: King of the Jews; but that he said: I am king of the Jews.
+**19:21** The high priests of the Jews say to Pilate: Do not write: King of the Jews; but that he said: I am king of the Jews.
 **19:22** Pilate answered: What I have written, I have written.
 **19:23** And when the soldiers had raised Jesus on the cross, they took his garments, and made four parts, to each soldier a part. But the tunic, since it was without a seam, woven from the top throughout –
 **19:24** they say to one another: Let us not tear that, but let us cast lots on it, to whom it shall fall; that the writing may be fulfilled that says: They divided my garments among themselves, and on my tunic they cast lots. That is what the soldiers did.

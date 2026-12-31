@@ -10,11 +10,11 @@
 
 **50:3** And the enshrouders enshrouded Israel. And they wept for him forty days, for so the days of the buried were counted. And Egypt took up mourning for him seventy days.
 
-**50:4** And when the days of the mourning had passed, Joseph spoke with Pharaoh's rulers, and says, If I have found grace before you, speak with Pharaoh and say,
+**50:4** And when the days of the mourning had passed, Joseph spoke with Pharaoh's rulers, and says: If I have found grace before you, speak with Pharaoh and say:
 
-**50:5** My father made me swear and says, See, I am dying; in the tomb that I dug for myself in the land of the Canaanites, there you shall bury me. Now, may I go up and bury my father, and come back?
+**50:5** My father made me swear and says: Behold, I am dying; in the tomb that I dug for myself in the land of the Canaanites, there you shall bury me. Now, may I go up and bury my father, and come back?
 
-**50:6** And Pharaoh says, Go up, bury your father, as he made you swear.
+**50:6** And Pharaoh says: Go up, bury your father, as he made you swear.
 
 **50:7** And Joseph went up to bury his father; there went up with him also all Pharaoh's servants, and the elders of his house, and all the elders of the land of the Egyptians,
 
@@ -24,7 +24,7 @@
 
 **50:10** And they reached the threshing floor of Atad, which is on the other side of the Jordan; and they beat their breasts for him there with great lamentation, and exceedingly heavy. And he made mourning for his father seven days.
 
-**50:11** The inhabitants of the land of the Canaanites saw the mourning at the threshing floor of Atad, and say, This is a great mourning for the Egyptians. Because of this he called its name Mourning of Egypt; which is on the other side of the Jordan.
+**50:11** The inhabitants of the land of the Canaanites saw the mourning at the threshing floor of Atad, and say: This is a great mourning for the Egyptians. Because of this he called its name Mourning of Egypt; which is on the other side of the Jordan.
 
 **50:12** And the sons of Israel did so for him, as he had commanded them.
 
@@ -32,25 +32,25 @@
 
 **50:14** And Joseph returned to Egypt, he and his brothers, and all who had gone up with him to bury his father.
 
-**50:15** When Joseph's brothers saw that their father had died, they say, Perhaps Joseph will hold a grudge against us, and repay us full repayment for all the evils that we did with him.
+**50:15** When Joseph's brothers saw that their father had died, they say: Perhaps Joseph will hold a grudge against us, and repay us full repayment for all the evils that we did with him.
 
-**50:16** They came to Joseph and say to him, Your father made us swear before he had died;
+**50:16** They came to Joseph and say to him: Your father made us swear before he had died;
 
-**50:17** he says, So you shall say to Joseph: Forgive them their transgressions and their sins, for they did evils with you. And now pardon the transgressions of the servants of the God of your father. And Joseph wept because of the words that they spoke with him.
+**50:17** he says: So you shall say to Joseph: Forgive them their transgressions and their sins, for they did evils with you. And now pardon the transgressions of the servants of the God of your father. And Joseph wept because of the words that they spoke with him.
 
-**50:18** And his brothers came to him, fell before him and say, See, we are your servants.
+**50:18** And his brothers came to him and fell before him and say: Behold, we are your servants.
 
-**50:19** And Joseph says to them, Do not be afraid, for I too am God's.
+**50:19** And Joseph says to them: Do not be afraid, for I too am God's.
 
-**50:20** You planned against me for evil, and God planned about me for good; as indeed it has come to be in these days, that I have nourished a great people. And he says to them,
+**50:20** You planned against me for evil, and God planned about me for good; as indeed it has come to be in these days, that I have nourished a great people. And he says to them:
 
 **50:21** Do not be afraid: I will nourish you and your houses. And he comforted them, and soothed their hearts.
 
-**50:22** And Joseph dwelt in Egypt, he and his brothers, and the whole house of his father altogether. And Joseph lived a hundred and ten years. And Joseph saw Ephrem's sons to the third generation. And the sons of Machir, Manasseh's son, were born upon Joseph's thighs.
+**50:22** And Joseph dwelt in Egypt, he and his brothers, and the whole house of his father altogether. And Joseph lived a hundred and ten years. And Joseph saw Ephraim's sons to the third generation. And the sons of Machir, Manasseh's son, were born upon Joseph's thighs.
 
-**50:23** And Joseph spoke with his brothers, and says, See, I am dying. With a visiting God will visit you, and will bring you out of this land to the land that God swore to give to our fathers, Abraham, Isaac and Jacob.
+**50:23** And Joseph spoke with his brothers, and says: Behold, I am dying. With a visiting God will visit you, and will bring you out of this land to the land that God swore to give to our fathers, Abraham, Isaac and Jacob.
 
-**50:24** And Joseph made the sons of Israel swear, and says, At the visiting in which God visits you, you shall bring out my bones also from here with you.
+**50:24** And Joseph made the sons of Israel swear, and says: At the visiting in which God visits you, you shall bring out my bones also from here with you.
 
 **50:25** And Joseph died, a hundred and ten years old; and they buried him, and laid him in a coffin in Egypt.
 
@@ -58,7 +58,7 @@
 
 ## Textual & Philological Apparatus
 
-- **50:5** "See, **I am dying**", with the Syriac; not in Rahlfs.
+- **50:5** "Behold, **I am dying**", with the Syriac; not in Rahlfs.
 - **50:12** "As he had commanded them", with the Syriac; not in Rahlfs.
 - **50:18** "**Fell before him**", with the Syriac; not in Rahlfs.
 - These three phrases are also in the Masoretic Hebrew. The same agreement could come through a Greek copy corrected from the Hebrew; there is no asterisk.

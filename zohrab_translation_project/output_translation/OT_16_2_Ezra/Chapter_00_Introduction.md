@@ -10,5 +10,5 @@ This book of Ezra, which is named and called Ezra the Second, tells for the seco
 
 - There is no list of chapter summaries for this book, only this explanation.
 - Zohrab says that the comparison of the chapters, which this preface sets apart by black and red ink, is found in all his manuscripts, and that he shows it by capital and small letters [4944]. In his margin at 1:1, for example, stands Ա over բ: section 1 of this book, section 2 of First Ezra.
-- In the heading some copies have "Ezr", or "Ezras Second" [4945].
+- In the heading some copies have "Ezr", or "Ezra Second" [4945].
 - **Scan:** printed p. 300 (left column) read, enlarged, against the digital text. No difference.

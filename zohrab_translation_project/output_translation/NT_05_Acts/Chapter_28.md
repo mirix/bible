@@ -22,11 +22,11 @@
 **28:18** who, when they had judged me, wished to let me go, because no fault worthy of death was found in me.
 **28:19** As the Jews spoke against it, it was necessary to appeal to Caesar; not that I had anything of which to accuse my nation.
 **28:20** For this cause I begged you, to see you and to speak; for it is for the hope of Israel that I am in these chains.
-**28:21** And they say to him: We have received no letters about you from the Jews, nor has any of the brothers come and told, or spoken, any evil about you.
+**28:21** And they say to him: We have received no letters about you from Judea, nor has any of the brothers come and told, or spoken, any evil about you.
 **28:22** But we beg to hear from you what you think; for about this sect it is known to us, that everywhere it meets opposition.
 **28:23** They set him a time, a day, and many came to him to the lodging; to them he told with witness the kingdom of God, and persuaded them about Jesus from the laws of Moses and from the prophets, from dawn until evening.
 **28:24** And some were persuaded by the words, and the others did not believe.
-**28:25** And as they were not of one accord with one another, they were let go, when Paul had said one word: Well did the Holy Spirit speak through Isaiah the prophet to [our] fathers,
+**28:25** And as they were not of one accord with one another, they were let go, when Paul had said one word: Well did the Holy Spirit speak through Isaiah the prophet to our fathers,
 **28:26** and says: Go to the people, and say: Hearing you shall hear, and not understand; seeing you shall see, and not see.
 **28:27** For the heart of that people has grown fat, and with their ears they heard heavily, and they closed their eyes; that they may not ever see with the eyes, and hear with the ears, and understand with the heart, and turn back, and I heal them.
 **28:28** And now let it be known to you, that to the heathen this salvation of God has been sent; they too will hear.
@@ -52,7 +52,7 @@
 - **28:18** [2874] is a small difference of the form.
 - **28:19** [2875] gives small differences.
 - **28:20** [2876] is a small difference.
-- **28:21** "From the *Jews*": others have "from *Judaea*", [2877] as the Greek and the Peshitta.
+- **28:21** "From the *Jews*": others have "from *Judea*", [2877] as the Greek and the Peshitta. The other copies are followed; the base manuscript has "from the Jews".
 - **28:22** [2878] is a small difference.
 - **28:23** [2879] is a small difference of the article.
 - **28:24** [2880] gives small differences.

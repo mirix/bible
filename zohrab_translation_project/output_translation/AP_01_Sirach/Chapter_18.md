@@ -11,12 +11,12 @@
 **18:10** therefore he multiplied his atonement.
 **18:12** For the compassion of man is upon his fellow, and the compassion of God is upon all flesh.
 **18:13** He reproves, instructs and teaches, and turns back like a shepherd his flock.
-**18:14** On those who listen, and hasten to his judgements, he has mercy; for the judgements are his.
+**18:14** On those who listen, and hasten to his judgments, he has mercy; for the judgments are his.
 **18:15** Child, do not give slander with good things, nor grief of words with any gift.
 **18:16** The dew cheers the burning of the heat; so a good word gladdens more than gifts.
 **18:18** The mindless man reproaches without measure.
 **18:19** Learn first, and then speak. Before you have yet fought with enemies, seek a helper for yourself;
-**18:20** and before falling sick, take heed of physicians. Before entering into judgement, examine yourself,
+**18:20** and before falling sick, take heed of physicians. Before entering into judgment, examine yourself,
 **18:21** and hold yourself lowly. And in the time of transgressions, a return to repentance.
 **18:22** Do not wait for the hour of death to be made righteous. And your vow which you have made, do not delay; make ready to pay it,
 **18:23** and do not test the Lord.

@@ -38,9 +38,9 @@
 **3:34** *Lamed.* To humble under his feet all the prisoners of the earth; to give a man over in the judgment of the Lord;
 **3:35** to spurn the right of a man before the face of the Most High;
 **3:36** to punish a man in judgment: the Lord does not see it.
-**3:37** *Mem.* He did not say, Thus said the Lord, and it came to be; he did not command,
+**3:37** *Mem.* He did not say: Thus said the Lord, and it came to be; he did not command,
 **3:38** the mouth of the Most High. Evils shall not come out from here, nor good things.
-**3:39** Why shall a living man murmur, or a man, out of love for his brother, over his sins?
+**3:39** Why shall a living man murmur, or a man, over his sins?
 **3:40** *Nun.* Our ways were searched and were rebuked; let us turn back to the Lord,
 **3:41** let us lift up our hands with our hearts to the heights of heaven.
 **3:42** We have sinned, we have been ungodly, and you were not well pleased with us.
@@ -57,7 +57,7 @@
 **3:53** they choked my life in a pit; they set a stone upon me,
 **3:54** and waters poured over my head; and I said: Behold, I am thrust away.
 **3:55** *Qoph.* I called on your name, Lord, from the pit of sufferings,
-**3:56** and you heard my voice. Do not hide your name from my entreaties, but make wide for me, and deliver me.
+**3:56** and you heard my voice. Do not hide your ear from my entreaties, but make wide for me, and deliver me.
 **3:57** You drew near to help me, and said: On whatever day you call to me, do not be afraid.
 **3:58** *Resh.* Judge, Lord, the judgment of my soul; you have delivered my life.
 **3:59** You saw my troubles; you judged, Lord, my judgments.
@@ -66,7 +66,7 @@
 **3:62** on lips that rise up against me every day.
 **3:63** Their sitting down and their rising up I understood from those thoughts of theirs.
 **3:64** *Taw.* Look upon the pride of their eyes; and you shall repay them, Lord, their recompense upon their heads;
-**3:65** you shall repay them according to the sojourning of their hearts.
+**3:65** you shall repay them according to the hardness of their hearts.
 **3:66** You shall pursue them in your wrath, and wear them away in your anger from under the face of heaven.
 
 ## Textual & Philological Apparatus
@@ -101,7 +101,7 @@
 - **3:35** "To *spurn* the right": the Greek "to turn aside".
 - **3:36** "Does not *see* it": as the Syriac and the Hebrew, with the Lucianic copies; Rahlfs "did not say". [11933] Oskan: "in the judgment *of the Lord* he does not see".
 - **3:37–38** The Greek "Who has thus spoken, and it came to be? The Lord did not command it. From the mouth of the Most High shall not evils come, and good?" [11934] Some: "he did not command. (38) *From the mouth* of the Most High".
-- **3:39** "*Or a man, out of love for his brother*": only in the Armenian. [11935] The words are missing in many copies.
+- **3:39** "*Or a man, out of love for his brother*": only in the Armenian. [11935] The words are missing in many copies. Many copies are followed in the text; the base manuscript has "out of love for his brother".
 - **3:41** "Our hands with our hearts": the Greek "our hearts upon our hands". [11936] One copy: "our *hearts with our hands*".
 - **3:42** "You were not *well pleased*": the Greek "you did not have mercy"; the Syriac "you did not forgive". [11937] Some: "*we* have been ungodly", and "*he* was not".
 - **3:43** "You *made visitation*" (*yayc' eler*): the Greek and the Syriac "you covered". [11938] One copy: "*but you went out* in wrath, in anger"; the difference is small in the Armenian.
@@ -114,7 +114,7 @@
 - **3:52** "Like *fowlers*": the Greek and the Syriac "like a sparrow". [11940] Some: a small difference of form.
 - **3:53** [11941] One copy: "they choked *me*".
 - **3:55** "The pit *of sufferings*": the Greek and the Syriac "the lowest pit". [11942] Many: a small difference of form.
-- **3:56** "Do not hide your *name*": [11943] Some: "your *ear*", as the Greek and the Syriac; "name" is a slip. "*But make wide for me, and deliver me*": word for word the Syriac; no Greek copy has the words. *Arm1*.
+- **3:56** "Do not hide your *name*": [11943] Some: "your *ear*", as the Greek and the Syriac; "name" is a slip. "*But make wide for me, and deliver me*": word for word the Syriac; no Greek copy has the words. *Arm1*. Some copies are followed in the text; the base manuscript has "your name".
 - **3:57** [11944] Some: "*for* you drew near".
 - **3:58** "*Judge*": [11945] In the margin, and in the text of some: "you *judged*, Lord", as the Greek and the Syriac; and "you delivered, Lord, *the wronged*".
 - **3:59** [11946] Some: "*See*, Lord, the *violence* done to me".
@@ -122,5 +122,5 @@
 - **3:61** [11947] Some: "*Hear*, Lord, *their* reproaches".
 - **3:63** "*I understood from those thoughts of theirs*": word for word the Syriac; the Greek has only "their sitting down and their rising up". *Arm1*.
 - **3:64** "Look upon the *pride of their eyes*": the Greek (verse 63) "look upon their eyes". "*Upon their heads*": the Greek and the Syriac "according to the works of their hands". [11948] In the margin, and in many copies: "the pride of their *souls*".
-- **3:65** "According to the *sojourning*" (*pandxtut'ean*): [11949] Many: "the *hardness*" (*pndut'ean*) "of their hearts", as the Syriac ("dullness of heart"); "sojourning" is a slip.
+- **3:65** "According to the *sojourning*" (*pandxtut'ean*): [11949] Many: "the *hardness*" (*pndut'ean*) "of their hearts", as the Syriac ("dullness of heart"); "sojourning" is a slip. Many copies are followed in the text; the base manuscript has "the sojourning".
 - **Scan:** pp. 596–597 read. The digital text agrees with them.

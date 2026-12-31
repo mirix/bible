@@ -24,7 +24,7 @@
 
 *The maidens said this:*
 
-**3:7** See, the couch of Solomon: sixty armed men are round about it, from the brave of Israel;
+**3:7** Behold, the couch of Solomon: sixty armed men are round about it, from the brave of Israel;
 
 **3:8** all of them swordsmen, skilled in war; each man his sword on his thigh, because of the terrors of the night.
 

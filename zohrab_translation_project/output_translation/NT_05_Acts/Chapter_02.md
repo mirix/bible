@@ -8,14 +8,14 @@
 **2:4** And they were all filled with the Holy Spirit, and began to speak in other tongues, as the Spirit gave them to utter.
 **2:5** And there were Jews dwelling in Jerusalem, God-fearing men, from all the nations that are under heaven.
 **2:6** And when this voice came, the multitude came together as one, and pressed in confusion; for each heard them speak in his own tongue.
-**2:7** They were all amazed, and wondered, and said to one another: Look, are not all these who speak Galileans?
+**2:7** They were all amazed, and wondered, and said to one another: Behold, are not all these who speak Galileans?
 **2:8** And how do we hear, each our own speech, in which we were born?
-**2:9** Parthians, and Medes, and Elamites, and those who dwell in Mesopotamia, in Judaea, and in Cappadocia, in Pontus, and in Asia,
+**2:9** Parthians, and Medes, and Elamites, and those who dwell in Mesopotamia, in Judea, and in Cappadocia, in Pontus, and in Asia,
 **2:10** in Phrygia, and in Pamphylia, in Egypt, and in the parts of the Libyans that are by Cyrene, and the Romans who have come here,
-**2:11** Jews, and those who have come over to them, Cretans, and Arabs: we hear them speak in our own tongues the great things of God.
+**2:11** Jews, and those who have come over to them, Cretans, and Arabians: we hear them speak in our own tongues the great things of God.
 **2:12** They were all amazed and wondering, and said to one another: What will this be?
 **2:13** And some mocked, and said: They are full of sweet wine.
-**2:14** Peter rose together with the eleven, lifted up his voice, and spoke with them: Men of Judaea, and all you who dwell in Jerusalem, let this be known to you, and give ear to my words.
+**2:14** Peter rose together with the eleven, lifted up his voice, and spoke with them: Men of Judea, and all you who dwell in Jerusalem, let this be known to you, and give ear to my words.
 **2:15** These are not drunk, as you suppose, for it is still the third hour of the day.
 **2:16** But this is what was said through the prophet Joel:
 **2:17** And it shall be after this, in the last days, says God, I will pour out of my Spirit upon all flesh, and your sons and your daughters shall prophesy; and your young men shall see visions, and your old men shall dream dreams.
@@ -28,11 +28,11 @@
 **2:24** whom God raised up, loosing the pangs of death; for it was not possible that he should be held by it.
 **2:25** For David says about him: I saw the Lord before me beforehand at all times, for he was at my right hand, that I may not be shaken.
 **2:26** For this reason my heart was glad, and my tongue rejoiced; and yet more, my flesh too shall dwell in hope.
-**2:27** For you will not leave my soul in hell, nor will you give your Holy One to see corruption.
+**2:27** For you will not leave my soul in Hades, nor will you give your Holy One to see corruption.
 **2:28** You made known to me the ways of life; you filled me with gladness by your face.
 **2:29** Men, brothers, one must say to you with boldness about the patriarch David, that he both died and was buried, and his tomb is in our midst to this day.
 **2:30** For he was a prophet, and knew that God had sworn to him with an oath, to seat of the fruit of his belly on his throne.
-**2:31** Knowing it beforehand, he spoke about the resurrection of Christ, that [his soul] was not left in hell, nor did his flesh see corruption.
+**2:31** Knowing it beforehand, he spoke about the resurrection of Christ, that his soul was not left in Hades, nor did his flesh see corruption.
 **2:32** This Jesus God raised up, of whom we all bear witness.
 **2:33** Lifted up by the right hand of God, having received the promise of the Holy Spirit from the Father, he poured out this, which you yourselves both see and hear.
 **2:34** For it was not David who went up to heaven; he himself says: The Lord said to my Lord: Sit at my right hand,

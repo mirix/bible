@@ -7,7 +7,7 @@
 **18:3** And there was a widow in the same city; she used to come to him, and say: Do me justice against my adversary.
 **18:4** And he would not for a long time. After that he says in his mind: Though I do not fear God, and have no respect for men,
 **18:5** at least because the widow wearies me, I will do her justice; lest she come to the end, and press me hard.
-**18:6** And the Lord says: Have you heard what the judge of unrighteousness said?
+**18:6** And the Lord says: Hear what the judge of unrighteousness said.
 **18:7** But will not God avenge his servants, who cry to him by day and by night, and will he only be long-suffering toward them?
 **18:8** Yes, I say to you, that he will avenge them speedily. But when the Son of Man comes, will he indeed find faith on the earth?
 **18:9** He told also this parable to some who boasted in themselves that they were righteous, and despised many.
@@ -23,7 +23,7 @@
 **18:19** Jesus says to him: Why do you call me good? No one is good, but one, God the Father.
 **18:20** You know the commandments: Do not commit adultery; do not kill; do not steal; do not bear false witness; honour your father and mother.
 **18:21** And he says: All this I have kept from my childhood.
-**18:22** When Jesus heard [this], he says to him: One thing more is lacking to you. Sell all that you have, and give to the poor, and you shall have a treasure in heaven; and come after me.
+**18:22** When Jesus heard this, he says to him: One thing more is lacking to you. Sell all that you have, and give to the poor, and you shall have a treasure in heaven; and come after me.
 **18:23** When he heard this, he was grieved; for he was very rich.
 **18:24** When Jesus saw him grieved, he says: How hardly shall those who have goods enter the kingdom of God!
 **18:25** It is easier for a cable to pass through the eye of a needle, than for a rich man to enter the kingdom of God.
@@ -50,7 +50,7 @@
 - **18:1** Chapter 61 of the old list.
 - **18:4** "For a long time": so the Peshitta; the Greek has "for a time". [1407] is a small difference.
 - **18:5** [1408] is a difference of the form. "Press me hard": the Greek word means "strike under the eye", or "wear out".
-- **18:6** Many have the accent of the command: "*Hear* what the judge … said", [1409] as in the Greek and the Syriac.
+- **18:6** Many have the accent of the command: "*Hear* what the judge … said", [1409] as in the Greek and the Syriac. Many copies are followed; the base manuscript has a question, "Have you heard?"
 - **18:7** "His *servants*": the Greek and the Syriac have "his chosen". [1410] is a small difference.
 - **18:9** Chapter 62 of the old list. "Despised *many*": so the Old Syriac; the Greek has "the others", the Peshitta "everyone". Probably *Arm1*.
 - **18:11** "*My* God": the Greek and the Syriac have "God". [1411] is a small difference.

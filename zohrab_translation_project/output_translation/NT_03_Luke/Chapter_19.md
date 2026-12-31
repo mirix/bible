@@ -16,7 +16,7 @@
 **19:12** He says: A certain noble man went to a far land, to receive a kingdom for himself, and return.
 **19:13** And he called his servants, gave them ten minas, and says to them: Make use of this until I come.
 **19:14** And his citizens hated him; they sent messengers after him, and say: We do not want this man to reign over us.
-**19:15** And it came to pass that he returned, having received the kingdom; and he called the servants to whom he had given the silver, that he might know [who] had gained what.
+**19:15** And it came to pass that he returned, having received the kingdom; and he called the servants to whom he had given the silver, that he might know who had gained what.
 **19:16** The first came, and says: Lord, your mina has made ten minas.
 **19:17** And he says to him: Noble and good servant, because you have been faithful in the little, have authority over ten cities.
 **19:18** The second came, and says: Your mina has made five minas.
@@ -76,7 +76,7 @@
 - **19:40** Some: "*Jesus* answered". [1444] The other difference in the note is small.
 - **19:42** "*Your* peace": with the later Greek text and both Syriac versions; SBLGNT has only "peace". Not a late addition, since the Old Syriac has "your peace". "From your *face*": the Greek and the Syriac have "from your eyes".
 - **19:44** [1445] is a small difference of the order.
-- **19:45** The Greek of SBLGNT has only "those who sold". "The buyers" are in the later Greek text and the Peshitta, not in the Old Syriac. "Doves" and "the tables of the money-changers" are in neither the Greek nor the Syriac here: the Armenian verse follows Matthew 21:12 and Mark 11:15, and so nothing in it is put in brackets.
+- **19:45** The Greek of SBLGNT has only "those who sold". "The buyers" are in the later Greek text and the Peshitta, not in the Old Syriac. "Doves" and "the tables of the money-changers" are in neither the Greek nor the Syriac here: the Armenian verse follows Matthew 21:12 and Mark 11:15.
 - **19:46** [1446] is a small difference.
 - **19:48** The base manuscript lacked "listening". Some: "they did not *know* what they should do". [1447]
 - **Scan:** pp. 700–701 read. The digital text agrees with the page.

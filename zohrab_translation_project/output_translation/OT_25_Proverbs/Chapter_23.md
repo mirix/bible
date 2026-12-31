@@ -70,7 +70,7 @@
 
 **23:34** and fallen down you shall lie in the heart of the sea, and like a sailor in the midst of a great storm.
 
-**23:35** And you shall say, "They beat me, and it did not pain me; they made a mockery of me, and I did not know. When will it be morning, that I may go out and seek those with whom I go about?"
+**23:35** And you shall say: They beat me, and it did not pain me; they made a mockery of me, and I did not know. When will it be morning, that I may go out and seek those with whom I go about?
 
 ## Textual & Philological Apparatus
 

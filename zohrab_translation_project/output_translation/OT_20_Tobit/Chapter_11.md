@@ -2,9 +2,9 @@
 
 ## Translation
 
-**11:1** [10:14–11:1a] And Tubia was going, and was blessing God because he had prospered his road for him. Hraguel blessed his wife, and she went with them, until they came near to Nineveh.
+**11:1** [10:14–11:1a] And Tobias was going, and was blessing God because he had prospered his road for him. Raguel blessed his wife, and she went with them, until they came near to Nineveh.
 
-**11:2** [11:1b–2] And Hraphayel says to Tubia: Do you not know now, brother, how you left your father?
+**11:2** [11:1b–2] And Raphael says to Tobias: Do you not know now, brother, how you left your father?
 
 **11:3** Come, let us pass on ahead of your wife, and let us make ready the house;
 
@@ -14,13 +14,13 @@
 
 **11:6** And she saw him, that he was coming, and says: Behold, your son is coming, and the man who went with him as companion.
 
-**11:7** And Hraphayel says: I know that your father's eyes are opened.
+**11:7** And Raphael says: I know that your father's eyes are opened.
 
 **11:8** Now anoint his eyes round about with the gall; and it will make them smart, and will bring out the film from his eyes, and he will see.
 
 **11:9** And Anna ran to meet him, and fell upon the neck of her son, and says to him: Have I seen you, my child? Now from here on I die without care. And the two wept.
 
-**11:10** [11:10–11a] And Tubit was going outside to the doors; he was stumbling, rolling over. His son ran to him, and raised and set up his father.
+**11:10** [11:10–11a] And Tobit was going outside to the doors; he was stumbling, rolling over. His son ran to him, and raised and set up his father.
 
 **11:13** [11:11b] And he sprinkled the gall in his father's eyes, and said: Endure, dear father, and be patient.
 
@@ -30,11 +30,11 @@
 
 **11:16** [11:13b–14a] And he wept, and said: Blessed are you, Lord God, and blessed is your name for ever; and blessed are all your holy angels.
 
-**11:17** [11:14b–15] For you chastened me, and had mercy on me, for I see Tubia my son. And his son went in with joy, and told his father the great things that had come to him in Media.
+**11:17** [11:14b–15] For you chastened me, and had mercy on me, for I see Tobias my son. And his son went in with joy, and told his father the great things that had come to him in Media.
 
-**11:18** [11:16a] And Tubit went out to meet his daughter-in-law with joy, and was blessing God at the gates of Nineveh. And those who saw him were astonished that he was seeing as he ran.
+**11:18** [11:16a] And Tobit went out to meet his daughter-in-law with joy, and was blessing God at the gates of Nineveh. And those who saw him were astonished that he was seeing as he ran.
 
-**11:19** [11:16b–18] And Tubit was giving thanks before them, how God had had mercy on them. And when Tubit came near to his daughter-in-law, he blessed her and says: You have come in health, daughter; blessed is God who brought you to us, and your father and your mother. And there was gladness for all his brothers who were in Nineveh.
+**11:19** [11:16b–18] And Tobit was giving thanks before them, how God had had mercy on them. And when Tobit came near to his daughter-in-law, he blessed her and says: You have come in health, daughter; blessed is God who brought you to us, and your father and your mother. And there was gladness for all his brothers who were in Nineveh.
 
 **11:21** [11:19b] And they made a wedding for him there for seven days.
 

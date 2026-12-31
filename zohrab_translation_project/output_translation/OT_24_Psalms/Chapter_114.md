@@ -6,7 +6,7 @@
 
 **114:2** He bent down his ear to me, and I in my days called to him.
 
-**114:3** The pangs of death went around me, and the distresses of hell found me. I found affliction and anguish,
+**114:3** The pangs of death went around me, and the distresses of Hades found me. I found affliction and anguish,
 
 **114:4** and I called the name of the Lord: O Lord, redeem my soul!
 

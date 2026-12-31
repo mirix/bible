@@ -2,7 +2,7 @@
 
 ## Translation
 
-**35:1** And the Lord spoke with Moses on the west of Moab, by the edge of the Jordan, opposite Jericho, and says,
+**35:1** And the Lord spoke with Moses on the west of Moab, by the edge of the Jordan, opposite Jericho, and says:
 
 **35:2** Give command to the sons of Israel; and they shall give to the Levites, from the lots of their holdings, cities to dwell in; and gardens round about their cities they shall give to the Levites.
 
@@ -18,9 +18,9 @@
 
 **35:8** And the cities that you give from the holdings of the sons of Israel: from the many, many, and from the few, few; by the inheritance that each inherits, they shall give of the cities to the Levites.
 
-**35:9** And the Lord spoke with Moses, and says,
+**35:9** And the Lord spoke with Moses, and says:
 
-**35:10** Speak with the sons of Israel, and you shall say to them, Behold, you are crossing the Jordan into the land of the Canaanites;
+**35:10** Speak with the sons of Israel, and you shall say to them: Behold, you are crossing the Jordan into the land of the Canaanites;
 
 **35:11** and you shall set apart for yourselves cities, which shall be for you places of refuge, for the killer to flee there. For everyone who strikes the person of anyone unwillingly,
 

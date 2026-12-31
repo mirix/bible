@@ -12,13 +12,13 @@
 
 **64:5** Blessed is he whom you chose and received; and they shall dwell in your courts. We shall be filled with the goodness of your house; holy is your temple,
 
-**64:6** wonderful in righteousness. Hear us, God our saviour, hope of all the ends of the earth and of him who is far off in the sea.
+**64:6** wonderful in righteousness. Hear us, God our Saviour, hope of all the ends of the earth and of him who is far off in the sea.
 
 **64:7** Who prepares the mountains by his power, and is clothed with power;
 
 **64:8** who troubles the greatness of the sea, and stills the voice of its waves.
 
-**64:9** The nations shall be troubled, and the dwellers of the earth shall fear your signs. At the goings out of the morning and at evening they shall rejoice.
+**64:9** The heathen shall be troubled, and the dwellers of the earth shall fear your signs. At the goings out of the morning and at evening they shall rejoice.
 
 **64:10** You looked upon the earth, you made it drink its fill, and you increased its greatness. The river of God was filled with waters; you prepared its food, for so is the preparation.
 
@@ -40,7 +40,7 @@
 - **64:4** Some [7040]: "*and* for our ungodly deeds", as the Greek.
 - **64:5** Some [7041]: "those whom you chose *you received*". "They shall dwell": the Greek has the singular.
 - **64:8** **"And stills the voice of its waves"**: the Syriac has "he silences the tumult of the seas and the voice of their waves"; the Greek has only "the sounds of its waves", to which the Latin and the later Greek text add "who shall withstand?" The verb agrees with the Syriac.
-- **64:9** Some [7042]: "the nations *were* troubled …, and the dwellers", with small differences. "Dwellers of the earth": with the Syriac; the Greek has "who dwell in the ends". "They shall rejoice": the Greek has "you shall make glad".
+- **64:9** Some [7042]: "the heathen *were* troubled …, and the dwellers", with small differences. "Dwellers of the earth": with the Syriac; the Greek has "who dwell in the ends". "They shall rejoice": the Greek has "you shall make glad".
 - **64:10** "*Its* food": with S; the others have "their".
 - **64:11** "You made drink … you increased": with one Latin psalter and in part the Syriac; the Greek has requests. Some [7043]: "its *growths* shall be glad".
 - **64:12** "Shall be blessed": the Greek has "you shall bless".

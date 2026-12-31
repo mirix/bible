@@ -8,19 +8,19 @@
 
 **16:3** And they go up by the sea side to the borders of Jephalthe, as far as the borders of lower Bethoron, and as far as Gazer; and their outlets shall be by the sea side.
 
-**16:4** And the sons of Joseph, Ephrem and Manasseh, inherited.
+**16:4** And the sons of Joseph, Ephraim and Manasseh, inherited.
 
-**16:5** And the borders of the sons of Ephrem, according to their clans, were these; and the borders of their inheritance on the east were Astaroth, and Adar, as far as upper Bethoron, and Gazer;
+**16:5** And the borders of the sons of Ephraim, according to their clans, were these; and the borders of their inheritance on the east were Astaroth, and Adar, as far as upper Bethoron, and Gazer;
 
 **16:6** and the borders pass by the sea side to Chamoth on the north; and the border shall go round by the east to Thenathselo, and passes on the east by Jano;
 
-**16:7** and it shall go down from Jano to Astaroth, and to Naaratha, and their villages. And they shall pass by Jericho, and go out to the Jordan;
+**16:7** and it shall go down from Jano to Ataroth, and to Naaratha, and their villages. And they shall pass by Jericho, and go out to the Jordan;
 
-**16:8** and from Thaphue the borders shall pass to the sea side, to the torrent of Kana; and its outlets shall be on the sea side. This is the inheritance of the tribe of the sons of Ephrem, according to their clans.
+**16:8** and from Thaphue the borders shall pass to the sea side, to the torrent of Kana; and its outlets shall be on the sea side. This is the inheritance of the tribe of the sons of Ephraim, according to their clans.
 
-**16:9** And the cities set apart for the sons of Ephrem were in the midst of the inheritance of the sons of Manasseh, and all the cities and their villages.
+**16:9** And the cities set apart for the sons of Ephraim were in the midst of the inheritance of the sons of Manasseh, and all the cities and their villages.
 
-**16:10** And Ephrem did not destroy the Canaanite who dwelt in Gazer; and the Canaanite dwelt in the midst of Ephrem until today; until Pharaoh king of the Egyptians went up and took the city, and burned it with fire; and the Canaanite and the Perizzite who dwelt in Gazer he spurned; and Pharaoh gave it as a gift to his daughter; and they became tributary servants.
+**16:10** And Ephraim did not destroy the Canaanite who dwelt in Gazer; and the Canaanite dwelt in the midst of Ephraim until today; until Pharaoh king of the Egyptians went up and took the city, and burned it with fire; and the Canaanite and the Perizzite who dwelt in Gazer he spurned; and Pharaoh gave it as a gift to his daughter; and they became tributary servants.
 
 ## Textual & Philological Apparatus
 
@@ -31,7 +31,7 @@
 - **16:6** "To **Chamoth**": this is the reading of the printed page. The digital text has "Makoth" (*Maqovt*), which is the reading of other copies in Zohrab [2317]; the LXX has *Machthōth* in most manuscripts. Same note: spellings of "Thenathselo".
 - **16:1** "From the **water** that is opposite Jericho", with the Syriac and Greek manuscripts (asterisk); not in Rahlfs. Many Armenian copies lack it too, Zohrab [2314].
 - **16:3** "And as far as **Gazer**", with the Syriac and Greek manuscripts (asterisk); not in Rahlfs. Zohrab [2315]: the margin and some copies, "by the **mountain** side"; Oskan, "by the **left** side".
-- **16:5** "**Astaroth**", with Codex Vaticanus; some copies, "Ataroth", which is right, Zohrab [2316]. The same slip in 16:7: many, "Ataroth", or "Amtaroth", Zohrab [2318].
-- **16:7** "It shall **go down from Jano**", with the Syriac and Greek manuscripts (asterisk); not in Rahlfs. "Naaratha", with most Greek manuscripts; not in Rahlfs.
+- **16:5** "**Astaroth**", with Codex Vaticanus; some copies, "Ataroth", which is right, Zohrab [2316]. The same slip in 16:7: many, "Ataroth", or "Amtaroth", Zohrab [2318]. It is kept here; in 16:7 the many copies are followed.
+- **16:7** "It shall **go down from Jano**", with the Syriac and Greek manuscripts (asterisk); not in Rahlfs. "Naaratha", with most Greek manuscripts; not in Rahlfs. Many copies are followed in the text; the base manuscript has "Astaroth".
 - **16:8** "To the **torrent** of Kana", with the Syriac and most Greek manuscripts; Rahlfs has "Chelkana".
 - **Scan:** printed p. 144 read against the digital text, and this chapter also enlarged. One difference: 16:6 (above). The translation follows the page.

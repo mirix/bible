@@ -20,10 +20,10 @@
 **3:16** For God so loved the world, that he gave his only-begotten Son, that everyone who believes in him may not perish, but receive eternal life.
 **3:17** For God did not send his Son into the world to judge the world, but that the world might be saved through him.
 **3:18** He who believes in him shall not be condemned; and he who does not believe in him is already condemned, because he has not believed in the name of the only-begotten Son of God.
-**3:19** And this is the judgement: that light has come into the world, and men loved the darkness more than the light; for their works were of evil.
+**3:19** And this is the judgment: that light has come into the world, and men loved the darkness more than the light; for their works were of evil.
 **3:20** For everyone who does evil hates the light, and does not come to the light, lest his works be rebuked.
 **3:21** But he who does the truth comes to the light, that his works may be made known, that they were done in God.
-**3:22** After this Jesus and his disciples came into the land of Judaea; and there he went about with them, and baptized.
+**3:22** After this Jesus and his disciples came into the land of Judea; and there he went about with them, and baptized.
 **3:23** John too was baptizing in Aenon, near to Salim, for there were many waters there; and they came, and were baptized.
 **3:24** For John had not yet been cast into prison.
 **3:25** And there arose a question from the disciples of John with a Jew about purification.

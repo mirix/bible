@@ -15,7 +15,7 @@
 **12:15** So too the enemy is sweet with his lips, and in his heart he plans to ruin you.
 **12:16** He squeezes out tears before you; but if he finds the hour, he is not sated with your blood.
 **12:17** If evil befalls you, you find him there before you as an evil. He makes a show of helping you,
-**12:18** and shakes his head: "When shall I find the time to ruin my friends?"
+**12:18** and shakes his head: When shall I find the time to ruin my friends?
 **12:19** And he turns his face with sighs, yet no longer wishes to see you alive.
 
 ## Textual & Philological Apparatus

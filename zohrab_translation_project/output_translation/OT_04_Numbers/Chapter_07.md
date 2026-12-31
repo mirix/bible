@@ -8,33 +8,33 @@
 
 **7:3** And they offered their gifts before the Lord: six wagons, fitted out, and twelve oxen; one wagon from two rulers, and a bullock from each one; and they brought them before the tent.
 
-**7:4** The Lord spoke with Moses, and says,
+**7:4** The Lord spoke with Moses, and says:
 
 **7:5** Take these from them, and they shall be for the work of the service of the tent of testimony; and you shall give them to the Levites, to each according to his service.
 
 **7:6** And Moses took the wagons and the oxen, and gave them to the Levites.
 
-**7:7** Two wagons and four oxen he gave to the sons of Gethson, according to their service.
+**7:7** Two wagons and four oxen he gave to the sons of Gershon, according to their service.
 
 **7:8** And four wagons and eight oxen he gave to the sons of Merari, according to their service, by the hand of Ithamar son of Aaron the priest.
 
-**7:9** And to the sons of Kahath he gave nothing; for they had the service of the holy of holies, and carried it on their shoulders.
+**7:9** And to the sons of Kohath he gave nothing; for they had the service of the holy of holies, and carried it on their shoulders.
 
 **7:10** And the rulers made an offering at the dedication of the altar, on the day on which he anointed it; and the rulers brought their gifts before the altar.
 
-**7:11** And the Lord says to Moses, One ruler each, one day each, they shall offer their gifts at the dedication of the altar.
+**7:11** And the Lord says to Moses: One ruler each, one day each, they shall offer their gifts at the dedication of the altar.
 
-**7:12** And on the first day Naasson son of Aminadab, ruler of the tribe of Judah, offered his gifts;
+**7:12** And on the first day Nahshon son of Aminadab, ruler of the tribe of Judah, offered his gifts;
 
 **7:13** he offered his gifts. One silver basin, of a hundred and thirty weights; one silver bowl, of seventy shekels by the holy shekel; both full of fine flour kneaded with oil, for a sacrifice.
 
 **7:14** One golden box of ten dahekans, full of incense;
 
-**7:15** one bullock from the herd, one ram, one lamb of a year old, for a burnt offering;
+**7:15** one bullock from the herd, one ram, one lamb of a year old, for a whole burnt offering;
 
 **7:16** one he-goat from the goats for sins;
 
-**7:17** and for a sacrifice of salvation, two heifers, five rams, five he-goats, five ewe lambs of a year old. This was the gift of Naasson son of Aminadab.
+**7:17** and for a sacrifice of salvation, two heifers, five rams, five he-goats, five ewe lambs of a year old. This was the gift of Nahshon son of Aminadab.
 
 **7:18** And on the second day Nathanael son of Sovgar, ruler of the tribe of Issachar, made his offering;
 
@@ -42,7 +42,7 @@
 
 **7:20** One box of ten dahekans, full of incense;
 
-**7:21** one bullock from the herd, one ram, one lamb of a year old, for a burnt offering;
+**7:21** one bullock from the herd, one ram, one lamb of a year old, for a whole burnt offering;
 
 **7:22** one he-goat from the goats for sins;
 
@@ -54,7 +54,7 @@
 
 **7:26** One box of ten dahekans, full of incense;
 
-**7:27** one bullock from the herd, one ram, one lamb of a year old, for a burnt offering;
+**7:27** one bullock from the herd, one ram, one lamb of a year old, for a whole burnt offering;
 
 **7:28** one he-goat from the goats for sins;
 
@@ -66,7 +66,7 @@
 
 **7:32** One box of ten dahekans, full of incense;
 
-**7:33** one bullock from the herd, one ram, one lamb of a year old, for a burnt offering;
+**7:33** one bullock from the herd, one ram, one lamb of a year old, for a whole burnt offering;
 
 **7:34** and one he-goat from the goats for sins;
 
@@ -78,7 +78,7 @@
 
 **7:38** One box of ten dahekans, full of incense;
 
-**7:39** one bullock from the herd, one ram, one lamb of a year old, for a burnt offering;
+**7:39** one bullock from the herd, one ram, one lamb of a year old, for a whole burnt offering;
 
 **7:40** and one he-goat from the goats for sins;
 
@@ -90,23 +90,23 @@
 
 **7:44** One box of ten dahekans, full of incense;
 
-**7:45** one bullock from the herd, one ram, one lamb of a year old, for a burnt offering;
+**7:45** one bullock from the herd, one ram, one lamb of a year old, for a whole burnt offering;
 
 **7:46** and one he-goat from the goats for sins;
 
 **7:47** and for a sacrifice of salvation, two heifers, five rams, five he-goats, five ewe lambs of a year old. This was the gift of Elisaphan son of Raguel.
 
-**7:48** And on the seventh day the ruler of the sons of Ephraim, Elisama son of Semiud,
+**7:48** And on the seventh day the ruler of the sons of Ephraim, Elishama son of Semiud,
 
 **7:49** his gifts. One silver basin, of a hundred and thirty weights; one silver bowl, of seventy shekels by the holy shekel; both full of fine flour kneaded with oil, for a sacrifice.
 
 **7:50** One box of ten dahekans, full of incense;
 
-**7:51** one bullock from the herd, one ram, one lamb of a year old, for a burnt offering;
+**7:51** one bullock from the herd, one ram, one lamb of a year old, for a whole burnt offering;
 
 **7:52** one he-goat from the goats for sins;
 
-**7:53** and for a sacrifice of salvation, two heifers, five rams, five he-goats, five ewe lambs of a year old. This was the gift of Elisama son of Semiud.
+**7:53** and for a sacrifice of salvation, two heifers, five rams, five he-goats, five ewe lambs of a year old. This was the gift of Elishama son of Semiud.
 
 **7:54** And on the eighth day the ruler of the sons of Manasseh, Gamaliel son of Phadasur,
 
@@ -114,23 +114,23 @@
 
 **7:56** One box of ten dahekans, full of incense;
 
-**7:57** one bullock from the herd, one ram, one lamb of a year old, for a burnt offering;
+**7:57** one bullock from the herd, one ram, one lamb of a year old, for a whole burnt offering;
 
 **7:58** and one he-goat from the goats for sins;
 
 **7:59** and for a sacrifice of salvation, two heifers, five rams, five he-goats, five ewe lambs of a year old. This was the gift of Gamaliel son of Phadasur.
 
-**7:60** And on the ninth day the ruler of the sons of Benjamin, Abidan son of Gethson,
+**7:60** And on the ninth day the ruler of the sons of Benjamin, Abidan son of Gershon,
 
 **7:61** his gifts. One silver basin, of a hundred and thirty weights; one silver bowl, of seventy shekels by the holy shekel; both full of fine flour kneaded with oil, for a sacrifice.
 
 **7:62** One box of ten dahekans, full of incense;
 
-**7:63** one bullock from the herd, one ram, one lamb of a year old, for a burnt offering;
+**7:63** one bullock from the herd, one ram, one lamb of a year old, for a whole burnt offering;
 
 **7:64** and one he-goat from the goats for sins;
 
-**7:65** and for a sacrifice of salvation, two heifers, five rams, five he-goats, five ewe lambs of a year old. This was the gift of Abidan son of Gethson.
+**7:65** and for a sacrifice of salvation, two heifers, five rams, five he-goats, five ewe lambs of a year old. This was the gift of Abidan son of Gershon.
 
 **7:66** And on the tenth day the ruler of the sons of Dan, Achiezer son of Amisadai,
 
@@ -138,31 +138,31 @@
 
 **7:68** One box of ten dahekans, full of incense;
 
-**7:69** one bullock from the herd, one ram, one lamb of a year old, for a burnt offering;
+**7:69** one bullock from the herd, one ram, one lamb of a year old, for a whole burnt offering;
 
 **7:70** and one he-goat from the goats for sins;
 
 **7:71** and for a sacrifice of salvation, two heifers, five rams, five he-goats, five ewe lambs of a year old. This was the gift of Achiezer son of Amisadai.
 
-**7:72** And on the eleventh day the ruler of the sons of Aser, Phagiel son of Echran,
+**7:72** And on the eleventh day the ruler of the sons of Asher, Phagiel son of Echran,
 
 **7:73** his gifts. One silver basin, of a hundred and thirty weights; one silver bowl, of seventy shekels by the holy shekel; both full of fine flour kneaded with oil, for a sacrifice.
 
 **7:74** One box of ten dahekans, full of incense;
 
-**7:75** one bullock from the herd, one ram, one lamb of a year old, for a burnt offering;
+**7:75** one bullock from the herd, one ram, one lamb of a year old, for a whole burnt offering;
 
 **7:76** and one he-goat from the goats for sins;
 
 **7:77** and for a sacrifice of salvation, two heifers, five rams, five he-goats, five ewe lambs of a year old. This was the gift of Phagiel son of Echran.
 
-**7:78** And on the twelfth day the ruler of the sons of Nephthalim, Achiran son of Enan,
+**7:78** And on the twelfth day the ruler of the sons of Naphtali, Achiran son of Enan,
 
 **7:79** his gifts. One silver basin, of a hundred and thirty weights; one silver bowl, of seventy shekels by the holy shekel; both full of fine flour kneaded with oil, for a sacrifice.
 
 **7:80** One box of ten dahekans, full of incense;
 
-**7:81** one bullock from the herd, one ram, one lamb of a year old, for a burnt offering;
+**7:81** one bullock from the herd, one ram, one lamb of a year old, for a whole burnt offering;
 
 **7:82** one he-goat from the goats for sins;
 
@@ -174,17 +174,17 @@
 
 **7:86** Twelve golden boxes, full of incense; all the gold of the boxes, a hundred and twenty dahekans.
 
-**7:87** And all the cattle for the burnt offering: twelve bullocks, twelve rams, twelve lambs of a year old without blemish, and their sacrifices, and their dedicated gifts; and twelve he-goats from the goats for sins;
+**7:87** And all the cattle for the whole burnt offering: twelve bullocks, twelve rams, twelve lambs of a year old without blemish, and their sacrifices, and their dedicated gifts; and twelve he-goats from the goats for sins;
 
-**7:88** and all the cattle for the sacrifice of the burnt offering, twelve; twenty-four heifers, sixty rams, sixty he-goats, sixty ewe lambs of a year old without blemish. This is the dedication of the altar, after the completing of their hands,
+**7:88** and all the cattle for the sacrifice of the whole burnt offering, twelve; twenty-four heifers, sixty rams, sixty he-goats, sixty ewe lambs of a year old without blemish. This is the dedication of the altar, after the completing of their hands,
 
 **7:89** when Moses went into the tent of testimony to speak with him. And he heard the voice of the Lord as he spoke with him from above, from the propitiatory, from between the two cherubim that were upon the ark of testimony, from between the two cherubim; and he spoke with him.
 
 ## Textual & Philological Apparatus
 
-- **7:88** "For the sacrifice of the **burnt offering, twelve**; twenty-four heifers": the LXX and the Syriac have "for the sacrifice of **salvation** (Syriac, of peace), twenty-four heifers (Syriac, bulls)". The Armenian copyist has repeated words from v. 87. "The completing of **their** hands"; Zohrab [1254]: some, "of **his** hands", with the LXX, which adds "and after anointing him"; the base manuscript lacks "sixty rams, sixty he-goats, sixty ewe lambs".
+- **7:88** "For the sacrifice of the **whole burnt offering, twelve**; twenty-four heifers": the LXX and the Syriac have "for the sacrifice of **salvation** (Syriac, of peace), twenty-four heifers (Syriac, bulls)". The Armenian copyist has repeated words from v. 87. "The completing of **their** hands"; Zohrab [1254]: some, "of **his** hands", with the LXX, which adds "and after anointing him"; the base manuscript lacks "sixty rams, sixty he-goats, sixty ewe lambs".
 - **7:3** "Wagons, **fitted out**" (*զարդարեալս*): the LXX has "covered wagons"; the Syriac has "fitted out, prepared". The Armenian word renders the Syriac one, and is an *Arm1* candidate.
-- **7:60, 65** "Abidan son of **Gethson**": the LXX and the Syriac have Gedeon, and so has the Armenian in 1:11, 2:22 and 10:24. A slip toward the better-known Levite name.
+- **7:60, 65** "Abidan son of **Gershon**": the LXX and the Syriac have Gideon, and so has the Armenian in 1:11, 2:22 and 10:24. A slip toward the better-known Levite name.
 - **7:89** The Armenian has "from between the two cherubim" twice; Zohrab [1255]: some have it once. The LXX and the Syriac have it once. "The voice **of the Lord**", with the LXX.
 - **7:9** "The service of the **holy of holies**": the LXX and the Syriac have "of the holy place". Zohrab [1246]: some, "for they dedicated the service of the holy things, and carried them on their shoulders".
 - **7:84** "The **law** of the dedication": Armenian only. The LXX and the Syriac say that the twelve boxes are golden, as v. 86 does.

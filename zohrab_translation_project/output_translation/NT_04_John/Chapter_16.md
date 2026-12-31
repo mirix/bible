@@ -9,10 +9,10 @@
 **16:5** This I did not tell you from the beginning, because I was with you. But now I go to him who sent me; and none of you asks me: Where do you go?
 **16:6** But because I spoke this with you, sorrow has filled your hearts.
 **16:7** But I tell you the truth: It is better for you that I go; for if I do not go, the Comforter will not come to you; but if I go, I will send him to you.
-**16:8** And when he comes, he will reprove the world about sins, and about righteousness, and about judgement.
+**16:8** And when he comes, he will reprove the world about sins, and about righteousness, and about judgment.
 **16:9** About sins, for they do not believe in me;
 **16:10** about righteousness, for I go to my Father, and you see me no more;
-**16:11** about judgement, for the ruler of this world is condemned.
+**16:11** about judgment, for the ruler of this world is condemned.
 **16:12** I have still many things to say to you, but you cannot bear them now.
 **16:13** When he comes, the Spirit of truth, he will lead you in all truth; for he will not speak of himself, but will speak what he hears, and will tell you of what is to come.
 **16:14** He will glorify me, for he will take of what is mine, and will tell you.
@@ -30,10 +30,10 @@
 **16:26** On that day you will ask in my name; and I do not say to you that I will ask the Father for you;
 **16:27** for the Father himself loves you, because you love me, and believe that I came out from God.
 **16:28** I came out from the Father, and came into the world; again I leave the world, and go to the Father.
-**16:29** The disciples say to him: Look, now you speak openly, and say no parable at all.
+**16:29** The disciples say to him: Behold, now you speak openly, and say no parable at all.
 **16:30** Now we know that you know everything, and there is no need that anyone should ask you. By this we believe that you came out from God.
 **16:31** Jesus answered them, and says: Now you believe?
-**16:32** Look, an hour will come, and has come already, that you will be scattered, each to his place, and will leave me alone. And I am not alone, for the Father is with me.
+**16:32** Behold, an hour will come, and has come already, that you will be scattered, each to his place, and will leave me alone. And I am not alone, for the Father is with me.
 **16:33** This I spoke with you, that you may have peace with me. In the world here you will have distress; but take heart, for I have overcome the world.
 ## Textual & Philological Apparatus
 - **16:1, 2** "Out of their *gatherings*": the word is *žołovurd*, here for the synagogue, as in 9:22; so the Syriac ("from their synagogues"), where the Greek has one word, "put out of the synagogue". Zohrab's verse 2 begins with these words, as does the Greek. In the margin, with some copies: "kills you, *and* will think"; many have a small difference of the form. [1946]

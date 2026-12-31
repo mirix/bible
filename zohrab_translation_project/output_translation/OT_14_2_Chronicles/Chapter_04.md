@@ -22,7 +22,7 @@
 
 **4:10** And the sea he put at the corner of the temple, on the right side, as if to the east, in front.
 
-**4:11** And K'iram made the flesh-hooks, and the cauldrons, and the grates of the altar, and all its furnishing. And K'iram finished doing all the work that King Solomon commanded in the house of God:
+**4:11** And Hiram made the flesh-hooks, and the cauldrons, and the grates of the altar, and all its furnishing. And Hiram finished doing all the work that King Solomon commanded in the house of God:
 
 **4:12** the two pillars, and on them the capitals, and on the capitals of the pillars the k'ovt'arovt', both of them; and the two lattice works, to cover the capitals of the k'ovt'arovt' that were on the heads of the pillars;
 
@@ -32,9 +32,9 @@
 
 **4:15** and the one sea, and the twelve bullocks beneath it;
 
-**4:16** and the grates, and the carrying gear, and the pots, and the flesh-hooks, and all their furnishing, that K'iram made and brought to King Solomon to the house of the Lord. Of pure bronze,
+**4:16** and the grates, and the carrying gear, and the pots, and the flesh-hooks, and all their furnishing, that Hiram made and brought to King Solomon to the house of the Lord. Of pure bronze,
 
-**4:17** in the broad land of the Jordan, he cast it for the king, in the thickness of the earth, in the house of Sok'ovt', between Sadat'a.
+**4:17** in the broad land of the Jordan, he cast it for the king, in the thickness of the earth, in the house of Succoth, between Sadat'a.
 
 **4:18** And Solomon made all those vessels, very many indeed; for the weight of the bronze did not run out.
 

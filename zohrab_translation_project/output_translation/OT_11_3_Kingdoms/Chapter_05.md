@@ -2,29 +2,29 @@
 
 ## Translation
 
-**5:1** And K'iram king of Tyre sent his servants to Solomon, for he heard that they had anointed him king in the place of David his father; for K'iram loved David all the days.
+**5:1** And Hiram king of Tyre sent his servants to Solomon, for he heard that they had anointed him king in the place of David his father; for Hiram loved David all the days.
 
-**5:2** And Solomon sent to K'iram and says,
+**5:2** And Solomon sent to Hiram and says:
 
 **5:3** You yourself know David my father, that he could not build a house to the name of the Lord my God, because of the wars that were round about him, until the Lord gave them under his feet.
 
 **5:4** And now the Lord my God has given me rest round about; and there is no plotter of harm, and no evil chance.
 
-**5:5** And see, I say to build a house to the name of the Lord my God, as the Lord God spoke with David my father and says, Your son, whom I will give in your place on your throne, he shall build a house to my name.
+**5:5** And behold, I say to build a house to the name of the Lord my God, as the Lord God spoke with David my father and says: Your son, whom I will give in your place on your throne, he shall build a house to my name.
 
-**5:6** And now give a command, and let them cut wood for me from Lebanon; and see, my servants shall be with your servants, and the wages of your service I will give you, according to all that you say. For you yourself know that there is no man of ours who knows how to cut wood like the Sidonians.
+**5:6** And now give a command, and let them cut wood for me from Lebanon; and behold, my servants shall be with your servants, and the wages of your service I will give you, according to all that you say. For you yourself know that there is no man of ours who knows how to cut wood like the Sidonians.
 
-**5:7** And it came to pass, when K'iram heard Solomon's words, he rejoiced greatly, and says, Blessed is the Lord God today, who has given David a wise son over that great people.
+**5:7** And it came to pass, when Hiram heard Solomon's words, he rejoiced greatly, and says: Blessed is the Lord God today, who has given David a wise son over that great people.
 
-**5:8** And K'iram sent to Solomon and says, I have heard about all that you sent to me. I will do all your will. Cedar and pine
+**5:8** And Hiram sent to Solomon and says: I have heard about all that you sent to me. I will do all your will. Cedar and pine
 
 **5:9** my servants shall bring down from Lebanon to the sea; and I will make them into a raft on the sea, as far as the place to which you send to me, and I will bring them out to the shore, and you shall take them. And you shall do my will, to give bread to my house.
 
-**5:10** And K'iram gave Solomon cedars and pines, and all that he wished.
+**5:10** And Hiram gave Solomon cedars and pines, and all that he wished.
 
-**5:11** And Solomon gave K'iram twenty thousand kor of wheat, and twenty thousand jars of pressed oil; this Solomon gave K'iram each year.
+**5:11** And Solomon gave Hiram twenty thousand kor of wheat, and twenty thousand jars of pressed oil; this Solomon gave Hiram each year.
 
-**5:12** And the Lord gave wisdom to Solomon, as he had spoken with him; and there was peace between K'iram and Solomon, and they made a covenant between them.
+**5:12** And the Lord gave wisdom to Solomon, as he had spoken with him; and there was peace between Hiram and Solomon, and they made a covenant between them.
 
 **5:13** And King Solomon laid a levy of men on all Israel, and the levy was thirty thousand men.
 
@@ -36,14 +36,14 @@
 
 **5:17** And the king gave a command, and they brought very great stones, and precious stones, for the foundation of the house, and unhewn stones.
 
-**5:18** And the sons of Solomon and the sons of K'iram and the men of Bibl cut them; and they made ready the wood and the stone, for three years, to build the house.
+**5:18** And the sons of Solomon and the sons of Hiram and the men of Bibl cut them; and they made ready the wood and the stone, for three years, to build the house.
 
 ## Textual & Philological Apparatus
 
 "Cambridge" is the large Cambridge Septuagint (Brooke, McLean and Thackeray, 1930). "Rahlfs" stands close to Vaticanus (B) in this book. "The Hexaplaric manuscripts" are A and x, with the Syro-Hexapla, the Syriac version of Origen's Greek text; they carry Origen's additions from the Hebrew; "the Lucianic manuscripts" are b, o, c₂, e₂. "(asterisk)" means words that Origen added from the Hebrew; such words are not *Arm1* evidence.
 
 - **Verse numbers.** Zohrab numbers this chapter as the Latin does; it is 5:15–32 in Rahlfs and in the Syriac.
-- **5:1** "For he heard that they had anointed him king": added from the Hebrew, with A, x and others. The old Greek (Rahlfs) says that K'iram sent his servants "to **anoint** Solomon in the place of David his father". The Armenian therefore does not keep the older and stranger reading here.
+- **5:1** "For he heard that they had anointed him king": added from the Hebrew, with A, x and others. The old Greek (Rahlfs) says that Hiram sent his servants "to **anoint** Solomon in the place of David his father". The Armenian therefore does not keep the older and stranger reading here.
 - **5:17–18** "And the king gave a command… and the men of Bibl cut them": Rahlfs has these words after 6:1. The Armenian puts them here, as do A, x and the Hebrew. "The men of Bibl" (Gebal) stands under an asterisk from Aquila; some copies have "the men of **Lib**" [3484]. "**Un**hewn stones" is the Greek; the Hebrew and the Syriac have "hewn". "To build the house": asterisk, Aquila.
 - **5:18** "For three years": in the Greek; not in the Hebrew or the Syriac (obelus in the Syro-Hexapla).
 - **5:16** "Three thousand **five hundred**": with A, x and the Syro-Hexapla. Rahlfs 3,600; the Syriac 3,300. In the other list, at 2:35, the Armenian has 3,600. The number is therefore not certain.

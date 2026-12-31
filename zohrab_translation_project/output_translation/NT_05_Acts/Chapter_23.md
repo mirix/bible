@@ -12,10 +12,10 @@
 **23:8** For the Sadducees say: There is no resurrection, nor angel, nor spirit; but the Pharisees confess both.
 **23:9** And there came to be a great cry; some of the scribes from the part of the Pharisees stood up, and opposed, and said: We find no evil in this man; but what if a spirit has spoken in him, or an angel?
 **23:10** And when the crowd grew, the commander of a thousand feared that Paul might be split by them, and commanded the soldiery to go down, to snatch him from their midst, and to bring him to the camp.
-**23:11** And on the next night the Lord stood by him, and says: Take heart, [Paul]; for as you have borne witness about me in Jerusalem, so you must bear witness in Rome too.
+**23:11** And on the next night the Lord stood by him, and says: Take heart; for as you have borne witness about me in Jerusalem, so you must bear witness in Rome too.
 **23:12** And when it was dawn, the Jews made a gathering, and cursed themselves neither to eat nor to drink until they should kill Paul.
 **23:13** And there were more than forty who had sworn this oath with one another.
-**23:14** And they came near to the chief priests and elders, and say: We have cursed ourselves with curses to taste nothing until we kill Paul.
+**23:14** And they came near to the high priests and elders, and say: We have cursed ourselves with curses to taste nothing until we kill Paul.
 **23:15** But you, make it known to the commander of a thousand, with the council, that he may bring him down to you, as if you wished to know something more truly about him; and we, before he comes near, make ready to kill him.
 **23:16** And Paul's sister's son heard of the plot; he came, went into the camp, and told Paul.
 **23:17** And Paul called to himself one of the commanders of hundreds, and says: Take this boy to the commander of a thousand, for he has something to tell him.
@@ -45,7 +45,7 @@
 - **23:8** [2725] is a small difference of the tense.
 - **23:9** "*Some* of the scribes": with SBLGNT and the Peshitta; the later Greek text has "the scribes". The last words are cut short, as in SBLGNT; the later Greek text ends: "let us not fight against God", the Peshitta: "what is there in this?". They can also be read: "unless a spirit has spoken in him, or an angel". [2726] gives small differences.
 - **23:10** "When the *crowd* grew": the Greek has "the dispute", the Peshitta "a great tumult".
-- **23:11** "Paul": in the later Greek text; SBLGNT and the Peshitta lack it, and so do some copies. [2727] gives also small differences.
+- **23:11** "Paul": in the later Greek text; SBLGNT and the Peshitta lack it, and so do some copies. [2727] gives also small differences. Some copies are followed; the base manuscript has "Paul".
 - **23:12** Chapter 34 of the old list. "The Jews": with SBLGNT; the later Greek text and the Peshitta have "some of the Jews". "Cursed themselves": bound themselves by a curse.
 - **23:13** [2728] gives small differences.
 - **23:14** [2729] is a small difference.

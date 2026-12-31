@@ -2,7 +2,7 @@
 
 ## Translation
 
-**8:1** And there came to be on that day a great persecution upon the assembly in Jerusalem; and all were scattered into the villages of Judaea and into Samaria, except the apostles.
+**8:1** And there came to be on that day a great persecution upon the assembly in Jerusalem; and all were scattered into the villages of Judea and into Samaria, except the apostles.
 **8:2** And God-fearing men took up Stephen, and made great lamentation over him.
 **8:3** But Saul did harm to the assembly; he went into house after house, dragged out men and women, and handed them over to prison.
 **8:4** And those who were scattered went about, and brought the good news of the word.
@@ -19,7 +19,7 @@
 **8:15** who went down, and stood in prayer over them, that they might receive the Holy Spirit;
 **8:16** for until then he had not yet come upon any one of them, but they were only baptized in the name of the Lord Jesus.
 **8:17** Then they laid their hands on them, and they received the Holy Spirit.
-**8:18** When Simon saw that by the laying on of the hands of the apostles the [Holy] Spirit was given, he offered them money, and says:
+**8:18** When Simon saw that by the laying on of the hands of the apostles the Holy Spirit was given, he offered them money, and says:
 **8:19** Give me too this authority, that he on whom I lay my hands may receive the Holy Spirit. And Peter says to him:
 **8:20** May your silver go with you to perdition, because you thought to get the gifts of God with money.
 **8:21** You have no part and lot in this word; for your heart is not straight before God.
@@ -28,7 +28,7 @@
 **8:24** Simon answered, and says: Beg the Lord for me, that nothing of what you have said may come upon me.
 **8:25** And they bore witness, and spoke the word of God, and turned back to Jerusalem; and in many villages of the Samaritans they brought the good news.
 **8:26** An angel of the Lord spoke to Philip, and says: Rise, and go toward the south, along the road that goes down from Jerusalem to Gaza; for this is desert.
-**8:27** And he rose, and went. And look, there was an Ethiopian man, a eunuch, a mighty man of Candace, the lady of the Ethiopians, who was over all her treasures; he had come to Jerusalem to bow down;
+**8:27** And he rose, and went. And behold, there was an Ethiopian man, a eunuch, a mighty man of Candace, the lady of the Ethiopians, who was over all her treasures; he had come to Jerusalem to bow down;
 **8:28** and he was turning back again, and sitting in his chariot, and reading the prophet Isaiah.
 **8:29** The Spirit says to Philip: Go near, and join yourself to that chariot.
 **8:30** And Philip ran, and heard that he was reading Isaiah the prophet; and he says: Do you indeed know what you are reading?
@@ -37,13 +37,13 @@
 **8:33** In his lowliness his judgment was taken away; and his generation, who shall tell of it? For his life is taken from the earth.
 **8:34** The eunuch answered Philip, and says: I beg you, about whom does the prophet say this? About himself, or about someone else?
 **8:35** Philip opened his mouth, and beginning from this writing brought him the good news of Jesus Christ.
-**8:36** As they went along the road, they came to some water; and the eunuch says: Look, water; what hinders me from being baptized?
+**8:36** As they went along the road, they came to some water; and the eunuch says: Behold, water; what hinders me from being baptized?
 **8:37** And he says to him: If you believe with all your heart, it is allowed. The eunuch answered, and says: I believe that Jesus Christ is the Son of God.
 **8:38** And he commanded the chariot to be stopped; and they both went down into the water, Philip and the eunuch, and he baptized him.
 **8:39** And when they had come up out of the water, the Holy Spirit came upon the eunuch, and an angel of the Lord snatched Philip away; and the eunuch saw him no more, and went on his way with joy.
 **8:40** But Philip was found at Azotus; and he went about, and brought the good news to all the cities, until he came to Caesarea.
 ## Textual & Philological Apparatus
-- **8:1** Chapter 9 of the old list. The first words of the verse in the Greek stand in Zohrab at the end of chapter 7. "Into the *villages* of Judaea": so the Peshitta; the Greek has "the regions". Probably *Arm1*. [2271] gives small differences; one copy has "in Shomron" for Samaria.
+- **8:1** Chapter 9 of the old list. The first words of the verse in the Greek stand in Zohrab at the end of chapter 7. "Into the *villages* of Judea": so the Peshitta; the Greek has "the regions". Probably *Arm1*. [2271] gives small differences; one copy has "in Shomron" for Samaria.
 - **8:3** [2272] is a small difference.
 - **8:4** One copy, by a mistake: "And the *apostles* went about". [2273] The Peshitta has "the word *of God*".
 - **8:5** Some have only "Christ", as the Greek and the Peshitta; others only "Jesus". [2274]

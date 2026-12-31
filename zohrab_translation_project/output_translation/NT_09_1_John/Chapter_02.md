@@ -8,7 +8,7 @@
 **2:4** He who says that he has come to know him, and does not keep his commandments, is a liar, and there is no truth in him.
 **2:5** But he who keeps his word, truly in him is the love of God complete. By this we recognize that we are in him.
 **2:6** He who says that he dwells in him ought so to walk as he walked.
-**2:7** Beloved, it is no new commandment that I write to you, but the old commandment, which we had from the beginning; and the old commandment is the word that you heard.
+**2:7** Beloved, it is no new commandment that I write to you, but the old commandment, which you had from the beginning; and the old commandment is the word that you heard.
 **2:8** Again, a new commandment I write to you, which is in truth in him and in you; for the darkness passes, and the true light already appears.
 **2:9** He who says that he is in the light, and hates his brother, is a liar, and is still in darkness.
 **2:10** He who loves his brother dwells in the light, and there is no stumbling in him.
@@ -36,7 +36,7 @@
 - **2:2** [3141] is a small difference.
 - **2:5** [3142] gives small differences.
 - **2:6** [3143] is a small difference.
-- **2:7** Chapter 2 of the old list. "*Beloved*": with SBLGNT and the Peshitta; the later Greek text has "Brothers". "*We* had": others have "*you* had", [3144] as the Greek and the Peshitta. With SBLGNT and the Peshitta, the Armenian lacks a second "from the beginning" at the end.
+- **2:7** Chapter 2 of the old list. "*Beloved*": with SBLGNT and the Peshitta; the later Greek text has "Brothers". "*We* had": others have "*you* had", [3144] as the Greek and the Peshitta. With SBLGNT and the Peshitta, the Armenian lacks a second "from the beginning" at the end. The other copies are followed; the base manuscript has "we had".
 - **2:8** [3145] is a small difference (Oskan).
 - **2:9** "*Is a liar, and*": neither in the two Greek texts used here nor in the Peshitta; some Greek copies have it (compare 4:20). [3146] gives small differences.
 - **2:10** [3147] is a small difference.

@@ -4,7 +4,7 @@
 
 **143:1** *To David. Against Goliath. 143.* Blessed is the Lord my God, who taught my hands for war, and my fingers for battle.
 
-**143:2** My mercy and my refuge, my helper and my saviour; my refuge, and I hope in him, who makes the peoples obedient under me.
+**143:2** My mercy and my refuge, my helper and my Saviour; my refuge, and I hope in him, who makes the peoples obedient under me.
 
 **143:3** Lord, who is man, that you appeared to him, or the son of man, that you count him for anything?
 

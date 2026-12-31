@@ -8,55 +8,55 @@
 
 **34:3** And in the eighth year of his reign, while he himself was still a child, he began to seek the Lord God of David his father; and in the twelfth year of his reign he began to cleanse Judah and Jerusalem from the heights, and from the groves, and from the molten things.
 
-**34:4** And he overthrew before his face the altars of the Bahaghims, and the high places on which they were; and he cut down the groves and the carved things, and shattered the molten things, and ground them fine, and threw them before the tombs of those who used to sacrifice to them.
+**34:4** And he overthrew before his face the altars of the Baalim, and the high places on which they were; and he cut down the groves and the carved things, and shattered the molten things, and ground them fine, and threw them before the tombs of those who used to sacrifice to them.
 
 **34:5** And he burned the bones of the idol-priests upon the altars, and cleansed Judah and Jerusalem,
 
-**34:6** and the cities of Ephraim and Manase, and of Simeon, and of Nep't'aghim, and their places round about.
+**34:6** and the cities of Ephraim and Manasseh, and of Simeon, and of Naphtali, and their places round about.
 
 **34:7** And he took away the groves and the altars, and shattered the idols fine, and took away all the heights from the land of Israel; and he returned to Jerusalem.
 
-**34:8** And in the eighteenth year of his reign, when he had finished cleansing the land and the house of the kingdom, he sent Sap'an son of Seghia, and Masias the commander of the city, and Yovsias son of Yovak'az, his scribe of records, to strengthen the house of the Lord his God.
+**34:8** And in the eighteenth year of his reign, when he had finished cleansing the land and the house of the kingdom, he sent Shaphan son of Seghia, and Masias the commander of the city, and Josiah son of Jehoahaz, his scribe of records, to strengthen the house of the Lord his God.
 
-**34:9** And they came to K'eghkias the high priest; and he gave the silver that had come into the house of the Lord, which the Levites, the keepers of the gate, had gathered from the hand of Manase and of Ephraim, and of the commanders, and from all the remnant of Israel, and from the sons of Judah and Benjamin, and of the inhabitants of Jerusalem.
+**34:9** And they came to Hilkiah the high priest; and he gave the silver that had come into the house of the Lord, which the Levites, the keepers of the gate, had gathered from the hand of Manasseh and of Ephraim, and of the commanders, and from all the remnant of Israel, and from the sons of Judah and Benjamin, and of the inhabitants of Jerusalem.
 
 **34:10** And they gave it into the hands of those who had the work, who stood in the house of the Lord, to repair and strengthen the house;
 
 **34:11** and they gave it to the carpenters and to the builders, to buy large four-cornered stones, and timber for beams, to roof the houses that the kings of Judah had pulled down.
 
-**34:12** And those men stood in faith over the work. And their overseers were Yet' and Abdias, Levites of the sons of Merari, and Zak'arias and Mesogham of the sons of Kahat', to inspect; and every Levite who was skilled in the instruments of songs.
+**34:12** And those men stood in faith over the work. And their overseers were Yet' and Abdias, Levites of the sons of Merari, and Zechariah and Mesogham of the sons of Kohath, to inspect; and every Levite who was skilled in the instruments of songs.
 
 **34:13** And they were over the burden-bearers, and over those who did the work, and the preparation of the work; and of the Levites there were chief scribes, and judges, and doorkeepers.
 
-**34:14** And when they brought out the silver that had come into the house of the Lord, K'eghkias the priest found the book of the Law of the Lord that was by the hand of Moses.
+**34:14** And when they brought out the silver that had come into the house of the Lord, Hilkiah the priest found the book of the Law of the Lord that was by the hand of Moses.
 
-**34:15** K'eghkias answered and says to Sap'an the chief scribe, I have found a book of the Law in the house of the Lord. And K'eghkias gave the book to Sap'an;
+**34:15** Hilkiah answered and says to Shaphan the chief scribe: I have found a book of the Law in the house of the Lord. And Hilkiah gave the book to Shaphan;
 
-**34:16** and Sap'an took the book to the king, and gave the king the count of all the silver that had been given into the hands of his servants who did the work.
+**34:16** and Shaphan took the book to the king, and gave the king the count of all the silver that had been given into the hands of his servants who did the work.
 
 **34:17** And they melted the silver found in the house of the Lord, and gave it into the hands of the overseers, and into the hands of those who did the work.
 
-**34:18** And Sap'an the chief scribe told the king, and says, K'eghkias the priest gave me a book of the Law. And Sap'an read it before the king.
+**34:18** And Shaphan the chief scribe told the king, and says: Hilkiah the priest gave me a book of the Law. And Shaphan read it before the king.
 
 **34:19** And it came to pass, when the king heard the words of the Law, that he tore his garment.
 
-**34:20** And the king gave a command to K'eghkia, and to Ak'ikam son of Sap'an, and to Abdia son of Mik'ea, and to Sap'an the chief scribe, and to Asayia the king's servant, and says,
+**34:20** And the king gave a command to Hilkiah, and to Ahikam son of Shaphan, and to Abdia son of Micah, and to Shaphan the chief scribe, and to Asayia the king's servant, and says:
 
 **34:21** Go, seek from the Lord on behalf of me, and on behalf of all who are left of Israel and Judah, about the words of this book that has been found; for great is the wrath of the Lord that is kindled in us, because our fathers did not listen to the words of the Lord, to do according to all that is written in this book.
 
-**34:22** And K'eghkias went, and those whom the king told, to Oghda the prophet, wife of Seghema, son of T'akuat', son of Esera, who kept the commandments; and she herself lived in Jerusalem, in the Masena. And they spoke with her according to those words.
+**34:22** And Hilkiah went, and those whom the king told, to Oghda the prophet, wife of Seghema, son of T'akuat', son of Esera, who kept the commandments; and she herself lived in Jerusalem, in the Masena. And they spoke with her according to those words.
 
-**34:23** And she says to them, So says the Lord God of Israel: Say to the man who sent you to me,
+**34:23** And she says to them: Thus says the Lord God of Israel: Say to the man who sent you to me,
 
-**34:24** So says the Lord: See, I am bringing evils upon this place, every word written in this book that they read before the king of Judah;
+**34:24** Thus says the Lord: Behold, I am bringing evils upon this place, every word written in this book that they read before the king of Judah;
 
 **34:25** because they forsook me, and sacrificed to foreign gods, to make me angry by the works of their hands; and my wrath has been kindled in this place, and shall be quenched no more.
 
-**34:26** And to the king of Judah, who sent you to seek the Lord, say this to him: So says the Lord God of Israel: The words that you heard,
+**34:26** And to the king of Judah, who sent you to seek the Lord, say this to him: Thus says the Lord God of Israel: The words that you heard,
 
 **34:27** and your heart was ashamed, and was humbled before my face, when you heard these words of mine against this place and against its inhabitants; and you humbled yourself before me, tore your garments, and wept before me; I too have heard, says the Lord.
 
-**34:28** See, I will add you to your fathers, and they shall lay you in your tomb in peace; and your eyes shall not see all the evils that I will bring upon this place and upon its inhabitants. And they gave these words to the king.
+**34:28** Behold, I will add you to your fathers, and they shall lay you in your tomb in peace; and your eyes shall not see all the evils that I will bring upon this place and upon its inhabitants. And they gave these words to the king.
 
 **34:29** And the king sent and gathered the elders of Judah and of Jerusalem.
 
@@ -75,7 +75,7 @@
 - **34:4** "The high places **on which they were**": only the Armenian; the Greek "the high places that were upon them".
 - **34:5** "**Idol-priests**" (*k'urmk'*): the Armenian and the Syriac have a word for pagan priests; the Greek "priests".
 - **34:6** "**The cities**": as object of "cleansed" only in the Armenian; the Greek "in the cities".
-- **34:8** "**When he had finished** cleansing": with A, N and most; Rahlfs "to cleanse". "The house **of the kingdom**": as A. "**Masias**": as h and m. "**Yovsias** son of Yovak'az": only the Armenian; A and N "Ioas"; Rahlfs *Iouach*. It is the same form as the king's name.
+- **34:8** "**When he had finished** cleansing": with A, N and most; Rahlfs "to cleanse". "The house **of the kingdom**": as A. "**Masias**": as h and m. "**Josiah** son of Jehoahaz": only the Armenian; A and N "Ioas"; Rahlfs *Iouach*. It is the same form as the king's name.
 - **34:9** "**He gave**": with A, N and others; Rahlfs "they gave". "House **of the Lord**": with A, N and the rest.
 - **34:10** The Greek says "and they gave it to those who did the works" a second time; the Armenian leaves it out with many manuscripts. "Repair **and** strengthen": with many manuscripts.
 - **34:11** "**Large**" is only in the Armenian. "**Pulled down**": the Greek "destroyed".

@@ -14,7 +14,7 @@
 **6:10** and they could not stand against the wisdom and the spirit by which he spoke.
 **6:11** Then they enticed some men to say about him: We heard this one speak words of blasphemy against Moses and against God.
 **6:12** And they troubled the people, and the elders, and the scribes; and they came upon him, seized him, and brought him to the council.
-**6:13** And they set up false witnesses, who said: This man does not cease to speak words [of blasphemy] about the holy place, and about the laws.
+**6:13** And they set up false witnesses, who said: This man does not cease to speak words of blasphemy about the holy place, and about the laws.
 **6:14** We heard him say that Jesus the Nazarene will pull down this place, and will change the laws that Moses gave us.
 **6:15** And all who sat in the council looked at him, and saw his face like the face of an angel.
 ## Textual & Philological Apparatus

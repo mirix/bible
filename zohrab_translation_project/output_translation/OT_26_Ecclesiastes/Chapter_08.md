@@ -10,7 +10,7 @@
 
 **8:3** You shall go from his face; and do not stand in an evil word; for everything that he wills he shall do,
 
-**8:4** as he speaks with authority, being king; and who can say to him, "What did you do?"
+**8:4** as he speaks with authority, being king; and who can say to him: What did you do?
 
 **8:5** He who keeps the command shall not know a word of evil; and the heart of the wise recognises the time of judgment.
 

@@ -40,7 +40,7 @@
 **6:36** But I said to you, that you have seen me, and do not believe.
 **6:37** All that the Father gives me shall come to me; and him who comes to me I will not cast out.
 **6:38** For I came down from heaven, not to do my own will, but the will of him who sent me.
-**6:39** This is the will of [my Father] who sent me: that of all that the Father has given me I should not lose of it, but raise it up on the last day.
+**6:39** This is the will of my Father who sent me: that of all that the Father has given me I should not lose of it, but raise it up on the last day.
 **6:40** This is the will of my Father: that everyone who sees the Son, and believes in him, may receive eternal life; and I will raise him up on the last day.
 **6:41** The Jews complained about him, because he said: I am the bread that has come down from heaven;
 **6:42** and they said: Is this not the son of Joseph, whose father we know? Then how does he say: I have come down from heaven?
@@ -53,21 +53,21 @@
 **6:49** Your fathers ate the manna in the wilderness, and died.
 **6:50** This is the bread that has come down from heaven, that whoever eats of it may not die.
 **6:51** I am the living bread, that has come down from heaven.
-**6:52** If anyone eats of this bread, he shall live for ever; and the bread that I shall give is my flesh, [which I shall give] for the life of the world.
+**6:52** If anyone eats of this bread, he shall live for ever; and the bread that I shall give is my flesh, which I shall give for the life of the world.
 **6:53** The Jews fought with one another, and said: How can this man give us his flesh to eat?
 **6:54** Jesus says to them: Amen, amen, I say to you: Unless you eat the flesh of the Son of Man, and drink his blood, you have no life in yourselves.
 **6:55** He who eats my flesh, and drinks my blood, has eternal life; and I will raise him up on the last day.
 **6:56** For my flesh is true food, and my blood is true drink.
 **6:57** He who eats my flesh, and drinks my blood, shall dwell in me, and I in him.
 **6:58** As the living Father sent me, and I am alive because of the Father, so he who eats me, he too shall live because of me.
-**6:59** This is the bread that has come down from heaven; not as your fathers ate [the manna], and died. He who eats this bread shall live for ever.
+**6:59** This is the bread that has come down from heaven; not as your fathers ate the manna, and died. He who eats this bread shall live for ever.
 **6:60** This he said in the synagogue, when he taught in Capernaum.
 **6:61** And many of the disciples, when they heard it, say: That word is hard; who can listen to it?
 **6:62** When Jesus knew within himself that his disciples were complaining because of this, he says to them: Does that make you stumble?
 **6:63** Then what if you see the Son of Man going up where he was before?
 **6:64** It is the spirit that gives life; the flesh does not help at all. The word that I spoke with you is spirit and life.
 **6:65** But there are some of you who do not believe. For Jesus knew from the beginning who those were who did not believe, and who it was that was going to betray him. And he said:
-**6:66** For this I said to you, that no one can come to me, unless it is given by [my] Father.
+**6:66** For this I said to you, that no one can come to me, unless it is given by the Father.
 **6:67** From this time many of his disciples went back, and no longer walked with him.
 **6:68** Jesus says to the twelve disciples: Do you too wish to go?
 **6:69** Simon Peter answered him: Lord, to whom shall we go? You have words of eternal life.
@@ -101,21 +101,21 @@
 - **6:33** "It is bread *from God*": Oskan has "it is the bread of God", [1712] as in the Greek and the Syriac.
 - **6:34** [1713] is a small difference of the article.
 - **6:36** Oskan: "that you *see* me". [1714]
-- **6:39** "[my Father]": the later Greek text has "the Father"; SBLGNT, the Old Syriac and the Peshitta have only "him who sent me". [1715] is a small difference.
+- **6:39** "my Father": the later Greek text has "the Father"; SBLGNT, the Old Syriac and the Peshitta have only "him who sent me". [1715] is a small difference.
 - **6:40, 47** "*Receive* eternal life": the Greek and the Syriac have "have". [1716] is a small difference of grammar.
 - **6:42** Zohrab lacks "and the mother", and so does the Old Syriac ("and we ourselves know his father?"); the Greek texts and the Peshitta have it. Probably *Arm1*. Some copies add "Jesus" before "the son of Joseph", and "and the mother". [1717]
 - **6:46** [1718] is a small difference.
 - **6:47** Oskan adds "in me", [1719] with the later Greek text and the Peshitta. Zohrab agrees with SBLGNT.
 - **6:50, 52** [1720] and [1721] are small differences.
-- **6:52** "[which I shall give]": in the later Greek text, and in another form in the Peshitta; SBLGNT and the Old Syriac lack it.
+- **6:52** "which I shall give": in the later Greek text, and in another form in the Peshitta; SBLGNT and the Old Syriac lack it.
 - **6:53** Chapter 17 of the old list. [1722] is a small difference of grammar.
 - **6:58** One copy: "and he who *loves* me". [1723]
-- **6:59** "Your fathers": in the later Greek text, the Old Syriac and the Peshitta; SBLGNT has "the fathers". "[the manna]": in the later Greek text and the Peshitta; neither SBLGNT nor the Old Syriac has it.
+- **6:59** "Your fathers": in the later Greek text, the Old Syriac and the Peshitta; SBLGNT has "the fathers". "the manna": in the later Greek text and the Peshitta; neither SBLGNT nor the Old Syriac has it.
 - **6:60** "Synagogue" (*žołovurd*): the same word as "gathering, crowd". [1724] is a small difference.
 - **6:61, 62** [1725] and [1726] are small differences.
 - **6:64** Some: "the word*s*", [1727] as in the Greek and the Syriac.
 - **6:65** [1728] is a small difference.
-- **6:66** "[my]": in the later Greek text and the Peshitta; SBLGNT and the Old Syriac have "the Father", and so do some copies ("given *him* by the Father"). [1729]
+- **6:66** "my": in the later Greek text and the Peshitta; SBLGNT and the Old Syriac have "the Father", and so do some copies ("given *him* by the Father"). [1729] Some copies are followed; the base manuscript has "my Father".
 - **6:67** [1730] is a small difference.
 - **6:70** "The Christ, the Son of God": so the Sinaitic Old Syriac; the Curetonian copy has "the Son of God". The later Greek text and the Peshitta have "the Son of the *living* God"; SBLGNT has "the Holy One of God". Not a late change, since the Old Syriac has it.
 - **6:71** "A *satan*": so the Syriac; the Greek has "a devil". [1731] is a small difference.

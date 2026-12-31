@@ -18,7 +18,7 @@
 **11:16** Error and darkness were established for sins. Evil grows old with those who walk in evil.
 **11:17** The gifts of the Lord are established upon the righteous.
 **11:18** There is a greatness which comes from stinginess; and this is its portion,
-**11:19** when he says: "From my goodness I ate and drank";
+**11:19** when he says: From my goodness I ate and drank;
 **11:20** and he does not know what shall befall him, for he shall leave it to strangers, and he himself shall die.
 **11:22** Child, do not wonder at the works of the ungodly, for with corruptible things he gains the corruptible. But believe in the Lord,
 **11:23** for it is easy in the eyes of the Lord to make the poor man great.

@@ -6,7 +6,7 @@
 
 **Verse numbers:** chapter 8 begins at 8:12, because 7:53–8:11 is printed after the end of the gospel (end of `Chapter_21.md`). 11:57 belongs to 11:56 in Zohrab's numbering. 14:14 is not in his text (see the note there).
 
-**How divergences are marked:** words found in the later Greek text but not in SBLGNT are put in [brackets]. If the Old Syriac also has them they are not late, and stand without brackets. "Probably *Arm1*" is used where the wording itself follows the Syriac against the Greek.
+**How divergences are marked:** in the notes only; there are no brackets in the text. The Armenian text is translated also where it agrees with the later Greek text against SBLGNT. Another reading is taken into the text only from Armenian copies, never from the Greek or the Syriac alone; the note then says "copies are followed" and gives the reading of the base manuscript (CLAUDE.md, section 10).
 
 **Renderings:** as in Matthew, Mark and Luke. Also:
 - *Amēn amēn* – Amen, amen; *Mxitʻaričʻ* – Comforter (Greek and Syriac "Paraclete")

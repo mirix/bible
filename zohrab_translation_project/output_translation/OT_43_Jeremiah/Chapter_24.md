@@ -2,14 +2,14 @@
 
 ## Translation
 
-**24:1** And the Lord showed me two baskets of figs that stood before the temple of the Lord, after Nabuk'odonosor king of the Babylonians had taken captive Yek'onia, son of Yovakim, king of Judah, and the commanders of Judah, and the craftsmen, and the keepers of prisoners, and the great men, from Jerusalem, and carried them to Babylon.
+**24:1** And the Lord showed me two baskets of figs that stood before the temple of the Lord, after Nebuchadnezzar king of the Babylonians had taken captive Jeconiah, son of Jehoiakim, king of Judah, and the commanders of Judah, and the craftsmen, and the keepers of prisoners, and the great men, from Jerusalem, and carried them to Babylon.
 **24:2** One basket was of very sweet figs, like the early figs, and the second basket of figs of evil taste, which could not be eaten for their badness.
 **24:3** And the Lord says to me: What do you see, Jeremiah? And I say: Figs, figs; sweet, and exceedingly sweet; and bad figs, and exceedingly bad, which could not be eaten for their badness.
 **24:4** And the word of the Lord came to Jeremiah, saying:
 **24:5** Thus says the Lord, the God of Israel: Like the sweet figs, so I knew the captives of Judah, whom I sent from this place to the land of the Chaldeans, for good.
 **24:6** And I will set my eyes upon them for good, and shelter them in this same land; and I will build them, and not tear down; and plant them, and not pull up.
 **24:7** And I will give them a heart to know me, that I am the Lord; and they shall be to me a people, and I will be to them God; for they shall turn back to me with all their heart.
-**24:8** And like the bad figs that are not eaten for their badness, thus says the Lord, so will I deliver Sedekia king of Judah, and his great men, and the remnants of Jerusalem, and the remnants of this land, and those who dwell in Egypt.
+**24:8** And like the bad figs that are not eaten for their badness, thus says the Lord, so will I deliver Zedekiah king of Judah, and his great men, and the remnants of Jerusalem, and the remnants of this land, and those who dwell in Egypt.
 **24:9** And I will give them to scattering among all the nations and kingdoms of the earth, and for a reproach, and a byword, and a hatred, and a curse, and in all the places to which I shall drive them away.
 **24:10** And I will send against them famine and sword and death, until they fail from the land that I gave to them and to their fathers.
 

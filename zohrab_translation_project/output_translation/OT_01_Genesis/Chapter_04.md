@@ -2,7 +2,7 @@
 
 ## Translation
 
-**4:1** Adam went in to Eve his wife, and she conceived and bore Cain; and she says, I have gained a man by God.
+**4:1** Adam went in to Eve his wife, and she conceived and bore Cain; and she says: I have gained a man by God.
 
 **4:2** And she bore besides his brother Abel. And Abel became a shepherd of flocks, and Cain worked the earth.
 
@@ -12,25 +12,25 @@
 
 **4:5** and upon Cain and upon his sacrifices he did not look. And Cain was very grieved, and his face bowed and fell.
 
-**4:6** And the Lord God says to Cain, Why were you grieved, and why did your face bow and fall?
+**4:6** And the Lord God says to Cain: Why were you grieved, and why did your face bow and fall?
 
 **4:7** Is it not so, that if you offer rightly and do not divide rightly, you have sinned? Be still. To you shall be his turning, and you shall be lord over him.
 
-**4:8** And Cain says to Abel his brother, Come, let us go into the plain. And it came to be, when they had gone into the plain, Cain rose up against Abel his brother and killed him.
+**4:8** And Cain says to Abel his brother: Come, let us go into the plain. And it came to be, when they had gone into the plain, Cain rose up against Abel his brother and killed him.
 
-**4:9** And the Lord God says to Cain, Where is Abel your brother? And he says, I do not know. Am I my brother's keeper?
+**4:9** And the Lord God says to Cain: Where is Abel your brother? And he says: I do not know. Am I my brother's keeper?
 
-**4:10** And God says, What is this you have done? The cry of your brother's blood appeals to me from the earth.
+**4:10** And God says: What is this you have done? The cry of your brother's blood appeals to me from the earth.
 
 **4:11** And now, cursed shall you be upon the earth, which opened its mouth to receive your brother's blood from your hands.
 
 **4:12** For you will work the earth, and it will not go on giving you its strength; quaking and tossed about you shall be upon the earth.
 
-**4:13** And Cain says to the Lord God, My punishment is greater than your letting me go.
+**4:13** And Cain says to the Lord God: My punishment is greater than your letting me go.
 
 **4:14** If you bring me out today from the face of the earth, from your face also I shall hide; and I shall be quaking and tossed about on the earth; and it shall be that everyone who finds me will kill me.
 
-**4:15** And the Lord God says to him, Not so. Everyone who kills Cain shall pay seven vengeances. And the Lord God put a sign on Cain, that no one who found him should kill him.
+**4:15** And the Lord God says to him: Not so. Everyone who kills Cain shall pay seven vengeances. And the Lord God put a sign on Cain, that no one who found him should kill him.
 
 **4:16** And Cain went out from the face of God, and dwelt in the land of Naid, over against Eden.
 
@@ -46,11 +46,11 @@
 
 **4:22** And Sella bore Tubal, and he was a master smith of bronze and iron; and Tubal's sister was Noema.
 
-**4:23** And Lamech says to his wives Adda and Sella, Hear my voice, wives of Lamech, and give ear to my words; for I killed a man to my wounding, and a youth to my bruising.
+**4:23** And Lamech says to his wives Adda and Sella: Hear my voice, wives of Lamech, and give ear to my words; for I killed a man to my wounding, and a youth to my bruising.
 
 **4:24** For if vengeance is sought seven times for Cain, then for Lamech seventy times seven.
 
-**4:25** Adam went in to Eve his wife, and she conceived and bore a son, and named his name Seth ※. She says, Because God has raised up for me other offspring in place of Abel, whom Cain killed.
+**4:25** Adam went in to Eve his wife, and she conceived and bore a son, and named his name Seth ※. She says: Because God has raised up for me other offspring in place of Abel, whom Cain killed.
 
 **4:26** And to Seth a son came to be, and he named his name Enosh. He hoped to call the name of the Lord God.
 

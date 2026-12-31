@@ -4,27 +4,27 @@
 
 **8:1** And these are the commanders of the patriarchs who went up with me in the kingdom of Artashes king of the Babylonians.
 
-**8:2** Of the sons of Phinehas, Get'son; of the sons of It'amar, Daniel; of the sons of David, Yatus;
+**8:2** Of the sons of Phinehas, Gershon; of the sons of Ithamar, Daniel; of the sons of David, Yatus;
 
-**8:3** of the sons of Naak'a, Nia; of the sons of P'oros, Zak'aria, and with him a hundred and fifty men;
+**8:3** of the sons of Naak'a, Nia; of the sons of P'oros, Zechariah, and with him a hundred and fifty men;
 
-**8:4** of the sons of P'aat'movab, Eghiana son of Zara, and with him two hundred men;
+**8:4** of the sons of P'aat'movab, Eghiana son of Zerah, and with him two hundred men;
 
-**8:5** of the sons of Zatuel, Sek'enia son of Aziel, and with him three hundred men;
+**8:5** of the sons of Zatuel, Shecaniah son of Aziel, and with him three hundred men;
 
-**8:6** of the sons of Adin, Aben son of Yovnat'an, and with him fifty men;
+**8:6** of the sons of Adin, Aben son of Jonathan, and with him fifty men;
 
-**8:7** of the sons of Egham, Isaias son of At'aghia, and with him seventy men;
+**8:7** of the sons of Elam, Isaiah son of At'aghia, and with him seventy men;
 
-**8:8** of the sons of Sap'atia, Zambdia son of Mik'ael, and with him seventy men;
+**8:8** of the sons of Shephatiah, Zambdia son of Michael, and with him seventy men;
 
-**8:9** of the sons of Yovab, Badia son of Yewel, and with him two hundred and eighteen men;
+**8:9** of the sons of Joab, Badia son of Yewel, and with him two hundred and eighteen men;
 
-**8:10** of the sons of Baana, Seghimut' son of Yovsep', and with him a hundred and sixty men;
+**8:10** of the sons of Baana, Seghimut' son of Joseph, and with him a hundred and sixty men;
 
-**8:11** of the sons of Babe, Zak'arias son of Babi, and with him twenty-eight men;
+**8:11** of the sons of Babe, Zechariah son of Babi, and with him twenty-eight men;
 
-**8:12** of the sons of Adonikam, and Azgada, and Yovnan son of Sakatan, and with him a hundred and ten men;
+**8:12** of the sons of Adonikam, and Azgada, and Johanan son of Sakatan, and with him a hundred and ten men;
 
 **8:13** of the sons of Adonikam, Esk'ari; and these are their names: Eghip'aghat', Yeiegh, and Sama, and with him sixty men;
 
@@ -32,7 +32,7 @@
 
 **8:15** And I gathered them at the edge of the river that comes to Ewi, and we took lodging there three days. And in the multitude of the people I found no one of the sons of the priests and of the sons of Levi.
 
-**8:16** And I sent to Eghiazar, and to Ariel, and to Semea, and for Arnaam, and Arib, and Eghnat'an, and Nat'an, and Zak'aria, and Mesoghaam, and Yovarib, and Yeghamat'am;
+**8:16** And I sent to Eleazar, and to Ariel, and to Semea, and for Arnaam, and Arib, and Elnathan, and Nathan, and Zechariah, and Mesoghaam, and Yovarib, and Yeghamat'am;
 
 **8:17** and when they were informed, they brought them before the commanders who were in the place of the treasurers. And I put words in their mouths, to speak with their brothers; Nat'anim, who was in the place of the treasurers, whom they brought to us, who sang in the house of our God.
 
@@ -40,7 +40,7 @@
 
 **8:19** and Asebia, and Yesea son of Merari, and his brothers and his sons, twenty men.
 
-**8:20** And of Nat'an, whom David and the commanders gave for the service of the Levites, and of the Nat'anim, two hundred and twenty: all were gathered by their name.
+**8:20** And of Nathan, whom David and the commanders gave for the service of the Levites, and of the Nat'anim, two hundred and twenty: all were gathered by their name.
 
 **8:21** And we proclaimed a fast there, at the edge of the river Aris, and offered prayers there before the Lord our God, to ask of him a way of uprightness for us, and for our sons, and for all that is with us;
 
@@ -56,7 +56,7 @@
 
 **8:27** and other furnishings of gold, twenty-three; and furnishings of bronze, holy and pure, gilded.
 
-**8:28** And I said to them, You too are hallowed to the Lord God, and every furnishing is holy to the Lord; and the golden and the silver ones are the chosen things of the Lord God of our fathers.
+**8:28** And I said to them: You too are hallowed to the Lord God, and every furnishing is holy to the Lord; and the golden and the silver ones are the chosen things of the Lord God of our fathers.
 
 **8:29** Stay wakeful, and keep them, until you weigh them before the commanders of the priests and the Levites, and the commanders of the patriarchs of Israel who are in Jerusalem, in the tents of the house of the Lord.
 
@@ -66,7 +66,7 @@
 
 **8:32** And we came to Jerusalem, and rested there three days;
 
-**8:33** and on the fourth day we weighed and gave the silver and the gold and the furnishings into the house of the Lord our God, by the hand of Maremovt' son of Onia the priest, and with him was Eghiazar son of Phinehas, and Yovabat' son of Yesu, and Novadia son of Banea, and other Levites.
+**8:33** and on the fourth day we weighed and gave the silver and the gold and the furnishings into the house of the Lord our God, by the hand of Maremovt' son of Onia the priest, and with him was Eleazar son of Phinehas, and Yovabat' son of Joshua, and Novadia son of Benaiah, and other Levites.
 
 **8:34** And all was by count and by number, and the whole weight of the numbering was written down in full.
 
@@ -78,7 +78,7 @@
 
 Where Zohrab numbers a verse differently, the number of Rahlfs stands in brackets. The Cambridge edition does not quote the Armenian for this book. In it b (= 19 and 108) and e₂ (= 93), often with y, are the Lucianic manuscripts; h goes with Vaticanus.
 
-- **8:2** "Get'son": N and some others *Gērsōn*; most *Gersōm*. "Yatus": Hebrew Hattush.
+- **8:2** "Gershon": N and some others *Gērsōn*; most *Gersōm*. "Yatus": Hebrew Hattush.
 - **8:3** "Of the sons of Naak'a, **Nia**": the one name *Sachania* cut in two.
 - **8:5** The whole verse is missing in Vaticanus; A, N and most have it. "Zatuel": *Zathoēs*, which the Hebrew too has lost.
 - **8:8** "Seventy": Greek "eighty"; one Lucianic manuscript (e₂) once had "seventy".

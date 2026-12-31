@@ -4,13 +4,13 @@
 
 **58:1** Cry out with strength, and do not spare; lift up your voice like a trumpet. Tell my people their sins, and the house of Jacob their lawless acts.
 **58:2** They seek me day by day, and long to know my ways, like a people that has done what is just, and has not left the judgments of its God. Now they come and seek just judgments. They long to draw near to God,
-**58:3** and say, "Why did we fast, and you did not see? We humbled our souls, and you did not know." Because on the days of your fasts your own wills are found to be done, and you hurt all who are under your hands.
+**58:3** and say: Why did we fast, and you did not see? We humbled our souls, and you did not know. Because on the days of your fasts your own wills are found to be done, and you hurt all who are under your hands.
 **58:4** You fast for quarrels and for fights, and strike the lowly with your fists. What use to me is the fast of such a day, that you should come crying to me, and I should not hear you?
 **58:5** I did not choose such a fast, nor a day on which a man afflicts his soul. For if you bend your neck like a hoop, and spread sackcloth and ashes under you, not even so did I call it a fast and an acceptable day.
-**58:6** "I did not choose such a fast," says the Lord. "But undo the knot of injustice; untie the deceit of your forced trades; let the afflicted go in release, and tear up every unjust bond.
+**58:6** I did not choose such a fast, says the Lord. But undo the knot of injustice; untie the deceit of your forced trades; let the afflicted go in release, and tear up every unjust bond.
 **58:7** Break your bread for the hungry, and bring the roofless poor into your house. If you see the naked, clothe them, and do not look away from those of the family of your own offspring.
 **58:8** Then your light shall break out early, and healing shall quickly reach you. Your righteousness shall go before you, and the glory of God shall close you round.
-**58:9** Then you shall call, and God shall hear you; and while you are still speaking he shall say, 'See, I have arrived and stand here.' And if you put away from you the knot, and the stretching out of the hand, and the words of grumbling,
+**58:9** Then you shall call, and God shall hear you; and while you are still speaking he shall say: Behold, I have arrived and stand here. And if you put away from you the knot, and the stretching out of the hand, and the words of grumbling,
 **58:10** and give your bread to the hungry with the mind of your heart, and satisfy needy souls, then your light shall dawn in the darkness, and your darkness shall be like midday.
 **58:11** And your God shall be with you at every hour. You shall be filled as your soul desires, and your bones shall be made fat. And you shall be like a garden full of water, and like a spring from which the water shall not fail.
 **58:12** And your ruins of old shall be built, and your foundations shall be lasting, for races upon ※races. You shall raise them up, and be called mender of the fence; and you shall bring to an end the paths that cross between them.

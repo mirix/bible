@@ -18,11 +18,11 @@
 
 **2:8** And taking a potsherd he scraped off the matter; and he sat on a dunghill outside the city. And when much time had passed over,
 
-**2:9** his wife said to him: How long will you endure and say: Behold, I will still wait a little time, looking for the hope of my salvation? ※ See, your memorial is blotted out from upon the earth, ※ your sons and daughters, the pangs and travail of my womb, ※ for whom I toiled in vain with hardships. ※ You yourself sit in the filth of worms, passing the nights in the open; ※ and I, wandering and a hireling, from house to house and from place to place, ※ wait for when the sun will set, that I may rest from my hardships which now surround me. Come, say some word to the Lord, and die.
+**2:9** his wife said to him: How long will you endure and say: Behold, I will still wait a little time, looking for the hope of my salvation? ※ Behold, your memorial is blotted out from upon the earth, ※ your sons and daughters, the pangs and travail of my womb, ※ for whom I toiled in vain with hardships. ※ You yourself sit in the filth of worms, passing the nights in the open; ※ and I, wandering and a hireling, from house to house and from place to place, ※ wait for when the sun will set, that I may rest from my hardships which now surround me. Come, say some word to the Lord, and die.
 
 **2:10** And he looked at her, and said: You have spoken like one of the foolish women. If we received good things from the hand of the Lord, shall we not endure these evils? And in all these things that passed over him Job did not sin with his lips before the Lord, and did not charge God with foolishness.
 
-**2:11** And his three friends, having heard of all the evils that had come upon him, came to him, each from his own land: Eliphaz king of the Temanites, Baldad tyrant of the Sauchites, Sophar king of the Mineans; and they came to him together, to comfort and console him.
+**2:11** And his three friends, having heard of all the evils that had come upon him, came to him, each from his own land: Eliphaz king of the Temanites, Baldad tyrant of the Sauchites, Zophar king of the Mineans; and they came to him together, to comfort and console him.
 
 **2:12** And seeing him from afar they did not know him; and crying out with a loud voice they wept; and they tore each his robe, and scattered dust upon their heads, looking towards the heavens.
 

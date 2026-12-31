@@ -36,7 +36,7 @@
 
 **11:17** A merciful man does good to his own soul; an unmerciful man destroys his own body.
 
-**11:18** The ungodly one works works of injustice; the seed of the righteous is a hireling of truth.
+**11:18** The ungodly one works works of injustice; the seed of the righteous is the wage of truth.
 
 **11:19** A righteous son is born for life; the pursuit of the ungodly is to death.
 
@@ -80,7 +80,7 @@
 - **11:15** [7996] Some: "the evil one does evils when he is mingled".
 - **11:16** [7997] Some: another form of "gracious"; "a woman who hates righteousness ... the slack are in want". The middle sentences are in the Syriac too, though not in the later Hebrew.
 - **11:17** [7998] Some: "the merciful one does good things".
-- **11:18** [7999] Some: "is the wage of truth", which is the Greek; "hireling" (*vardzkan*) is a slip or a loose rendering of the same word.
+- **11:18** [7999] Some: "is the wage of truth", which is the Greek; "hireling" (*vardzkan*) is a slip or a loose rendering of the same word. Some copies are followed in the text; the base manuscript has "a hireling".
 - **11:20** [8000] Some: "all who are pure in their ways".
 - **11:21** [8001] Some: "who may lay hands on ... shall receive faithful wages".
 - **11:22** [8002] Some: "as a golden ring ... so of an evil woman". "Golden" is not in Vaticanus or Rahlfs, but is in many Greek manuscripts and in the Syriac.

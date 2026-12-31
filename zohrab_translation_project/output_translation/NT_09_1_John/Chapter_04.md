@@ -4,7 +4,7 @@
 
 **4:1** Beloved, do not believe every spirit, but choose out the spirits, whether they are from God; for many false prophets have gone out into the world.
 **4:2** And by this we recognize the Spirit of God. Every spirit that confesses Jesus Christ come in the flesh is from God;
-**4:3** and every spirit that does not confess Jesus [Christ] come in the flesh is not from God; and this is the Antichrist's, of whom you heard that he is to come, and he is already in the world.
+**4:3** and every spirit that does not confess Jesus come in the flesh is not from God; and this is the Antichrist's, of whom you heard that he is to come, and he is already in the world.
 **4:4** You are from God, children, and you have overcome them; for he who is in you is greater than he who is in the world.
 **4:5** They are from the world; therefore they speak from the world, and the world hears them.
 **4:6** We are from God. He who knows God hears us, and he who is not from God does not hear us. By this we recognize the Spirit of truth and the spirit of deceit.
@@ -26,7 +26,7 @@
 ## Textual & Philological Apparatus
 - **4:1** [3184] gives small differences.
 - **4:2** "By this *we* recognize": SBLGNT has "you recognize", the later Greek text and the Peshitta "is recognized". [3185] is a small difference of the order.
-- **4:3** "*Christ* come in the flesh": in the later Greek text; SBLGNT has only "Jesus". The Peshitta has "Jesus come in the flesh", and so do many of Zohrab's copies; [3186] so "come in the flesh" need not be late. In the margin "antichrist" is written over the Armenian word *Neṙn*.
+- **4:3** "*Christ* come in the flesh": in the later Greek text; SBLGNT has only "Jesus". The Peshitta has "Jesus come in the flesh", and so do many of Zohrab's copies; [3186] so "come in the flesh" need not be late. In the margin "antichrist" is written over the Armenian word *Neṙn*. Many copies are followed; the base manuscript has "Jesus Christ".
 - **4:5** [3187] is a small difference.
 - **4:6** Some: "the spirit of *error*". [3188]
 - **4:7** Chapter 5 of the old list.

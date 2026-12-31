@@ -4,13 +4,13 @@
 
 **6:1** And the ark of God was in the field of the foreigners for seven months; and he made mice boil up in their land.
 
-**6:2** And the foreigners called their priests, and diviners, and wizards, and say, What shall we do with the ark of the Lord? Show us, with what shall we send it to its place?
+**6:2** And the foreigners called their priests, and diviners, and wizards, and say: What shall we do with the ark of the Lord? Show us, with what shall we send it to its place?
 
-And they say,
+And they say:
 
 **6:3** If you send away the ark of the God of Israel, of the covenant of the Lord, do not send it empty; but giving you shall give to it for the blows, and then you shall be healed, and he will be reconciled with you; lest his hand should not be lifted from you.
 
-**6:4** And they say, What shall we give for his scourge? And they say, By the number of the lords of the foreigners make five golden seats, and five golden mice; for the blows are upon you, and upon your princes, and upon the people.
+**6:4** And they say: What shall we give for his scourge? And they say: By the number of the lords of the foreigners make five golden seats, and five golden mice; for the blows are upon you, and upon your princes, and upon the people.
 
 **6:5** And now, make images of your seats, and a likeness of your mice, the destroyers of the land; and give glory to the Lord, that he may lighten his hand from you, and from your gods, and from your land.
 
@@ -36,22 +36,22 @@ And they say,
 
 **6:16** And the five lords of the foreigners were watching, and they returned to Akkaron.
 
-**6:17** And the golden seats which the foreigners gave to the Lord for the scourge: one was of Azotus, and one of Gaza, and one of Ascalon, and one of Geth, and one of Akkaron.
+**6:17** And the golden seats which the foreigners gave to the Lord for the scourge: one was of Azotus, and one of Gaza, and one of Ascalon, and one of Gath, and one of Akkaron.
 
-**6:18** And the golden mice were by the number of all the cities of the foreigners, of the five lords, from the strong city to the village of the Pherezite, and as far as the rock upon which they put the ark of the covenant of the Lord, until today, in the field of Osee the Bethsamite. And the sons of Jechonias were not pleased with the men of the Bethsamites, that they saw the ark of the Lord;
+**6:18** And the golden mice were by the number of all the cities of the foreigners, of the five lords, from the strong city to the village of the Perizzite, and as far as the rock upon which they put the ark of the covenant of the Lord, until today, in the field of Osee the Bethsamite. And the sons of Jeconiah were not pleased with the men of the Bethsamites, that they saw the ark of the Lord;
 
 **6:19** and he struck of them fifty thousand and seventy men. And the people took up mourning, because the Lord had struck the people with very great blows.
 
-**6:20** And the men of Bethsamys say, Who will be able to go about before the Lord, this holy God? And now, to whom shall the ark of the Lord go up from us?
+**6:20** And the men of Bethsamys say: Who will be able to go about before the Lord, this holy God? And now, to whom shall the ark of the Lord go up from us?
 
-**6:21** And they sent messengers to the inhabitants of Cariatharim, and say, The foreigners have returned the ark of the Lord; come down, and take it up to you.
+**6:21** And they sent messengers to the inhabitants of Cariatharim, and say: The foreigners have returned the ark of the Lord; come down, and take it up to you.
 
 ## Textual & Philological Apparatus
 
 "Cambridge" is the large Cambridge Septuagint (Brooke, McLean and Thackeray, 1927). "Rahlfs" stands close to Vaticanus (B) in this book. "The Hexaplaric manuscripts" are A, c, x, and often d, p, q, t, z, which carry Origen's additions from the Hebrew; "the Lucianic manuscripts" are b, o, c₂, e₂. "(asterisk)" means words that Origen added from the Hebrew; such words are not *Arm1* evidence.
 
 - **6:8, 6:11, 6:15** "The **sackcloth argob**": the Greek has *thema bersechthan* in 6:8 and *thema ergab* in 6:11, 6:15, "a deposit *ergab*", copying the Hebrew *argaz*, "box". The Armenian takes the container for a bag; Aquila too speaks of cloth here ("in a weaving of shorn wool"). The Syriac has "box".
-- **6:18–19** "The sons of **Jechonias** were not pleased with the men of the Bethsamites" is LXX, not in the Hebrew or the Syriac. The Armenian verse division puts it in 6:18.
+- **6:18–19** "The sons of **Jeconiah** were not pleased with the men of the Bethsamites" is LXX, not in the Hebrew or the Syriac. The Armenian verse division puts it in 6:18.
 - **6:19** "**Fifty thousand and seventy** men": the Greek, "seventy men, and fifty thousand men"; the Syriac, "five thousand and seventy". Zohrab [2891] says that the base manuscript, with many, writes the number in letters.
 - **6:4** "And **five golden mice**", with the Hexaplaric manuscripts, the Hebrew and the Syriac; Rahlfs has the mice only in 6:5.
 - **6:5** "Make **images of your seats**, and", with the Hexaplaric manuscripts, the Hebrew and the Syriac; not in Rahlfs.
@@ -64,5 +64,5 @@ And they say,
 - **6:18** "**Until today**", with the Hexaplaric manuscripts, the Hebrew and the Syriac.
 - **6:20** "The Lord, this holy **God**", with A, d, p, q, t, z, the Hebrew and the Syriac.
 - **6:7** "**Pen away**" (*k'ets'ets'ēk'*): the Greek, "lead away"; the sense of the Armenian verb is not quite certain.
-- **Zohrab's other notes.** [2881], [2882], [2883], [2885], [2886], [2887] differences of form or of the divine name. [2889] "to the Lord" (in "the foreigners to the Lord") was missing in the base manuscript. [2890] the margin and some copies, "and the sons of Jechonias did not **rejoice**".
+- **Zohrab's other notes.** [2881], [2882], [2883], [2885], [2886], [2887] differences of form or of the divine name. [2889] "to the Lord" (in "the foreigners to the Lord") was missing in the base manuscript. [2890] the margin and some copies, "and the sons of Jeconiah did not **rejoice**".
 - **Scan:** printed p. 174 read against the digital text. Section letter 14 stands inside 6:2, before "And they say", and 15 at 6:13. No difference.

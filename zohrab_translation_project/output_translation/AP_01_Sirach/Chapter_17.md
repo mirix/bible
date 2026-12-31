@@ -25,7 +25,7 @@
 **17:19** he shall awake, and repay the repayment. Child, a foolish man, strayed in mind, speaks error.
 **17:21** Make your return to the Most High, and leave your sins;
 **17:23** and turn back from injustice, and hate defilement.
-**17:24** Instead of the living, who shall bless the Most High in hell,
+**17:24** Instead of the living, who shall bless the Most High in Hades,
 **17:25** who shall offer him confession?
 **17:26** In the sins of the dead man, as from one who has not been, confession has perished.
 **17:27** The living and the sound shall bless the Lord at all times;

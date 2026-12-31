@@ -4,7 +4,7 @@
 |---|---|---|
 | Յովէլ, Բաթուէլ | Joel, Bat'uel | |
 | Հրէաստան / Յուդա | Judea / Judah | |
-| Յովսափաթ | Yovsap'at' | Josaphat |
+| Յովսափաթ | Jehoshaphat | Josaphat |
 | Ծուր, Ծայդան | Tyre, Sidon | |
 | Յոյնք | Greeks | |
 | այլազգիք | foreigners | |
@@ -13,7 +13,7 @@
 | պաղատանք | supplications | |
 | եկեղեցի | assembly | 2:16 |
 | մեհեան | temple | of other gods |
-| Ձորն դատաստանի | Valley of Judgement | |
+| Ձորն դատաստանի | Valley of Judgment | |
 | ձորն վիճակաց | valley of the allotments | as Micah 6:5 |
 
 - **Division:** the letters 1–3: 1:2; 2:1; 2:28.

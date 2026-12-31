@@ -42,7 +42,7 @@ The version has ties with both sides, and it is not a plain translation of eithe
 | խորհուրդ | thought, counsel, secret |
 | անձն | self |
 | յանդիմանութիւն | rebuke |
-| դժոխք / գեհեն | hell / Gehenna (35:5) |
+| դժոխք / գեհեն | Hades / Gehenna (35:5) |
 
 ## Uncertain words
 31:18 *kʻulepʻi* ("half-baked", a guess); 40:1 (the sentence gives no clear sense); in the Words of Sirach *astełatankʻ*, *harkʻacʻkot*, *lerdabek*.

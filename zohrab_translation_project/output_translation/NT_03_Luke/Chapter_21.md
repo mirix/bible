@@ -5,11 +5,11 @@
 **21:1** And he looked up, and saw the rich who were casting their gifts into the treasury.
 **21:2** He saw also a certain poor widow, who cast in two mites.
 **21:3** And he says: Truly I say to you, that this poor widow cast in more than all.
-**21:4** They all cast in from their stores to the offerings [of God]; but she, out of her want, cast in all the living that she had.
+**21:4** They all cast in from their stores to the offerings of God; but she, out of her want, cast in all the living that she had.
 **21:5** And when some said of the temple, that it was adorned with beautiful stones and towers, he says:
 **21:6** As for all this that you see, days shall come in which there shall not be left here a stone upon a stone that shall not be thrown down.
 **21:7** They asked him, and say: Teacher, when shall this be, and what will be the sign, when this is about to be?
-**21:8** And he says: Take heed, do not be deceived; for many shall come in my name, and say, I am he; and, The time has drawn near. Do not go after him.
+**21:8** And he says: Take heed, do not be deceived; for many shall come in my name, and say, I am he; and: The time has drawn near. Do not go after him.
 **21:9** And when you hear of wars and tumults, do not be terrified; for this must first be, but the end is not at once.
 **21:10** Then he says to them: Nation shall rise against nation, and kingdom against kingdom;
 **21:11** and there shall be great earthquakes, and in divers places famines and plagues; there shall be terrors and great signs from heaven.
@@ -22,7 +22,7 @@
 **21:18** and not one hair of your head shall perish;
 **21:19** and by your patience you shall gain your souls.
 **21:20** But when you see Jerusalem surrounded by armies, then know that its day is near.
-**21:21** Then let those who are in Judaea flee to the mountains; and let those who are in the midst of it escape; and let those who are in the country districts not enter it.
+**21:21** Then let those who are in Judea flee to the mountains; and let those who are in the midst of it escape; and let those who are in the country districts not enter it.
 **21:22** For those are days of vengeance, that all that is written may be fulfilled.
 **21:23** But woe to those who are with child, and to those who nurse, in those days! For there shall be great distress on the earth, and wrath upon that people.
 **21:24** And they shall fall by the edge of the sword, and be taken captive by all the heathen; and Jerusalem shall be trodden down by the nations, until the times of the heathen are fulfilled.

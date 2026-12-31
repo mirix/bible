@@ -2,9 +2,9 @@
 
 ## Translation
 
-**25:1** The Lord spoke with Moses on Mount Sinai, and says,
+**25:1** The Lord spoke with Moses on Mount Sinai, and says:
 
-**25:2** Speak with the sons of Israel, and say to them, If you enter into the land that I shall give you, the land that I shall give you shall rest; for it is a sabbath of the Lord.
+**25:2** Speak with the sons of Israel, and say to them: If you enter into the land that I shall give you, the land that I shall give you shall rest; for it is a sabbath of the Lord.
 
 **25:3** Six years you shall till your field, and six years you shall prune your vineyard, and gather its fruit;
 
@@ -32,7 +32,7 @@
 
 **25:15** According to the number of years after the proclamation he shall get from his neighbour; according to the number of years of the produce he shall sell to you.
 
-**25:16** As the produce is more, he shall make his possessions more; and as the years are fewer, he shall make his possessions fewer; for according to the number of its yields he shall sell it to you.
+**25:16** As the years are more, he shall make his possessions more; and as the years are fewer, he shall make his possessions fewer; for according to the number of its yields he shall sell it to you.
 
 **25:17** Let no man oppress his neighbour. And you shall fear the Lord your God; I am the Lord your God.
 
@@ -40,7 +40,7 @@
 
 **25:19** And the land shall give its fruits, and you shall eat to the full, and dwell in it with confidence.
 
-**25:20** But if you say, What shall we eat in that seventh year, if we do not sow, and do not gather our produce?
+**25:20** But if you say: What shall we eat in that seventh year, if we do not sow, and do not gather our produce?
 
 **25:21** I will send my blessing among you in the sixth year, and it shall make its yield for three years;
 
@@ -117,7 +117,7 @@
 - **25:48** "After he is **sold**" follows the printed page (*Յետ վաճառելոյն*), with the LXX and the Syriac. The digital text has "after his **death**" (*վախճանելոյն*), a transcription error.
 - **25:30** "And it **shall** go out in the release"; Zohrab [1142]: the margin, "and it shall **not** go out", with the LXX and the Syriac. The main text has lost the word "not", and so contradicts the first half of the verse.
 - **25:27** "And **he who is able** shall pay back the man": the LXX has "he shall pay back **what is over** to the man". The Armenian translator took the participle as a person.
-- **25:16** "As the **produce** is more"; Zohrab [1141]: the margin and others, "as the **years** are more", with the LXX and the Syriac; the margin also, "as the **produce** is less".
+- **25:16** "As the **produce** is more"; Zohrab [1141]: the margin and others, "as the **years** are more", with the LXX and the Syriac; the margin also, "as the **produce** is less". The margin and the other copies are followed in the text; the base manuscript has "as the produce is more".
 - **25:12** "The **freedom** of release"; Zohrab [1140]: others, "the **proclamation** of release", with the LXX.
 - **25:28** "Until the year of release", with the Syriac; Rahlfs has the odd "until the **sixth** year of release".
 - **25:53** "Before **you**"; Zohrab [1147]: the margin, with some, "before the **Lord**".

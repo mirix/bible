@@ -31,7 +31,7 @@
 **22:27** And the commander of a thousand came near, and says to him: Tell me, are you a Roman? And he says: Yes.
 **22:28** The commander of a thousand answered: I obtained this soldiery with a great sum. Paul says: I was born in it.
 **22:29** And at once those who were to scourge him stood away from him; and the commander of a thousand too was afraid, when he knew that he was a Roman, and because he had bound him.
-**22:30** And on the next day he wished to know the truth, what the accusation of the Jews might be; he let him loose, and commanded to call the chief priests and all the council; and he brought Paul down, and set him in their midst.
+**22:30** And on the next day he wished to know the truth, what the accusation of the Jews might be; he let him loose, and commanded to call the high priests and all the council; and he brought Paul down, and set him in their midst.
 ## Textual & Philological Apparatus
 - **22:1** The base manuscript lacked "and fathers". [2701] is also a small difference of the form.
 - **22:2** [2702] gives small differences.

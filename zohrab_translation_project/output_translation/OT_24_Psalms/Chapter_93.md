@@ -34,7 +34,7 @@
 
 **93:16** Who will rise with me against the evil, or who will stand level with me against those who do lawlessness?
 
-**93:17** If the Lord had not helped me, in a little while more my soul would have dwelt in hell.
+**93:17** If the Lord had not helped me, in a little while more my soul would have dwelt in Hades.
 
 **93:18** If I said: Behold, my feet have been shaken, your mercy, Lord, helped me.
 

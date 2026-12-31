@@ -24,7 +24,7 @@
 
 **24:11** Deliver those whom they lead to death, and buy those condemned to death, and do not spare.
 
-**24:12** But if you say, "I do not recognize him," and "He does not recognize me either," know that the Lord recognizes the hearts of all; and he who formed the breath of all, he knows everything, and repays each one according to his works.
+**24:12** But if you say: I do not recognize him, and: He does not recognize me either, know that the Lord recognizes the hearts of all; and he who formed the breath of all, he knows everything, and repays each one according to his works.
 
 **24:13** Eat honey, child, for it is good; and the honeycomb, that your throat may be sweetened;
 
@@ -68,13 +68,13 @@
 
 **24:28** Do not be a false witness against your companion; and do not be broad with your lips.
 
-**24:29** Do not say, "As he dealt with me, so will I deal with him; I will repay him as he also defrauded me."
+**24:29** Do not say: As he dealt with me, so will I deal with him; I will repay him as he also defrauded me.
 
 **24:30** As a field is a foolish man, and as a vineyard a man lacking sense;
 
 **24:31** and if you leave him, he turns to waste, and runs wholly to weeds, and is forsaken; and the stones of his walls are on the ground.
 
-**24:32** Afterwards he may say, "I repented; I looked, and chose instruction." How long do you lie fallen, O slack one? When will you awake from sleep?
+**24:32** Afterwards he may say: I repented; I looked, and chose instruction. How long do you lie fallen, O slack one? When will you awake from sleep?
 
 **24:33** Will you slumber a little? Will you drowse a little? Will you rest a little? Will you fold your hand a little upon your breast? If you do that,
 

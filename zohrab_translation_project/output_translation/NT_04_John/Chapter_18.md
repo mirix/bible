@@ -4,7 +4,7 @@
 
 **18:1** When Jesus had said this, he went out together with his disciples to the other side of the ravine of Kedron, where there was a garden, into which he entered, and his disciples.
 **18:2** And Judas too, who was to betray him, knew the place; for Jesus had many times gathered there with his disciples.
-**18:3** And Judas took with him the cohort, and attendants from the chief priests and from the Pharisees; he comes there with torches and lanterns and weapons.
+**18:3** And Judas took with him the cohort, and attendants from the high priests and from the Pharisees; he comes there with torches and lanterns and weapons.
 **18:4** And when Jesus saw all that had come upon him, he went out, and says to them: Whom do you seek?
 **18:5** They answered him: Jesus the Nazarene. Jesus says to them: I am he. And Judas, who was betraying him, stood with them.
 **18:6** When he said: I am he, they went backward, and fell to the ground.
@@ -22,7 +22,7 @@
 **18:18** The servants and attendants stood there; they had made a fire, because it was cold, and were warming themselves. Peter too stood with them, and warmed himself.
 **18:19** And the high priest asked Jesus about his disciples, and about his teaching.
 **18:20** Jesus answered him: I spoke openly in the world; I taught at every hour in the gathering, and in the temple, where all the Jews were gathered; and I spoke nothing in secret.
-**18:21** Why do you ask me? Ask those who heard, what I spoke with them. Look, they know what I spoke.
+**18:21** Why do you ask me? Ask those who heard, what I spoke with them. Behold, they know what I spoke.
 **18:22** When he said that, one of the attendants who stood there gave Jesus a slap, and says: Is that how you answer the high priest?
 **18:23** And Jesus says to him: If I spoke something bad, bear witness about the bad; but if good, why do you strike me?
 **18:24** And Annas sent him bound to Caiaphas, the high priest.
@@ -36,7 +36,7 @@
 **18:32** that the word of Jesus might be fulfilled that he said, giving a sign by what death he was to die.
 **18:33** Pilate went into the palace another time, called Jesus, and says to him: Are you the king of the Jews?
 **18:34** Jesus answered: Do you say that of yourself, or did others tell you about me?
-**18:35** Pilate answered: Am I too a Jew? Your own nation and the chief priests handed you over to me. What deed have you done?
+**18:35** Pilate answered: Am I too a Jew? Your own nation and the high priests handed you over to me. What deed have you done?
 **18:36** Jesus answered: My kingdom is not of this world. If my kingdom were of this world, my attendants would fight, that I might not be handed over to the Jews; but now my kingdom is not from here.
 **18:37** Pilate says to him: Then if that is so, you are some king. Jesus answered: You say that I am a king. But I was born for that very thing, and for the very same I have come into the world, that I may bear witness to the truth. Everyone who is of the truth hears my voice.
 **18:38** Pilate says to him: What is truth? When he had said this, he went out again to the Jews, and says to them: I find no cause at all in him.

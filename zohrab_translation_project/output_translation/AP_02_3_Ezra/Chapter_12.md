@@ -7,13 +7,13 @@
 **12:3** And then they too perished; and all the body of the eagle was burning, and the earth was greatly astonished.
 
 And from the great wonder and from the much fear I awoke, and said to my soul:
-**12:4** "It is you who have made me search out the ways of the Most High.
+**12:4** It is you who have made me search out the ways of the Most High.
 **12:5** And so my soul is loosened, my spirit; and I am very weak, and there is no power in me from the much fear with which I feared in this night.
-**12:6** Now I shall entreat the Most High to strengthen me until the end."
-**12:7** And I say: "Lord, my Lord, if I have found grace in your eyes, if truly I have been blessed many times by you, and if truly my request has gone up before your face,
+**12:6** Now I shall entreat the Most High to strengthen me until the end.
+**12:7** And I say: Lord, my Lord, if I have found grace in your eyes, if truly I have been blessed many times by you, and if truly my request has gone up before your face,
 **12:8** strengthen me, and reveal to your servant the message and the matter, and the interpretation of the fearful dream that I saw, that you may fully comfort my soul;
-**12:9** since you have made me worthy that the end of the years be shown to me, and the fulfilment of the times." And he says to me:
-**12:10** "This is the interpretation of the dream
+**12:9** since you have made me worthy that the end of the years be shown to me, and the fulfilment of the times. And he says to me:
+**12:10** This is the interpretation of the dream
 **12:11** that you saw. The eagle that came up from the sea is the fourth kingdom, which was revealed to your brother Daniel;
 **12:12** but it was not revealed to him in the way that I reveal it to you.
 **12:13** Behold, days shall come, and a kingdom shall rise upon the earth, and it shall be more fearful than every king that was before;
@@ -42,17 +42,17 @@ And from the great wonder and from the much fear I awoke, and said to my soul:
 **12:36** You alone became worthy to know the counsels of the Most High.
 **12:37** Write in a book what you saw, and put it in a hidden place.
 **12:38** And you shall teach the wise of your people the things of God; and you shall put it in a fitting place, and by these things you shall give light to the wise and to those who fear me, whose hearts you know, that they receive it, so as to keep these mysteries.
-**12:39** But you, stand and stay here yet another seven days, that I may show you what the Most High wills to reveal to you."
+**12:39** But you, stand and stay here yet another seven days, that I may show you what the Most High wills to reveal to you.
 **12:40** And the angel went from me. And it came to be, when the people heard that the seven days had passed and I had not yet returned to the city, that all the people gathered, from the small to the great; and they came to me and say:
-**12:41** "What sin have we done against you, or what wrong, that you have so left and forsaken us, and have stayed here in this place?
+**12:41** What sin have we done against you, or what wrong, that you have so left and forsaken us, and have stayed here in this place?
 **12:42** You alone have remained to us of all the prophets, like a cluster of the vintage, and like a lamp in a dark place, like the one harbour of salvation.
 **12:43** Are not the evils enough that have come upon us?
 **12:44** But you too have left and forsaken us. How much better it was for us to be burned and consumed in the fire with Zion;
-**12:45** for we were no better than her dead of old." And when they had said this, they wept with a loud voice.
-**12:46** I answered and say to them: "Take courage, house of Jacob,
+**12:45** for we were no better than her dead of old. And when they had said this, they wept with a loud voice.
+**12:46** I answered and say to them: Take courage, house of Jacob,
 **12:47** for there is remembrance of us before the Most High, and the Mighty One has not forgotten us utterly.
 **12:48** And I have not forsaken you, but I came to this place to entreat the Lord for the ruins of Zion, and to ask mercy for our sufferings.
-**12:49** And now let each one of you go to his house, and I shall come to you after these days."
+**12:49** And now let each one of you go to his house, and I shall come to you after these days.
 **12:50** And the people went to the city, as I had said to them;
 **12:51** and I sat in the plain the seven days, as the angel of the Lord also had commanded me. And I ate of the flowers and of the herbs of the plain, and it became food for me in those days.
 

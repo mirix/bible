@@ -27,7 +27,7 @@
 **4:23** But he who was from the maidservant was born by the flesh, and he who was from the free woman, by the promise;
 **4:24** which is a likeness by way of example. For these are two covenants: one from Mount Sinai, born to service, which was Hagar;
 **4:25** for Hagar is Mount Sinai in Arabia; it is equal to this Jerusalem, for she serves, together with her sons.
-**4:26** But the Jerusalem above is free, which is mother of us [all].
+**4:26** But the Jerusalem above is free, which is mother of us all.
 **4:27** For it is written: Be glad, barren one, who did not bear; shout and cry out, you who were not in labour; for many are the sons of the forsaken, more than of her who has a husband.
 **4:28** But we, brothers, are sons by the promise of Isaac.
 **4:29** But as then he who was born by the flesh persecuted him who was by the spirit, so too now.

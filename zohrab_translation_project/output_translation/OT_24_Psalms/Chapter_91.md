@@ -2,7 +2,7 @@
 
 ## Translation
 
-**91:1** *Psalm of praise, for the day of the Sabbath. To David. 91.*
+**91:1** *Psalm of praise, for the day of the sabbath. To David. 91.*
 
 **91:2** It is good to give praise to the Lord, to say a psalm to your name, Most High;
 

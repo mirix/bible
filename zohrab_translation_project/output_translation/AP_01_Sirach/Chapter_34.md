@@ -11,8 +11,8 @@
 *About useless offerings.*
 
 **34:21** A burnt offering from wickedness is an offering despised;
-**34:23** for the Most High does not accept the offerings of the ungodly, nor for the multitude of their burnt offerings does he forgive their sins.
-**34:24** He who brings burnt offerings from the goods of the poor is as one who slaughters a son in the presence of the father.
+**34:23** for the Most High does not accept the offerings of the ungodly, nor for the multitude of their whole burnt offerings does he forgive their sins.
+**34:24** He who brings whole burnt offerings from the goods of the poor is as one who slaughters a son in the presence of the father.
 **34:25** The bread of want is the life of the poor, and those who rob them, their blood is upon their heads.
 **34:26** He is a killer of his fellow who cuts off his wife;
 **34:27** he shall be counted with those who shed blood, who cuts off the wages of a hireling.

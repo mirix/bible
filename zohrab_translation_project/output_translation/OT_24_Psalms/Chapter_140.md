@@ -16,7 +16,7 @@
 
 **140:7** they shall hear my words, for they are sweet. Like the thickness of soil that is spread upon the earth,
 
-**140:8** their bones were scattered near hell. To you, Lord, Lord, are my eyes; in you I hoped; do not take the spirit out of me.
+**140:8** their bones were scattered near Hades. To you, Lord, Lord, are my eyes; in you I hoped; do not take the spirit out of me.
 
 **140:9** Keep me from the snare that was hidden for me, from the stumbling block of those who work lawlessness.
 

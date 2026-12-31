@@ -30,7 +30,7 @@
 
 **134:14** The Lord judges his people, and is comforted in his servants.
 
-**134:15** The idols of the gentiles are silver and gold, the handiwork of the sons of men.
+**134:15** The idols of the heathen are silver and gold, the handiwork of the sons of men.
 
 **134:16** There is a mouth, and they do not speak; there are eyes, and they do not see.
 

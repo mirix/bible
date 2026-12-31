@@ -17,7 +17,7 @@
 
 **Traces of the Syriac (*Arm1*):** probably 2:4 "to live"; 4:16 "make alive". Possibly 2:14 "transgressed".
 
-**From the later Greek text, in [brackets]:** 2:7 "in Christ".
+**Words shared with the later Greek text, not in SBLGNT or the Peshitta:** 2:7 "in Christ".
 
 **Against the later Greek text:** 1:17 no "wise"; 3:16 "who appeared", not "God appeared"; 4:12 no "in spirit"; 6:17 no "living"; 6:19 "the true life".
 

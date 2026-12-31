@@ -2,21 +2,21 @@
 
 ## Translation
 
-**47:1** "Come down, sit on the earth, virgin daughter of the Babylonians. Sit on the ground, for there is no throne. Go into darkness, daughter of the Chaldeans; and you shall no more be called tender and delicate.
+**47:1** Come down, sit on the earth, virgin daughter of the Babylonians. Sit on the ground, for there is no throne. Go into darkness, daughter of the Chaldeans; and you shall no more be called tender and delicate.
 **47:2** Take a millstone, grind flour. Throw off your veil, drag down your white hair. Bare your shins; pass through the river.
 **47:3** Your shame shall be revealed, and your reproaches shall be seen; for I will take away your rights from you. No more shall he hand you over to men,
-**47:4** he who redeemed you: the Lord Sabaovt' is his name, the Holy One of Israel.
+**47:4** he who redeemed you: the Lord Sabaoth is his name, the Holy One of Israel.
 **47:5** Sit grieving, repenting; go into darkness, daughter of the Chaldeans. No more shall you be called the strength of kings.
 **47:6** I was angry with my people, because they defiled my inheritance. I handed them over into your hands, and you did them no mercy. You made the yoke of the old very heavy,
-**47:7** and said, 'I shall be ruler for ever.' You never put this in your mind, and did not remember the end.
-**47:8** And now hear this, you delicate one, who sat self-confident, and said in your heart, 'I am, and there is no one my equal. I shall not sit in widowhood, and shall not know the loss of children.'
+**47:7** and said: I shall be ruler for ever. You never put this in your mind, and did not remember the end.
+**47:8** And now hear this, you delicate one, who sat self-confident, and said in your heart: I am, and there is no one my equal. I shall not sit in widowhood, and shall not know the loss of children.
 **47:9** And now these two shall reach you suddenly, in one day: widowhood and childlessness. They shall come suddenly upon you, because of your sorceries, and because of your spells that grew strong,
-**47:10** and because of your trust in your harmful deeds. For you said, 'I am, and there is no one my equal.' Know this, for you shall take it to mind; and your whoredom shall be your shame. For you said in your heart, 'I am, and there is no one my equal.'
+**47:10** and because of your trust in your harmful deeds. For you said: I am, and there is no one my equal. Know this, for you shall take it to mind; and your whoredom shall be your shame. For you said in your heart: I am, and there is no one my equal.
 **47:11** And destruction shall reach you, which you shall not know, and a pit, and you shall fall into it. And misery shall come upon you, and you shall not be able to be clean. And destruction shall come upon you suddenly, and you shall not know it.
 **47:12** Come, stand now in your sorceries, and in the many spells that you learned from your childhood: whether they shall be able to help at all,
 **47:13** whether they shall be able to give strength. For you wearied yourself in your counsels. Let them rise and save you, the stargazers who mark the stars of heaven; let them tell you what is to come upon you.
-**47:14** See, all of them shall be burned like brushwood in fire, and shall not save themselves from the flame. For you sit upon embers of fire: these shall be your help.
-**47:15** They toiled in your trade from their childhood. They went astray, each one by himself; and for you there shall be no salvation."
+**47:14** Behold, all of them shall be burned like brushwood in fire, and shall not save themselves from the flame. For you sit upon embers of fire: these shall be your help.
+**47:15** They toiled in your trade from their childhood. They went astray, each one by himself; and for you there shall be no salvation.
 
 ## Textual & Philological Apparatus
 - **Division:** the letter 41 stands in the margin beside verse 1.

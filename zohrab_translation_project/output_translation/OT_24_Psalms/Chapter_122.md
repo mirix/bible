@@ -4,7 +4,7 @@
 
 **122:1** *Praises of the steps. 122.* To you, Lord, I lifted up my eyes, who dwell in the heavens.
 
-**122:2** As the eyes of servants are on the hands of their lords, as the eyes of a handmaid on the hands of her lady, so are our eyes on you, Lord our God, until you have mercy upon us.
+**122:2** As the eyes of servants are on the hands of their lords, as the eyes of a maidservant on the hands of her lady, so are our eyes on you, Lord our God, until you have mercy upon us.
 
 **122:3** Have mercy on us, Lord, have mercy on us, for we were greatly filled with scorn.
 

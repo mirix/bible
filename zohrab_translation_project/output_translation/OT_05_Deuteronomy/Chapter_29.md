@@ -4,7 +4,7 @@
 
 **29:1** These are the words of the covenant that the Lord commanded Moses to establish with the sons of Israel in the land of Moab, besides that covenant that he covenanted with them in Horeb.
 
-**29:2** And Moses called all the sons of Israel, and says to them, You yourselves saw everything that the Lord did in Egypt before you, to Pharaoh, and to his servants, and to all his land;
+**29:2** And Moses called all the sons of Israel, and says to them: You yourselves saw everything that the Lord did in Egypt before you, to Pharaoh, and to his servants, and to all his land;
 
 **29:3** the great trials that your eyes saw, those great signs and wonders, the mighty hand, and the high arm.
 
@@ -14,13 +14,13 @@
 
 **29:6** Bread you did not eat, and wine and strong drink you did not drink; that you might know that I am the Lord your God.
 
-**29:7** And you came as far as this place. And Seon king of Esebon went up, and Og king of Basan, against us in war; and we struck them,
+**29:7** And you came as far as this place. And Sihon king of Heshbon went up, and Og king of Basan, against us in war; and we struck them,
 
 **29:8** and took their land; and I gave it for an inheritance to Reuben, and to Gad, and to the half of the tribe of Manasseh.
 
 **29:9** And you shall take care to do all the words of this covenant, that you may understand everything that you do.
 
-**29:10** See, you stand today, all of you, before the Lord your God: the chiefs of your tribes, and your council of elders, and your judges, and your scribes of the court, and every man of Israel,
+**29:10** Behold, you stand today, all of you, before the Lord your God: the chiefs of your tribes, and your council of elders, and your judges, and your scribes of the court, and every man of Israel,
 
 **29:11** and your wives, and your children, and the incomer who dwells in your midst, from your woodcutter to your water-carrier,
 
@@ -38,7 +38,7 @@
 
 **29:18** Let there not be anyone among you, man or woman, or family, or tribe, whose mind is turned aside from the Lord his God, to go to serve the gods of those nations. Let there not be anyone among you, a root sprung up of bitterness and harshness.
 
-**29:19** And it shall be, if he hears the words of these curses, and ponders in his heart, and says, May there be pardons for me, even if I walk according to the straying of my heart; lest the sinner destroy the innocent:
+**29:19** And it shall be, if he hears the words of these curses, and ponders in his heart, and says: May there be pardons for me, even if I walk according to the straying of my heart; lest the sinner destroy the innocent:
 
 **29:20** God shall not be pleased to pardon him; but then his anger shall blaze up, and his jealousy, against that man; and all the curses of this covenant shall reach him, that are written in the book of these laws; and the Lord shall wipe out his name from under heaven;
 
@@ -48,9 +48,9 @@
 
 **29:23** the brimstone, and the burnt salt; in all its soil nothing shall be sown, and nothing shall spring up, and no green herb shall come up upon it; as Sodom and Gomor were overthrown, Adama and Seboim, which the Lord overthrew in wrath and in anger.
 
-**29:24** And all the nations shall say, Why did the Lord do so to that land? What is the great wrath of that anger?
+**29:24** And all the nations shall say: Why did the Lord do so to that land? What is the great wrath of that anger?
 
-**29:25** They shall give answer and say, Because they left the covenant of the God of their fathers, which he covenanted with their fathers when he brought them out of the land of the Egyptians;
+**29:25** They shall give answer and say: Because they left the covenant of the God of their fathers, which he covenanted with their fathers when he brought them out of the land of the Egyptians;
 
 **29:26** and they went and served foreign gods, and bowed down to those whom they did not know, and whom he did not apportion to them.
 

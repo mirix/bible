@@ -2,7 +2,7 @@
 
 ## Translation
 
-**13:1** The Lord spoke with Moses and with Aaron, and says,
+**13:1** The Lord spoke with Moses and with Aaron, and says:
 
 **13:2** If there comes on the skin of the body of any man a sign of a scar, or a swelling, or a shining spot, and there comes on the skin of his body a mark of leprosy, he shall come to Aaron the priest, or to one of his sons, the priests.
 
@@ -40,7 +40,7 @@
 
 **13:19** and in the place of the boil there is a white shining spot, whitish or reddish, and it is shown to the priest,
 
-**13:20** and the priest sees that the place is deeper than the skin, and the hair has turned to white, the priest shall pronounce him unclean; for it is leprosy, flared up in the boil.
+**13:20** and the priest sees, and behold, the look of it is deeper than the flesh, and the hair has turned to white, the priest shall pronounce him unclean; for it is leprosy, flared up in the boil.
 
 **13:21** But if the priest looks, and there is no white hair in it, and it is not deeper than the flesh, and it is itself dim, the priest shall set him apart for seven days.
 
@@ -127,7 +127,7 @@
 - **13:36** "Shall not **attend to** him" (*դարմանեսցէ*, which also means "treat", "heal"): the LXX has "shall not examine about the yellow hair".
 - **13:30–31** "**Yellowish** hair", with the LXX; in v. 31 the Syriac has "**black** hair".
 - **13:11** "And set him **apart**", with the LXX; the Syriac has "shall **not** shut him up".
-- **13:20** "The **place** is deeper"; Zohrab [1007]: others, "the **look** is deeper than the flesh", with the LXX.
+- **13:20** "The **place** is deeper"; Zohrab [1007]: others, "the **look** is deeper than the flesh", with the LXX. The other copies are followed in the text; the base manuscript has "the place is deeper than the skin".
 - **13:2** "He shall **come** to Aaron": the LXX and the Syriac have "he shall be brought". The LXX has fewer signs here ("a scar of a sign, a bright spot"); the three of the Armenian (scar, swelling, shining spot) match the three of the Syriac and the Hebrew in number. **13:9** "To **Aaron** the priest" is only in the Armenian.
 - **13:39** Zohrab [1013]: Oskan, "that it is a **thorn** extended".
 - **13:51, 53** "In linens, or in woollens" and "in the wool, or in the linen" are only in the Armenian. **13:53, 56** "The **sore**" (*հարած*) is the word used for the scall in vv. 30–37; Zohrab [1017]: others have "the mark" in v. 53.

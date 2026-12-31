@@ -8,17 +8,17 @@
 
 **3:3** [3:3–4] But the sons of the Hebrews were keeping the laws justly, with simplicity toward the king, and were standing firm in the Lord their God, and were keeping firm the laws that had been given; they were making a separation from the lawlessness of the rebels; because of this they were falling from the eyes of many.
 
-**3:4** [3:5–7] But because of the firmness of their work, of the service of the laws, they were standing glorified before all men; yet these adornments of the goodness of the nation the men of other nations were not bringing into account. But their worship, and the laws of foods, they were taking for the opposition of a rebellion; they were saying, "This nation is altogether an enemy to the king and to the royal troops." And with such words of blasphemy they were bringing, were laying upon them a royal harm and a great punishment.
+**3:4** [3:5–7] But because of the firmness of their work, of the service of the laws, they were standing glorified before all men; yet these adornments of the goodness of the nation the men of other nations were not bringing into account. But their worship, and the laws of foods, they were taking for the opposition of a rebellion; they were saying: This nation is altogether an enemy to the king and to the royal troops. And with such words of blasphemy they were bringing, were laying upon them a royal harm and a great punishment.
 
 **3:5** [3:8] But those who were heathen in the city there, when they saw the sudden disturbance of the men, and so great persecutions that had suddenly come upon them, were not able to help at all, nor to turn against the royal commands.
 
-**3:6** [3:8–10] Yet they were pitying, were comforting, were encouraging, and were asking that the hour of anger pass quickly, and were saying, "The Lord their God does not leave such a band to be destroyed for nothing." And any others who were friends and neighbours and partners in trade were silently setting a covenant to be helpers, as far as it was within their reach.
+**3:6** [3:8–10] Yet they were pitying, were comforting, were encouraging, and were asking that the hour of anger pass quickly, and were saying: The Lord their God does not leave such a band to be destroyed for nothing. And any others who were friends and neighbours and partners in trade were silently setting a covenant to be helpers, as far as it was within their reach.
 
 **3:7** [3:11] But the lawless man was so lifted up in his pride for that time, and was not at all looking at the power of the great God, but was so bringing into his mind, that the authority of his counsels would be everlasting. Now he was making edicts through all the land, after this pattern:
 
-**3:8** [3:12–13] "Antiok'os the king, to the parts of the Egyptians in place and place, to the commanders, and to the generals, and to the troops, greeting. Be well; and I also for my part am well in all affairs, with the troops, with the laws of the lordship.
+**3:8** [3:12–13] Antiochus the king, to the parts of the Egyptians in place and place, to the commanders, and to the generals, and to the troops, greeting. Be well; and I also for my part am well in all affairs, with the troops, with the laws of the lordship.
 
-**3:9** [3:14–15] You yourselves will have heard about the journey of our taking, with what a band I entered on the journey by the help of the gods; not with the violence of power, not at the points of spears, not into the hard-strung violence of bows, but with gentleness and with lowliness, with humane counsels, in the manner of a nurse, to feed all the parts of Lower Syria and of the land of the Arabs; to all in all things I was with every good.
+**3:9** [3:14–15] You yourselves will have heard about the journey of our taking, with what a band I entered on the journey by the help of the gods; not with the violence of power, not at the points of spears, not into the hard-strung violence of bows, but with gentleness and with lowliness, with humane counsels, in the manner of a nurse, to feed all the parts of Lower Syria and of the land of the Arabians; to all in all things I was with every good.
 
 **3:10** [3:15–16] We made all the parts of the cities great in honour, great in gifts. We came, we went down also to the city of the Jerusalemites; we came, we wished to enter into the temple, into the place there of evildoers, who never were willing to cease from the cunning of their evils.
 
@@ -38,7 +38,7 @@
 
 **3:18** [3:28] But if anyone be found who informs of the one concealed, the one hidden, the goods and the possessions shall be the informer's, and from the royal treasury there shall be a gift for him, and honoured with the crown of freedom he shall come, called, into the public squares.
 
-**3:19** [3:29] And every place where any of them shall appear, concealed and hidden in it, shall be a ruin, burned with fire, and a desert; and to every race of men it shall stand useless for every use unto the ages of times."
+**3:19** [3:29] And every place where any of them shall appear, concealed and hidden in it, shall be a ruin, burned with fire, and a desert; and to every race of men it shall stand useless for every use unto the ages of times.
 
 ## Textual & Philological Apparatus
 
@@ -51,8 +51,8 @@ The verse numbers are those printed by Zohrab, taken from the Latin Bible; the n
 - **3:5** Some [6454]: "so great" in another form. "Heathen": the Greek has "the Greeks in the city, who had been wronged in nothing".
 - **3:6** Some [6455]: another order of "any others who were friends".
 - **3:7** Some [6456]: "was so *made high* in his pride … *he* was so bringing into his mind … through all *lands* this pattern". Oskan: "would be *lasting for ever*". "The authority of his counsels": the Greek has "in the same counsel"; L' and 311 have "in the same power", and the Göttingen edition compares the Armenian with these.
-- **3:8** "*Antiok'os* the king": so the Armenian alone; the Greek has "King Ptolemy Philopator" (the Syriac "Philometor"). Some [6457]: "*from* Antiok'os the king". The mistake runs through the book from 1:3 on.
-- **3:9** Some [6458]: "by the help of the gods *I planned that* journey, not *with* power, with violence". "The land of the Arabs" stands for Phoenicia, as in 2 Maccabees.
+- **3:8** "*Antiochus* the king": so the Armenian alone; the Greek has "King Ptolemy Philopator" (the Syriac "Philometor"). Some [6457]: "*from* Antiochus the king". The mistake runs through the book from 1:3 on.
+- **3:9** Some [6458]: "by the help of the gods *I planned that* journey, not *with* power, with violence". "The land of the Arabians" stands for Phoenicia, as in 2 Maccabees.
 - **3:10** In the base manuscript [6459] the word "also" was missing. Some: "into the temple *there* … who never *are* willing".
 - **3:11** Some [6460]: "*from* the humane power". The text has both "goodness" and "power" in a construction that is not clear.
 - **3:12** Some [6461] have "to *rise above*, to lord it", and "to stand with stiff neck" as one word. "To puff themselves up" is a guess for the rare *knchanal*. "To reign": so A and l, against "kings" of the other copies.

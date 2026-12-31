@@ -12,10 +12,10 @@
 **9:8** and their hair like the hair of a woman; and their teeth like a lion's.
 **9:9** And they had breastplates like breastplates of iron; and the sound of their wings was like the sound of a chariot of many horses that charge to war.
 **9:10** And they have tails in the likeness of a scorpion, and stings are in their tails; and they had authority to torment men five months.
-**9:11** And they have as king over them the angel of hell; and his name in Hebrew is Aghbadon, which in the Armenian speech is called Destruction.
+**9:11** And they have as king over them the angel of Hades; and his name in Hebrew is Aghbadon, which in the Armenian speech is called Destruction.
 **9:12** Behold, one woe has passed, and two woes are to come.
 **9:13** And the sixth angel sounded the trumpet; and I heard a voice from the four living creatures that were before the altar of God,
-**9:14** saying to the sixth angel who had the trumpet: "Loose the four angels who are bound at the river Euphrates."
+**9:14** saying to the sixth angel who had the trumpet: Loose the four angels who are bound at the river Euphrates.
 **9:15** And the four angels were loosed, who had been made ready for the hour and the day and the month and the year, to kill the third part of men.
 **9:16** And the numbers of their mounted armies were myriads of myriads and thousands of thousands; I heard the number of them.
 **9:17** And I saw horses in the vision, and those who rode on them, who had breastplates of fire, and jacinths burning with brimstone; and the heads of the horses were like the heads of lions; and out of their mouth came fire and smoke and brimstone.
@@ -35,7 +35,7 @@
 - **9:8** [5195] is a small difference.
 - **9:9** [5196] gives small differences.
 - **9:10** [5197] gives small differences.
-- **9:11** "The angel of *hell*": the Greek has "of the abyss"; v. 1 has the exact word. "**Which in the Armenian speech is called Destruction**": the Greek has "and in *Greek* he has the name Apollyon"; the translator put his own language in place of the Greek, as the later Syriac does ("and in *Aramaic*"). *Aghbadon* is Abaddon; some have *Aghgabovn*. [5198]
+- **9:11** "The angel of *Hades*": the Greek has "of the abyss"; v. 1 has the exact word. "**Which in the Armenian speech is called Destruction**": the Greek has "and in *Greek* he has the name Apollyon"; the translator put his own language in place of the Greek, as the later Syriac does ("and in *Aramaic*"). *Aghbadon* is Abaddon; some have *Aghgabovn*. [5198]
 - **9:12** The Armenian lacks "after these things". [5199] is a small difference.
 - **9:13** "From the four *living creatures* that were before the altar of God": SBLGNT has "from the *horns* of the *golden* altar that is before God", the later Greek text "from the *four horns*". [5200] is a small difference.
 - **9:14** "The river Euphrates": the Greek has "the *great* river"; so Oskan. [5201]

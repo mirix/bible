@@ -22,7 +22,7 @@
 
 **32:9** He said, and they came to be; he commanded, and they were made firm.
 
-**32:10** The Lord scatters the counsels of the nations; the Lord brings to nothing the counsels of the peoples, and the Lord despises the counsels of princes.
+**32:10** The Lord scatters the counsels of the heathen; the Lord brings to nothing the counsels of the peoples, and the Lord despises the counsels of princes.
 
 **32:11** The counsel of the Lord remains for ever, the counsel of his heart from generation to generation.
 

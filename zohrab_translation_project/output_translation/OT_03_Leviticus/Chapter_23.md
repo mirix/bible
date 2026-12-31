@@ -2,11 +2,11 @@
 
 ## Translation
 
-**23:1** The Lord spoke with Moses, and says,
+**23:1** The Lord spoke with Moses, and says:
 
-**23:2** Speak with the sons of Israel, and say to them, The feasts of the Lord that you keep are called and holy; these shall be my feasts.
+**23:2** Speak with the sons of Israel, and say to them: The feasts of the Lord that you keep are called and holy; these shall be my feasts.
 
-**23:3** Six days you shall do work; on the seventh day, a Sabbath, a rest, named holy to the Lord; you shall do no work at all; for it is a sabbath of the Lord, in all their dwellings;
+**23:3** Six days you shall do work; on the seventh day, a sabbath, a rest, named holy to the Lord; you shall do no work at all; for it is a sabbath of the Lord, in all their dwellings;
 
 **23:4** for these are the feasts of the Lord; and they are named holy, which you shall name in their feasts.
 
@@ -16,15 +16,15 @@
 
 **23:7** And the first day shall be named holy for you; you shall do no work of service.
 
-**23:8** And you shall bring burnt offerings to the Lord seven days; and the seventh day shall be called holy for you; you shall do no work of service.
+**23:8** And you shall bring whole burnt offerings to the Lord seven days; and the seventh day shall be called holy for you; you shall do no work of service.
 
-**23:9** The Lord spoke with Moses, and says,
+**23:9** The Lord spoke with Moses, and says:
 
-**23:10** Speak with the sons of Israel, and say, When you enter into the land that I shall give you, when you reap its harvest, you shall bring the sheaf, the fruit of your harvest, to the priest;
+**23:10** Speak with the sons of Israel, and say: When you enter into the land that I shall give you, when you reap its harvest, you shall bring the sheaf, the fruit of your harvest, to the priest;
 
 **23:11** and he shall lift up the sheaf before the Lord, to be accepted of you. And on the morrow of the first day the priest shall lift it up.
 
-**23:12** And on the day on which he brings the sheaf, he shall make a sheep without blemish, of a year, a burnt offering to the Lord;
+**23:12** And on the day on which he brings the sheaf, he shall make a sheep without blemish, of a year, a whole burnt offering to the Lord;
 
 **23:13** and its sacrifice, two tenths of fine flour kneaded with oil, a sacrifice to the Lord, for a sweet smell to the Lord; and its dedicated gift, the fourth part of a jar of wine;
 
@@ -36,7 +36,7 @@
 
 **23:17** From your dwelling you shall bring loaves of dedication, two loaves; of two tenths shall one loaf be; they shall be baked leavened, from the first of your produce, to the Lord.
 
-**23:18** And you shall bring with the bread seven lambs without blemish, of a year, and one bullock from the herd, and two rams without blemish; and they shall be a burnt offering to the Lord, and their sacrifices and their dedicated gifts, a sacrifice for a sweet smell to the Lord.
+**23:18** And you shall bring with the bread seven lambs without blemish, of a year, and one bullock from the herd, and two rams without blemish; and they shall be a whole burnt offering to the Lord, and their sacrifices and their dedicated gifts, a sacrifice for a sweet smell to the Lord.
 
 **23:19** And you shall make one he-goat of the goats for sins, and two lambs of a year for a sacrifice of peace,
 
@@ -46,15 +46,15 @@
 
 **23:22** And when you reap the harvest of your land, you shall not gather in altogether the remnant of the harvest of your field in your reaping, and what falls from your harvest you shall not gather; but to the poor man and to your sojourner you shall leave it; for I am the Lord your God.
 
-**23:23** The Lord spoke with Moses, and says,
+**23:23** The Lord spoke with Moses, and says:
 
-**23:24** Speak with the sons of Israel, and say, In the seventh month, on the first day of the month, there shall be for you a rest, a Memorial of trumpets, called holy to the Lord.
+**23:24** Speak with the sons of Israel, and say: In the seventh month, on the first day of the month, there shall be for you a rest, a Memorial of trumpets, called holy to the Lord.
 
-**23:25** You shall do no work of service; and you shall bring a burnt offering to the Lord.
+**23:25** You shall do no work of service; and you shall bring a whole burnt offering to the Lord.
 
-**23:26** The Lord spoke with Moses, and says,
+**23:26** The Lord spoke with Moses, and says:
 
-**23:27** On the tenth day of the seventh month, which is the day of Propitiation, it shall be called holy for you; and you shall humble yourselves from the ninth day of the month, at evening; and you shall bring burnt offerings to the Lord.
+**23:27** On the tenth day of the seventh month, which is the day of Propitiation, it shall be called holy for you; and you shall humble yourselves from the ninth day of the month, at evening; and you shall bring whole burnt offerings to the Lord.
 
 **23:28** You shall do no work on that day; for it is a day of propitiation for you, to make propitiation for you before the Lord your God.
 
@@ -66,15 +66,15 @@
 
 **23:32** It shall be for you a sabbath of sabbaths; and you shall humble yourselves from the ninth day of the month, from evening until evening; you shall keep your sabbaths.
 
-**23:33** The Lord spoke with Moses, and says,
+**23:33** The Lord spoke with Moses, and says:
 
-**23:34** Speak with the sons of Israel, and say, On the fifteenth day of the seventh month, the feast of the Pitching of booths, seven days, to the Lord.
+**23:34** Speak with the sons of Israel, and say: On the fifteenth day of the seventh month, the feast of the Pitching of booths, seven days, to the Lord.
 
 **23:35** And the first day is called holy; you shall do no work of service.
 
-**23:36** Seven days you shall bring burnt offerings to the Lord; and the seventh day shall be called holy for you, and you shall bring a burnt offering to the Lord; for it is the going out; you shall do no work of service.
+**23:36** Seven days you shall bring whole burnt offerings to the Lord; and the seventh day shall be called holy for you, and you shall bring a whole burnt offering to the Lord; for it is the going out; you shall do no work of service.
 
-**23:37** These are the feasts of the Lord, which you shall call called and holy, for bringing gifts to the Lord, burnt offerings, and their sacrifices, and dedicated gifts, day by day,
+**23:37** These are the feasts of the Lord, which you shall call called and holy, for bringing gifts to the Lord, whole burnt offerings, and their sacrifices, and dedicated gifts, day by day,
 
 **23:38** besides the sabbaths of the Lord, and besides your gifts, and besides all your vows, and besides your free-will offerings, which you give to the Lord.
 

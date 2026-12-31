@@ -6,9 +6,9 @@
 **47:2** Thus says the Lord: Behold, waters come up from the north, and they shall be a torrent to overflow, and they shall flood the land with its fullness, the city and its inhabitants. Men shall raise a cry, and all the inhabitants of the land shall shout,
 **47:3** at the sound of his galloping, at the arms of his feet, and at the rattling of his chariots, and at the crashing of his wheels. And fathers shall not turn back to their sons, from the slackness of their hands,
 **47:4** on the day in which he comes to destroy all the foreigners. And I will destroy Tyre and Sidon, and all the remnant of their help; and the Lord shall make the foreigners perish, the remnant of the islands and of the Cappadocians.
-**47:5** Baldness shall come upon Gaza; Askałon has fallen, and the remnant of Enakim. How long will you cut down,
+**47:5** Baldness shall come upon Gaza; Ascalon has fallen, and the remnant of Enakim. How long will you cut down,
 **47:6** sword of the Lord? How long will you not be at rest? Turn back to your sheath; be at rest, and be lifted away.
-**47:7** How shall it be at rest? For the Lord has commanded it to rouse itself over Askałon, and over the rest of the sea coast.
+**47:7** How shall it be at rest? For the Lord has commanded it to rouse itself over Ascalon, and over the rest of the sea coast.
 
 ## Textual & Philological Apparatus
 - **Division:** no letter stands beside this chapter.

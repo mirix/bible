@@ -10,23 +10,23 @@
 
 **15:4** [15:3] around Betighua; and from there again they took to flight. And then every man of war of the sons of Israel rushed upon them.
 
-**15:5** [15:4] And Ozia sent to Betmest'em, and to K'oba, and to Kovla, and to all the borders of Israel, bearers of news of the things which had happened, that all together should gather and go in after them to destroy them.
+**15:5** [15:4] And Uzziah sent to Betmest'em, and to K'oba, and to Kovla, and to all the borders of Israel, bearers of news of the things which had happened, that all together should gather and go in after them to destroy them.
 
 **15:6** [15:5] And when the sons of Israel heard, all together they rushed and fell upon them, and cut them down and struck them as far as K'oba. And so also did those of Jerusalem. And all who had come from the hill country told them what had happened in the camp. And those who were in Gilead, and those who were in Galilee, overtook, struck and routed them, until they drove them past Damascus and past its borders.
 
-**15:7** [15:6] And the other inhabitants of Betighua went out and fell upon those who dwelt in the encampments of Asur, to take spoil, to gather the plunder and booty of the camps; with which the inhabitants of Betighua were sated and filled, and became very great.
+**15:7** [15:6] And the other inhabitants of Betighua went out and fell upon those who dwelt in the encampments of Asshur, to take spoil, to gather the plunder and booty of the camps; with which the inhabitants of Betighua were sated and filled, and became very great.
 
 **15:8** [15:7] And the sons of Israel turned back from the slaughter, and began to gather the plunder and spoil of the fallen. And the villages and the farms of the hill country and of the plains came and took what was left of the very great spoil.
 
-**15:9** [15:8] And Yovakim the great priest, and the council of elders of the sons of Israel, who dwelt in Jerusalem, came to see the good things which the Lord God had done for Israel, and to see Yudit', and to speak peace with her.
+**15:9** [15:8] And Joakim the great priest, and the council of elders of the sons of Israel, who dwelt in Jerusalem, came to see the good things which the Lord God had done for Israel, and to see Judith, and to speak peace with her.
 
-**15:10** [15:9] And when they went in and saw her, they all blessed her with one accord, and say to her, "You are the height of Jerusalem; you are the gladness of Israel; you are the boast of our nation.
+**15:10** [15:9] And when they went in and saw her, they all blessed her with one accord, and say to her: You are the height of Jerusalem; you are the gladness of Israel; you are the boast of our nation.
 
-**15:11** [15:10a] For you have done all these good things to Israel by your hands; and God was pleased with them. And may you be blessed by the almighty God for ever."
+**15:11** [15:10a] For you have done all these good things to Israel by your hands; and God was pleased with them. And may you be blessed by the almighty God for ever.
 
-**15:12** [15:10b] And all the people say, "So be it."
+**15:12** [15:10b] And all the people say: So be it.
 
-**15:13** [15:11] And the people carried off the spoil of the camp for thirty days. And they gave Yudit' the tent of Hoghop'eṙn, and all the silver of the tent, and the couches, and all his vessels of gold and of silver. And she took and heaped it on her wagons and upon her beasts of burden, and brought it inside, into the city.
+**15:13** [15:11] And the people carried off the spoil of the camp for thirty days. And they gave Judith the tent of Holofernes, and all the silver of the tent, and the couches, and all his vessels of gold and of silver. And she took and heaped it on her wagons and upon her beasts of burden, and brought it inside, into the city.
 
 **15:14** [15:12] And all the women of the sons of Israel came to her to see her, and blessed her, and sang to her songs with dances. And she took branches of palms and of olive trees with their blossoms, and gave them to them.
 

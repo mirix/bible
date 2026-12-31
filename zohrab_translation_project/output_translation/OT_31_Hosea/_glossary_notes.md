@@ -3,10 +3,10 @@
 | Armenian | Rendering | Note |
 |---|---|---|
 | Ովսէէ | Hosea | father: Երեա, Erea (Greek *Beeri*) |
-| Ոզիա, Յովաթամ, Աքազ, Եզեկիա | Ozia, Yovat'am, Ak'az, Ezekia | as in Isaiah 1:1 |
+| Ոզիա, Յովաթամ, Աքազ, Եզեկիա | Uzziah, Jotham, Ahaz, Hezekiah | as in Isaiah 1:1 |
 | Եփրեմ | Ephraim | |
 | Շամրին | Samaria | a form like the Syriac *Shamrayn* |
-| Յիզրայէլ / Յեզրայէլ | Yezrayel | both spellings occur |
+| Յիզրայէլ / Յեզրայէլ | Jezreel | both spellings occur |
 | Չողորմեալ, Ոչ ժողովուրդ իմ | Not-shown-mercy, Not-my-people | |
 | Բահաղ, Բահաղիմ | Baal, Baals | |
 | Գաղաադ, Գաղգաղա | Gaghaad, Gaghgagha | Gilead, Gilgal |
@@ -15,10 +15,10 @@
 | այս | spirit (evil) | 4:12; 5:4; 12:1; some copies took it for "this" |
 | պոռնկել, պոռնկութիւն | whore, whoredom | |
 | անօրէնութիւն / անիրաւութիւն | lawless act / injustice | |
-| իրաւունք | judgement(s) | |
+| իրաւունք | judgment(s) | |
 | յայտնութիւնք | manifestations | 3:4, Greek *delon* |
 | արձան | statue | |
-| դժոխք | hell | |
+| դժոխք | Hades | |
 | յովազ, ինձ | panther, leopard | |
 
 - **Division:** the letters 1–7: 1:2; 2:1; 3:1; 4:1; 5:8; 7:13; 11:1.

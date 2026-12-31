@@ -2,7 +2,7 @@
 
 ## Translation
 
-**3:1** In the fifteenth year of the lordship of Tiberius Caesar, in the governorship over Judaea of Pontius Pilate, and in the tetrarchy over the Galileans of Herod, and in the tetrarchy of Philip his brother over the land of the Ituraeans and of the Trachonites, and in the tetrarchy of Lysanias over the Abilenians,
+**3:1** In the fifteenth year of the lordship of Tiberius Caesar, in the governorship over Judea of Pontius Pilate, and in the tetrarchy over the Galileans of Herod, and in the tetrarchy of Philip his brother over the land of the Ituraeans and of the Trachonites, and in the tetrarchy of Lysanias over the Abilenians,
 **3:2** and in the high priesthood of Annas and Caiaphas, the word of God came upon John the son of Zechariah in the wilderness.
 **3:3** And he came into all the region of the Jordan, to proclaim a baptism of repentance for the forgiveness of sins;
 **3:4** as it is written in the book of the oracles of Isaiah the prophet: A voice of one crying in the wilderness: Make ready the way of the Lord, and make straight his paths.

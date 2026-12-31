@@ -9,9 +9,9 @@
 **1:5** For John baptized in water, but you shall be baptized in the Holy Spirit, not many days after these.
 **1:6** And they came near, and asked him, and said: Lord, is it at this time that you will bring the kingdom to Israel?
 **1:7** He says to them: It is not for you to know the hours and times that the Father set in his own authority;
-**1:8** but you shall receive power when the Holy Spirit comes upon you, and you shall be my witnesses in Jerusalem, and in all Judaea, and in Samaria, and to the ends of the earth.
+**1:8** but you shall receive power when the Holy Spirit comes upon you, and you shall be my witnesses in Jerusalem, and in all Judea, and in Samaria, and to the ends of the earth.
 **1:9** And when he had said this, while they were looking, he was taken up, and the cloud took him from their eyes.
-**1:10** And while they looked fixedly into heaven as he went, see, two men appeared to them in white garments,
+**1:10** And while they looked fixedly into heaven as he went, behold, two men appeared to them in white garments,
 **1:11** who also said: Men of Galilee, why do you stand looking into heaven? This Jesus, who was taken up from you into heaven, shall come in the same way as you see him going into heaven.
 **1:12** Then they turned back to Jerusalem from the mountain called Of Olives, which is near Jerusalem, a sabbath's journey.
 **1:13** And when they had gone in, they went up to the upper room where they had their lodging: Peter, and James, and John, and Andrew, Philip, and Thomas, Bartholomew, and Matthew, James of Alphaeus, and Simon the Zealot, and Judas of James.

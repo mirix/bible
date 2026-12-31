@@ -6,14 +6,14 @@
 **9:2** And behold, they brought to him a paralysed man who lay on a bed. And when Jesus saw their faith, he says to the paralysed man: Let your sins be forgiven you.
 **9:3** And behold, some of the scribes say in their minds: This man blasphemes.
 **9:4** And Jesus perceived their thoughts, and says to them: Why do you think evil in your hearts?
-**9:5** Which is easier: to say, Let your sins be forgiven you; or to say, Arise and walk?
+**9:5** Which is easier: to say: Let your sins be forgiven you; or to say: Arise and walk?
 **9:6** But that you may know that the Son of Man has authority on earth to forgive sins—then he says to the paralysed man: Arise, take your bed, and go to your house.
-**9:7** And he arose, went to his house.
-**9:8** When the crowds saw it, they [marvelled], and glorified God, who had given such authority to men.
-**9:9** And as Jesus passed by there, he saw a man who sat at the tax-gathering, Matthew by name; and he says to him: Come after me. And he arose, went after him.
+**9:7** And he arose and went to his house.
+**9:8** When the crowds saw it, they marvelled, and glorified God, who had given such authority to men.
+**9:9** And as Jesus passed by there, he saw a man who sat at the tax-gathering, Matthew by name; and he says to him: Come after me. And he arose and went after him.
 **9:10** And it came to pass, when he was reclining in the house, behold, tax-gatherers and sinners had come, and were reclining with Jesus and with his disciples.
 **9:11** When the Pharisees saw it, they say to his disciples: Why does your teacher eat with the tax-gatherers and with the sinners?
-**9:12** But when [Jesus] heard it, he says [to them]: The able do not need a physician, but the sick.
+**9:12** But when Jesus heard it, he says to them: The able do not need a physician, but the sick.
 **9:13** Go, learn what this is: I desire mercy, and not sacrifice; for I did not come to call the righteous, but sinners.
 **9:14** Then the disciples of John came near to him, and say: Why do we and the Pharisees fast often, and your disciples do not fast?
 **9:15** Jesus says to them: Is it possible for the children of the bridechamber to take up mourning while the bridegroom is with them? But days shall come when the bridegroom shall be taken from them, and then they shall fast.
@@ -21,10 +21,10 @@
 **9:17** And they do not put new wine into old wineskins; or else the wineskins burst, and the wine is poured out, and the wineskins perish; but they put new wine into new wineskins, and both are kept.
 **9:18** While he was speaking this with them, behold, a ruler came near, bowed down to him, and said: My daughter has just now died; but come, lay your hand upon her, and she shall live.
 **9:19** Jesus arose, and went after him, together with his disciples.
-**9:20** And behold, a woman with an issue of blood for twelve years came near from behind, touched the fringe of his garment;
+**9:20** And behold, a woman with an issue of blood for twelve years came near from behind and touched the fringe of his garment;
 **9:21** for she said in her mind: If I only touch his garments, I am saved.
 **9:22** But when Jesus turned and saw her, he says: Take courage, daughter; your faith has made you live. And the woman was saved from that hour.
-**9:23** When Jesus came to the house of the ruler, and saw the pipers and a very great throng, he says [to them]: Go away,
+**9:23** When Jesus came to the house of the ruler, and saw the pipers and a very great throng, he says to them: Go away,
 **9:24** for the girl is not dead, but is sleeping. And they laughed at him.
 **9:25** And when the throng had gone out, he entered, took her by the hand, and the girl arose.
 **9:26** And this report went out through all that land.
@@ -36,7 +36,7 @@
 **9:32** And as they were going out, behold, they brought to him a man mute, struck by a demon.
 **9:33** And when the demon had gone out, the mute man spoke. And the crowds marvelled, and say: Never was such a thing seen in Israel.
 **9:34** But the Pharisees said: By the ruler of demons he casts out the demons.
-**9:35** And Jesus went about through all the cities and through the villages; he was teaching in their gatherings, and proclaiming the gospel of the kingdom, and healing all infirmities and all sicknesses [among the people].
+**9:35** And Jesus went about through all the cities and through the villages; he was teaching in their gatherings, and proclaiming the good news of the kingdom, and healing all infirmities and all sicknesses among the people.
 **9:36** And when he saw the crowds, he had pity on them; for they were wearied and scattered, like sheep that have no shepherd.
 **9:37** Then he says to his disciples: The harvest is great, and the workers few.
 **9:38** Beg therefore the Lord of the harvest, that he bring out workers into his harvest.

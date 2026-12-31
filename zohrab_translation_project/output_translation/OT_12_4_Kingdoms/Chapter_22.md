@@ -6,9 +6,9 @@
 
 **22:2** And he did what is right before the Lord, and went in all the ways of David his father, and did not turn aside to the right or to the left.
 
-**22:3** And it came to pass, in the eighteenth year of Josiah king of Judah, in the seventh month, that the king sent Sap'an son of Eselia, son of Mesoghom, the scribe of the house, and says,
+**22:3** And it came to pass, in the eighteenth year of Josiah king of Judah, in the seventh month, that the king sent Shaphan son of Eselia, son of Mesoghom, the scribe of the house, and says:
 
-**22:4** Go to K'eghkia the high priest, that they may melt the silver that has come into the house of the Lord, which the keepers gathered by weight from the people;
+**22:4** Go to Hilkiah the high priest, that they may melt the silver that has come into the house of the Lord, which the keepers gathered by weight from the people;
 
 **22:5** and let them give it into the hands of the workers of the work, the overseers of the house of the Lord. And they gave it to the workers of the works in the house of the Lord, to strengthen the *bedek* of the house of the Lord:
 
@@ -16,27 +16,27 @@
 
 **22:7** But they did not make a reckoning of the silver that was given to them, for they were working in faith.
 
-**22:8** And K'eghkia the high priest says to Sap'an the chief scribe, I have found a book of the law in the house of the Lord. And K'eghkia gave it to Sap'an, and he read it,
+**22:8** And Hilkiah the high priest says to Shaphan the chief scribe: I have found a book of the law in the house of the Lord. And Hilkiah gave it to Shaphan, and he read it,
 
-**22:9** and brought the message to the king, and says, Your servants have melted the silver found in the house of the Lord, and have given it into the hands of the workers of the work, the overseers in the house of the Lord.
+**22:9** and brought the message to the king, and says: Your servants have melted the silver found in the house of the Lord, and have given it into the hands of the workers of the work, the overseers in the house of the Lord.
 
-**22:10** And Sap'an the chief scribe spoke with the king, and says, K'eghkia the priest gave me a book. And Sap'an read it before the king.
+**22:10** And Shaphan the chief scribe spoke with the king, and says: Hilkiah the priest gave me a book. And Shaphan read it before the king.
 
 **22:11** And it came to pass, when the king heard the words of the book of the law, that he tore his garments.
 
-**22:12** And the king gave a command to K'eghkia the priest, and to Ak'ikam son of Sap'an, and to Ak'ober son of Mik'e, and to Sap'an the chief scribe, and to Yasaya the king's servant, and says,
+**22:12** And the king gave a command to Hilkiah the priest, and to Ahikam son of Shaphan, and to Ak'ober son of Micah, and to Shaphan the chief scribe, and to Yasaya the king's servant, and says:
 
 **22:13** Go, seek from the Lord on behalf of me, and on behalf of all the people, and on behalf of all Judah, about the words of this book that has been found; for great is the anger of the Lord that is kindled in us, because our fathers did not listen to the words of this book, to do according to everything that is written about us.
 
-**22:14** And K'eghkia the priest, and Ak'ikam, and Ak'obovr, and Sap'an, and Yasaya, went to Oghda the prophet, the wife of Sellovm son of T'ekue, son of Aras, the keeper of the robes; and she lived in Jerusalem, in the Masena; and they spoke with her.
+**22:14** And Hilkiah the priest, and Ahikam, and Ak'obovr, and Shaphan, and Yasaya, went to Oghda the prophet, the wife of Sellovm son of Tekoa, son of Aras, the keeper of the robes; and she lived in Jerusalem, in the Masena; and they spoke with her.
 
-**22:15** And she says to them, So says the Lord, the God of Israel: Say to the man who sent you to me,
+**22:15** And she says to them: Thus says the Lord, the God of Israel: Say to the man who sent you to me,
 
-**22:16** So says the Lord: See, I am bringing evils upon this place, and upon those who live in it, according to all the words of the book that the king of Judah read,
+**22:16** Thus says the Lord: Behold, I am bringing evils upon this place, and upon those who live in it, according to all the words of the book that the king of Judah read,
 
 **22:17** because they forsook me, and burned incense to foreign gods, to provoke me to anger by the works of their hands; and my wrath shall be kindled in this place, and shall not be quenched.
 
-**22:18** And to the king of Judah, who sent you to seek the Lord, say this: So says the Lord, the God of Israel: The words that you heard are these:
+**22:18** And to the king of Judah, who sent you to seek the Lord, say this: Thus says the Lord, the God of Israel: The words that you heard are these:
 
 **22:19** Because your heart became soft, and you were ashamed before the face of the Lord when you heard what he spoke against this place and against those who live in it, that it should become a destruction and a curse, and you tore your garments, and wept before me, I also have heard, says the Lord.
 

@@ -11,7 +11,7 @@
 **9:7** Herod the tetrarch heard of all the deeds, and marvelled, because it was said by some
 **9:8** that John had risen from the dead, and by some that Elijah had appeared, and by others that one of the former prophets had risen.
 **9:9** Herod says: John I beheaded; but who is this, about whom I hear such things? And he sought to see him.
-**9:10** The apostles returned, and told him all that they had done. And he took them, withdrew apart to a [desert place of a] city, whose name was Bethsaida.
+**9:10** The apostles returned, and told him all that they had done. And he took them, withdrew apart to a desert place of a city, whose name was Bethsaida.
 **9:11** And when the crowds knew it, they went after him; and he received them, spoke with them about the kingdom of God, and healed those who had need of healing.
 **9:12** And the day began to decline. The Twelve came near, and say to him: Send the crowds away, that they may go to the villages round about and the fields, rest, and find food; for here we are in a desert place.
 **9:13** He says to them: You give them to eat. And they say: We have no more than five loaves and two fishes, unless we go, buy enough food for this people.
@@ -29,7 +29,7 @@
 **9:25** What profit is it to a man, if he gains the world, and loses his own soul, or suffers loss?
 **9:26** For whoever counts me and my words a shame, him the Son of Man too shall put to shame, when he comes in his own glory, and the Father's, and that of the holy angels.
 **9:27** But truly I say to you, there are some of those who stand there who shall not taste death until they see the kingdom of God.
-**9:28** And it came to pass, about eight days after these words, that he took Peter and James and John, went up on the mountain to stand in prayer.
+**9:28** And it came to pass, about eight days after these words, that he took Peter and James and John and went up on the mountain to stand in prayer.
 **9:29** And as he stood in prayer, the appearance of his face became of another form; and his garment was changed, and became white, shining.
 **9:30** And behold, two men were speaking with him, who were Moses and Elijah;
 **9:31** they appeared in glory, and told of his going out, which he was to accomplish in Jerusalem.
@@ -48,7 +48,7 @@
 **9:44** You, put these words in your ears; for the Son of Man is to be delivered into the hands of men.
 **9:45** And they did not know the word, and it was hidden from them, that they should not know it; and they feared to ask him about that word.
 **9:46** A reasoning came into them, who might be great among them.
-**9:47** When Jesus knew the reasoning of their hearts, he took a child, set him in the midst of them beside himself,
+**9:47** When Jesus knew the reasoning of their hearts, he took a child and set him in the midst of them beside himself,
 **9:48** and says to them: Whoever receives this child in my name receives me; and whoever receives me receives him who sent me. For he who is little among you all, he shall be great.
 **9:49** John answered, and says: Teacher, we saw someone casting out demons in your name, and we forbade him, for he does not go about with us.
 **9:50** Jesus says to them: Do not forbid him; for he who is not your enemy is on your side.

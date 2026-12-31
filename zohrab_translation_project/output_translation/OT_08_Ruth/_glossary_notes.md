@@ -7,7 +7,7 @@
 - *merdzaworich'* "near kinsman"; *merdzaworets'uts'anel* "do the kinsman's part"; *merdzaworut'iwn* "kinsman's right". *Bawakann* "the Sufficient One" (Shaddai). *gut'* "tenderness"; *oghormut'iwn* "mercy". *agarak* "field" (of Moab); *and* "field". *ardu* (measure) kept. *p'okhind* "parched meal". *ner* "husband's brother's wife". "Says" for the historic present.
 
 ## Names
-Elimelek, Noomin, Maalon, Kellon, Orpha, Ruth, Boos, Pharis/Phares, Thamar, Judah, Rachel, Leah, Obed/Obeth, Jesse, David, Esrom, Aram, Aminadab, Naasson, Salmon, Bethlehem, Ephratha, Moab.
+Elimelech, Naomi, Maalon, Kellon, Orpha, Ruth, Boaz, Pharis/Phares, Tamar, Judah, Rachel, Leah, Obed/Obeth, Jesse, David, Hezron, Aram, Aminadab, Nahshon, Salmon, Bethlehem, Ephratha, Moab.
 
 ## Textual results
 - The Armenian alone: 2:1 the house of widowhood; 4:4 the kinsman's answer lost; 4:1 "a while, and stay"; 4:12 "a son".

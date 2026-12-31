@@ -7,9 +7,9 @@
 **10:3** but in the same they stood in the remembrance of sins year by year;
 **10:4** for the blood of goats and bulls was not able to take away sins.
 **10:5** Therefore when he enters the world, he says: Sacrifices and offerings you did not want, but a body you made firm for me;
-**10:6** with burnt offerings, and those for sins, you were not pleased.
+**10:6** with whole burnt offerings, and those for sins, you were not pleased.
 **10:7** Then I said: Behold, I have come; in the roll of the book it is written about me, to do your will, God.
-**10:8** Above he says: With sacrifices, and with offerings, and with burnt offerings, and with those for sins you were not pleased, and you did not want them; which were brought by the laws.
+**10:8** Above he says: With sacrifices, and with offerings, and with whole burnt offerings, and with those for sins you were not pleased, and you did not want them; which were brought by the laws.
 **10:9** Then he says: Behold, I come to do your will, God. He puts away the first, that he may make firm the second;
 **10:10** by which will we too were made holy, through the offering of the body of Jesus Christ once.
 **10:11** And every high priest stands daily in service, and many times brings the same offerings, which are never able to take away sins;
@@ -31,7 +31,7 @@
 **10:27** but a dreadful looking for the judgment, and the jealousy of the fire which shall eat the adversaries.
 **10:28** Whoever despised the laws of Moses, by two or three witnesses, without mercies, died;
 **10:29** how fierce punishments then do you count him worthy of, who trampled underfoot the Son of God, and counted as common the blood of the new covenant, by which he was made holy, and insulted the Spirit of graces?
-**10:30** But we know him who said: Vengeance is mine, and I shall repay[, says the Lord]. And again: The Lord judges his people.
+**10:30** But we know him who said: Vengeance is mine, and I shall repay, says the Lord. And again: The Lord judges his people.
 **10:31** It is a great fear to fall into the hands of the living God.
 **10:32** Now remember the first days, in which, having been enlightened, you endured many struggles and sufferings;
 **10:33** now put to shame with reproaches and with afflictions, now becoming sharers with such labourers.
@@ -64,7 +64,7 @@
 - **10:26** [4807] gives small differences.
 - **10:28** [4808] gives small differences.
 - **10:29** "The *new* covenant": the Greek has "the covenant", the Peshitta "his covenant". "Counted as *common*" is word for word "mixed". [4809] gives small differences.
-- **10:30** "[*says the Lord*]" is in the later Greek text; SBLGNT and the Peshitta lack it. This is probably a later revision (*Arm2*). Deuteronomy 32:35–36. [4810] gives small differences.
+- **10:30** "*says the Lord*" is in the later Greek text; SBLGNT and the Peshitta lack it. This is probably a later revision (*Arm2*). Deuteronomy 32:35–36. [4810] gives small differences.
 - **10:32** Chapter 15 of the old list. "*Enlightened*": the Peshitta has "received baptism". [4811] gives small differences.
 - **10:33** [4812] gives small differences.
 - **10:34** "With the *bound*": with SBLGNT and the Peshitta; the later Greek text has "with my bonds". "*In the heavens*": in the later Greek text and the Peshitta; SBLGNT lacks it. The Peshitta has it, so it need not be late. [4813] is a small difference.

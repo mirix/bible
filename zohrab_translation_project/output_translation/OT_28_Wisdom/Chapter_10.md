@@ -30,7 +30,7 @@
 
 **10:14** and in bonds it did not leave him from its hand, until it brought him the sceptre of kingship, and authority over those who used force on him. It showed his slanderers to be false, and gave him everlasting glory.
 
-**10:15** It rescued the holy people and the spotless race from the nation of oppressors.
+**10:15** It rescued the holy people and the spotless seed from the nation of oppressors.
 
 **10:16** It entered into the soul of the servant of the Lord, and stood against dreadful kings with wonders and signs.
 
@@ -58,7 +58,7 @@ The persons are not named: Adam (1–2), Cain (3), Noah (4), Abraham (5), Lot (6
 - **10:10** [8888] Some: "of God, and the knowledge of holy things; *it led him on paths* from his (toils)". The page has "and the knowledge" with the object sign, which the digital text of the note lacks.
 - **10:12** [8889] Some: "and kept *him*".
 - **10:14** "Slanderers": the Greek "those who found fault with him".
-- **10:15** [8890] The margin, with many in the text: "and the spotless *seed*"; so the Greek and the Syriac.
+- **10:15** [8890] The margin, with many in the text: "and the spotless *seed*"; so the Greek and the Syriac. The margin and many copies are followed in the text; the base manuscript has "race".
 - **10:16** [8891] Some: "*and* it entered into the soul".
 - **10:19** [8892] Some: "and brought (them) *into* the depths of the abyss".
 - **10:20** "Fought for them": the Greek "your champion hand". The Armenian preposition can also mean "against them".

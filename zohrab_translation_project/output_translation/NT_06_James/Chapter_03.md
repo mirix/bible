@@ -5,8 +5,8 @@
 **3:1** Do not be many teachers, my brothers; know that we are to receive a great judgment.
 **3:2** For we all transgress in much. If anyone does not transgress in word, he is a perfect man, who is able to bridle his whole body.
 **3:3** See, we put bridles in the horse's mouth, so that they give ear to us, and we tame their whole bodies.
-**3:4** Look, the ships too, what great things they are, and are driven by hard winds; and by a small rudder they turn to whatever side the mind of him who steers it wishes.
-**3:5** So too the tongue is a small member, and speaks great things. Look, how small a fire burns up what great forests!
+**3:4** Behold, the ships too, what great things they are, and are driven by hard winds; and by a small rudder they turn to whatever side the mind of him who steers it wishes.
+**3:5** So too the tongue is a small member, and speaks great things. Behold, how small a fire burns up what great forests!
 **3:6** And the tongue is a fire, the ornament of injustice. The tongue is set among our members, which corrupts the whole body, and kindles with fire the wheel of birth, and, itself set aflame, burns in Gehenna.
 **3:7** Every nature of beasts, and birds, and creeping things, and of what is in the sea, has been made obedient, and obeys human nature.
 **3:8** But the tongue of men no one can make obedient: the evil and disorderly thing, full of deadly poison.

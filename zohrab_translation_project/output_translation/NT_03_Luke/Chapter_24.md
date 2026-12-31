@@ -4,7 +4,7 @@
 
 **24:1** But early on the first day of the week, very early in the morning, they came to the tomb; they brought the spices that they had prepared; and other women were with them.
 **24:2** And they found the stone rolled away from the tomb.
-**24:3** And they went inside, and did not find the body of [the Lord] Jesus.
+**24:3** And they went inside, and did not find the body of the Lord Jesus.
 **24:4** And it came to pass, while they were amazed about this, behold, two men came upon them in shining garments.
 **24:5** And when they were struck with fear, and bowed their faces to the ground, they say to them: Why do you seek the living among the dead?
 **24:6** He is not here, but has risen. Remember how he spoke to you while he was in Galilee,
@@ -13,7 +13,7 @@
 **24:9** And they turned back, and told all this to the eleven, and to all the others.
 **24:10** And there were Mary the Magdalene, and Joanna, and Mary of James, and others with them, who told this to the apostles.
 **24:11** And their words seemed to them idle talk, and they did not believe them.
-**24:12** But Peter rose, and ran to the tomb; and he looked, and sees only the linen cloths, [lying there]; and he went away, marvelling in his mind at what had happened.
+**24:12** But Peter rose, and ran to the tomb; and he looked, and sees only the linen cloths, lying there; and he went away, marvelling in his mind at what had happened.
 **24:13** And behold, two of them were going on the same day to a village that was a hundred and sixty stadia away from Jerusalem; and its name was Emmaus.
 **24:14** And they were speaking with one another about all the things that had come to pass.
 **24:15** And it came to pass, while they were speaking and disputing, that Jesus himself drew near, and went with them.
@@ -21,7 +21,7 @@
 **24:17** And he says to them: What are these words about which you dispute with one another, as you walk, and are sad?
 **24:18** One of them, whose name was Cleopas, answered, and says to him: Do you alone dwell in Jerusalem, and do not know what has been done in it in these days?
 **24:19** And he says to them: What? And they say: About Jesus the Nazarene, who was a man, a prophet, mighty in deeds and words before God and all the people;
-**24:20** how the high priests and our rulers delivered him to the judgement of death, and crucified him.
+**24:20** how the high priests and our rulers delivered him to the judgment of death, and crucified him.
 **24:21** We hoped that it was he who was to redeem Israel; but with all this, this is the third day since that was done.
 **24:22** And some women too of ours astonished us; they went early in the morning to the tomb,
 **24:23** and did not find his body; they came, and say that they had even seen a vision of angels, who said of him that he is alive.
@@ -50,11 +50,11 @@
 **24:46** And he says to them: Thus the Christ had to suffer, and to rise from the dead on the third day;
 **24:47** and repentance and forgiveness of sins had to be proclaimed in his name to all the nations, beginning from Jerusalem.
 **24:48** And you are witnesses of these things.
-**24:49** And behold, I send the promise of my Father upon you; and you, stay in this city[, in Jerusalem,] until you are clothed with power from on high.
+**24:49** And behold, I send the promise of my Father upon you; and you, stay in this city, in Jerusalem, until you are clothed with power from on high.
 **24:50** He led them out as far as Bethany; and he lifted up his hands, and blessed them.
 **24:51** And it came to pass, while he was blessing them, that he parted from them, and was taken up to heaven.
 **24:52** And they bowed down to him, and turned back to Jerusalem with great joy.
-**24:53** And they were always in the temple, [praising and] blessing God.
+**24:53** And they were always in the temple, praising and blessing God.
 
 ## Textual & Philological Apparatus
 - **24:1** "Other women were with them": in the later Greek text, the Curetonian Old Syriac and the Peshitta; SBLGNT lacks it. Not a late addition, since the Old Syriac has it. [1567] is a small difference.

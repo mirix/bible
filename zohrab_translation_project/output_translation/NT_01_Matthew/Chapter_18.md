@@ -3,7 +3,7 @@
 ## Translation
 
 **18:1** On that day the disciples came near to Jesus, and say: Who of us is greatest in the kingdom of heaven?
-**18:2** And Jesus called to him a child, set him in the midst of them,
+**18:2** And Jesus called to him a child and set him in the midst of them,
 **18:3** and says: Amen, I say to you, if you do not turn and become like children, you shall not enter the kingdom of heaven.
 **18:4** Now he who humbles himself like this child, he is greatest in the kingdom of heaven.
 **18:5** And whoever receives one such child in my name receives me.
@@ -29,14 +29,14 @@
 **18:25** When he had nothing to pay, his lord commanded that he be sold, and his wife, and the children, and all whatever he had, and that he pay.
 **18:26** And the servant fell down, bowed to him, and said: Be patient toward me, and I will pay you everything.
 **18:27** The lord of that servant had compassion, let him go, and forgave him the loan.
-**18:28** And the servant went out, found one of his fellow servants who owed him a hundred dahekans; and he took hold of him, choked him, and said: Pay me what you owe.
-**18:29** Now the fellow servant fell [at his feet], begged him, and said: Be patient toward me, and I will pay you.
+**18:28** And the servant went out and found one of his fellow servants who owed him a hundred dahekans; and he took hold of him, choked him, and said: Pay me what you owe.
+**18:29** Now the fellow servant fell at his feet, begged him, and said: Be patient toward me, and I will pay you.
 **18:30** And he would not, but went and cast him into prison until he should pay the debt.
 **18:31** When his fellow servants saw what had happened, they were exceedingly grieved, and came and showed their lord everything that had happened.
 **18:32** Then his lord called him, and says: Evil servant, I forgave you all the debt, because you begged me.
 **18:33** Now ought not you also to have had mercy on your fellow servant, as I had mercy on you?
 **18:34** And his lord was angry, and delivered him to the torturers, until he should pay all the debt.
-**18:35** So also shall my Father who is in heaven do to you, if you do not forgive each one his brother from your hearts [their trespasses].
+**18:35** So also shall my Father who is in heaven do to you, if you do not forgive each one his brother from your hearts their trespasses.
 
 ## Textual & Philological Apparatus
 - **18:1** Chapter 37 of the old list. "On that *day*": C; the Greek and the Peshitta have "in that hour". "*Of us*" is only in the Armenian. Some copies: "*Then* the disciples came near" [325].

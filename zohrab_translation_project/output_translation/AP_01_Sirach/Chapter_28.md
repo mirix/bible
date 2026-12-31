@@ -16,7 +16,7 @@
 **28:17** and ruined mighty cities, and pulled down great palaces.
 **28:20** He who loves such a tongue does not find peace, and cannot dwell in peace.
 **28:22** There are many who have fallen by the edge of the sword, but not so many as those who have fallen by means of the tongue.
-**28:25** Its death is a death most evil, and hell is better than it.
+**28:25** Its death is a death most evil, and Hades is better than it.
 **28:26** It shall not overcome the righteous, and they shall not burn in its fire.
 **28:27** Those who have left the Lord, they shall fall into its hands; it shall fall upon them like a leopard, their destroyer.
 **28:28** Child, be wary, save yourself, and set a door to your mouth.

@@ -42,7 +42,7 @@
 
 **6:20** and they shall bear shame who trusted in cities and in goods.
 
-**6:21** See, you also have come upon me without mercy; looking at my wounds, be afraid!
+**6:21** Behold, you also have come upon me without mercy; looking at my wounds, be afraid!
 
 **6:22** Now have I asked anything of you,
 

@@ -13,7 +13,7 @@
 **13:9** saying: Thus says the Lord: So will I ruin the pride of Judah and the pride of Jerusalem,
 **13:10** the city, and my evil people, who were not willing to hear my words, who walk by the inclination of their evil hearts, and go after foreign gods, to serve them and to worship them; and they shall be like that loincloth, which is of no use for anything.
 **13:11** For in the way a loincloth clings to a man's waist, so I made cling to me all the house of Israel and all the house of Judah, says the Lord, to be to me a people of name, and for a boast, and for a glory; and they did not obey me.
-**13:12** And you shall say to this people these oracles: Thus says the Lord, the God of Israel: Every wineskin shall be filled with wine. And it shall be, if they say to you: "Shall we not know with knowing that every wineskin shall be filled with wine?",
+**13:12** And you shall say to this people these oracles: Thus says the Lord, the God of Israel: Every wineskin shall be filled with wine. And it shall be, if they say to you: Shall we not know with knowing that every wineskin shall be filled with wine?,
 **13:13** you shall say to them: Thus says the Lord: Behold, I fill all the inhabitants of this land, and the kings, the sons of David, who sit on his throne, and the priests and the prophets, and Judah and all the inhabitants of Jerusalem, with drunkenness;
 **13:14** and I will scatter them, each man and his brother, father and their sons together, says the Lord. I will not pity, and I will not spare, and I will not have mercy, to keep from ruining them.
 **13:15** Hear and give ear, and do not be proud, for the Lord spoke.
@@ -23,7 +23,7 @@
 **13:19** The cities towards the south were shut, and there was no one to open. Judah was taken captive, in a completed captivity, in the fulfilment of the requitals.
 **13:20** Lift up your eyes, Jerusalem, and see those who were let loose from the north. Where is the flock that was given to you, the sheep of your glory?
 **13:21** What answer will you give at the time when they demand it of you? You yourself taught them the lesson, to rule over you. Behold, shall not pains hold you, like a woman in labour?
-**13:22** And if you say in your heart: "Why did this meet me?": for the multitude of your injustice your back was shown, and your heels were put to shame.
+**13:22** And if you say in your heart: Why did this meet me?: for the multitude of your injustice your back was shown, and your heels were put to shame.
 **13:23** If an Indian shall change his skin, and a leopard its spots, then you too shall be able to do good things, having learned evil things.
 **13:24** And I will scatter them like brushwood driven by the wind in the desert.
 **13:25** This is your lot, and the portion of your not obeying me; for you forgot me, and hoped in falsehoods.

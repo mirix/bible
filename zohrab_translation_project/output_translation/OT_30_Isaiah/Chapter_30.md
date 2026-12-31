@@ -32,17 +32,17 @@
 
 **30:15** For thus says the Lord, the Lord, the Holy One of Israel: When you turn back and groan, then you shall live, and know where you are. For you had hoped in empty things; empty became your strength also; and you did not want to hear,
 
-**30:16** but you said: "On our horses we will flee." Therefore you shall be fugitives. And you say: "On our swift horses we will flee." Therefore swifter than you shall they be who pursue you.
+**30:16** but you said: On our horses we will flee. Therefore you shall be fugitives. And you say: On our swift horses we will flee. Therefore swifter than you shall they be who pursue you.
 
 **30:17** For at one voice thousands shall flee, and at the voice of five many shall flee, until you are left like a pole fixed upon a mountain, and like a pillar set up upon hills.
 
 **30:18** And again God shall hasten to have pity on you, and therefore he shall be exalted to have mercy on you; for the Lord our God is judge. Blessed are all who wait for him!
 
-**30:19** For a holy people shall dwell in Sion; and Jerusalem wept with weeping: "Have mercy on me!" He shall have mercy on you; when he saw the voice of your cry, he heard you.
+**30:19** For a holy people shall dwell in Zion; and Jerusalem wept with weeping: Have mercy on me! He shall have mercy on you; when he saw the voice of your cry, he heard you.
 
 **30:20** And the Lord shall give you bread of affliction and water of want; and those who led you astray shall come near you no more; for your eyes shall look upon those who led you astray,
 
-**30:21** and your ears shall hear words behind you, of those who led you astray, who said: "This is the road, and let us go on it," whether to the right or to the left.
+**30:21** and your ears shall hear words behind you, of those who led you astray, who said: This is the road, and let us go on it, whether to the right or to the left.
 
 **30:22** And you shall make unclean the graven images plated with silver and plated with gold; you shall grind them, and pour them out like the water of a menstruous woman, and thrust them away like dung.
 

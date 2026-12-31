@@ -10,11 +10,11 @@
 
 **21:4** But if his lord gives him a wife, and sons and daughters are born to him, the wife and the children shall be his lord's, and he shall go out alone.
 
-**21:5** But if the servant answers and says, I have loved my lord, and my wife, and my sons, and I do not go into freedom,
+**21:5** But if the servant answers and says: I have loved my lord, and my wife, and my sons, and I do not go into freedom,
 
 **21:6** his lord shall lead him to the court of God; and then he shall bring him near to the doorpost, and pierce his ear with an awl; and he shall serve him for ever.
 
-**21:7** And if anyone sells his daughter into servitude, let her not go as handmaids go out.
+**21:7** And if anyone sells his daughter into servitude, let her not go as maidservants go out.
 
 **21:8** If she is not pleasing in the eyes of her lord, to whom she was promised, he shall redeem her; but to a strange nation he has no power to sell her, because he has dishonoured her.
 
@@ -40,7 +40,7 @@
 
 **21:19** if the man rises, and walks about outside upon a staff, he who struck him shall be guiltless; but for his hindrance and for his healing he shall pay.
 
-**21:20** If anyone strikes his servant or his handmaid with a staff, and he dies under his hands, there shall be vengeance by judgment.
+**21:20** If anyone strikes his servant or his maidservant with a staff, and he dies under his hands, there shall be vengeance by judgment.
 
 **21:21** But if he lives one day or two, let vengeance not be sought; for they are the price of his silver.
 
@@ -52,9 +52,9 @@
 
 **21:25** burn for burn, wound for wound, blow for blow.
 
-**21:26** But if anyone strikes the eye of his servant, or the eye of his handmaid, and blinds it, he shall send them away free in place of their eye.
+**21:26** But if anyone strikes the eye of his servant, or the eye of his maidservant, and blinds it, he shall send them away free in place of their eye.
 
-**21:27** And if he knocks out the tooth of his servant, or the tooth of his handmaid, he shall send them away free in place of their tooth.
+**21:27** And if he knocks out the tooth of his servant, or the tooth of his maidservant, he shall send them away free in place of their tooth.
 
 **21:28** But if a bull strikes a man or a woman, and they die, the bull shall be stoned, and its flesh shall not be eaten; and the owner of the bull shall be guiltless.
 
@@ -64,7 +64,7 @@
 
 **21:31** And if it strikes a son or a daughter, by the same rule they shall do to him.
 
-**21:32** But if the bull strikes a servant or a handmaid, he shall give thirty double staters of silver to their lord; and the bull shall be stoned.
+**21:32** But if the bull strikes a servant or a maidservant, he shall give thirty double staters of silver to their lord; and the bull shall be stoned.
 
 **21:33** But if anyone opens a pit, or digs a well, and does not cover it, and an ox or an ass falls in there,
 

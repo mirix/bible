@@ -14,7 +14,7 @@
 **4:10** And your food you shall eat by weight: twenty shekels a day; from time to time you shall eat of it.
 **4:11** And water you shall drink by measure: the sixth part of one pitcher, from time to time you shall drink.
 **4:12** And you shall eat of it as a barley loaf laid in ashes; in dung of man you shall bake it before their faces.
-**4:13** And you shall say: So says the Lord God of Israel: So shall the sons of Israel eat their bread in uncleanness in the midst of the nations, there where I will scatter them.
+**4:13** And you shall say: Thus says the Lord God of Israel: So shall the sons of Israel eat their bread in uncleanness in the midst of the nations, there where I will scatter them.
 **4:14** And I say: Far be it, Lord God of Israel, that my soul has ever been defiled in uncleanness! And of what died of itself, and of what was torn by beasts, I have never eaten from my birth until now; and no unclean flesh has entered my mouth.
 **4:15** And he says to me: Behold, I have given you the dung of cattle in place of the dung of man, and with that you shall make your bread.
 **4:16** And the Lord says to me: Son of man, behold, I break the support of bread in Jerusalem; and they shall eat bread by weight and in want, and shall drink water by measure and in want,

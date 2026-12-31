@@ -6,7 +6,7 @@
 
 **The preface to the Catholic letters** (Euthalius) is translated in `Chapter_00_Introduction.md` of this book.
 
-**How divergences are marked:** as in the gospels and Acts.
+**How divergences are marked:** in the notes only; there are no brackets in the text. The Armenian text is translated also where it agrees with the later Greek text against SBLGNT. Another reading is taken into the text only from Armenian copies, never from the Greek or the Syriac alone; the note then says "copies are followed" and gives the reading of the base manuscript (CLAUDE.md, section 10).
 
 **Renderings:** as in Acts. Also:
 - *erkmit* – of two minds; *hamberutʻiwn* – patience; *erkaynmtutʻiwn* – long-suffering

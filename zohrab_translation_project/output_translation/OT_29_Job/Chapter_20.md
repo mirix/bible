@@ -2,7 +2,7 @@
 
 ## Translation
 
-**20:1** Sophar the Minean, answering again, says:
+**20:1** Zophar the Minean, answering again, says:
 
 **20:2** I did not think that you would speak this against us in this way. Are you not surely wiser than I?
 
@@ -14,7 +14,7 @@
 
 **20:6** If his offerings go up to the heavens, and his sacrifices touch the clouds,
 
-**20:7** when he supposes that he is made firm, then he shall perish utterly; and those who knew him shall say, "Where is he?"
+**20:7** when he supposes that he is made firm, then he shall perish utterly; and those who knew him shall say: Where is he?
 
 **20:8** Like a dream that has flown he shall not be found; he has fled like a vision of the night.
 

@@ -34,7 +34,7 @@
 
 **3:14** I knew that everything that God made, that stands for ever. To them there is nothing to add, and from them there is nothing to take away; and God did it, that they may fear before his face.
 
-**3:15** That which was, see, it stands; and that which was to be, see, it has been; and God shall seek the persecuted one.
+**3:15** That which was, behold, it stands; and that which was to be, behold, it has been; and God shall seek the persecuted one.
 
 **[Section 10]**
 
@@ -63,7 +63,7 @@
 - **3:12** [8482] Some: "I came to know that nothing is good in them, but to be glad and to do good".
 - **3:13** [8483] Some: "and still every man who eats ... good things in all his toils, those are gifts of God".
 - **3:14** [8484] Some: "for everything ... those stand for ever; to them there is nothing", or, "to those there is nothing to add ... nothing to take off".
-- **3:15** [8485] Some: "that which was to be has already been; and that which had to be, see, it has been; and God".
+- **3:15** [8485] Some: "that which was to be has already been; and that which had to be, behold, it has been; and God".
 - **3:16** "A godly one": Vaticanus and the Armenian copies; Rahlfs, Alexandrinus and the Syriac "there an ungodly one" (or "wickedness").
 - **3:17** [8486] Some: "and I said there to my heart ... because (there is) a time ... there is an hour and a time". In the Greek "there" stands at the end of this verse, or begins verse 18, as here.
 - **3:18** [8487] Some: "that God *separates* them, and shows that they are beasts". "Judges": Greek manuscripts 147, 157, 159, 261, 298, 299; Rahlfs "separates".

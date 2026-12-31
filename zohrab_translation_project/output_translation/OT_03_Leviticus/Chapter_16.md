@@ -4,13 +4,13 @@
 
 **16:1** The Lord spoke with Moses, and says, after the sons of Aaron had died, when they brought strange fire before the Lord, and perished.
 
-**16:2** And the Lord says to Moses, Speak with Aaron your brother, and let them not enter at every hour into the holy place, within the veil, facing the propitiatory that is upon the ark of testimony; and you shall not die; for in a cloud I will appear upon the propitiatory.
+**16:2** And the Lord says to Moses: Speak with Aaron your brother, and let them not enter at every hour into the holy place, within the veil, facing the propitiatory that is upon the ark of testimony; and you shall not die; for in a cloud I will appear upon the propitiatory.
 
-**16:3** And then Aaron shall enter into the holy place: with a bullock from the herd for sins, and with a ram for a burnt offering.
+**16:3** And then Aaron shall enter into the holy place: with a bullock from the herd for sins, and with a ram for a whole burnt offering.
 
 **16:4** And he shall put on a hallowed garment of linen, and have linen breeches on his limbs, and put a linen girdle about his waist, with a linen turban set on his head; for it is a garment of holiness; and he shall wash all his body with water, and put them on.
 
-**16:5** And from the people of the sons of Israel he shall take two he-goats of the goats for sins, and one ram for a burnt offering.
+**16:5** And from the people of the sons of Israel he shall take two he-goats of the goats for sins, and one ram for a whole burnt offering.
 
 **16:6** And Aaron shall bring the bullock that is for his sins, and make propitiation for himself and for his house.
 
@@ -48,7 +48,7 @@
 
 **16:23** And Aaron shall go into the tent of testimony, and strip off the linen garment that he put on when he went into the holy place, and lay it there.
 
-**16:24** And he shall wash his body with water in the holy place, and put on his garment; and coming out he shall offer his burnt offering, and the burnt offering of the people, and make propitiation for himself, and for his house, and for the people, as for the priests.
+**16:24** And he shall wash his body with water in the holy place, and put on his garment; and coming out he shall offer his whole burnt offering, and the whole burnt offering of the people, and make propitiation for himself, and for his house, and for the people, as for the priests.
 
 **16:25** And the fat that is for sins they shall offer up on the altar.
 

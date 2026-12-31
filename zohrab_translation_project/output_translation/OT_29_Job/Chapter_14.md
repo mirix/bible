@@ -26,7 +26,7 @@
 
 **14:12** and a man has lain down, and shall he not rise? While the heavens are, they shall not be patched together, nor awake from their sleep.
 
-**14:13** Oh that you had kept me in hell, and hidden me until your wrath passed by, and had set me a time in which you would make remembrance of me!
+**14:13** Oh that you had kept me in Hades, and hidden me until your wrath passed by, and had set me a time in which you would make remembrance of me!
 
 **14:14** If a man dies he shall live, when he has finished the days of his life. I will wait until I come to be again;
 

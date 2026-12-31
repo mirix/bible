@@ -3,7 +3,7 @@
 | Armenian | Rendering | Note |
 |---|---|---|
 | ողբ | lament | |
-| դուստր Սիոնի / Յուդայ | daughter of Sion / of Judah | |
+| դուստր Սիոնի / Յուդայ | daughter of Zion / of Judah | |
 | ճռաքաղ առնել | make a gleaning | 1:22; 2:20 |
 | մուտ ընդ գիրկս իւր | he put his arms to the bow | 2:4; 3:12; literally "entered between his arms" |
 | ոտն հարկանել | trample | 1:7, 21 |

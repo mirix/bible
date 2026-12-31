@@ -5,7 +5,7 @@
 | Աւսիդ, Աւստացիք | Ausid, Ausites | Hebrew Uz |
 | Եղ(ի)փազ Թեմնացի | Eliphaz the Temanite | spelt "Eghip'az", "Eghep'az" in ch. 42, as in the text |
 | Բաղդատ Սաւքեցի | Baldad the Sauchite | the Armenian says "Baghdat" |
-| Սոփար Մինեցի | Sophar the Minean | "Sovp'ar" in ch. 42 |
+| Սոփար Մինեցի | Zophar the Minean | "Sovp'ar" in ch. 42 |
 | Եղիուս Բարաքիելի Բուզացի | Eghius the Barak'ielite, the Buzite | Elihu |
 | անարատ | blameless | |
 | ճշմարիտ | true | |
@@ -16,7 +16,7 @@
 | Ամենակալ | Almighty | |
 | Հզօր | the Mighty One | the Greek *ischyros* |
 | Բաւական | the Sufficient One | the Greek *hikanos*, Hebrew *Shaddai* |
-| դժոխք | hell | |
+| դժոխք | Hades | |
 | եկեղեցի | assembly | 30:28 |
 | օրհնել | bless | also where "curse" is meant, as in the Greek |
 | Հայկ | Hayk | Orion; Բազմաստեղք = the Pleiades |

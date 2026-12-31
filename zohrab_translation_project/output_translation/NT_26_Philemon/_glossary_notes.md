@@ -11,7 +11,7 @@
 
 **Traces of the Syriac (*Arm1*):** possibly 5 "faith and love"; 6 "fruitful".
 
-**From the later Greek text, in [brackets]:** none.
+**Words shared with the later Greek text, not in SBLGNT or the Peshitta:** none.
 
 **Peculiar to the Armenian:** 9 "to be such a one"; 20 "in your place".
 

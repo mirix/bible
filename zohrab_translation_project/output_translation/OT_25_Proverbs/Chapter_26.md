@@ -26,7 +26,7 @@
 
 **26:12** I saw a man who boasted in himself that he was wise; but there is hope in the foolish one more than in him.
 
-**26:13** The sluggard, when you send him on the road, says, "A lion holds the roads, and murderers the open places."
+**26:13** The sluggard, when you send him on the road, says: A lion holds the roads, and murderers the open places.
 
 **26:14** As doors turn on the hinge, so the sluggard on his bed.
 
@@ -38,7 +38,7 @@
 
 **26:18** As triers who strike with words from men; and he who hastens against words, he is first overcome:
 
-**26:19** so are all who lie in ambush for their friends; and when they are rebuked, they say, "We did it in play."
+**26:19** so are all who lie in ambush for their friends; and when they are rebuked, they say: We did it in play.
 
 **26:20** By much wood fire flourishes; and where there is no double-minded one, fighting ceases.
 

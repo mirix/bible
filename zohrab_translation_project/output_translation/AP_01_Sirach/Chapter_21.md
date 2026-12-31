@@ -11,7 +11,7 @@
 **21:8** From far away the man mighty with his tongue is plain to see; but the wise man knows his stumbling.
 **21:9** And he who builds his house with the goods of strangers is so as one who makes stones into a heap.
 **21:10** For the gathering of the lawless is heaped-up tow, and their end is a flame of fire.
-**21:11** The ways of sinners are smooth, levelled and cleared of stones; but their end is destruction in hell.
+**21:11** The ways of sinners are smooth, levelled and cleared of stones; but their end is destruction in Hades.
 **21:12** But he who keeps the law becomes master of his thoughts,
 **21:13** and the end of the fear of the Lord is wisdom.
 **21:14** A man who is not cunning is not instructed;

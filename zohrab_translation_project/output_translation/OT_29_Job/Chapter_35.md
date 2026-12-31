@@ -4,9 +4,9 @@
 
 **35:1** Eghius, answering again, says:
 
-**35:2** Why did you count this as right? Who are you, that you say, "I am righteous before the Lord"?
+**35:2** Why did you count this as right? Who are you, that you say: I am righteous before the Lord?
 
-**35:3** Or you say, "I have sinned; what shall I do?"
+**35:3** Or you say: I have sinned; what shall I do?
 
 **35:4** I will give an answer to you, and to your three friends.
 
@@ -20,9 +20,9 @@
 
 **35:9** ※ From a multitude the falsely accused shall cry out, from the arm of many.
 
-**35:10** And he did not say, "Where is the God who made these things, who keeps the watches of the night,
+**35:10** And he did not say: Where is the God who made these things, who keeps the watches of the night,
 
-**35:11** who sets me apart from the four-footed beasts of the earth, and from the birds of heaven?"
+**35:11** who sets me apart from the four-footed beasts of the earth, and from the birds of heaven?
 
 **35:12** There they shall cry, and you shall not hear; for that chance is from the pride of the evil;
 

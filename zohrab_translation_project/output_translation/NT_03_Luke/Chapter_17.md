@@ -7,7 +7,7 @@
 **17:3** Take heed to yourselves. If your brother sins, rebuke him; and if he repents, forgive him.
 **17:4** And if seven times he sins against you, and seven times turns back to you and says, I repent, you shall forgive him.
 **17:5** And the apostles say to the Lord: Add faith to us.
-**17:6** And the Lord says: If you have faith as a grain of mustard, and say to this mulberry tree, Be rooted up, and be planted in the sea, it will obey you.
+**17:6** And the Lord says: If you have faith as a grain of mustard, and say to this mulberry tree: Be rooted up, and be planted in the sea, it will obey you.
 **17:7** But who is there of you who has a servant who works the ground, or a shepherd, and when he comes in from the field, says to him at once: Pass over, recline?
 **17:8** Will he not rather say to him: Prepare what I am to have for supper, and gird yourself and serve me, until I eat and drink; and then you shall eat and drink?
 **17:9** Does he owe thanks to that servant, because he did all that was commanded?
@@ -22,9 +22,9 @@
 **17:18** For none were found to turn back and give glory to God, but this foreigner only.
 **17:19** And he says to him: Rise, go; for your faith has made you live.
 **17:20** When he was asked by the Pharisees, when the kingdom of God would come, he answered them, and says: The kingdom of God does not come with observation;
-**17:21** nor shall they say, Behold, it is here, or there; for behold, the kingdom of God is within you.
+**17:21** nor shall they say: Behold, it is here, or there; for behold, the kingdom of God is within you.
 **17:22** He said also to the disciples: Days shall come when you will long to see one of the days of the Son of Man, and shall not see it.
-**17:23** And if they say to you, Behold, it is here, or there, do not go after it.
+**17:23** And if they say to you: Behold, it is here, or there, do not go after it.
 **17:24** For as the lightning, flashing from under heaven, shines across the heaven, so also shall the Son of Man be in his day.
 **17:25** But first he must suffer many things, and be rejected by this generation.
 **17:26** And as it was in the days of Noah, so shall it be also in the days of the Son of Man.

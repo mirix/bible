@@ -2,55 +2,55 @@
 
 ## Translation
 
-**10:1** In the hundred and sixtieth year Aghek'sandros the Antiok'ean, Epip'an, went up, and took the city of the Ptghomayets'ik'; they received him, and he reigned there in it.
+**10:1** In the hundred and sixtieth year Alexander the Antiochian, Epiphanes, went up, and took the city of the people of Ptolemais; they received him, and he reigned there in it.
 
-**10:2** King Demetr heard that he had gathered many troops, and he went out to give the fight of battle with him.
+**10:2** King Demetrius heard that he had gathered many troops, and he went out to give the fight of battle with him.
 
-**10:3** And Demetr sent to him words in peace, that they should honour him:
+**10:3** And Demetrius sent to him words in peace, that they should honour him:
 
-**10:4** Let us make haste, he says, to set a covenant with him in peace, while he has not yet set with them a covenant of Aghek'sandr against us.
+**10:4** Let us make haste, he says, to set a covenant with him in peace, while he has not yet set with them a covenant of Alexander against us.
 
 **10:5** I know that the evils will come to his mind which we made to pass upon him, and upon his brothers, and upon his nation.
 
 **10:6** And he gave him authority to gather troops, and to prepare arms, that he might be his comrade in arms; and the hostages who were in the citadel he commanded to give into his hands.
 
-**10:7** And Yovnat'an came to Jerusalem; he read the letter before all the people, before those who were in the stronghold there.
+**10:7** And Jonathan came to Jerusalem; he read the letter before all the people, before those who were in the stronghold there.
 
 **10:8** And they were very greatly afraid; for they heard that the king had given him authority to gather troops.
 
 **10:9** Yet they brought and set the hostages before him, and he gave them to their families.
 
-**10:10** And Yovnat'an lived in Jerusalem; he began to build and to renew the city;
+**10:10** And Jonathan lived in Jerusalem; he began to build and to renew the city;
 
-**10:11** and he says to those who did the work of building the walls: Build, he says, the wall, and the mountain Sion round about, on the four sides, of hewn rock. And they did so.
+**10:11** and he says to those who did the work of building the walls: Build, he says, the wall, and the mountain Zion round about, on the four sides, of hewn rock. And they did so.
 
-**10:12** The foreigners who were in the strongholds there went as fugitives, for whom Bak'idd at that time had built them;
+**10:12** The foreigners who were in the strongholds there went as fugitives, for whom Bacchides at that time had built them;
 
 **10:13** and he left them, each in his place; and he went to the land from which he was.
 
-**10:14** And in Bet'sovr there remained some who had left the laws and the commands; for it was a stronghold.
+**10:14** And in Bethsur there remained some who had left the laws and the commands; for it was a stronghold.
 
-**10:15** When king Aghek'sandros heard the good news that Demetrios had sent to Yovnat'an, and they told him of the battle, with bravery, that he had done with his brothers, and of the griefs that he had passed through with them,
+**10:15** When king Alexander heard the good news that Demetrius had sent to Jonathan, and they told him of the battle, with bravery, that he had done with his brothers, and of the griefs that he had passed through with them,
 
 **10:16** he says: Shall we be able anywhere to find one such man? Come, let us make him our friend and support.
 
 **10:17** And he commanded to make a letter to them according to these words:
 
-**10:18** King Aghek'sandros to his brother Yovnat'an, greeting.
+**10:18** King Alexander to his brother Jonathan, greeting.
 
 **10:19** It has become known to us about you, that you are a man brave in force; and you are worthy to be our friend.
 
 **10:20** Now we have today set you as head of the high priesthood of your nation, and to call you friend of the king. And he had a golden crown and purple brought to him. Now it shall be for you to stand in our covenant, and to keep the faith of friendship toward us. Be in health.
 
-**10:21** And Yovnat'an took and put on that choice robe. In the hundred and sixty-seventh year, at the yearly feast of the setting up of tents, they gathered troops, prepared arms, and became glad.
+**10:21** And Jonathan took and put on that choice robe. In the hundred and sixty-seventh year, at the yearly feast of the setting up of tents, they gathered troops, prepared arms, and became glad.
 
-**10:22** And Demetr heard these words, he was very sad,
+**10:22** And Demetrius heard these words, he was very sad,
 
-**10:23** and says: What work have we done, that we did not make them a support to ourselves? And now Aghek'sandros has made haste, and has spoken with them for reconciliation, and has made Judea the hand of his firmness.
+**10:23** and says: What work have we done, that we did not make them a support to ourselves? And now Alexander has made haste, and has spoken with them for reconciliation, and has made Judea the hand of his firmness.
 
 **10:24** Come now, let us also write to them words of comfort, of honour and of gifts, that they may be a help to us.
 
-**10:25** And he had letters brought to them according to these words: King Demetrios to the nation of the Jews, greeting.
+**10:25** And he had letters brought to them according to these words: King Demetrius to the nation of the Jews, greeting.
 
 **10:26** Because you have kept the covenants and the treaties that you set with us, have stood and remained in our friendship, and have not lent a hand to the enemy, we have heard it and have been glad.
 
@@ -60,7 +60,7 @@
 
 **10:29** And we shall release you, and leave every Jew free from tributes, and from the tax of the salt places, and of the crowns; and instead of the thirds of the seed,
 
-**10:30** and the halves of the vine and of the trees, whatever used to come, I remit to you, from this day and from now on; also from the three laws that were added to you, both among the Shamrtats'ik' and among the Galileans, from now and for ever.
+**10:30** and the halves of the vine and of the trees, whatever used to come, I remit to you, from this day and from now on; also from the three laws that were added to you, both among the Samaritans and among the Galileans, from now and for ever.
 
 **10:31** And Jerusalem, dedicated, shall stand holy, free, with its borders round about; and of the tithe the customs shall be remitted to you.
 
@@ -76,9 +76,9 @@
 
 **10:37** And from among them, again, those who are trustworthy shall be established by the king's hand. And rulers and overseers shall be from among themselves. And they shall walk according to their own laws, as the king has commanded for the land of Judea.
 
-**10:38** And the three laws which had formerly been set for the people of Judea, from the land of the Shamrtats'ik', to turn back to Judea, and to count with the two as one law; that no other ruler may have power over them, but the high priest.
+**10:38** And the three laws which had formerly been set for the people of Judea, from the land of the Samaritans, to turn back to Judea, and to count with the two as one law; that no other ruler may have power over them, but the high priest.
 
-**10:39** And the city of the Ptghomayets'ik' shall be given to them as a gift, for dedications to the holy places that are in Jerusalem, for the needs of the expenses that are spent in the holy place there.
+**10:39** And the city of the people of Ptolemais shall be given to them as a gift, for dedications to the holy places that are in Jerusalem, for the needs of the expenses that are spent in the holy place there.
 
 **10:40** And I will give year by year fifteen thousand weights of silver from the royal store, from the parts from which it is fitting.
 
@@ -92,19 +92,19 @@
 
 **10:45** And they shall build the wall of Jerusalem, and fortify it round about; and the expense of the reckoning shall be paid from the royal house. And all the walls of the strongholds of Judea shall be built.
 
-**10:46** And when Yovnat'an and the people heard these words, they did not confirm them at all, and did not consent; for they remembered the very great evils that he had done in Jerusalem, and the distresses with which they had greatly distressed them.
+**10:46** And when Jonathan and the people heard these words, they did not believe them at all, and did not consent; for they remembered the very great evils that he had done in Jerusalem, and the distresses with which they had greatly distressed them.
 
-**10:47** But they were pleased, they consented, with the reconciliation of Aghek'sandr; for he had been the first leader to them of the words of peace; and they were to him comrades in arms and a support all the days of their life.
+**10:47** But they were pleased, they consented, with the reconciliation of Alexander; for he had been the first leader to them of the words of peace; and they were to him comrades in arms and a support all the days of their life.
 
-**10:48** The king gathered an army, and heaped up many troops, to come and give battle with Demetr.
+**10:48** The king gathered an army, and heaped up many troops, to come and give battle with Demetrius.
 
-**10:49** And they came, and the two kings struck against one another. The regiment of Demetr turned to flight; Aghek'sandros was victorious over them;
+**10:49** And they came, and the two kings struck against one another. The regiment of Demetrius turned to flight; Alexander was victorious over them;
 
-**10:50** and he made the line of the fight severe upon them, until the going in of the sun. There on that day Demetr fell before Aghek'sandr; they struck, they routed, and within the day they finished the work.
+**10:50** and he made the line of the fight severe upon them, until the going in of the sun. There on that day Demetrius fell before Alexander; they struck, they routed, and within the day they finished the work.
 
-**10:51** Aghek'sandros sent off messengers to the land of the Egyptians, "for my lordship has returned to me", to king Ptghomēos; he gave a message of words after this manner: Let this be known to you, king of the Egyptians,
+**10:51** Alexander sent off messengers to the land of the Egyptians, for my lordship has returned to me, to king Ptolemy; he gave a message of words after this manner: Let this be known to you, king of the Egyptians,
 
-**10:52** that my lordship has returned to me, and I have sat on the throne of my fathers; I have taken my rule in hand, I have struck and routed Demetrios with his troops, and I have subdued my country again;
+**10:52** that my lordship has returned to me, and I have sat on the throne of my fathers; I have taken my rule in hand, I have struck and routed Demetrius with his troops, and I have subdued my country again;
 
 **10:53** in the fight of battle I struck and routed him and his troops, and sat on the throne of his kingdom.
 
@@ -112,19 +112,19 @@
 
 **10:55** The king of the Egyptians gave answer, and says: A day among days of goodness, on which you returned to the land of your forefathers, and sat on the throne of the kingdom of your fathers!
 
-**10:56** And I am ready, with a will of sweetness, to do all this as you have written to me. But come, let us be face to face in the city of the Ptghomats'ik', that we may see one another; and I will make you my son-in-law, as you have said.
+**10:56** And I am ready, with a will of sweetness, to do all this as you have written to me. But come, let us be face to face in the city of the people of Ptolemais, that we may see one another; and I will make you my son-in-law, as you have said.
 
-**10:57** And king Ptghomēos went out of the land of the Egyptians, he with Kghēopatra his daughter, to the city of the Ptghomēats'ik', in the hundred and sixty-second year.
+**10:57** And king Ptolemy went out of the land of the Egyptians, he with Cleopatra his daughter, to the city of the Ptolemais, in the hundred and sixty-second year.
 
-**10:58** And the two kings were face to face with one another, and he gave Kghēopatra his daughter; and they made the wedding with great preparation, with great glory, according to the law of kings, in the city of the Ptghomēats'ik'.
+**10:58** And the two kings were face to face with one another, and he gave Cleopatra his daughter; and they made the wedding with great preparation, with great glory, according to the law of kings, in the city of the Ptolemais.
 
-**10:59** Aghek'sandros sent letters to Yovnat'an, that he should come to him.
+**10:59** Alexander sent letters to Jonathan, that he should come to him.
 
-**10:60** Yovnat'an marched and went with great glory to the city of the Ptghomēats'ik'; and he came and presented himself to the two kings magnificently, with gifts; and he found favour with them.
+**10:60** Jonathan marched and went with great glory to the city of the Ptolemais; and he came and presented himself to the two kings magnificently, with gifts; and he found favour with them.
 
 **10:61** And lawless men from Jerusalem heaped themselves together against him, to bring accusation against him; and the king did not heed them at all.
 
-**10:62** The king commanded to strip Yovnat'an of his garments; and they put purple on him; and he seated him with himself.
+**10:62** The king commanded to strip Jonathan of his garments; and they put purple on him; and he seated him with himself.
 
 **10:63** And he says to the rulers: Now go with him, and through all the city give out a proclamation, that no one shall dare to bring accusation about him, and no one shall press him, even with one word.
 
@@ -132,13 +132,13 @@
 
 **10:65** And the king glorified him among the first friends, and made him commander and governor.
 
-**10:66** And Yovnat'an went to Jerusalem, full of gladness and with peace.
+**10:66** And Jonathan went to Jerusalem, full of gladness and with peace.
 
-**10:67** Again, in the hundred and sixty-fifth year, Demetrios son of Demetr came from the parts of the Kretats'ik' to the land of his fathers.
+**10:67** Again, in the hundred and sixty-fifth year, Demetrius son of Demetrius came from the parts of the Cretans to the land of his fathers.
 
-**10:68** Aghek'sandros was very sad; he turned back to the city of the Antiok'ats'ik'.
+**10:68** Alexander was very sad; he turned back to the city of the Antiochians.
 
-**10:69** And Demetrios set there Apoghonios, who had formerly been over the lower Assyrians; and he gathered many troops, and he came and camped about Yamnea. He sent to Yovnat'an the high priest, and says:
+**10:69** And Demetrius set there Apollonius, who had formerly been over the lower Assyrians; and he gathered many troops, and he came and camped about Yamnea. He sent to Jonathan the high priest, and says:
 
 **10:70** You alone stand raised up, made proud, against us; and I have become a laughing stock and a reproach because of you. Why do you vaunt yourself against us with those mountains?
 
@@ -148,35 +148,35 @@
 
 **10:73** And now you are not able to hold out against so great a cavalry, in a plain where there is no bush for hiding, and no place for a fugitive, and no rock for refuge, and no pebble in the hand for the throwing of stones.
 
-**10:74** When Yovnat'an heard that message of Apoghon, he was angry in his mind, he stood up quickly; he chose the choicest of the troops, about ten thousand men, and came out of Jerusalem. Shmawon his brother met him, and lent him a hand as a help.
+**10:74** When Jonathan heard that message of Apollonius, he was angry in his mind, he stood up quickly; he chose the choicest of the troops, about ten thousand men, and came out of Jerusalem. Simon his brother met him, and lent him a hand as a help.
 
-**10:75** And they came and arrived at the city of the Yoppēats'ik'. The citizens put the doors against them, for guards, as officers of Apoghon, stood over them; they struck, they set up the fight of battle against the city.
+**10:75** And they came and arrived at the city of the people of Joppa. The citizens put the doors against them, for guards, as officers of Apollonius, stood over them; they struck, they set up the fight of battle against the city.
 
 **10:76** Those from fear opened the gates; these went in and were lords over the city.
 
-**10:77** And when Apoghonios heard that, he equipped himself and made ready; he took with him three thousand in full armour, and many other troops;
+**10:77** And when Apollonius heard that, he equipped himself and made ready; he took with him three thousand in full armour, and many other troops;
 
-**10:78** and he went to the parts of Azovt; he grazed near by the plain, for he had put his hope in his troops. After him came Yovnat'an, to give the fight of battle.
+**10:78** and he went to the parts of Azotus; he grazed near by the plain, for he had put his hope in his troops. After him came Jonathan, to give the fight of battle.
 
 **10:79** He left a thousand mounted men in ambush behind him.
 
-**10:80** When Yovnat'an saw that they had made an ambush behind him, they came, shut in and besieged the stronghold of those who lay in ambush, and round about them threw up a rampart, and stood and kept guard from morning until evening, as Yovnat'an had commanded them.
+**10:80** When Jonathan saw that they had made an ambush behind him, they came, shut in and besieged the stronghold of those who lay in ambush, and round about them threw up a rampart, and stood and kept guard from morning until evening, as Jonathan had commanded them.
 
 **10:81** The mounted men toiled, laboured, and were undone.
 
-**10:82** Shmawon with his regiment took a secret way, and came upon the little valley, and fell about them; while they were standing undone and wearied, he fell upon them; many he destroyed there, in the ambush;
+**10:82** Simon with his regiment took a secret way, and came upon the little valley, and fell about them; while they were standing undone and wearied, he fell upon them; many he destroyed there, in the ambush;
 
-**10:83** many mounted troops he carried as fugitives before his face over the face of the plain, until he brought them to the parts of Hazovt. So hard a haste of distress he brought upon them, that the fugitives went and fell into the idol temple of Dagovn, to be safe.
+**10:83** many mounted troops he carried as fugitives before his face over the face of the plain, until he brought them to the parts of Hazovt. So hard a haste of distress he brought upon them, that the fugitives went and fell into the idol temple of Dagon, to be safe.
 
-**10:84** Yovnat'an arrived with the troops; he surrounded the idol temple of Dagon, and the city of the Azovtats'ik'; and the cities that were round about it he took as spoil; the idol temple of Dagovn, with those who had taken refuge in it, he burned with fire.
+**10:84** Jonathan arrived with the troops; he surrounded the idol temple of Dagon, and the city of the people of Azotus; and the cities that were round about it he took as spoil; the idol temple of Dagon, with those who had taken refuge in it, he burned with fire.
 
 **10:85** And those who fell by the sword, with those who were burned, were about eight hundred thousand men.
 
-**10:86** Yovnat'an set out from there, marched and went, and came and camped in the parts of Askaghon; they came and went out of the city to meet him, with glory.
+**10:86** Jonathan set out from there, marched and went, and came and camped in the parts of Ascalon; they came and went out of the city to meet him, with glory.
 
-**10:87** And Yovnat'an returned to Jerusalem with his regiment, and with much spoil; for he carried much plunder, much booty, of the enemies.
+**10:87** And Jonathan returned to Jerusalem with his regiment, and with much spoil; for he carried much plunder, much booty, of the enemies.
 
-**10:88** And when Aghek'sandros heard this, he went on to glorify Yovnat'an still more;
+**10:88** And when Alexander heard this, he went on to glorify Jonathan still more;
 
 **10:89** and he had brought to him a clasp of gold, such as it is the law for the brothers of the king to have; and he gave him Akkaron with all its borders as an inheritance.
 
@@ -186,7 +186,7 @@ The verse numbers are those printed by Zohrab, taken from the Latin Bible; the n
 - **Greek variants:** from 9:66 on, the electronic text of the Göttingen apparatus used here is an uncorrected reading by machine. It is cited only where the letters are clear.
 
 - **10:1** Others [5814]: "the city of the *Ptghomēats'ik'*". The city is Ptolemais. The Greek has "Alexander, son of Antiochus, Epiphanes".
-- **10:3** Margin [5815]: "And Demetr sent to *Yovnat'an*", "in agreement with some in the text"; so the Greek.
+- **10:3** Margin [5815]: "And Demetrius sent to *Yovnat'an*", "in agreement with some in the text"; so the Greek.
 - **10:4** Some [5816]: "Let us make haste to set with *them* a covenant *of* peace". The Greek has "before he makes it with Alexander against us".
 - **10:5** Others [5817] have another construction of "upon him".
 - **10:6** Some [5818] have another form of "his comrade in arms".
@@ -214,8 +214,8 @@ The verse numbers are those printed by Zohrab, taken from the Latin Bible; the n
 - **10:42** Some [5834]: "which they *took* from the incomes". "They shall give of the royal dues": the Greek has "from now on they shall give for the works of the house".
 - **10:43** Some [5835] have small differences of form.
 - **10:45** Oskan [5836]: "of the *forts* of Judea".
-- **10:46** Others [5837]: "they did not *believe* at all, and did not consent", as in the Greek. Some: "had done to Jerusalem". Rahlfs has "in Israel"; Greek copies also have "Jerusalem".
-- **10:47** Oskan [5838]: "with the *firmness* of Aghek'sandr". Others: "of the words *for* peace".
+- **10:46** Others [5837]: "they did not *believe* at all, and did not consent", as in the Greek. Some: "had done to Jerusalem". Rahlfs has "in Israel"; Greek copies also have "Jerusalem". The other copies are followed in the text; the base manuscript has "did not confirm them".
+- **10:47** Oskan [5838]: "with the *firmness* of Alexander". Others: "of the words *for* peace".
 - **10:48** Oskan [5839] adds the name: "king *Aghek'sandros*".
 - **10:50** Others [5840]: "made the *battle fight* severe". The last clause, "they struck, they routed …", is not in the Greek.
 - **10:51** In some [5841] the words "for my lordship has returned to me" are missing, as in the Greek. Some have a slightly shorter form of "a message of words".
@@ -223,7 +223,7 @@ The verse numbers are those printed by Zohrab, taken from the Latin Bible; the n
 - **10:54** In the base manuscript [5843] the words "to you" (in "and I shall be to you worthy") were missing. The Greek has "I will give you and her gifts worthy of you".
 - **10:55** Some [5844]: "among days, *with* goodness".
 - **10:56** Some [5845] have small differences of form.
-- **10:58** Some [5846]: "and he gave *him* Kghēopatra"; Oskan: "according to the *laws*".
+- **10:58** Some [5846]: "and he gave *him* Cleopatra"; Oskan: "according to the *laws*".
 - **10:60** The Greek has "he gave them and their friends silver and gold and many gifts".
 - **10:65** In the base manuscript [5847] the word "him" (in "and made him commander") was missing.
 - **10:69** Some [5848]: "who was over the lower *Syrians* … about *Yamenea*". "Lower Assyrians" is Coele-Syria.
@@ -235,7 +235,7 @@ The verse numbers are those printed by Zohrab, taken from the Latin Bible; the n
 - **10:79** Some [5854] have another word for "behind him".
 - **10:80** The Greek has: "Jonathan knew that there was an ambush behind him; and *they surrounded his camp*, and threw their arrows at the people from morning until evening". In the Armenian it is Yovnat'an who surrounds the ambush.
 - **10:82** Some [5855]: "and he came along the *little valley* upon them", with the word doubled. Many have another form of "there". "Little valley": S and V have *pharagga*, "ravine"; Rahlfs has *phalagga*, "battle line".
-- **10:83** Others [5856]: "he brought (them) as far as the parts". Hazovt and Azovt are the same city (so also 9:15).
+- **10:83** Others [5856]: "he brought (them) as far as the parts". Hazovt and Azotus are the same city (so also 9:15).
 - **10:85** Note [5857]: "In the base manuscript it is put in figures: *men 800 thousand*, in agreement with two other copies. And one copy: *8 hundred thousand*. But two copies, agreeing with each other, have *8 thousand*. And Oskan: *eight hundred men*." The Greek has eight thousand.
 - **10:86** Some [5858]: "with *great* glory", as in the Greek.
 - **10:87** Some [5859] have small differences of form.

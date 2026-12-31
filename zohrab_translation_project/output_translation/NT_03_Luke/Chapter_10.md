@@ -16,7 +16,7 @@
 **10:12** I say to you, that it shall be easier for the Sodomites on that day than for that city.
 **10:13** Woe to you, Chorazin! Woe to you, Bethsaida! For if the mighty works that were done in you had been done in Tyre and in Sidon, they would long ago have sat in sackcloth and in ashes, and repented.
 **10:14** But it shall be easier for Tyre and Sidon on the day of judgment than for you.
-**10:15** And you, Capernaum, who are exalted even to heaven, shall go down even to hell.
+**10:15** And you, Capernaum, who are exalted even to heaven, shall go down even to Hades.
 **10:16** He who hears you hears me; and he who despises you despises me; and he who despises me despises him who sent me; and he who hears me hears him who sent me.
 **10:17** The seventy and two returned with joy, and say: Lord, even the demons obey us in your name.
 **10:18** And he says to them: I saw Satan fallen from heaven like the lightning.
@@ -36,7 +36,7 @@
 **10:32** Likewise also a Levite came to that same place, saw, and passed by.
 **10:33** A certain Samaritan, on a journey, came that same way to him; and when he saw him, he had pity.
 **10:34** And he came near, bound up his wounds, and poured oil and wine upon them; and he set him on his own beast, brought him to an inn, and took care of him.
-**10:35** And on the next day[, as he was going out from there,] he took out two dahekans, gave them to the innkeeper, and says: Take care of him; and whatever you spend on him, at my coming again I will repay you.
+**10:35** And on the next day, as he was going out from there, he took out two dahekans, gave them to the innkeeper, and says: Take care of him; and whatever you spend on him, at my coming again I will repay you.
 **10:36** Now which of these three seems to you to be near to him who fell into the hands of the robbers?
 **10:37** And he says: He who did the mercy upon him. Jesus says to him: Go, you too do likewise.
 **10:38** And it came to pass, as they were coming, that he went into a village; and a certain woman, named Martha, received him into her house.

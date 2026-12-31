@@ -2,7 +2,7 @@
 
 ## Translation
 
-**45:1** The word that Jeremiah the prophet spoke to Baruch son of Neria, when he wrote these words in the book from the mouth of Jeremiah, in the fourth year of Yovakim son of Josiah, king of Judah:
+**45:1** The word that Jeremiah the prophet spoke to Baruch son of Neria, when he wrote these words in the book from the mouth of Jeremiah, in the fourth year of Jehoiakim son of Josiah, king of Judah:
 **45:2** Thus says the Lord, the God of Israel, over you, Baruch:
 **45:3** You who said: Woe is me, woe is me, for the Lord has added weariness to my pains; I lay down with groanings, and found no rest.
 **45:4** Thus you shall say to him: Thus says the Lord: Behold, what I have built, I myself will tear down, and what I have planted, I myself will root out: all that land.

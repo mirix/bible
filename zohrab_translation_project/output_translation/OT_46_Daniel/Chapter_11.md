@@ -2,7 +2,7 @@
 
 ## Translation
 
-**11:1** And I, in the first year of Kiuros, was standing in firmness and in power.
+**11:1** And I, in the first year of Cyrus, was standing in firmness and in power.
 **11:2** And now I will tell you the truth. Behold, three kings shall arise in the land of the Persians; and the fourth shall become great with greatness beyond them all; and after he has grown strong in his greatness, he shall rise up against the kingdoms of the Greeks.
 **11:3** And a mighty king shall arise, and shall rule with much rule, and shall do according to his will;
 **11:4** and when he has arisen his kingdom shall be broken, and shall be divided to the four winds of heaven; and not according to his end, nor according to his rule with which he ruled; for his kingdom shall be plucked up, and be others', apart from these.
@@ -42,7 +42,7 @@
 **11:38** and the mighty God he shall glorify from his place; and a god whom his fathers did not know he shall glorify, with gold, and silver, and precious stones, and desirable things.
 **11:39** And he shall pass to the strongholds of the fugitives according to a foreign god, and shall multiply glory; and he shall make many obey him, and shall divide the land for a gift.
 **11:40** And at the time of the end he shall contend with the king of the south; and the king of the north shall gather an army against him, with chariots, and horsemen, and many ships; and he shall enter the land, and shatter, and pass through,
-**11:41** and enter the land of Sabayim; and many shall grow weak. And these are they who shall escape from his hands: Edovm, and Movab, and the principality of the sons of Amovn.
+**11:41** and enter the land of Sabayim; and many shall grow weak. And these are they who shall escape from his hands: Edom, and Moab, and the principality of the sons of Ammon.
 **11:42** And he shall stretch out his hand to the land; and the land of the Egyptians shall not come to safety;
 **11:43** and he shall rule over the hidden things of gold and silver, and over all the desirable things of the Egyptians, and of the Libyans, and of the Ethiopians, as far as their strongholds.
 **11:44** And then rumours and distress shall press him from the east; and from the north he shall come with much wrath, to ruin many.

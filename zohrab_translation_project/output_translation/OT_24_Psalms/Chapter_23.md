@@ -10,7 +10,7 @@
 
 **23:4** He who is holy in his hands and spotless in heart, who did not take vanities to his soul, and did not swear to his neighbour with guile.
 
-**23:5** This one shall receive help from the Lord, mercy from God his saviour.
+**23:5** This one shall receive help from the Lord, mercy from God his Saviour.
 
 **23:6** This is the nation that seeks the Lord, that seeks to see the face of the God of Jacob.
 

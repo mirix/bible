@@ -2,7 +2,7 @@
 
 ## Translation
 
-**37:1** *Psalm to David, for a remembrance of the Sabbath. 37.*
+**37:1** *Psalm to David, for a remembrance of the sabbath. 37.*
 
 **37:2** Lord, do not rebuke me in your fury, and do not chasten me in your anger.
 

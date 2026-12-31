@@ -4,11 +4,11 @@
 
 **11:1** And there was a sick man, Lazarus, in Bethany, from the village of Mary, and of Martha her sister.
 **11:2** This was that Mary who anointed the Lord with oil, and wiped his feet with her hair; whose brother Lazarus was sick.
-**11:3** His sisters sent to him, and say: Lord, look, he whom you loved has fallen sick.
+**11:3** His sisters sent to him, and say: Lord, behold, he whom you loved has fallen sick.
 **11:4** When Jesus heard, he says: That sickness is not to death, but for the glory of God, that the Son of God may be glorified by it.
 **11:5** And Jesus loved Mary, and Martha her sister, and Lazarus.
 **11:6** When he heard that he had fallen sick, he stayed in the place where he was for two days.
-**11:7** Then after that he says to them: Come, let us go another time to Judaea.
+**11:7** Then after that he says to them: Come, let us go another time to Judea.
 **11:8** The disciples say to him: Rabbi, just now the Jews were seeking to stone you, and do you go there again?
 **11:9** Jesus answered: Are there not twelve hours in the day? If anyone walks in the daytime, he does not stumble, for he sees the light of this world.
 **11:10** But if anyone walks at night, he stumbles, for there is no light with him.
@@ -48,7 +48,7 @@
 **11:44** And the dead man came out, with feet bound, and with hands wrapped in bands, and with face wrapped in a cloth. And Jesus says to them: Loose him, and let him go.
 **11:45** Many of the Jews who had come to Mary's house, when they saw what he did, believed in him.
 **11:46** And some of them went to the Pharisees, and told them what Jesus did.
-**11:47** The chief priests and the Pharisees gathered a council, and say: What shall we do? For that man does many signs.
+**11:47** The high priests and the Pharisees gathered a council, and say: What shall we do? For that man does many signs.
 **11:48** If we leave him like that, all will believe in him, and the Romans will come, and take away our nation and the place.
 **11:49** One of them, by name Caiaphas, who was high priest of that year, says to them: You know nothing,
 **11:50** nor do you consider at all that it is better for us that one man should die for this people, and this whole nation should not be lost.
@@ -58,7 +58,7 @@
 **11:54** And from then on Jesus did not go about openly among the Jews, but went from there to a country that was near the desert, to a city whose name was Ephraim; and he stayed there with the disciples.
 **11:55** And the passover of the Jews was near; and many went up to Jerusalem from that district before the passover, to make themselves holy.
 **11:56** They sought Jesus, and said to one another while they stood in the temple: How does it seem to you, that he will not come here to the feast?
-**11:57** A command had been given by the chief priests and the Pharisees, that if anyone should know where he was, he should tell of him, that they might seize him.
+**11:57** A command had been given by the high priests and the Pharisees, that if anyone should know where he was, he should tell of him, that they might seize him.
 
 ## Textual & Philological Apparatus
 

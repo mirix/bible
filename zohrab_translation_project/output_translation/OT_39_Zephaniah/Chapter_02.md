@@ -16,7 +16,7 @@
 **2:12** And you, Ethiopians, are the stricken of my sword.
 **2:13** And I will stretch out my hand over the north, and destroy the Assyrian, and make Nineveh a ruin, waterless like the desert.
 **2:14** And flocks shall graze in its midst, and all the beasts of the earth; and chameleons and hedgehogs shall dwell in its chambers, and beasts shall roar in its burrows, and axes shall be at its doors; for like a cedar is its height.
-**2:15** This is the avenging city, dwelling in hope, which was saying in its heart: "I am, and after me there shall be no one more." How it has become a ruin, a pasture of beasts! Everyone who passes by it shall hiss and shake his head.
+**2:15** This is the avenging city, dwelling in hope, which was saying in its heart: I am, and after me there shall be no one more. How it has become a ruin, a pasture of beasts! Everyone who passes by it shall hiss and shake his head.
 
 ## Textual & Philological Apparatus
 - **Division:** the letter 2 stands beside verse 4.

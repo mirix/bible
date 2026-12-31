@@ -6,7 +6,7 @@
 **12:2** And he sent to the labourers in the season a servant, that he might receive from the labourers of the fruit of the vineyard.
 **12:3** And they took him, beat him severely, and sent him away empty.
 **12:4** Again he sent other servants; and that one they wounded in the head, and sent away dishonoured.
-**12:5** And [again] he sent another; and him they killed; and many others, some they beat, and some they killed.
+**12:5** And again he sent another; and him they killed; and many others, some they beat, and some they killed.
 **12:6** Then there was one son, his beloved; him he sent to them last, and says: Perhaps they will be ashamed before this son of mine.
 **12:7** But the labourers, when they saw him coming, say to one another: This is the heir; come, let us kill him, and the inheritance will be ours.
 **12:8** And they took him, killed him, and cast him outside the vineyard.
@@ -16,7 +16,7 @@
 **12:12** And they sought to seize him, and feared the people; for they knew that it was of them that he spoke the parable. And they left him, and went away.
 **12:13** And they send to him some of the Pharisees and of the Herodians, to hunt him by a word.
 **12:14** And they came, and asked him with guile, and said: Teacher, we know that you are true, and care for no one; for you do not look at the face of men, but teach the way of God in truth. Now tell us, is it right to give tribute to Caesar, or not? Shall we give, or shall we not give?
-**12:15** And Jesus knew their hypocrisy, says to them: Why do you tempt me, hypocrites? Bring me a dahekan, that I may see it.
+**12:15** And Jesus knew their hypocrisy and says to them: Why do you tempt me, hypocrites? Bring me a dahekan, that I may see it.
 **12:16** And they brought it. And he says to them: Whose is this image, or writing? And they say to him: Caesar's.
 **12:17** Jesus answered, and says to them: Go, give what is Caesar's to Caesar, and what is God's to God. And they marvelled at him.
 **12:18** The Sadducees come to him, who say that there is no resurrection; they asked him, and said:
@@ -34,17 +34,17 @@
 **12:30** and you shall love the Lord your God with all your heart, and with all your soul, and with all your mind, and with all your strength; this is the first commandment.
 **12:31** And the second is like this: You shall love your neighbour as yourself. There is no other commandment greater than these.
 **12:32** And the scribe says to him: Well, Teacher; in truth you said that God is one, and there is no other except him;
-**12:33** and to love him with all the heart, and with all the strength, and with all the mind, and to love one's neighbour as oneself, is more than burnt offerings and sacrifices.
+**12:33** and to love him with all the heart, and with all the strength, and with all the mind, and to love one's neighbour as oneself, is more than whole burnt offerings and sacrifices.
 **12:34** And Jesus, seeing that he gave the answer with wisdom, says to him: You are not far from the kingdom of God. And no one dared any more to ask him anything.
 **12:35** Jesus answered, and says, while he was teaching in the temple: How do the scribes say that the Christ is son of David?
-**12:36** And David himself says by the Holy Spirit: The Lord said to my Lord: Sit at my right hand, until I put your enemies [as a footstool] under your feet.
+**12:36** And David himself says by the Holy Spirit: The Lord said to my Lord: Sit at my right hand, until I put your enemies as a footstool under your feet.
 **12:37** Now if David himself calls him Lord, how is he his son? And a great crowd listened to him with sweetness.
 **12:38** And he said, teaching in his teaching: Beware of the scribes, who like to walk in splendid garments, to seek greetings in the squares,
 **12:39** and first seats in the gatherings, and first places at suppers;
-**12:40** who eat up the houses of widows, lengthening prayers in pretence, so that they may receive yet greater judgement.
-**12:41** Jesus stood opposite the treasury, saw how the crowd cast copper into the treasury; and many rich men cast in much.
+**12:40** who eat up the houses of widows, lengthening prayers in pretence, so that they may receive yet greater judgment.
+**12:41** Jesus stood opposite the treasury and saw how the crowd cast copper into the treasury; and many rich men cast in much.
 **12:42** One widow came, and cast in two mites, which is one farthing.
-**12:43** And he called his disciples to him, says to them: Amen, I say to you, that poor widow cast in more than all who cast into the treasury.
+**12:43** And he called his disciples to him and says to them: Amen, I say to you, that poor widow cast in more than all who cast into the treasury.
 **12:44** For all cast in out of their abundance; but she, out of her want, cast in everything that she had, as much as she owned, her living.
 
 ## Textual & Philological Apparatus

@@ -6,12 +6,12 @@
 **14:2** And he shall gather all the nations against Jerusalem for war; and the city shall be taken, and the houses plundered, and the women defiled; and half of the city shall go out into captivity; and the remnant of my people shall not perish from the city.
 **14:3** And the Lord shall go out, and make war with those nations, as on the day of his battle on the day of war.
 **14:4** And his feet shall stand on that day upon the Mount of Olives, opposite Jerusalem, on the east; and the Mount of Olives shall be split, half of it to the east, and half of it to the sea, a very great chasm; and half of the mountain shall lean to the north, and half of it to the south.
-**14:5** And the valley of my mountains shall be joined as far as Asayel; and it shall be blocked, as it was blocked because of the shaking, in the days of Oziah, king of Judah. And the Lord my God shall come and arrive, and all the holy ones with him.
+**14:5** And the valley of my mountains shall be joined as far as Asahel; and it shall be blocked, as it was blocked because of the shaking, in the days of Oziah, king of Judah. And the Lord my God shall come and arrive, and all the holy ones with him.
 **14:6** And it shall be on that day, there shall not be light; and cold and frost
 **14:7** shall be one day. And that day is known to the Lord: there shall be neither day nor night; and towards evening there shall be light.
 **14:8** On that day living water shall spring from Jerusalem, half of it to the first sea, and half of it to the sea that is behind; in summer and in spring it shall be so.
 **14:9** And the Lord shall be King over all the earth. On that day the Lord shall be one, and his name one,
-**14:10** encompassing all the land, the desert, from Gabay as far as Remon, on the south side of Jerusalem. And Ram shall stand in its place, from the Gate of Benjamin as far as the place of the First Gate, as far as the Gate of the Corners, as far as the Tower of Anamayel, as far as the king's winepresses.
+**14:10** encompassing all the land, the desert, from Gabay as far as Rimmon, on the south side of Jerusalem. And Ram shall stand in its place, from the Gate of Benjamin as far as the place of the First Gate, as far as the Gate of the Corners, as far as the Tower of Anamayel, as far as the king's winepresses.
 **14:11** And they shall dwell in it, and there shall be no more curse; and Jerusalem shall dwell with confidence.
 **14:12** And this shall be the blow with which the Lord shall strike all the nations that marched together against Jerusalem: their flesh shall melt while they stand upon their feet, and their eyes shall run out of their sockets, and their tongues shall melt in their mouths.
 **14:13** And it shall be on that day, a great terror from the Lord upon them; and each one shall take hold of the hand of his companion, and shall tangle his hand with the hand of his companion.

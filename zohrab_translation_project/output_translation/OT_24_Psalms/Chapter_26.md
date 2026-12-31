@@ -18,7 +18,7 @@
 
 **26:8** for to you my heart said; and my face sought, your face, Lord, it sought.
 
-**26:9** Do not turn away your face from me, and do not turn aside in anger from your servant. Be my helper, Lord, and do not despise me, and do not leave me, God my saviour.
+**26:9** Do not turn away your face from me, and do not turn aside in anger from your servant. Be my helper, Lord, and do not despise me, and do not leave me, God my Saviour.
 
 **26:10** My father and my mother left me, and the Lord received me.
 

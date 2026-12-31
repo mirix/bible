@@ -4,8 +4,8 @@
 
 **5:1** After this there was a feast of the Jews, and Jesus went up to Jerusalem.
 **5:2** And there were in Jerusalem, at the Probatike, the pool which was called in Hebrew Bethesda, five porches.
-**5:3** In these lay a very great multitude of the sick, blind, lame, withered, [who were looking for the stirring of the waters.
-**5:4** And an angel of the Lord came down from time to time into the pool, and stirred the waters; and he who went down first at the moving of the waters was healed, having no mark of the sickness.]
+**5:3** In these lay a very great multitude of the sick, blind, lame, withered, who were looking for the stirring of the waters.
+**5:4** And an angel of the Lord came down from time to time into the pool, and stirred the waters; and he who went down first at the moving of the waters was healed, having no mark of the sickness.
 **5:5** And there was there a man who had been thirty-eight years in his sickness.
 **5:6** When Jesus saw him lying there, and knew that he had been so for a long time already, he says to him: Do you wish to become well?
 **5:7** The sick man answered him: Lord, I have no one to put me into the pool when the waters are stirred; and while I am slow, another goes down before me.
@@ -23,15 +23,15 @@
 **5:19** Jesus answered, and says to them: Amen, amen, I say to you: The Son of Man can do nothing at all of himself, unless he sees the Father doing it; for what he does, the same the Son also does like him.
 **5:20** For the Father loves the Son, and shows him everything that he himself does. And greater works still than these he shows him, at which you marvel.
 **5:21** For as the Father raises the dead, and makes them alive, so the Son also makes alive whom he will.
-**5:22** And the Father does not judge anyone, but has given all the judgement to his Son,
+**5:22** And the Father does not judge anyone, but has given all the judgment to his Son,
 **5:23** that all may honour the Son, as they honour the Father. He who does not honour the Son does not honour the Father who sent him.
-**5:24** Amen, amen, I say to you, that he who hears my word, and believes him who sent me, receives eternal life; and he does not enter into judgement, but has passed over from death to life.
+**5:24** Amen, amen, I say to you, that he who hears my word, and believes him who sent me, receives eternal life; and he does not enter into judgment, but has passed over from death to life.
 **5:25** Amen, amen, I say to you, that a time is coming, and it is already, when the dead shall hear the voice of the Son of God, and those who hear shall live.
 **5:26** For as the Father has life in himself, so he gave also to the Son to have life in himself.
-**5:27** And he gave him authority to do judgement. And because he is the Son of Man,
+**5:27** And he gave him authority to do judgment. And because he is the Son of Man,
 **5:28** why do you marvel at that? For a time shall come in which all who are in the tombs shall hear his voice,
-**5:29** and shall come out: those who have worked good, to a resurrection of life; and those who have done evil, to a resurrection of judgement.
-**5:30** I can do nothing at all of myself; but as I hear, I judge, and my judgement is just; for I do not seek my own will, but the will of him who sent me.
+**5:29** and shall come out: those who have worked good, to a resurrection of life; and those who have done evil, to a resurrection of judgment.
+**5:30** I can do nothing at all of myself; but as I hear, I judge, and my judgment is just; for I do not seek my own will, but the will of him who sent me.
 **5:31** If I bear witness about myself, my testimony is not true.
 **5:32** It is another who bears witness about me, and you know that the testimony which he bore about me is true.
 **5:33** You sent to John, and he bore witness to the truth.
@@ -52,7 +52,7 @@
 
 ## Textual & Philological Apparatus
 - **5:2** "Probatike": the Greek word for "of the sheep" (the sheep gate or the sheep pool), left untranslated; the Syriac has only "a place of baptism". [1673] is a difference of the spelling.
-- **5:3–4** The words in brackets are in the later Greek text and the Peshitta; neither SBLGNT nor the Old Syriac (Curetonian) has any of them, and they are a later explanation of verse 7. Zohrab notes that verse 4 is *lacking in many* copies; and of the few that have it as his text does, some mark the words with quotation marks in the margin. Oskan's text differs slightly. [1675] In verse 3 the note [1674] is a small difference of grammar. "Having no mark of the sickness": the Greek has "of whatever disease he was held by".
+- **5:3–4** The words "who were looking for the stirring of the waters", and verse 4, are in the later Greek text and the Peshitta; neither SBLGNT nor the Old Syriac (Curetonian) has any of them, and they are a later explanation of verse 7. Zohrab notes that verse 4 is *lacking in many* copies; and of the few that have it as his text does, some mark the words with quotation marks in the margin. Oskan's text differs slightly. [1675] In verse 3 the note [1674] is a small difference of grammar. "Having no mark of the sickness": the Greek has "of whatever disease he was held by". The verse is kept in the text.
 - **5:5** Chapter 13 of the old list.
 - **5:7** "While I am *slow*": the Greek and the Syriac have "while I am coming". [1676] is a small difference of grammar.
 - **5:9** "The man became well": the Greek adds "at once", the Syriac "in the same hour". "And *he rose*": so the Sinaitic Old Syriac and the Peshitta; the Greek texts lack it. Probably *Arm1*.

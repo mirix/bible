@@ -2,7 +2,7 @@
 
 ## Translation
 
-**4:1** I turned back and saw all the oppressions that are done under the sun; and see, the tears of the oppressed, and there was no one to comfort them; and in the hands of their oppressors, violence.
+**4:1** I turned back and saw all the oppressions that are done under the sun; and behold, the tears of the oppressed, and there was no one to comfort them; and in the hands of their oppressors, violence.
 
 **4:2** And I praised all the dead who died before, above the living who are alive until now.
 

@@ -14,13 +14,13 @@
 
 **25:6** and it shall be, the child that is born shall be established in the name of the one who has died; and his name shall not be wiped out from Israel.
 
-**25:7** But if the man does not wish to take his brother's wife, the woman shall go out to the gate, to the council of elders, and say, My husband's brother does not wish to raise up his brother's name in the midst of Israel.
+**25:7** But if the man does not wish to take his brother's wife, the woman shall go out to the gate, to the council of elders, and say: My husband's brother does not wish to raise up his brother's name in the midst of Israel.
 
-**25:8** And the council of elders of his city shall call him, and speak with him; and he shall stand and say, I do not wish to take her.
+**25:8** And the council of elders of his city shall call him, and speak with him; and he shall stand and say: I do not wish to take her.
 
-**25:9** And his brother's wife shall come forward before the elders, and take one shoe off his foot, and spit in his face; and answering, she shall say, So shall they do to the man who does not build his brother's house.
+**25:9** And his brother's wife shall come forward before the elders, and take one shoe off his foot, and spit in his face; and answering, she shall say: So shall they do to the man who does not build his brother's house.
 
-**25:10** And his name shall be called in the midst of Israel, House of the unshod.
+**25:10** And his name shall be called in the midst of Israel: House of the unshod.
 
 **25:11** And if men fight with one another, a man with his brother, and the wife of one of them comes forward to free her husband from the hands of the one who strikes him, and stretching out her hand, takes fast hold of his twins,
 

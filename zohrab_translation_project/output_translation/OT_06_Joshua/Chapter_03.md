@@ -6,23 +6,23 @@
 
 **3:2** And it happened after three days, the scribes passed through the camp,
 
-**3:3** and commanded the people, and say, When you see the ark of the covenant of the Lord your God, and our priests, and the Levites who carry it, ※ then you shall move from your places and go after it.
+**3:3** and commanded the people, and say: When you see the ark of the covenant of the Lord your God, and our priests, and the Levites who carry it, ※ then you shall move from your places and go after it.
 
 **3:4** But let there be a distance between you and them; as much as two thousand cubits you shall stand off, and not come near to it; so that you may know the way by which you go; for you have not gone the way yesterday and the day before.
 
-**3:5** And Joshua says to the people, Make yourselves holy for tomorrow; for tomorrow the Lord will do wonders for you.
+**3:5** And Joshua says to the people: Make yourselves holy for tomorrow; for tomorrow the Lord will do wonders for you.
 
-**3:6** And Joshua spoke with the priests, and says, Take the ark of the covenant of the Lord, and go in front, before the people. And the priests lifted the ark of the covenant of the Lord, and went before the people.
+**3:6** And Joshua spoke with the priests, and says: Take the ark of the covenant of the Lord, and go in front, before the people. And the priests lifted the ark of the covenant of the Lord, and went before the people.
 
-**3:7** And the Lord says to Joshua, On this day I will make a beginning of raising you high before all the sons of Israel, so that they may know that as I was with Moses, so I will be with you also.
+**3:7** And the Lord says to Joshua: On this day I will make a beginning of raising you high before all the sons of Israel, so that they may know that as I was with Moses, so I will be with you also.
 
-**3:8** And now command the priests who carry the ark of the covenant, and say, When you come to the edge of the water of the Jordan, stand inside, in the Jordan.
+**3:8** And now command the priests who carry the ark of the covenant, and say: When you come to the edge of the water of the Jordan, stand inside, in the Jordan.
 
-**3:9** And Joshua says to the sons of Israel, Come near here, and hear the words of the Lord our God.
+**3:9** And Joshua says to the sons of Israel: Come near here, and hear the words of the Lord our God.
 
-**3:10** And Joshua says, By this you shall know that the Lord is living among you, and destroying will destroy from before your face the Canaanite, and the Hittite, and the Hivite, and the Perizzite, and the Girgashite, and the Amorite, and the Jebusite.
+**3:10** And Joshua says: By this you shall know that the Lord is living among you, and destroying will destroy from before your face the Canaanite, and the Hittite, and the Hivite, and the Perizzite, and the Girgashite, and the Amorite, and the Jebusite.
 
-**3:11** Look, the ark of the covenant of the Lord of all the earth crosses ※ before you through the Jordan.
+**3:11** Behold, the ark of the covenant of the Lord of all the earth crosses ※ before you through the Jordan.
 
 **3:12** And now choose from among you twelve men of the sons of Israel, one man from each tribe.
 

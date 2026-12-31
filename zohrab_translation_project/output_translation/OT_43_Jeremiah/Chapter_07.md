@@ -5,17 +5,17 @@
 **7:1** The oracle that came to Jeremiah from the Lord, saying:
 **7:2** Stand at the door of the house of the Lord, and read out there these words, and say: Hear the word of the Lord, all Judea, who enter by these doors to worship the Lord.
 **7:3** Thus says the Lord of powers, the God of Israel: Make straight your ways and your doings, and I will settle you in this place.
-**7:4** And do not rely upon words of falsehood; for they shall not help you at all, those who say: "It is the temple of the Lord."
+**7:4** And do not rely upon words of falsehood; for they shall not help you at all, those who say: It is the temple of the Lord.
 **7:5** If with straightening you straighten your ways and your doings; and if with doing you do what is right between a man and his companion;
 **7:6** and do not overpower the incomer and the orphan and the widow, and do not shed innocent blood in this place, and do not go after foreign gods, to your own evil:
 **7:7** I will settle you in this place, in the land that I gave to your fathers, from of old and for ever.
 **7:8** But if you rely upon words of falsehood, from which you shall profit nothing;
 **7:9** and steal, and kill, and commit adultery, and swear falsely, and burn incense to Baal, and go after foreign gods, false ones, whom you do not know, from which evil shall come to you;
-**7:10** and come and stand before me in this house, over which my name is called, and say: "We have refrained from doing all those abominations":
+**7:10** and come and stand before me in this house, over which my name is called, and say: We have refrained from doing all those abominations:
 **7:11** has my house, over which my name is called, there before you, become a cave of robbers? And I, behold, have seen it, says the Lord.
-**7:12** For you went to my place at Selov, where I settled my name in former times; and see what I did to it from the face of the evils of my people Israel.
+**7:12** For you went to my place at Shiloh, where I settled my name in former times; and see what I did to it from the face of the evils of my people Israel.
 **7:13** And now, in return for your doing all these works, says the Lord; and I spoke with you, speaking at dawn, and you did not hear me; I called you, and you gave me no answer:
-**7:14** I will do to this house, over which my name is called, on which you rely, and to the place that I gave to you and to your fathers, as I did to Selov;
+**7:14** I will do to this house, over which my name is called, on which you rely, and to the place that I gave to you and to your fathers, as I did to Shiloh;
 **7:15** and I will throw you away from my face, as I threw away your brothers, all the offspring of Ephraim.
 **7:16** And you, do not stand in prayer for this people, and do not ask mercy for them; and do not beg, and do not fall down before me for them; for I do not hear you.
 **7:17** Do you not see what they do in the cities of Judah and in the ways of Jerusalem?
@@ -32,8 +32,8 @@
 **7:28** And you shall say to them: This is the nation that did not hear the voice of the Lord their God, and did not accept instruction. Faith failed, and truth was taken away from their mouths.
 **7:29** Cut off your hair and throw it away, and take the lament upon your lips; for the Lord spurned and rejected the nation that did this.
 **7:30** For the sons of Judah did evil before me, says the Lord. They set their loathsome things in the house over which my name was called, to defile it;
-**7:31** and they built the altar of Tap'et', which is in the ravine of the sons of Enom, to burn their sons and daughters in the fire; which I did not command them, and did not turn over in my heart.
-**7:32** Because of this, behold, days shall come, says the Lord, and they shall no more say: "the altar of Tap'et'", and "the ravine of the sons of Enom", but "the ravine of the slain"; and they shall bury in Tap'et', because there is not place enough.
+**7:31** and they built the altar of Topheth, which is in the ravine of the sons of Hinnom, to burn their sons and daughters in the fire; which I did not command them, and did not turn over in my heart.
+**7:32** Because of this, behold, days shall come, says the Lord, and they shall no more say "the altar of Topheth", and "the ravine of the sons of Hinnom", but "the ravine of the slain"; and they shall bury in Topheth, because there is not place enough.
 **7:33** And the dead bodies of this people shall be food for the birds of heaven and the beasts of the earth; and there shall be no one to drive them away.
 **7:34** And I will take away from the cities of Judah, and from the streets of Jerusalem, the voice of merrymaking and the voice of the joyful, the voice of the bride and the voice of the bridegroom; for the land shall be a desert.
 

@@ -4,7 +4,7 @@
 
 **125:1** *Praises of the steps. 125.* When the Lord turned back the captivity of Zion, we too became comforted.
 
-**125:2** Then our mouths were filled with joy, and our tongues with exultation. Then they shall say among the gentiles: The Lord did great things with them.
+**125:2** Then our mouths were filled with joy, and our tongues with exultation. Then they shall say among the heathen: The Lord did great things with them.
 
 **125:3** The Lord did great things in his dealing with us, and we became joyful.
 

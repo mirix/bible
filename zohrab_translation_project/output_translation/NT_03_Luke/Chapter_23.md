@@ -6,7 +6,7 @@
 **23:2** And they began to accuse him, and to say: We found that this man was perverting our nation, and forbidding to give taxes to Caesar, and saying of himself that he is the Christ, a king.
 **23:3** But Pilate asked him, and says: Are you the king of the Jews? He answered him, and says: You have said it.
 **23:4** Pilate says to the high priests and the crowds: I find no fault in this man.
-**23:5** And they insisted, and said: He stirs up the crowds; he teaches through all Judaea, beginning from Galilee as far as here.
+**23:5** And they insisted, and said: He stirs up the crowds; he teaches through all Judea, beginning from Galilee as far as here.
 **23:6** But Pilate, when he heard of Galilee, asked whether the man was a Galilean.
 **23:7** And when he knew that he was from the authority of Herod, he had him taken to Herod; for he too was in Jerusalem in those days.
 **23:8** And Herod, when he saw Jesus, was very glad; for he had longed for a long time to see him, because he heard about him many times; and he hoped to see some sign done by him.
@@ -39,7 +39,7 @@
 **23:35** And the people stood looking on. The rulers together with them scorned him, and said: He saved others; let him save himself too, if he is the Christ, the Son of God, the chosen.
 **23:36** The soldiers too mocked him; they came before him, and offered him vinegar,
 **23:37** and said: If you are the king of the Jews, save yourself.
-**23:38** And there was a writing written over him, [in Greek and Latin and Hebrew letters]: This is the king of the Jews.
+**23:38** And there was a writing written over him, in Greek and Latin and Hebrew letters: This is the king of the Jews.
 **23:39** But one of the evildoers who were hanged blasphemed him, and said: Are you not the Christ? Save yourself and us.
 **23:40** His companion answered, rebuking him, and says: Do you not fear God, for you are under the same punishment?
 **23:41** And we, justly; for we receive a requital worthy of what we have done; and this man has done nothing wicked.

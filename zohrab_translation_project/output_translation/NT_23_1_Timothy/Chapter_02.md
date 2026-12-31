@@ -8,7 +8,7 @@
 **2:4** who wants all men to live, and to come to the knowledge of truth.
 **2:5** For God is one, and one the mediator of God and of men, the man Jesus Christ;
 **2:6** who gave himself as a ransom for all, a witness of its own times;
-**2:7** to which I was set as herald and apostle. I say the truth [in Christ], and do not lie; I became a teacher of the heathen by faith and truth.
+**2:7** to which I was set as herald and apostle. I say the truth in Christ, and do not lie; I became a teacher of the heathen by faith and truth.
 **2:8** I want the men to stand in prayer in all places; let them lift up holy hands, without anger and doubt.
 **2:9** Likewise the women too, in an adornment of lowliness, with modesty and sobriety to adorn themselves; not with gold-wrought plaits interwoven with pearl, or with decked-out clothes;
 **2:10** but, as is fitting for women who have taken godliness on themselves, with works of goodness.
@@ -24,7 +24,7 @@
 - **2:4** "To *live*": so the Peshitta; the Greek has "to be saved". Probably *Arm1*. [4905] gives small differences.
 - **2:5** [4906] gives small differences.
 - **2:6** [4907] is a small difference.
-- **2:7** "[*In Christ*]" is in the later Greek text; SBLGNT and the Peshitta lack it. This is probably a later revision (*Arm2*). The base manuscript lacked "I" in "I was set". For the words after "truth" some have: "I say *the true thing* in Christ". [4908]
+- **2:7** "*In Christ*" is in the later Greek text; SBLGNT and the Peshitta lack it. This is probably a later revision (*Arm2*). The base manuscript lacked "I" in "I was set". For the words after "truth" some have: "I say *the true thing* in Christ". [4908]
 - **2:8** [4909] gives small differences.
 - **2:9** [4910] gives small differences.
 - **2:11** Chapter 5 of the old list. "With *humility*": the Greek and the Peshitta have "in quietness".

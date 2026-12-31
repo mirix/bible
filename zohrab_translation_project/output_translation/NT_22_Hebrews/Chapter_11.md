@@ -38,7 +38,7 @@
 **11:34** quenched the power of fire, were saved from the mouth of the sword, grew strong out of weakness, became mighty in war, took the camps of strangers.
 **11:35** Women received their dead by the rising. Some were beaten, and had not yet received the salvation, that they might reach the better rising;
 **11:36** and some had trial of torments and of beatings, of bonds and of prisons;
-**11:37** they were stoned, they were sawn, [they were tested,] they died by the slaughter of the sword; they went about in leather skins, and in hides of goats; in want, afflicted, suffering;
+**11:37** they were stoned, they were sawn, they were tested, they died by the slaughter of the sword; they went about in leather skins, and in hides of goats; in want, afflicted, suffering;
 **11:38** of whom this world is not worthy; astray in the desert, and in mountains, and in caves, and in the clefts of the earth.
 **11:39** And all these, who had witness by faith, did not yet receive the promises;
 **11:40** God having counted something better for us, that they should not be made perfect without us.
@@ -75,7 +75,7 @@
 - **11:34** "*Took* the camps": the Greek has "put to flight", the Peshitta "overthrew".
 - **11:35** "Had *not yet received* the salvation": the Greek has "not accepting release". [4844] is a small difference.
 - **11:36** "*Torments*": the Greek and the Peshitta have "mockings". [4845] gives small differences.
-- **11:37** "[*They were tested*]" is in the later Greek text; SBLGNT and the Peshitta lack it. This is probably a later revision (*Arm2*). "*Leather* skins": the Greek and the Peshitta have "sheepskins". [4846] gives forms of this word.
+- **11:37** "*They were tested*" is in the later Greek text; SBLGNT and the Peshitta lack it. This is probably a later revision (*Arm2*). "*Leather* skins": the Greek and the Peshitta have "sheepskins". [4846] gives forms of this word.
 - **11:38** [4847] gives small differences.
 - **11:39** "All *these*": in the later Greek text and the Peshitta; SBLGNT lacks "these". The Peshitta has it, so it need not be late.
 - **11:39, 40** Some: "the promises *of God*", and then: "for us something better". [4848] gives also a small difference.

@@ -2,28 +2,28 @@
 
 ## Translation
 
-**3:1** "And to the angel of the assembly of the Sardians write: So says he who has the seven Spirits of God and the seven stars: I saw your works, that you have the name of one alive, and you are dead.
+**3:1** And to the angel of the assembly of the Sardians write: Thus says he who has the seven Spirits of God and the seven stars: I saw your works, that you have the name of one alive, and you are dead.
 **3:2** Be awake, and set yourself fast from now on, for you are about to die; for I have not found your works complete before God.
 **3:3** Remember then how you heard, and keep it, and repent. But if you do not wake, I am coming like a thief, and no one shall perceive my coming to you.
 **3:4** You have for a few the name of the Sardians, who did not defile their garments; and they walk in white, of which they were worthy.
 **3:5** He who overcomes shall so be clothed in white; and his name shall not be blotted out of the book of life; and I will confess his name before my Father and before the angels.
 **3:6** He who has ears to hear, let him hear what the Spirit says to the assemblies.
-**3:7** "And to the angel of the assembly of the Philadelphians write: So says the Holy One, the True One, who has the keys of David: to open, and there is no one who shuts; and he shuts, and there is no one who opens:
+**3:7** And to the angel of the assembly of the Philadelphians write: Thus says the Holy One, the True One, who has the keys of David: to open, and there is no one who shuts; and he shuts, and there is no one who opens:
 **3:8** I saw your works. Behold, I have set before you an open door, which no one can shut; for you have a little power, and you kept my words, and did not deny my name.
 **3:9** Behold, I give you the gathering of Satan, who say that they are Jews and are not, but lie. I will make them come and bow down before your feet, and know that I have loved you.
 **3:10** For you kept the word of my endurance; and I will keep you in the hour of your trial, which is going to come upon the whole world, to try all who dwell on the face of the earth.
 **3:11** Behold, I am coming quickly; hold what you have, that no one may take your crown.
 **3:12** He who overcomes, I will make him a pillar of the temple of my God, and he shall go outside no more; and I will write upon him the name of my God, and the name of the city of my God, the new Jerusalem, which is to come down from the heavens of my God; and his new name.
 **3:13** He who has ears, let him hear what the Spirit says to the assemblies.
-**3:14** "And to the angel of the assembly of Laodicea write: So says the Amen, the Witness faithful and true, the Beginning of the beginning of the creatures of God:
+**3:14** And to the angel of the assembly of Laodicea write: Thus says the Amen, the Witness faithful and true, the Beginning of the beginning of the creatures of God:
 **3:15** I know your works, that you are neither cold nor hot. You ought to have been cold or hot.
 **3:16** But you are lukewarm, and neither hot nor cold; you are about to be vomited out of my mouth.
-**3:17** For you say: 'I was rich, and I have grown great, and I am in need of nothing'; and you do not know that you are pitiable and sluggish, and poor, naked and blind.
+**3:17** For you say: I was rich, and I have grown great, and I am in need of nothing; and you do not know that you are pitiable and sluggish, and poor, naked and blind.
 **3:18** Now I have become your counsellor: Come, buy from me gold tried in the fire, that you may grow great; and white garments, that you may be clothed, that the disgrace of your nakedness may not appear; and put medicine on your eyes, that you may see.
 **3:19** Those whom I love, I rebuke and instruct. Be zealous now, and repent.
 **3:20** Behold, I stand at the doors and knock. If anyone hears my voice and opens the doors, I will go in to him, and will make supper with him, and he with me.
 **3:21** He who overcomes, I will give him to sit with me on my throne, as I also overcame, and sat on the throne of my Father.
-**3:22** He who has ears, let him hear what the Spirit says to the assemblies."
+**3:22** He who has ears, let him hear what the Spirit says to the assemblies.
 
 ## Textual & Philological Apparatus
 - **3:1** [5124] gives small differences (Oskan).

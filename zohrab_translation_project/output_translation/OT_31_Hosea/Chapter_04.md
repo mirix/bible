@@ -2,7 +2,7 @@
 
 ## Translation
 
-**4:1** Hear the words of the Lord, sons of Israel! For the Lord has a judgement with the inhabitants of the land. For there is no truth among them, and no mercy, and no knowledge of God upon the land.
+**4:1** Hear the words of the Lord, sons of Israel! For the Lord has a judgment with the inhabitants of the land. For there is no truth among them, and no mercy, and no knowledge of God upon the land.
 **4:2** Cursing and lying and murder and theft and adultery are poured out upon the land, and they mix blood with blood.
 **4:3** Therefore the land shall mourn, and shall grow faint with all its inhabitants, and with the beasts of the desert, and with the creeping things of the earth, and with the birds of heaven; and the fishes of the sea shall fail.
 **4:4** For there shall be no one who judges, nor one who rebukes. But my people is like the priest who contradicts.
@@ -16,7 +16,7 @@
 **4:12** They inquired by lots, and by his rods they told him. By a spirit of whoredom they went astray, and whored away from their God.
 **4:13** On the tops of the mountains they sacrificed, and on the hills they slaughtered, under oaks and poplars and leafy trees; for the shade seemed pleasing. Therefore your daughters shall whore, and your brides shall commit adultery.
 **4:14** And I will not visit your daughters when they whore, nor your brides when they commit adultery; for they themselves wallowed with whores, and sacrificed with the consecrated ones; and your people, which did not understand this, mingled with whores.
-**4:15** But you, Israel, do not be ignorant; and Judah, do not enter into Gaghgagha, and do not go up to the house of Ovn, and do not swear by the living Lord.
+**4:15** But you, Israel, do not be ignorant; and Judah, do not enter into Gilgal, and do not go up to the house of Ovn, and do not swear by the living Lord.
 **4:16** For like a heifer that throws off the yoke Israel has become to me; now the Lord shall pasture them like a lamb in an open place.
 **4:17** A partner of idols is Ephraim; he set a stumbling block for himself. They desired the idols of the Canaanites; all of them loved wine. Leave him!
 **4:18** They whored with whoredom; they loved dishonour because of its pride.

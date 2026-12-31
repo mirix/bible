@@ -25,7 +25,7 @@
 **27:21** and for many days they were fasting. Then Paul stood in their midst, and says: You ought, O men, to have given ear to me, and not to have gone out from Crete, and gained this distress and harm.
 **27:22** And now I counsel you to take heart; for harm of life shall come to be to not one of you, apart from the ship.
 **27:23** For this night there appeared to me an angel of God, whose I am, and I serve him;
-**27:24** and he says: Do not be afraid, Paul; you must yet stand before Caesar; and look, all who are with you in the ship have been given to you by God.
+**27:24** and he says: Do not be afraid, Paul; you must yet stand before Caesar; and behold, all who are with you in the ship have been given to you by God.
 **27:25** Therefore take heart, men; for I believe in God, that it will be so, in the way he has spoken with me.
 **27:26** But we are to fall upon some island.
 **27:27** When it was the fourteenth night, as we were tossed in the deeps of Adria, in the middle of the night the sailors supposed that they had come near some land;

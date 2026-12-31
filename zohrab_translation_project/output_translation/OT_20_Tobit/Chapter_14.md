@@ -2,7 +2,7 @@
 
 ## Translation
 
-**14:1** And when Tubit ceased from this blessing:
+**14:1** And when Tobit ceased from this blessing:
 
 **14:2** [14:2a] he was fifty-eight years old when his eyes stood still, and after eight years his eyes were opened again.
 
@@ -16,9 +16,9 @@
 
 **14:7** [14:5] And God will have mercy on them again, and will return them again to the land, and they shall build the house, not after the pattern of the first, until the times of the ages are fulfilled. And after this they shall return from this captivity, and shall build Jerusalem with glory and with great honour; and the temple of God in it shall be built for all the nations of the ages, a glorious building, as also the prophets spoke concerning it.
 
-**14:8** [14:6a] And all the nations shall turn in truth to fear the Lord God, and shall overthrow and cast away their idols;
+**14:8** [14:6a] And all the heathen shall turn in truth to fear the Lord God, and shall overthrow and cast away their idols;
 
-**14:9** [14:6b–7] and all the nations shall bless the Lord, and the people shall confess to its God. And the Lord will lift up his people; and all those who love the Lord God in truth and in righteousness shall rejoice. And do mercy to your fathers.
+**14:9** [14:6b–7] and all the heathen shall bless the Lord, and the people shall confess to its God. And the Lord will lift up his people; and all those who love the Lord God in truth and in righteousness shall rejoice. And do mercy to your fathers.
 
 **14:10** [14:8] And now, my child, go from here; for what the prophet Jonah said shall surely be.
 
@@ -28,15 +28,15 @@
 
 **14:13** [14:11] And now you, my child, see what mercy does, or how righteousness saves. And when he had said this, he gave up his spirit upon the bed; for he was a hundred and fifty years old. And his son buried him, full of glory and with a good end.
 
-**14:14** [14:12] And when Anna died, he buried her also with his father. And Tubia went with his wife and with his sons to Ekbatans of the Medes, to Hraguel his father-in-law.
+**14:14** [14:12] And when Anna died, he buried her also with his father. And Tobias went with his wife and with his sons to Ekbatans of the Medes, to Raguel his father-in-law.
 
-**14:15** [14:13] And he grew old with great honour. And he buried his father-in-law and his mother-in-law with glory and honour; and he inherited their house, and the house of Tubit his father.
+**14:15** [14:13] And he grew old with great honour. And he buried his father-in-law and his mother-in-law with glory and honour; and he inherited their house, and the house of Tobit his father.
 
 **14:16** [14:14] And he died at a hundred and twenty-seven years, in Ekbatans of the Medes.
 
-**14:17** [14:15] And before he was dead he heard of the overthrow of Nineveh, which Nabukhodonosor the Asueros took captive. And Tubia was glad, before he was dead, over Nineveh; he gave glory, giving thanks for God, to whom be glory for ages of ages. Amen.
+**14:17** [14:15] And before he was dead he heard of the overthrow of Nineveh, which Nebuchadnezzar the Asueros took captive. And Tobias was glad, before he was dead, over Nineveh; he gave glory, giving thanks for God, to whom be glory for ages of ages. Amen.
 
-Tovbit is completed.
+Tobit is completed.
 
 ## Textual & Philological Apparatus
 
@@ -52,6 +52,6 @@ The verse numbers are those printed by Zohrab, taken from the Latin Bible; the n
 - **14:13** Some have another form of "upon the bed"; in the base manuscript the number is written in letters [5563]. "A hundred and fifty" without "eight" is also in Greek copies d h i m p, in the Sahidic and in the Ethiopic. "My child", in the singular, with N and most copies. "With a good end" is peculiar to the Armenian.
 - **14:14** In the base manuscript the word "also" (in "he buried her also") was missing [5564].
 - **14:16** The base manuscript has the number in letters [5565]. "A hundred and twenty-seven" with A, N and most Greek copies; Codex B, the Coptic and the Syriac have "a hundred and seven".
-- **14:17** Others [5566]: "and before *his* having died … over Nineveh", with the pronoun in another case. "Nabukhodonosor *the* Asueros": the Greek has "Nabuchodonosor *and* Asueros"; the Armenian makes one person of the two. "Amen" also in Codex B and copies d p; the words of praise are peculiar to the Armenian (copy r has "glory to God").
-- **After 14:17** Some [5567]: "The book of Tovbit is completed."
+- **14:17** Others [5566]: "and before *his* having died … over Nineveh", with the pronoun in another case. "Nebuchadnezzar *the* Asueros": the Greek has "Nabuchodonosor *and* Asueros"; the Armenian makes one person of the two. "Amen" also in Codex B and copies d p; the words of praise are peculiar to the Armenian (copy r has "glory to God").
+- **After 14:17** Some [5567]: "The book of Tobit is completed."
 - **Scan:** page 338 of the printed edition was read (both columns and the notes). No difference from the digital text was found.

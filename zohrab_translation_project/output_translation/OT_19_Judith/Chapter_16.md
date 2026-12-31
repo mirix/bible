@@ -2,11 +2,11 @@
 
 ## Translation
 
-**16:1** [15:14] And Yudit' began to bless these blessings, and all Israel sang with her.
+**16:1** [15:14] And Judith began to bless these blessings, and all Israel sang with her.
 
-**16:2** [16:1] And Yudit' says,
+**16:2** [16:1] And Judith says,
 
-"Sing to the Lord with drums, and bless him with cymbals;
+Sing to the Lord with drums, and bless him with cymbals;
 and make straight for him songs and blessings.
 Lift him high, and call upon his name.
 
@@ -15,7 +15,7 @@ Lift him high, and call upon his name.
 **16:4** [16:2b] and his camps, in the midst of the peoples;
 he saved me from the hands of my pursuers.
 
-**16:5** [16:3] Asur came from the mountains of the north;
+**16:5** [16:3] Asshur came from the mountains of the north;
 he came with ten thousands, with his armies,
 whose multitude covered the valleys,
 and the multitude of his horses covered the hills.
@@ -25,12 +25,12 @@ and strike my young men with the sword,
 and take my children as spoil,
 and lead my virgins into captivity.
 
-**16:7** [16:5] The Lord God almighty threw them down by the hand of a woman.
+**16:7** [16:5] The Lord God Almighty threw them down by the hand of a woman.
 
 **16:8** [16:6] For their mighty one did not fall by young men,
 nor did the sons of titans slay him,
 nor did tall giants rise against him;
-but Yudit' daughter of Merarē:
+but Judith daughter of Merare:
 the beauty of her face greatly deceived him.
 
 **16:9** [16:7a] For she stripped off the clothing of her widowhood,
@@ -69,33 +69,33 @@ and there is no one who stands against your voice.
 and the rocks melted before your face like wax;
 and to those who fear you, you are merciful.
 [16:16] And every sacrifice is a little thing for a smell of sweetness,
-and the least fat is a burnt offering to you.
+and the least fat is a whole burnt offering to you.
 
 **16:19** But he who is fearful is great for ever.
 
 **16:20** [16:17] Woe to those nations which have risen against our nation!
-And the Lord almighty will seek vengeance from them on the day of judgment,
+And the Lord Almighty will seek vengeance from them on the day of judgment,
 
 **16:21** and gives fire and worms into their bodies;
-and they shall weep in mourning for ever."
+and they shall weep in mourning for ever.
 
-**16:22** [16:18] And when they went to Jerusalem, they bowed down to God. And when the people were made clean, they offered up their burnt offerings, and their free offerings, and their gifts.
+**16:22** [16:18] And when they went to Jerusalem, they bowed down to God. And when the people were made clean, they offered up their whole burnt offerings, and their free offerings, and their gifts.
 
-**16:23** [16:19] And Yudit' offered and dedicated all the goods and furnishings of Hoghop'eṙn, and gave them as an offering to the Lord God.
+**16:23** [16:19] And Judith offered and dedicated all the goods and furnishings of Holofernes, and gave them as an offering to the Lord God.
 
-**16:24** [16:20] And the people were joyful in Jerusalem, facing the holy place, for three months; and Yudit' remained with them.
+**16:24** [16:20] And the people were joyful in Jerusalem, facing the holy place, for three months; and Judith remained with them.
 
-**16:25** [16:21a] And after these days they set out and went, each to their own inheritance. And Yudit' went to Betighua, and took care of her house.
+**16:25** [16:21a] And after these days they set out and went, each to their own inheritance. And Judith went to Betighua, and took care of her house.
 
 **16:26** [16:21b] And it came to pass from that time, that her name was glorified in all the earth.
 
-**16:27** [16:22] And many desired her all the days of her life, from the time when Manasē her husband died and was added to his people.
+**16:27** [16:22] And many desired her all the days of her life, from the time when Manasseh her husband died and was added to his people.
 
-**16:28** [16:23] And Yudit' became greater and more honoured day by day. And she grew old there in the house of her husband, a hundred and five years; and she set her maid free. And she died in Betighua, and they buried her in the tomb of her husband Manasē.
+**16:28** [16:23] And Judith became greater and more honoured day by day. And she grew old there in the house of her husband, a hundred and five years; and she set her maid free. And she died in Betighua, and they buried her in the tomb of her husband Manasseh.
 
-**16:29** [16:24] And all the house of Israel took up mourning over her for seven days. And she divided her goods, before she had died, to all who were kinsmen of Manasē her husband, and to all who were near to her she divided in the same way.
+**16:29** [16:24] And all the house of Israel took up mourning over her for seven days. And she divided her goods, before she had died, to all who were kinsmen of Manasseh her husband, and to all who were near to her she divided in the same way.
 
-**16:30** [16:25] And there was no one who made the sons of Israel afraid in the days of Yudit', and after her death for many days.
+**16:30** [16:25] And there was no one who made the sons of Israel afraid in the days of Judith, and after her death for many days.
 
 *Judith is finished.*
 

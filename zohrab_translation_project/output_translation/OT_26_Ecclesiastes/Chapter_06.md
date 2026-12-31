@@ -22,7 +22,7 @@
 
 **[Section 17]**
 
-**6:10** Whatever came to be, see, a name has been called for it; and it became known what man is; and he cannot go to judgment with one mightier than he.
+**6:10** Whatever came to be, behold, a name has been called for it; and it became known what man is; and he cannot go to judgment with one mightier than he.
 
 **6:11** For there are many words that multiply vanities.
 
@@ -36,6 +36,6 @@
 - **6:6** [8531] Some: "the *circuits* of a thousand years". The Greek *kathodous*, "returns".
 - **6:8** [8532] Some: "because what advantage ... because the poor one knows how to go".
 - **6:9** [8533] Some: "good is the sight of the eyes ... and that is worthless, and an inclination".
-- **6:10** [8534] Some: "see, there its name was called, and it became known what man is; and he shall not be able to go to judgment with *God* the mighty one". The margin: "than one mightier than himself", as some copies have in the text.
+- **6:10** [8534] Some: "behold, there its name was called, and it became known what man is; and he shall not be able to go to judgment with *God* the mighty one". The margin: "than one mightier than himself", as some copies have in the text.
 - **6:11** [8535] Some: "because there are many words which multiply vanity". Zohrab begins chapter 7 with the words "What advantage is there to man", which Rahlfs counts as 6:11b–12.
 - **Scan:** pp. 455 (right column) and 456 (left column) read. The digital text agrees.

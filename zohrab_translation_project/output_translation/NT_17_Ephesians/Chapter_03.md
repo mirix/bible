@@ -8,7 +8,7 @@
 **3:4** so that you may be able to read, and to understand my wisdom in the mystery of Christ.
 **3:5** For to other generations of the sons of men it was not shown, as it is now also revealed to his holy apostles and prophets by the Spirit;
 **3:6** that the heathen should be fellow heirs, and of the same body, and sharers of the promise in Christ Jesus, by the good news;
-**3:7** of which I, Paul, became a servant, by the gifts of the graces of God, which were given to me, by the prospering of his power.
+**3:7** of which I became a servant, by the gifts of the graces of God, which were given to me, by the prospering of his power.
 **3:8** To me, who am the least of all the holy ones, were given these graces, to bring among the heathen the good news of the unsearchable greatness of Christ;
 **3:9** and to enlighten all, what is the stewardship of the mystery which was hidden from all the ages with God, who made all things;
 **3:10** that there may now be revealed to the principalities and authorities which are in the heavens, through the assembly, the manifold wisdom of God;
@@ -30,7 +30,7 @@
 - **3:4** "*My* wisdom": one copy has by a slip "the wisdom of one mystery". [4326] gives also a small difference.
 - **3:5** [4327] is a small difference.
 - **3:6** "In Christ Jesus": with SBLGNT; the later Greek text has "his promise in Christ".
-- **3:7** "I, *Paul*": the Greek and the Peshitta lack "Paul", and so many copies. [4328]
+- **3:7** "I, *Paul*": the Greek and the Peshitta lack "Paul", and so many copies. [4328] Many copies are followed; the base manuscript has "Paul".
 - **3:8** "*Among* the heathen": as the later Greek text and the Peshitta; SBLGNT has "to the heathen".
 - **3:9** "Who made all things": SBLGNT and the Peshitta have only this; the later Greek text adds "through Jesus Christ". Some: "of the mysteries *of Christ*". [4329] gives also small differences.
 - **3:10** Some: "the wisdom of *Christ*". [4330] gives also a small difference.

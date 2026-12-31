@@ -18,7 +18,7 @@
 
 **3:8** And then, each having written his word, they sealed them and put them beneath the pillows of Darius the king;
 
-**3:9** and they say, When he rises, let us give him the writing; and the king will choose, and three very great commanders of the Persians; and whoever's word is found wisest, to him he will give the gift of victory.
+**3:9** and they say: When he rises, let us give him the writing; and the king will choose, and three very great commanders of the Persians; and whoever's word is found wisest, to him he will give the gift of victory.
 
 **3:10** And the first wrote, he says: Victorious and mighty above all is wine.
 
@@ -32,9 +32,9 @@
 
 **3:15** And they sat in the place of the dawn council; and they read the writing before all.
 
-**3:16** And the king says, Call the youths here, and let them explain their words. And being called, they came in before him.
+**3:16** And the king says: Call the youths here, and let them explain their words. And being called, they came in before him.
 
-**3:17** And all say to them, Tell us the things you have written. And the first began to speak, who had spoken about the power of wine;
+**3:17** And all say to them: Tell us the things you have written. And the first began to speak, who had spoken about the power of wine;
 
 **3:18** and he says so: O men, how is wine not mighty? For it makes foolish the minds of all the people who drink it;
 

@@ -6,7 +6,7 @@
 
 **Style:** freer still than 2 Maccabees; it heaps up synonyms and participles, and often says something else than the difficult Greek. The continuous past is kept in English.
 
-**Names as spelled:** P'ighovpatovr (Philopator), Ptoghomēos, Antiok'os (put for Ptolemy in 1:3 and 3:8), Arsinoyē, T'ēodotos, Dovsit'ēos, Hṙap'ayets'ik' (Raphia), P'arawon, Hermon, Eliazar, Sanatruk (put for Sennacherib, 6:4), Pak'on, Epip'i.
+**Names as spelled:** P'ighovpatovr (Philopator), Ptoghomēos, Antiochus (put for Ptolemy in 1:3 and 3:8), Arsinoye, Theodotus, Dositheus, Hrap'ayets'ik' (Raphia), Pharaoh, Hermon, Eleazar, Sanatruk (put for Sennacherib, 6:4), Pak'on, Epip'i.
 
 **Renderings**
 - *hrovartak* – edict
@@ -14,7 +14,7 @@
 - *tachar* – temple; in 4–6 also the king's great hall
 - *asparēz* – racecourse
 - *zōrhas* – fate of death
-- *Tachkastan* – "land of the Arabs", for Phoenicia
+- *Tachkastan* – "land of the Arabians", for Phoenicia
 - "the Ormizd-gods" – Dionysus
 - *gēsh* – carrion
 

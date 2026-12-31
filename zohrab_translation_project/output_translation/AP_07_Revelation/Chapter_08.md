@@ -14,7 +14,7 @@
 **8:10** And the third angel blew the trumpet; and there fell from heaven a great star, burning like a torch; and it fell on the third part of the rivers and of the springs.
 **8:11** And the name of the star was Bitterness; and many died from the bitterness of the waters.
 **8:12** And the fourth angel blew the trumpet; and the third part of the sun was wounded, and the third part of the moon, and the third part of the stars; and the third part of them was darkened, and the third part of the night likewise.
-**8:13** And I saw, and I heard the voice of an angel flying in the midst of heaven, who said with a great voice: "Woe, woe, woe to those who dwell on the earth, when there is the voice of the three trumpets more, which the angels shall wish to sound!"
+**8:13** And I saw, and I heard the voice of an angel flying in the midst of heaven, who said with a great voice: Woe, woe, woe to those who dwell on the earth, when there is the voice of the three trumpets more, which the angels shall wish to sound!
 
 ## Textual & Philological Apparatus
 - **8:3** [5184] gives small differences; Oskan: "before the throne *of God*".

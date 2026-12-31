@@ -6,7 +6,7 @@
 
 **Verse numbers:** chapter 8 begins a few words later than in the Greek; 9:6 has no number; 28:29 is not in the text; the Greek 28:30–31 are Zohrab's 30–32.
 
-**How divergences are marked:** as in the gospels. Words found in the later Greek text but not in SBLGNT are put in [brackets]; if the Peshitta also has them they need not be late, and stand without brackets.
+**How divergences are marked:** in the notes only; there are no brackets in the text. The Armenian text is translated also where it agrees with the later Greek text against SBLGNT. Another reading is taken into the text only from Armenian copies, never from the Greek or the Syriac alone; the note then says "copies are followed" and gives the reading of the base manuscript (CLAUDE.md, section 10).
 
 **Renderings:** as in the gospels. Also:
 - *ekełecʻi* – assembly; *žołovurd* – gathering (synagogue), people, crowd

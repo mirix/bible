@@ -5,7 +5,7 @@
 **1:1** Simeon Peter, servant and apostle of Jesus Christ, to you who have come to a faith of equal honour with ours, in the righteousness of our God and of the Saviour Jesus Christ.
 **1:2** Grace be with you, and may peace be multiplied, by the knowledge of God and of Jesus Christ our Lord;
 **1:3** as everything has been granted to us by his divine power, for life and godliness, through the knowledge of him who called us to his glory and splendour;
-**1:4** by which the greatest and precious promises have been given to us; that by them we may become sharers of the divine nature of the faith, having fled from the desires of this world and from corruption.
+**1:4** by which the greatest and precious promises have been given to us; that by them we may become sharers of the divine nature, having fled from the desires of this world and from corruption.
 **1:5** And for this very thing bring in every eagerness, and with your faith supply virtue, and with virtue knowledge,
 **1:6** and with knowledge self-control, and with self-control patience, and with patience godliness,
 **1:7** and with godliness love of the brothers, and with love of the brothers love.
@@ -27,7 +27,7 @@
 - **The Syriac:** the Peshitta did not contain 2 Peter. The Syriac text used here is a later version, made from the Greek, and is no evidence for an early Armenian layer.
 - **1:1** "Simeon": with SBLGNT; Oskan has "Simon". "*The* Saviour": some have "our Saviour". The base manuscript has "displays" for "you who have come", a slip of the pen. [3074]
 - **1:3** Chapter 1 of the old list. "*To his* glory and splendour": the Greek has "by his own glory and virtue", the later Greek text "through glory and virtue". [3075] gives small differences; one copy has "divine *wisdom*".
-- **1:4** "*Of the faith*": only in the Armenian; many lack it, and some mark it in the margin. [3076] "That *we* may become": the Greek has "you", and so some copies. "From the *desires* … and from corruption": the Greek has "the corruption that is in the world by desire".
+- **1:4** "*Of the faith*": only in the Armenian; many lack it, and some mark it in the margin. [3076] "That *we* may become": the Greek has "you", and so some copies. "From the *desires* … and from corruption": the Greek has "the corruption that is in the world by desire". Many copies are followed; the base manuscript has "of the faith".
 - **1:5** "For this very thing": with SBLGNT and the later Greek text. [3077] gives small differences.
 - **1:8** [3078] gives small differences; in the margin "coming" is written over "knowledge".
 - **1:9** "His eyes are gone": the Greek has "short-sighted". [3079] is a small difference.

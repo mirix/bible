@@ -25,7 +25,7 @@
 **30:16** There is no greatness better than soundness of the body, and there is no other gladness of heart.
 **30:17** Death is better than life with bitterness.
 **30:18** And as dishes prepared and set upon a grave,
-**30:19** so much are burnt offerings and sacrifices before idols. For he who does this sees with his eyes that they do not eat,
+**30:19** so much are whole burnt offerings and sacrifices before idols. For he who does this sees with his eyes that they do not eat,
 **30:20** and he weeps and groans,
 **30:21** like a eunuch who throws his arms about a maiden and is not satisfied.
 **30:22** Do not give yourself to sorrow, and do not afflict yourself in your thoughts.

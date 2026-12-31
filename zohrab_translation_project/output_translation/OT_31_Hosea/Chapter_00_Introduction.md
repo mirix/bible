@@ -4,9 +4,9 @@
 
 ## Preface to the Twelve Prophets
 
-Great is the grace of prophecy, and plainly divine; for it is a knowledge of unknown things, which are not present, either because they have not yet come to be but are to be afterwards, or are at the present time hidden from men, or with the passing of time have been forgotten, or have remained wholly unknown; the knowledge of which belongs to God alone, and to those to whom he reveals it, who are the prophets. By this divine grace God was made known in Judea and in Israel; and as with stars the sadness of the night, so he comforted Israel with the multitude of prophets, whom he made abundant among the people, for a plain showing of his godhead, and for the instruction and safeguarding of the people. But not all of them wrote books, though the writings of many of them are also no longer to be found. For that there were many bands of prophets with Samuel, and again with Elijah and Elisha, the books of Kingdoms and of Chronicles show. Of many of these, though there is neither book nor volume, yet some words or prophetic deeds are recorded in the books; such as the man of God who was over the altar at Bethel in the time of Yerobovam; and Sameas in the time of Hrrobovam; Azarias and Ananias in the time of Asa; Oziel in the time of Yovsabat', in whose time was also Micah, in Samaria; and the one who had his own head wounded, in the time of Ak'aab; and Ovded in the time of Ak'az; and many others whose names are not known.
+Great is the grace of prophecy, and plainly divine; for it is a knowledge of unknown things, which are not present, either because they have not yet come to be but are to be afterwards, or are at the present time hidden from men, or with the passing of time have been forgotten, or have remained wholly unknown; the knowledge of which belongs to God alone, and to those to whom he reveals it, who are the prophets. By this divine grace God was made known in Judea and in Israel; and as with stars the sadness of the night, so he comforted Israel with the multitude of prophets, whom he made abundant among the people, for a plain showing of his godhead, and for the instruction and safeguarding of the people. But not all of them wrote books, though the writings of many of them are also no longer to be found. For that there were many bands of prophets with Samuel, and again with Elijah and Elisha, the books of Kingdoms and of Chronicles show. Of many of these, though there is neither book nor volume, yet some words or prophetic deeds are recorded in the books; such as the man of God who was over the altar at Bethel in the time of Jeroboam; and Sameas in the time of Hrrobovam; Azariah and Ananias in the time of Asa; Uzziel in the time of Yovsabat', in whose time was also Micah, in Samaria; and the one who had his own head wounded, in the time of Ahab; and Ovded in the time of Ahaz; and many others whose names are not known.
 
-But these twelve prophets, whose writings are gathered into one, were not all at one time; they were put together either because of the smallness of the writings, so that they should have the measure and size of a book, or for the sake of some other mystery. For they are far from one another in time, though not all of them. For Obadiah appears in the days of Ak'aab, earlier than Jonah; and Jonah somewhat earlier in time than Hosea and Amos, who were in the time of Isaiah; in whose time was then Micah also; and then Joel and Nahum in the time of Ezekia. And see that this Micah in Judah is another than the one who was in the time of Ak'aab in Samaria. And Zephaniah was in the days of Josiah; and Habakkuk close to the return, who also carried the dinner to Daniel. And Haggai and Zechariah and Malachi were after the return with Zorababel. It is clear, then, that among them Obadiah is earlier than Jonah; and after these Hosea, who is the first of this book. And from the days of Ak'aab, in whose time was Obadiah, to Zorababel, in whose time was Malachi, there are four hundred and fifteen years between; after which the prophets ceased from Israel until John; but in between, here, are the matters of Esther and of the Maccabees.
+But these twelve prophets, whose writings are gathered into one, were not all at one time; they were put together either because of the smallness of the writings, so that they should have the measure and size of a book, or for the sake of some other mystery. For they are far from one another in time, though not all of them. For Obadiah appears in the days of Ahab, earlier than Jonah; and Jonah somewhat earlier in time than Hosea and Amos, who were in the time of Isaiah; in whose time was then Micah also; and then Joel and Nahum in the time of Hezekiah. And see that this Micah in Judah is another than the one who was in the time of Ahab in Samaria. And Zephaniah was in the days of Josiah; and Habakkuk close to the return, who also carried the dinner to Daniel. And Haggai and Zechariah and Malachi were after the return with Zerubbabel. It is clear, then, that among them Obadiah is earlier than Jonah; and after these Hosea, who is the first of this book. And from the days of Ahab, in whose time was Obadiah, to Zerubbabel, in whose time was Malachi, there are four hundred and fifteen years between; after which the prophets ceased from Israel until John; but in between, here, are the matters of Esther and of the Maccabees.
 
 But of these twelve, some prophesied what was to be by words, and some signified it by deeds. As:
 
@@ -25,7 +25,7 @@ But of these twelve, some prophesied what was to be by words, and some signified
 
 ## Chapters of Hosea the Prophet
 
-1. He commands him to take a whore as a wife, and to name the sons who would be born Yezrayel, and Not-my-people, and Not-shown-mercy.
+1. He commands him to take a whore as a wife, and to name the sons who would be born Jezreel, and Not-my-people, and Not-shown-mercy.
 2. He reproves the people for whoredom, and foretells their ruin, and some ease after the ruin. But "I will make with them a covenant with the beasts of the desert", and "I will betroth you to me in faith", can be taken of those who believe in Christ.
 3. He receives a command to take an adulterous wife; by this he shows the ruins of Judea.
 4. He reproves the people and the priests for many and very great sins; he accuses them of drunkenness, and of adultery, and of wrath.
@@ -48,7 +48,7 @@ But of these twelve, some prophesied what was to be by words, and some signified
 
 1. He foretells the coming devastation of Samaria and of Jerusalem, and adds the reasons; to the same he joins also their going out from Babylon.
 2. Reproofs and accusations of the rulers of the people, and of the priests, and of the false prophets.
-3. On the assembly, which was to believe in our Lord, and on the New Covenants; for the first laws were given from Sinai, and this one from Sion; and on our deep peace.
+3. On the assembly, which was to believe in our Lord, and on the New Covenants; for the first laws were given from Sinai, and this one from Zion; and on our deep peace.
 4. He foretells the evils which were to come upon the Jews again.
 5. On the birth of Christ in the flesh, and those who believe in him. "And there shall be," he says, "the remnants of Jacob", of whom the apostle Paul says, "The remnants shall be saved."
 6. A judgement of the Lord with his people, and a reckoning of his benefits, and rejection of sacrifices. The prophet laments that manly and righteous men have grown few; and near the end, after reproving and threatening very great afflictions, he foretells ease for Israel as well.
@@ -57,7 +57,7 @@ But of these twelve, some prophesied what was to be by words, and some signified
 
 1. He signifies the various fruits, and speaks of the land; and gives counsel to be reconciled with God.
 2. He foretells the coming up of the Assyrian, and after this prophesies some ease.
-3. He foretells the matter of the tongues, which was to come to pass by the Apostles; and he prophesies the ruin of the nations, which came to pass after the going up from Babylon in the time of Zorababel. There is also some allegory in this place. It is called allegory when one says one thing and signifies another.
+3. He foretells the matter of the tongues, which was to come to pass by the Apostles; and he prophesies the ruin of the nations, which came to pass after the going up from Babylon in the time of Zerubbabel. There is also some allegory in this place. It is called allegory when one says one thing and signifies another.
 
 ## Chapters of Obadiah the Prophet
 
@@ -65,7 +65,7 @@ But of these twelve, some prophesied what was to be by words, and some signified
 
 ## Chapters of Jonah the Prophet
 
-1. The prophecy of Jonah, and his flight to T'arsis; and the storm of the sea, and the being swallowed by the fish; and the throwing of the goods from the ship; and the repentance of the Ninevites and their salvation; and the growing of the gourd, and its perishing.
+1. The prophecy of Jonah, and his flight to Tarshish; and the storm of the sea, and the being swallowed by the fish; and the throwing of the goods from the ship; and the repentance of the Ninevites and their salvation; and the growing of the gourd, and its perishing.
 
 ## Chapters of Nahum the Prophet
 
@@ -91,14 +91,14 @@ But of these twelve, some prophesied what was to be by words, and some signified
 ## Chapters of Zechariah the Prophet
 
 1. He too prophesies after the going up from Babylon; and he reminds them of the sins of their fathers, and of the torments which they bore; and he counsels them not to remain in the same. When the angel entreats God for Jerusalem, the prophet prophesies ease for the city, and evils for the nations who enslaved them. The horns are the kingdoms which rose against the Jews: Assyrians, Babylonians, Canaanites and Greeks; and the sharpening here means making weaker; for whatever is sharpened is made thin.
-2. On believing in Christ. He sees also Jesus the son of Yovsedek, and the golden lampstand. He calls the priest and the king "two sons of fatness".
+2. On believing in Christ. He sees also Jesus the son of Jozadak, and the golden lampstand. He calls the priest and the king "two sons of fatness".
 3. Then he sees the sickle; for they had just come from the captivity, and were quarrelling with one another about lots and shares. So that they should not wrong one another, he shows them the sickle of curses, and the weight of lead: they are punishments of the unjust and the lawless; and on the four chariots.
 4. He commands him to take gold, and to make a crown for the priest. But "See, a man, and Sunrise is his name": some take it of Christ, and it can be so taken.
 5. The remaining Jews were fasting because of the captivity. Here they ask and say: "The holy place is established" (that is, the whole service, and the first splendour of the temple); "are we still to be in sadness? And ought we still to be sad and to mourn?" It is not by this, he says, that God is to be reconciled, but by doing justice, by practising righteousness, and by not keeping a grudge against one's neighbour, and by having mercy on the poor. "For this," he says, "I commanded to the former ones, and they did not hear me, and I scattered them."
 6. He prophesies the first fulness of Jerusalem, and counsels what ought to be done, and how to be pleasing.
 7. On those who were to turn to Christ.
 8. Against Damascus, Sidon, Gaza, Akkaron, Ascalon.
-9. "Rejoice greatly, daughter of Sion; see, your king comes", which is said about Christ, is here.
+9. "Rejoice greatly, daughter of Zion; see, your king comes", which is said about Christ, is here.
 10. He threatens the shepherds of Israel, and gives the people good news of ease, and of the manifestation which came to pass by the Maccabees. Here is also the account of the thirty silver pieces.
 11. He foretells the works of the ungodly Antiochus.
 12. On the sufferings of Christ, and the judgement to come.

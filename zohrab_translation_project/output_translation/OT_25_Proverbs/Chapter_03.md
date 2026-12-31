@@ -66,7 +66,7 @@
 
 **3:27** Do not delay to do good to the needy, when you are able to help him.
 
-**3:28** Do not say, "Go, and come again, and tomorrow I will give", when you are still able to do good; for you do not know what tomorrow will bring forth for you.
+**3:28** Do not say: Go, and come again, and tomorrow I will give, when you are still able to do good; for you do not know what tomorrow will bring forth for you.
 
 **3:29** Do not devise evils for your friend, who has leaned and hoped on you.
 

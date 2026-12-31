@@ -19,13 +19,13 @@
 **39:19** Give majesty to his name;
 **39:25** for from everlasting to everlasting he looked, and nothing is a wonder in his eyes.
 **39:27** His blessing spread out like rivers;
-**39:28** in the same way the nations shall inherit his anger.
+**39:28** in the same way the heathen shall inherit his anger.
 **39:31** The beginning of all the needs of men is water and bread, fire and iron, milk and honey, wine and oil, roof and clothing.
 **39:32** All these are for good to those who do good, and for evil to the unholy.
 **39:34** They shall cut short the wrath of the Maker:
 **39:35** fire and hail, famine and death;
 **39:36** and these are for vengeance and for the destruction of the ungodly.
-**39:38** See, all these things I have thought over in my mind, and have set them all down in writing.
+**39:38** Behold, all these things I have thought over in my mind, and have set them all down in writing.
 
 ## Textual & Philological Apparatus
 

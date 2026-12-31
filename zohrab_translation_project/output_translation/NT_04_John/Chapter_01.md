@@ -35,7 +35,7 @@
 **1:31** And I did not know him; but that he might be made known to Israel, for this I came to baptize with water.
 **1:32** John bore witness, and says: I saw the Spirit coming down like a dove from heaven, and resting upon him.
 **1:33** And I did not know him; but he who sent me to baptize with water, he said to me: The one upon whom you see the Spirit coming down and resting upon him, he it is who baptizes with the Holy Spirit.
-**1:34** And I saw, and bore witness, that this is the [Son] of God.
+**1:34** And I saw, and bore witness, that this is the Son of God.
 **1:35** The next day John was standing there, and two of his disciples.
 **1:36** And he looked at Jesus as he walked, and says: Behold the Christ, the Lamb of God!
 **1:37** The two disciples heard him as he spoke, and went after Jesus.

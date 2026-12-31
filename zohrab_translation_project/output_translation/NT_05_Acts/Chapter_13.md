@@ -2,7 +2,7 @@
 
 ## Translation
 
-**13:1** There were [some] in Antioch, in the assembly there, prophets and teachers: Barnabas, and Simeon who was called Niger, and Lucius the Cyrenian, and Manaen, the foster brother of Herod the tetrarch, and Saul.
+**13:1** There were some in Antioch, in the assembly there, prophets and teachers: Barnabas, and Simeon who was called Niger, and Lucius the Cyrenian, and Manaen, the foster brother of Herod the tetrarch, and Saul.
 **13:2** While they were in the service of the Lord, and were fasting, the Holy Spirit says: Set apart for me Barnabas and Saul, for the work to which I have called them.
 **13:3** Then they fasted, and made prayers, and laid their hands on them, and sent them off.
 **13:4** And they, sent by the Holy Spirit, went down to Seleucia, and from there they sailed to Cyprus.
@@ -12,7 +12,7 @@
 **13:8** Elymas the sorcerer stood against him, for so his name is translated; he sought to turn the governor's deputy away from the faith.
 **13:9** And Saul, who is also Paul, filled with the Holy Spirit, looked at him,
 **13:10** and says: O full of all deceit and cunning, son of Satan, and enemy of all righteousness, will you not be silent, and cease to make crooked the straight ways of the Lord?
-**13:11** And now, look, the hand of the Lord is upon you, and you shall be blind, and not see the sun for a time. And there and then mist and darkness fell upon him, and he went about seeking guides.
+**13:11** And now, behold, the hand of the Lord is upon you, and you shall be blind, and not see the sun for a time. And there and then mist and darkness fell upon him, and he went about seeking guides.
 **13:12** Then the governor's deputy, when he saw the things that had come to be, believed, wondering at the teaching of the Lord.
 **13:13** And Paul and those with him set sail from Paphos, and came to Perga of Pamphylia. John parted from them, and turned back to Jerusalem.
 **13:14** And they went on from Perga, and came to Antioch of Pisidia; and they went into the gathering on the day of the sabbath, and sat down.
@@ -26,7 +26,7 @@
 **13:22** And when he had removed him, he raised up David for them as king; to whom he also bore witness, and said: I have found David, son of Jesse, a man after my heart, who shall do all my will.
 **13:23** From this man's seed God, according to the promise, raised up for Israel the Saviour, Jesus;
 **13:24** when John had preached beforehand, before the face of his coming in, a baptism of repentance to all the people of Israel.
-**13:25** And as John was filling his course, he said: Whom do you think me to be? I am not he; but look, he comes after me, whose shoes of the feet I am not worthy to loose.
+**13:25** And as John was filling his course, he said: Whom do you think me to be? I am not he; but behold, he comes after me, whose shoes of the feet I am not worthy to loose.
 **13:26** Men, brothers, sons of the family of Abraham, and those among you who are God-fearing, to you this word of salvation has been sent.
 **13:27** But those who dwell in Jerusalem, and their rulers, did not know him; and judging him they fulfilled the voices of the prophets, which they read every sabbath.
 **13:28** And though they found no cause of death, they asked Pilate to kill him.
@@ -47,7 +47,7 @@
 **13:43** And when the gathering was let go, many of the Jews and of the devout newcomers followed Paul and Barnabas; who spoke with them, and persuaded them to stay and remain in the grace of God.
 **13:44** And at the coming of the next sabbath, almost all the city gathered to hear the word of God.
 **13:45** When the Jews saw the crowd, they were filled with envy, and turned against what was said by Paul, and blasphemed.
-**13:46** Paul and Barnabas grew bold, and said: To you first it was right to speak the word of God. And since you thrust it away, and do not count yourselves worthy of eternal life, look, we turn to the heathen.
+**13:46** Paul and Barnabas grew bold, and said: To you first it was right to speak the word of God. And since you thrust it away, and do not count yourselves worthy of eternal life, behold, we turn to the heathen.
 **13:47** For so the Lord commanded us: I have set you for a light of the heathen, for you to be for salvation to the ends of the earth.
 **13:48** When the heathen heard this, they were glad, and glorified the word of the Lord; and those believed who were appointed for eternal life.
 **13:49** And the word went about through all the district.

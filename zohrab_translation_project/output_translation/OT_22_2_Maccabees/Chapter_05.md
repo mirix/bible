@@ -2,7 +2,7 @@
 
 ## Translation
 
-**5:1** And in the times of the second coming of Antiok'os, he was sending to the land of the Egyptians from the parts of the Antiochians.
+**5:1** And in the times of the second coming of Antiochus, he was sending to the land of the Egyptians from the parts of the Antiochians.
 
 **5:2** Then it happened through the whole city that for forty days there appeared through heaven and through earth men on horseback, spearmen, in golden adornment,
 
@@ -10,9 +10,9 @@
 
 **5:4** And all had fallen down and were begging that those signs be fulfilled for some good.
 
-**5:5** When the sound, as it were, of a sudden rumour struck, as though Antiok'os had passed from the world, Yason took no fewer than twenty thousand armed men and attacked the city; and they, because of the sudden treachery, were driven from the wall. And Meneghawos, charging, came into the citadel,
+**5:5** When the sound, as it were, of a sudden rumour struck, as though Antiochus had passed from the world, Jason took no fewer than twenty thousand armed men and attacked the city; and they, because of the sudden treachery, were driven from the wall. And Menelaus, charging, came into the citadel,
 
-**5:6** where the raving Yason, falling on without sparing, was working a very great slaughter of his own citizens, as he would have worked it in the midst of enemies. And he did not bring to mind the good life of the companionship of his kinsmen and fellow citizens, that he was turning it into misery; but he counted himself as fallen in the midst of enemies, to press on again and again, and to set up a sign of victory over the people of his own clan as over an enemy.
+**5:6** where the raving Jason, falling on without sparing, was working a very great slaughter of his own citizens, as he would have worked it in the midst of enemies. And he did not bring to mind the good life of the companionship of his kinsmen and fellow citizens, that he was turning it into misery; but he counted himself as fallen in the midst of enemies, to press on again and again, and to set up a sign of victory over the people of his own clan as over an enemy.
 
 **5:7** Then he was not able to reach any lordship, but at the end he inherited the shame of the treachery; and he himself fell away as a fugitive to the parts of the Ammonites.
 
@@ -30,31 +30,31 @@
 
 **5:14** And eight myriads in those three days they slaughtered at once; and four myriads, no less in worth than the slain, they sold at sale.
 
-**5:15** And when he was not sated with these evils, he dared to lay hands upon the holy place of all lands, he dared to enter into the temple. He had at hand as leader Meneghawos, who had become the betrayer and the executioner of the laws, and of the land, and of the people.
+**5:15** And when he was not sated with these evils, he dared to lay hands upon the holy place of all lands, he dared to enter into the temple. He had at hand as leader Menelaus, who had become the betrayer and the executioner of the laws, and of the land, and of the people.
 
 **5:16** And with unclean and lawless hands they took the holy vessels of the altar, and what had been set by other kings and by other cities in the holiness, for the increase and for the glory of the place, and they shared it out to the unclean.
 
-**5:17** Perhaps Antiok'os, grown proud, had hardened himself in his mind, and said: "If the Lord is angry with them because of the sins of lawlessness of those who dwell in this city, because of this there has been contempt upon the place of holiness."
+**5:17** Perhaps Antiochus, grown proud, had hardened himself in his mind, and said: If the Lord is angry with them because of the sins of lawlessness of those who dwell in this city, because of this there has been contempt upon the place of holiness.
 
-**5:18** For if they had not been besieged by great sins, it would have been as with that Heghiodoros who was sent by Selewkos the king; for he was sent to make a count of the treasure; and this one too perhaps, as soon as he had entered, would have been cast down from his pride.
+**5:18** For if they had not been besieged by great sins, it would have been as with that Heliodorus who was sent by Seleucus the king; for he was sent to make a count of the treasure; and this one too perhaps, as soon as he had entered, would have been cast down from his pride.
 
 **5:19** But the Lord did not choose the nation because of the place, but the place because of the nation.
 
 **5:20** Wherefore the place itself also inherited the straying of the nation, as afterwards too it may become a partner of the good things, when the great God is pleased once again, with the glory of uprightness.
 
-**5:21** But that Antiok'os lifted up and carried off eight hundred talents on top of nine hundred from the temple. Swiftly he reached the city of the Antiochians; with a mind grown proud he reckoned to change the sea into dry land, and the dry land into sea.
+**5:21** But that Antiochus lifted up and carried off eight hundred talents on top of nine hundred from the temple. Swiftly he reached the city of the Antiochians; with a mind grown proud he reckoned to change the sea into dry land, and the dry land into sea.
 
 **5:22** And there he left harsh masters, to torment the remnant of those of Jerusalem: Philippos, of the race of the P'rank, but in his ways more savage still than he who left him there;
 
-**5:23** and at Gargarizin, Andronikos; and over these, Meneghawos, who, set over them, judged the city still worse than they.
+**5:23** and at Gargarizin, Andronicus; and over these, Menelaus, who, set over them, judged the city still worse than they.
 
-**5:24** But since he had (but) little pity for the Jews, he sent Apoghonios the *mashuē* with two myriads of troops, besides the first thousand; that he should slaughter every man alike, and sell the women and the boys.
+**5:24** But since he had (but) little pity for the Jews, he sent Apollonius the *mashuē* with two myriads of troops, besides the first thousand; that he should slaughter every man alike, and sell the women and the boys.
 
 **5:25** When this man came to Jerusalem, at first, in the beginning, he entered by treachery with peace, and was there until the holy day, the day of the sabbath. When on the day of the sabbath he found the Jews idle, he gave a command to his troops to arm.
 
 **5:26** All who came to look at the sight he slaughtered, setting the sword upon them; and through the city, with every weapon, they ran here and there armed; spread everywhere, they laid them down in heaps of corpses.
 
-**5:27** And Yuda Makabē, who had become the tenth, was a fugitive; he went up into the wilderness, and passed his life in the mountains in the manner of the wild beasts; and thus, with the band that was with him, feeding on food of grass, they passed the time, that they should not come near to the defilements.
+**5:27** And Judas Maccabaeus, who had become the tenth, was a fugitive; he went up into the wilderness, and passed his life in the mountains in the manner of the wild beasts; and thus, with the band that was with him, feeding on food of grass, they passed the time, that they should not come near to the defilements.
 
 ## Textual & Philological Apparatus
 
@@ -63,7 +63,7 @@ The verse numbers are those printed by Zohrab, taken from the Latin Bible; the n
 - **5:1** Some [6139] divide the words: "and in the times of the second coming. *Antiok'os* (was sending) to the land". "The coming" and "was sending" both stand for one Greek phrase: "Antiochus made his second expedition into Egypt".
 - **5:2** Some [6140] have another form of "then". Oskan: "in *these* forty days".
 - **5:3** The list is freely painted. The Greek has "drawings of swords" at the head of the list; the L copies, the Latin, the Syriac and, according to the Göttingen editor, the Armenian have them later, among the shields and spears.
-- **5:5** Some [6141]: "when *the sound* … as Antiok'os, having passed from the world … than *a thousand* armed men". The text has "twenty thousand"; the Greek has a thousand. "Charging, came": the Greek has "Menelaus fled into the citadel".
+- **5:5** Some [6141]: "when *the sound* … as Antiochus, having passed from the world … than *a thousand* armed men". The text has "twenty thousand"; the Greek has a thousand. "Charging, came": the Greek has "Menelaus fled into the citadel".
 - **5:6** Some [6142]: "of his *citizens* … the *friendship* of the companionship … to *fall* in the midst of enemies … over the *same-clan* people". The Greek: "not understanding that success against one's kinsmen is the greatest failure".
 - **5:8** Some [6143]: "from *whom* a bad completing … he was *spitting* boiled up". Oskan: "*removed, he hid himself*". "Shut up in prison": the Latin and the Syriac also have "shut up" (*enkleistheis*); Rahlfs has "accused" (*enklētheis*), a modern correction. "Boiled up, he was spat out" renders the Greek "was cast out", as in 1:11.
 - **5:9** In the margin [6144], and in some copies of the text: "*died* among strangers". The Greek adds "having gone to the Lacedaemonians, to find shelter through kinship".

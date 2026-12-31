@@ -14,9 +14,9 @@
 
 **81:6** I said that you are gods, or sons of the Most High, all of you.
 
-**81:7** See, you die like men, and fall like one of the princes.
+**81:7** Behold, you die like men, and fall like one of the princes.
 
-**81:8** Arise, God, and judge the earth, for you shall inherit all the gentiles.
+**81:8** Arise, God, and judge the earth, for you shall inherit all the heathen.
 
 *Lines: 8. Gobghay: 56.*
 

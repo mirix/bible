@@ -2,7 +2,7 @@
 
 ## Translation
 
-**24:1** The Lord spoke with Moses, and says,
+**24:1** The Lord spoke with Moses, and says:
 
 **24:2** Command the sons of Israel, and let them take for you olive oil, clean, pressed from unripe olives, for light; and a lamp shall burn continually,
 
@@ -26,11 +26,11 @@
 
 **24:12** And they put him in ward, to be judged by the command of the Lord.
 
-**24:13** And the Lord spoke with Moses, and says,
+**24:13** And the Lord spoke with Moses, and says:
 
 **24:14** Bring out the man who cursed, outside the camp; and those who heard shall lay their hands on his head, and all the people shall stone him.
 
-**24:15** And with the sons of Israel you shall speak, and say to them, Any man, any man who curses God shall receive sins;
+**24:15** And with the sons of Israel you shall speak, and say to them: Any man, any man who curses God shall receive sins;
 
 **24:16** for he named the name of the Lord, he shall die by death; with a throwing of stones all the people shall stone him. Whether he is a sojourner or a native, when he names the name of the Lord, he shall perish.
 

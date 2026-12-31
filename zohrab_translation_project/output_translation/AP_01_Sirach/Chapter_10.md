@@ -13,7 +13,7 @@
 **10:11** A king is today, and tomorrow he dies.
 **10:14** The beginning of arrogance is to be far from the Lord; for his heart turned aside from his maker.
 **10:17** The Lord shall ruin the thrones of the arrogant.
-**10:18** The Lord plucked out the roots of the nations, and in their place he planted the quiet and the devout.
+**10:18** The Lord plucked out the roots of the heathen, and in their place he planted the quiet and the devout.
 **10:22** Arrogance was not created with men; therefore the Lord made his anger strong and ruined it.
 **10:23** Which is the honoured offspring of men? The offspring of those who fear the Lord is honoured. A worthless offspring is he who transgresses the commandment of his parents.
 **10:24** Among brothers the elder is honoured; but he who fears the Lord is more honoured than he.

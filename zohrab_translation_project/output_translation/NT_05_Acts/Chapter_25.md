@@ -3,7 +3,7 @@
 ## Translation
 
 **25:1** When Festus arrived in his government, after three days he went up to Jerusalem from Caesarea.
-**25:2** And the chief priests and the leading men of the Jews made known to him about Paul,
+**25:2** And the high priests and the leading men of the Jews made known to him about Paul,
 **25:3** and begged him, asking a favour from him, to call him to Jerusalem; they had laid an ambush to kill him on the way.
 **25:4** But Festus made answer, to keep him in Caesarea, and that he himself was to go there shortly.
 **25:5** And let those of you who are able, he says, go down with me; and if there is any fault in the man, let them accuse him.
@@ -16,7 +16,7 @@
 **25:12** Then Festus spoke with the council, and made answer: You have appealed to Caesar; to Caesar you shall go.
 **25:13** When some days had passed, Agrippa the king and Bernice came to Caesarea, to greet Festus.
 **25:14** And when they had spent many days there, Festus told the king about Paul, and says: There is a man left here, bound, by Felix;
-**25:15** about whom, when I went to Jerusalem, the chief priests and the leading men of the Jews made it known to me, and asked me to punish him.
+**25:15** about whom, when I went to Jerusalem, the high priests and the leading men of the Jews made it known to me, and asked me to punish him.
 **25:16** To them I gave answer: It is not the law of the Romans to give anyone to anyone as a favour, until the accused has his adversaries face to face, and receives a place to answer about the accusation.
 **25:17** And when they had come here, I did not delay at all, but on the next day I sat on the judgment seat, and commanded to bring the man.
 **25:18** About him the accusers came near, and brought forward no fault of evil such as I supposed;
@@ -31,7 +31,7 @@
 **25:27** For it seems to me unfitting, to have a bound man taken, and to signify no fault about him.
 ## Textual & Philological Apparatus
 - **25:1** [2771] is a small difference of the form.
-- **25:2** "The chief *priests*": with SBLGNT and the Peshitta; the later Greek text has "the high priest".
+- **25:2** "The high *priests*": with SBLGNT and the Peshitta; the later Greek text has "the high priest".
 - **25:3** "A favour *from* him": the Greek has "a favour against him". [2772] gives small differences.
 - **25:4** [2773] is a small difference.
 - **25:5** [2774] gives small differences.

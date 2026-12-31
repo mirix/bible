@@ -6,7 +6,7 @@
 
 **Verse numbers:** chapter 8 has a verse 39 (9:1 in other Bibles), so chapter 9 runs one behind. There are no verses 9:43, 9:45 and 11:26. `check.py` therefore reports "9 verse sequence" and "11 verse sequence"; both are right.
 
-**How divergences are marked:** words found in the later Greek text but not in SBLGNT are put in [brackets]. If the Old Syriac also has them they are not late, and stand without brackets. "Probably *Arm1*" is used where the wording itself follows the Syriac against the Greek.
+**How divergences are marked:** in the notes only; there are no brackets in the text. The Armenian text is translated also where it agrees with the later Greek text against SBLGNT. Another reading is taken into the text only from Armenian copies, never from the Greek or the Syriac alone; the note then says "copies are followed" and gives the reading of the base manuscript (CLAUDE.md, section 10).
 
 **Renderings**
 - *kʻahanayapet* – high priest; *dpir* – scribe; *cerkʻ* – elders; *žołovrdapet* – ruler of the gathering
@@ -38,6 +38,6 @@
 
 **Harmonising with Matthew** is frequent and mostly peculiar to the Armenian: 10:20–21, 12:14, 12:20, 13:6, 13:29, 13:32, 14:62, 14:65, 15:17.
 
-**The ending (16:9–20):** kept in ⟦double brackets⟧. Zohrab prints it under a new title and says that the oldest of his copies end at 16:8 (note 941).
+**The ending (16:9–20):** kept, under the new title that Zohrab gives it. He says that the oldest of his copies end at 16:8 (note 941).
 
 **Mistakes in the digital text** (corrected after the printed page): 1:29 *žorovrdenēn*; 15:29 *šinēin* for *šinēir*; note 946 *Astucoy* for *nocʻa*. The margin letter at 3:1 is missing on p. 671 itself.

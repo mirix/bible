@@ -3,9 +3,9 @@
 ## Translation
 
 **5:1** And do not grow heavy upon your goods.
-**5:2** Do not go after your self and your strength, and do not be proud of your treasures. Do not be self-reliant, and say: "My goods are many."
-**5:3** Do not say: "Who does me evil?" For the Lord shall seek vengeance from you.
-**5:4** Do not say: "I sinned in doing evil; now what has happened to me?" For the Lord is long-suffering,
+**5:2** Do not go after your self and your strength, and do not be proud of your treasures. Do not be self-reliant, and say: My goods are many.
+**5:3** Do not say: Who does me evil? For the Lord shall seek vengeance from you.
+**5:4** Do not say: I sinned in doing evil; now what has happened to me? For the Lord is long-suffering,
 **5:5** for the sake of your return and atonement.
 **5:7** For mercy and anger are in his hand, and on sinners he sates his wrath.
 **5:8** Child, do not delay to turn from sins to the Lord,

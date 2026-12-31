@@ -8,11 +8,11 @@
 
 **3:3** And Solomon loved the Lord, to walk by the commands of David his father; but on the high places he too sacrificed and burned incense.
 
-**3:4** And the king rose and went to Gabavon to sacrifice there, for it was the highest, and great. A thousand whole burnt offerings Solomon offered up on that altar in Gabavon.
+**3:4** And the king rose and went to Gibeon to sacrifice there, for it was the highest, and great. A thousand whole burnt offerings Solomon offered up on that altar in Gibeon.
 
-**3:5** And the Lord appeared to Solomon in the sleep of the night; and the Lord says to Solomon, Ask some request for yourself.
+**3:5** And the Lord appeared to Solomon in the sleep of the night; and the Lord says to Solomon: Ask some request for yourself.
 
-**3:6** And Solomon says, You did great mercy to David my father, as he walked before you in truth and in justice and in uprightness of heart with you; and you kept for him this great mercy, to give to his son to sit on his throne, as it is also on this day.
+**3:6** And Solomon says: You did great mercy to David my father, as he walked before you in truth and in justice and in uprightness of heart with you; and you kept for him this great mercy, to give to his son to sit on his throne, as it is also on this day.
 
 **3:7** And now, Lord my God, you have given your servant in the place of David my father; and I am a little child, and I do not know my going out and my coming in.
 
@@ -22,39 +22,39 @@
 
 **3:10** And the word seemed pleasing before the Lord, that Solomon asked this thing.
 
-**3:11** And the Lord says to him, Because you asked this thing of me, and did not ask for yourself many days, and did not ask for yourself wealth, and did not ask for the lives of your enemies, but asked for yourself to be discerning, to hear judgments:
+**3:11** And the Lord says to him: Because you asked this thing of me, and did not ask for yourself many days, and did not ask for yourself wealth, and did not ask for the lives of your enemies, but asked for yourself to be discerning, to hear judgments:
 
-**3:12** see, I have done according to your word; see, I have given you a wise and understanding heart; none like you has been before you, and after you none like you shall rise.
+**3:12** behold, I have done according to your word; behold, I have given you a wise and understanding heart; none like you has been before you, and after you none like you shall rise.
 
 **3:13** And what you did not even ask I have given you, wealth and glory, such that none among kings has been like you, all your days.
 
 **3:14** And if you go in my ways, to keep my commandments and my precepts, as David your father also went, I will multiply your days too.
 
-**3:15** And Solomon woke, and see, it was a dream. And he rose and came to Jerusalem, and stood before the altar, facing the ark of the covenant of the Lord, in Zion; and he brought whole burnt offerings, and made peace offerings, and made a great feast for himself and for all his servants.
+**3:15** And Solomon woke, and behold, it was a dream. And he rose and came to Jerusalem, and stood before the altar, facing the ark of the covenant of the Lord, in Zion; and he brought whole burnt offerings, and made peace offerings, and made a great feast for himself and for all his servants.
 
 **3:16** Then two women, prostitutes, appeared to the king, and stood before him.
 
-**3:17** And the one woman says, Hear me, my lord. I and this woman were in one house, and I gave birth in the house.
+**3:17** And the one woman says: Hear me, my lord. I and this woman were in one house, and I gave birth in the house.
 
 **3:18** And it came to pass on the third day that this woman also gave birth. And we were by ourselves, and there was no one with us in the house except the two of us in the house.
 
 **3:19** And this one's son died in the night, because she slept on him.
 
-**3:20** And she rose at midnight, and took my child from my arms, and your handmaid was asleep; and she laid him to sleep in her bosom, and her dead son she laid to sleep in my bosom.
+**3:20** And she rose at midnight, and took my child from my arms, and your maidservant was asleep; and she laid him to sleep in her bosom, and her dead son she laid to sleep in my bosom.
 
-**3:21** And I rose in the morning to suckle my son, and he was dead; and I looked at him in the morning light, and see, he was not my son whom I had borne.
+**3:21** And I rose in the morning to suckle my son, and he was dead; and I looked at him in the morning light, and behold, he was not my son whom I had borne.
 
-**3:22** And the other woman says, No, but the dead one is your son, and my son is the living one. And the other too was saying, No, but my son is the living one, and your son the dead one. And they spoke before the king.
+**3:22** And the other woman says: No, but the dead one is your son, and my son is the living one. And the other too was saying: No, but my son is the living one, and your son the dead one. And they spoke before the king.
 
-**3:23** And the king says to them, You say, This living one is my son, and the dead one is hers; and you say, No, but the dead one is your son, and the living one is my son.
+**3:23** And the king says to them: You say: This living one is my son, and the dead one is hers; and you say: No, but the dead one is your son, and the living one is my son.
 
-**3:24** And the king says, Bring me the sword. And they brought the sword before the king.
+**3:24** And the king says: Bring me the sword. And they brought the sword before the king.
 
-**3:25** And the king says, Cut the living suckling child in two, and give half of it to this one, and half of it to that one.
+**3:25** And the king says: Cut the living suckling child in two, and give half of it to this one, and half of it to that one.
 
-**3:26** And the woman whose son was the living one answered and says to the king, for her inward parts were troubled over her son, and she says, Hear me, lord; give her the living child, and with death do not kill him. And the other was saying, Let it be neither mine nor hers; cut it through the middle.
+**3:26** And the woman whose son was the living one answered and says to the king, for her inward parts were troubled over her son, and she says: Hear me, lord; give her the living child, and with death do not kill him. And the other was saying: Let it be neither mine nor hers; cut it through the middle.
 
-**3:27** The king answered and says, Give the living child to this one, who said, Give him to her, and with death do not kill him; she is his mother.
+**3:27** The king answered and says: Give the living child to this one, who said: Give him to her, and with death do not kill him; she is his mother.
 
 **3:28** And all Israel heard the judgment that the king judged, and they were struck with fear at the face of the king; for they saw that the wisdom of God is in him, to do justice.
 
@@ -71,7 +71,7 @@
   - 3:11 "wealth **for yourself**";
   - 3:13 "all your days" (Symmachus);
   - 3:18 "with us **in the house**" (Aquila);
-  - 3:20 "and your handmaid was asleep";
+  - 3:20 "and your maidservant was asleep";
   - 3:22 "And the other too was saying…";
   - 3:26 "the **living** child".
 - **3:2** "Until **those days**": with A, x and the Ethiopic; Rahlfs "until now".

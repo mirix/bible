@@ -6,7 +6,7 @@
 **1:2** as those delivered them to us who from the beginning were eyewitnesses and servants of the word,
 **1:3** it pleased me also, who from the beginning had followed after with all truth, to write to you in order, excellent Theophilus,
 **1:4** that you may know the truth of the words in which you were taught.
-**1:5** And it came to pass in the days of Herod, king of Judaea, that there was a priest, whose name was Zechariah, of the division of Abijah; and his wife was of the daughters of Aaron, and her name was Elizabeth.
+**1:5** And it came to pass in the days of Herod, king of Judea, that there was a priest, whose name was Zechariah, of the division of Abijah; and his wife was of the daughters of Aaron, and her name was Elizabeth.
 **1:6** And they were both righteous before God; they walked in all the commandments and in the judgments of the Lord, without spot.
 **1:7** And they had no child, because Elizabeth was barren, and they were both advanced in their days.
 **1:8** And it came to pass, when he was serving as priest in the order of the days that had come before God,
@@ -39,7 +39,7 @@
 **1:35** The angel answered, and says to her: The Holy Spirit shall come into you, and the power of the Most High shall overshadow you; because he too who is to be born of you is holy, and shall be called Son of God.
 **1:36** And behold, Elizabeth your kinswoman, she too is with child in her old age; and this is the sixth month of her who was called barren.
 **1:37** For with God no word shall be powerless.
-**1:38** And Mary says: Behold, I stand here, the handmaid of the Lord; let it be to me according to your word. And the angel went from her.
+**1:38** And Mary says: Behold, I stand here, the maidservant of the Lord; let it be to me according to your word. And the angel went from her.
 **1:39** Mary arose in those days, and went to the hill country in haste, to the city of Judah;
 **1:40** and she went into the house of Zechariah, and gave greeting to Elizabeth.
 **1:41** And it came to pass, when Elizabeth heard the greeting of Mary, that the child leapt in her womb. And Elizabeth was filled with the Holy Spirit,
@@ -49,7 +49,7 @@
 **1:45** And happy is she who shall believe that there shall be an accomplishment of what was said to her from the Lord.
 **1:46** And Mary said: My soul shall magnify the Lord,
 **1:47** and my spirit has exulted in God my Saviour.
-**1:48** For he has looked upon the lowliness of his handmaid; for behold, from now on all nations shall call me happy.
+**1:48** For he has looked upon the lowliness of his maidservant; for behold, from now on all nations shall call me happy.
 **1:49** For the Mighty One has done very great things for me, and holy is his name.
 **1:50** And his mercy is for generations upon generations upon those who fear him.
 **1:51** He has done power with his arm; he has scattered the proud in the mind of their hearts.
@@ -66,7 +66,7 @@
 **1:62** They made signs to his father, what he would wish to call him.
 **1:63** And he asked for a tablet, wrote, and says: John is his name. And they all marvelled.
 **1:64** And at once his mouth was opened, and his tongue; and he spoke, and blessed God.
-**1:65** And there came fear upon all who heard this, and who dwelt round about them; and in all the hill country of Judaea all these words were told.
+**1:65** And there came fear upon all who heard this, and who dwelt round about them; and in all the hill country of Judea all these words were told.
 **1:66** And all who heard laid them in their hearts, and say: What shall this child be? And the hand of the Lord was with him.
 **1:67** And Zechariah his father was filled with the Holy Spirit, prophesied, and says:
 **1:68** Blessed is the Lord God of Israel, for he has visited us, and has made salvation for his people;
@@ -105,7 +105,7 @@
 - **1:35** "Is holy, and shall be called Son of God": so the Peshitta ("is holy, and shall be called the Son of God"); the Greek has "therefore the holy thing that is born shall be called Son of God". Probably *Arm1*. "Of you": in the Peshitta ("in you"), not in SBLGNT or the later Greek text. Some lack "who is to be born of you is holy". [972]
 - **1:36** "With child": the Greek and the Peshitta have "has conceived a son". [973] is a small difference of grammar.
 - **1:37** "No word": or "nothing"; the Armenian *ban*, like the Greek, is "word" or "thing". Some: "is powerless". [974]
-- **1:38** "Behold, I stand": the Greek has only "Behold, the handmaid". The later Greek text agrees with SBLGNT.
+- **1:38** "Behold, I stand": the Greek has only "Behold, the maidservant". The later Greek text agrees with SBLGNT.
 - **1:39** "The city of Judah": the Greek has "a city". [975] is a difference of the article.
 - **1:42** "With a loud voice": with the later Greek text and both Syriac versions; SBLGNT has "with a great cry".
 - **1:45** "Shall believe": so the Old Syriac; the Greek and the Peshitta have "has believed". The Armenian does not mark gender ("he" or "she"). [976] is a small difference of grammar.

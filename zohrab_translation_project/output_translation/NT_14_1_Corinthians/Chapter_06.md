@@ -21,7 +21,7 @@
 **6:17** And he who comes near the Lord, they are one spirit.
 **6:18** Flee from whoredom. Every sin that a man does is outside his body; but he who commits whoredom sins in his own body.
 **6:19** Do you not know that your bodies are a temple of the Spirit that is in you, which you have from God, and you are not masters of yourselves?
-**6:20** For you were bought with a price. Glorify God in your bodies and in your spirits.
+**6:20** For you were bought with a price. Glorify God in your bodies.
 ## Textual & Philological Apparatus
 - **6:1** Chapter 3 of the old list. [3707] is a small difference: "before the *lawless*".
 - **6:2** [3708] is a small difference.
@@ -40,5 +40,5 @@
 - **6:17** Oskan: "*is* one spirit", as the Greek and the Peshitta. [3721]
 - **6:18** [3722] gives small differences.
 - **6:19** "The *Spirit*": the Greek and the Peshitta have "the Holy Spirit", and so Oskan. "Bodies": plural; SBLGNT, the later Greek text and the Peshitta have "body". [3723] gives also small differences.
-- **6:20** "And in your spirits": many copies lack it, as SBLGNT. The later Greek text and the Peshitta have it, with "which are God's" after it, so it need not be late. One copy adds "who are God's"; another, newer one has "that you may be pleasing to God"; Oskan has "which is from God". [3724]
+- **6:20** "And in your spirits": many copies lack it, as SBLGNT. The later Greek text and the Peshitta have it, with "which are God's" after it, so it need not be late. One copy adds "who are God's"; another, newer one has "that you may be pleasing to God"; Oskan has "which is from God". [3724] Many copies are followed; the base manuscript has "and in your spirits".
 - **Scan:** p. 779 read. In note [3724] only the words "and in your spirits" stand on the page in the small type of what is lacking; the digital text does not show it.

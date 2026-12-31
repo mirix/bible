@@ -3,12 +3,12 @@
 ## Translation
 
 **1:1** The saying of the word of the Lord over Israel, by the hand of his angel. Set it in your hearts.
-**1:2** I loved you, says the Lord. And you said: "In what did you love us?" Was not Esau the brother of Jacob? says the Lord. And I loved Jacob,
+**1:2** I loved you, says the Lord. And you said: In what did you love us? Was not Esau the brother of Jacob? says the Lord. And I loved Jacob,
 **1:3** and I hated Esau, and made his borders a ruin, and his inheritance a plain of the desert.
-**1:4** For if Edom says: "Behold, it was overthrown; let us return and build the ruined cities", thus says the Lord Almighty: They shall build, and I will overthrow; and they shall be called Borders of Lawlessness, and a people with whom the Lord shall make war for ever.
-**1:5** And your eyes shall see; and you yourselves shall say: "The Lord was raised high over the borders of Israel."
-**1:6** A son honours his father, and a servant fears his lord. And now, if I am a Father, where is my glory? And if I am the Lord, where is my honour? says the Lord Almighty. You priests, who speak ill of my name, and say: "In what did we speak ill of your name?"
-**1:7** For you offer upon my table bread of defilement; and you said: "In what did we defile them?" When you say that the Lord's table is despised, and whatever is laid upon it.
+**1:4** For if Edom says: Behold, it was overthrown; let us return and build the ruined cities, thus says the Lord Almighty: They shall build, and I will overthrow; and they shall be called Borders of Lawlessness, and a people with whom the Lord shall make war for ever.
+**1:5** And your eyes shall see; and you yourselves shall say: The Lord was raised high over the borders of Israel.
+**1:6** A son honours his father, and a servant fears his lord. And now, if I am a Father, where is my glory? And if I am the Lord, where is my honour? says the Lord Almighty. You priests, who speak ill of my name, and say: In what did we speak ill of your name?
+**1:7** For you offer upon my table bread of defilement; and you said: In what did we defile them? When you say that the Lord's table is despised, and whatever is laid upon it.
 **1:8** For if you offer the blind as a sacrifice, is it not evil? And if you offer the lame or the sick, is it not evil? Come, offer it to your ruler: will he accept you, or will he show you regard? says the Lord Almighty.
 **1:9** And now entreat the face of your God, and appease him. This came from your hands. Shall I take anything from you with partiality? says the Lord Almighty.
 **1:10** For the doors too shall be shut against you; and do not come near my table in vain. For my will is not in you, says the Lord Almighty; and I will not receive sacrifices from your hands.

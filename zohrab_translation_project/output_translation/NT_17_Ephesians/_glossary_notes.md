@@ -16,7 +16,7 @@
 
 **Traces of the Syriac (*Arm1*):** probably 2:5 "we were saved"; 3:19 "of the knowledge of the love"; 4:19 "cut off their own hope"; 6:12 "under heaven"; 6:13 "to meet the evil one". Possibly 2:1 "sins and transgressions"; 2:3 "truly"; 2:8 "his graces"; 4:13 "one oneness"; 4:18 "blindness".
 
-**From the later Greek text, in [brackets]:** none; the words it adds are in the Peshitta too.
+**Words shared with the later Greek text, not in SBLGNT or the Peshitta:** none; the words it adds are in the Peshitta too.
 
 **Peculiar to the Armenian:** 1:6 "made us joyful"; 2:12 lacks "estranged from the citizenship of Israel"; 3:13 "our glory"; 5:19 "speak in your hearts"; 5:26 lacks "water"; 6:7 "mind of the heart".
 

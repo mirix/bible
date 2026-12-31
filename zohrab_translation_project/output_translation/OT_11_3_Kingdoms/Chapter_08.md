@@ -18,25 +18,25 @@
 
 **8:8** And they stood over the hallowed things; and the heads of the hallowed things looked from the holy place toward the front of the Dabir, and outside they were not seen. And they have been there to this day.
 
-**8:9** And there was nothing in the ark but the two tablets of stone, the tablets of the covenant, which Moses put there at K'oreb, which the Lord covenanted with the sons of Israel when they came out of the land of the Egyptians.
+**8:9** And there was nothing in the ark but the two tablets of stone, the tablets of the covenant, which Moses put there at Horeb, which the Lord covenanted with the sons of Israel when they came out of the land of the Egyptians.
 
 **8:10** And it came to pass, when the priests came out of the holy place, that the cloud filled the house of the Lord;
 
 **8:11** and the priest was not able to stand in service because of the cloud, for the glory of the Lord filled the house.
 
-**8:12** Then Solomon says, The Lord said he would be shadowed with cloud.
+**8:12** Then Solomon says: The Lord said he would be shadowed with cloud.
 
 **8:13** Building I have built you a house to dwell in, a firm place for your throne for ever.
 
 **8:14** And the king turned his face, and blessed all Israel; and all the assembly of Israel was standing.
 
-**8:15** And he says, Blessed is the Lord God of Israel today, who spoke with his mouth about David my father, and with his hands fulfilled it, and says,
+**8:15** And he says: Blessed is the Lord God of Israel today, who spoke with his mouth about David my father, and with his hands fulfilled it, and says:
 
 **8:16** From the day that I brought my people Israel out of Egypt, I did not choose any one city among the staffs of Israel to build a house, that it should be for my name; and I chose David, to be over my people Israel.
 
 **8:17** And it was in the heart of David my father to build a house to the name of the Lord God of Israel.
 
-**8:18** And the Lord says to David my father, Because it came into your heart to build a house to my name, you did well that it was in your heart.
+**8:18** And the Lord says to David my father: Because it came into your heart to build a house to my name, you did well that it was in your heart.
 
 **8:19** But you shall not build the house; but your son who comes out of your loins, he shall build a house to my name.
 
@@ -46,11 +46,11 @@
 
 **8:22** And Solomon rose before the altar of the Lord, in front of all the assembly of Israel, and spread out his hands to heaven,
 
-**8:23** and says, Lord God of Israel, there is no God like you in heaven above and on earth below, who kept covenant and mercy for your servant, who goes before you with all his heart;
+**8:23** and says: Lord God of Israel, there is no God like you in heaven above and on earth below, who kept covenant and mercy for your servant, who goes before you with all his heart;
 
 **8:24** keeping for your servant David my father what you promised him; and you spoke with your mouth, and with your hands you have fulfilled it, as also on this day.
 
-**8:25** And now, Lord God of Israel, keep for your servant David my father what you spoke to him and said, There shall not be taken from you a man from my face, to sit on the throne of Israel, if only your sons take heed to their ways, to go before me, as you too went before me.
+**8:25** And now, Lord God of Israel, keep for your servant David my father what you spoke to him and said: There shall not be taken from you a man from my face, to sit on the throne of Israel, if only your sons take heed to their ways, to go before me, as you too went before me.
 
 **8:26** And now, Lord God of Israel, let your word be faithful, which you spoke to your servant David my father:
 
@@ -58,7 +58,7 @@
 
 **8:28** And now, look upon the prayers of your servant, and upon my requests, Lord God of Israel, to hear the pleadings of the prayers of your servant who stands before you, toward you;
 
-**8:29** that your eyes be open by night and by day on this place of which you said, My name shall be there; to hear the prayers that your servant pleads in this place, (asterisk) by day and by night.
+**8:29** that your eyes be open by night and by day on this place of which you said: My name shall be there; to hear the prayers that your servant pleads in this place, (asterisk) by day and by night.
 
 **8:30** And you shall hear the voice of your servant, and of your people Israel, when they stand in prayer in this place; and you shall hear in the place of your dwelling, in heaven, and shall act and forgive
 
@@ -94,7 +94,7 @@
 
 **8:46** For they sinned against you, for there is no man who does not sin. And if you bring it on them, and give them up before enemies, and their captors take them captive to an enemy's land, far or near,
 
-**8:47** and they turn their hearts back, in the land to which they were taken captive, and turn and plead with you in the land of their captivity, and say, We have sinned, we have acted lawlessly, we have done injustice;
+**8:47** and they turn their hearts back, in the land to which they were taken captive, and turn and plead with you in the land of their captivity, and say: We have sinned, we have acted lawlessly, we have done injustice;
 
 **8:48** and they return to you with all their heart and with all their soul, in the land of their enemies to which you removed them, and stand in prayer to you concerning the way of their land which you gave to their fathers, and this city that you chose, and this house that I built to your name,
 
@@ -108,11 +108,11 @@
 
 **8:53** For you set them apart for yourself as an inheritance out of all the peoples of the earth, as you spoke by the hand of Moses your servant, when you brought our fathers out of Egypt, Lord, Lord.
 
-Then Solomon spoke about the house, when he had finished building it: The sun he made known in heaven. The Lord said he would dwell in the mist. Build my house, a fitting house, to dwell in it with newness. See, is this not written in the book of Songs?
+Then Solomon spoke about the house, when he had finished building it: The sun he made known in heaven. The Lord said he would dwell in the mist. Build my house, a fitting house, to dwell in it with newness. Behold, is this not written in the book of Songs?
 
 **8:54** And it came to pass, when Solomon had finished standing in prayer to the Lord, all this prayer and the requests, he rose from before the altar of the Lord, where he was bent down on his knees, and his hands spread out toward heaven;
 
-**8:55** and he stood and blessed all the assembly of Israel with a great voice, and says,
+**8:55** and he stood and blessed all the assembly of Israel with a great voice, and says:
 
 **8:56** Blessed is the Lord today, who has given rest to his people Israel according to all that he spoke; not one word has failed of all his good words, which he spoke by the hand of Moses his servant.
 
@@ -132,7 +132,7 @@ Then Solomon spoke about the house, when he had finished building it: The sun he
 
 **8:64** On that day the king hallowed the middle of the court that is before the house of the Lord; for there he made the whole burnt offerings, and the gifts, and the sacrifices, and the fat of the peace offerings; for the bronze altar that stood before the Lord was small, and could not take the whole burnt offerings, and the gifts, and the sacrifices of the peace offerings.
 
-**8:65** And Solomon made a feast on that day, and all Israel with him, a great assembly, from the entrance of Emat' as far as the river of the Egyptians, before the Lord our God, in the house that he built, eating and drinking and rejoicing before the Lord our God seven days, (asterisk) and seven days, fourteen days.
+**8:65** And Solomon made a feast on that day, and all Israel with him, a great assembly, from the entrance of Hamath as far as the river of the Egyptians, before the Lord our God, in the house that he built, eating and drinking and rejoicing before the Lord our God seven days, (asterisk) and seven days, fourteen days.
 
 **8:66** And on the eighth day he sent the people away; and they blessed the king, and went each one to his own dwelling, with joy and with gladness of heart, over all the good things that the Lord God did for his servant David and for Israel his people.
 

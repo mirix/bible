@@ -14,7 +14,7 @@
 
 **25:6** Do not be proud before the king; and do not draw near to the places of the great;
 
-**25:7** for it is better for you that someone say, "Come up, draw near to me," than that you be bent low before a mighty one.
+**25:7** for it is better for you that someone say: Come up, draw near to me, than that you be bent low before a mighty one.
 
 **25:8** What your eyes saw, speak. Do not fall rashly into a fight, that you may not repent afterwards. When your friend reproaches you,
 

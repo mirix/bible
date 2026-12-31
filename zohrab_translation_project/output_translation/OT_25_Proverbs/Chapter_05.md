@@ -12,7 +12,7 @@
 
 **5:4** but afterwards it is found bitterer than gall, and sharpened more than a two-edged sword.
 
-**5:5** For the feet of folly bring down those who come near her, with death, into hell;
+**5:5** For the feet of folly bring down those who come near her, with death, into Hades;
 
 **5:6** and her footprints are not firm. For they do not go in the ways of life; her ways are slippery, and not plain.
 
@@ -26,11 +26,11 @@
 
 **5:11** and you regret it afterwards, when the limbs of your body are worn out,
 
-**5:12** and you say, "How did I hate instruction, and my heart turned aside from rebukes!
+**5:12** and you say: How did I hate instruction, and my heart turned aside from rebukes!
 
 **5:13** I was not hearing the voice of my instructor, and to my teacher I was not bringing my ear.
 
-**5:14** A little more, and I had come to be in the midst of all evils, in the midst of the assembly and the people."
+**5:14** A little more, and I had come to be in the midst of all evils, in the midst of the assembly and the people.
 
 **5:15** Drink water from your own vessels, and from the fountains of your own wells.
 

@@ -6,27 +6,27 @@
 **37:2** and he led me round about the bones; and behold, there were very many upon the face of the plain, and very dry.
 **37:3** And he says to me: Son of man, can it be that these bones should live? And I say: Lord, Lord, you know that.
 **37:4** And he says to me: Son of man, prophesy over these bones, and you shall say to them: Dry bones, hear the messages of the Lord.
-**37:5** So says the Lord, the Lord to these bones: Behold, I will bring upon you a living breath;
+**37:5** Thus says the Lord, the Lord to these bones: Behold, I will bring upon you a living breath;
 **37:6** and I will put sinews on you, and will bring flesh upon you, and will stretch skin over you; and I will put my spirit into you, and you shall live; and you shall know that I am the Lord.
 **37:7** And I prophesied, as the Lord commanded me. And there was a voice while I prophesied, and behold, a stirring; and bone drew near to bone, each to its own joint.
 **37:8** And I saw, and behold, sinews and flesh wrapped round them, and skin was stretched over them; and there was no breath in them.
-**37:9** And he says to me: Prophesy, son of man, prophesy over the breath, and you shall say to the breath: So says the Lord, the Lord: Come, breath, from the four winds, and breathe into these dead, and they shall live.
+**37:9** And he says to me: Prophesy, son of man, prophesy over the breath, and you shall say to the breath: Thus says the Lord, the Lord: Come, breath, from the four winds, and breathe into these dead, and they shall live.
 **37:10** And I prophesied, as the Lord commanded me; and the breath entered into them, and they lived; and they rose up, and stood upon their feet, a people very, very many.
 **37:11** And the Lord spoke with me, and says: Son of man, these bones are the whole house of Israel; and they say: Our bones have dried up, our hope is cut off, and we are dead.
-**37:12** Therefore prophesy, and you shall say to them: So says the Lord, the Lord: Behold, I will open your graves, and will bring you out of your graves, my people; and I will bring you into the land of Israel;
+**37:12** Therefore prophesy, and you shall say to them: Thus says the Lord, the Lord: Behold, I will open your graves, and will bring you out of your graves, my people; and I will bring you into the land of Israel;
 **37:13** and you shall know that I am the Lord, when I open your graves, and bring you out of your graves, my people.
 **37:14** And I will put my spirit into you, and you shall live; and I will set you in your land; and you shall know that I am the Lord; and I have spoken, and I will do it, says the Lord, the Lord.
 **37:15** And the word of the Lord came to me, and says:
 **37:16** And you, son of man, take for yourself a staff, and write on it Judah, and the sons of Israel who are near him. And you shall take for yourself a second staff, and shall write on it Joseph, and the staff of Ephraim, and all the sons of Israel who were added to them.
 **37:17** And you shall join them to one another, to be bound into one staff; and it shall be in your hand.
 **37:18** And it shall be, when the sons of your people say to you: Will you not tell us what this is that you have?
-**37:19** you shall say to them: So says the Lord, the Lord: Behold, I will take the tribe of Joseph, which is in the hand of Ephraim, and the tribes of Israel that are near him; and I will put them to the tribe of Judah, and they shall be one staff; and they shall be one in the hand of Judah.
+**37:19** you shall say to them: Thus says the Lord, the Lord: Behold, I will take the tribe of Joseph, which is in the hand of Ephraim, and the tribes of Israel that are near him; and I will put them to the tribe of Judah, and they shall be one staff; and they shall be one in the hand of Judah.
 **37:20** And the staffs on which you wrote shall be in your hand before them.
-**37:21** And you shall say to them: So says the Lord, the Lord: Behold, I take the house of Israel from the midst of the nations among whom they went in; and I will gather them from all the nations that are round about them, and will bring them into the land of Israel;
+**37:21** And you shall say to them: Thus says the Lord, the Lord: Behold, I take the house of Israel from the midst of the nations among whom they went in; and I will gather them from all the nations that are round about them, and will bring them into the land of Israel;
 **37:22** and I will make them one nation in my land, on the mountains of Israel; and one prince shall be over all of them as king; and they shall no more be two nations, and shall no more be divided into two kingdoms;
 **37:23** that they may no more defile themselves with their idols, and with their loathsome things, and with all their impieties. And I will deliver them from all their lawlessnesses in which they sinned, and will make them clean; and they shall be my people, and I will be their God.
-**37:24** And my servant Dawit' shall be prince in the midst of them, and there shall be one shepherd for all of them; for they shall walk according to my commands, and shall keep my judgements, and do them.
-**37:25** And they shall dwell in their land that I gave to my servant Jacob, where their fathers dwelt; and they shall dwell in it, they, and their sons, and the sons of their sons for ever. And Dawit' my servant shall be their prince for ever.
+**37:24** And my servant David shall be prince in the midst of them, and there shall be one shepherd for all of them; for they shall walk according to my commands, and shall keep my judgments, and do them.
+**37:25** And they shall dwell in their land that I gave to my servant Jacob, where their fathers dwelt; and they shall dwell in it, they, and their sons, and the sons of their sons for ever. And David my servant shall be their prince for ever.
 **37:26** And I will make with them a covenant of peace, and an eternal covenant shall be with them; and I will give to them, and will multiply them, and will put my holy things in the midst of them for ever.
 **37:27** And my dwelling shall be among them; and I will be their God, and they shall be my people.
 **37:28** And the nations shall know that I am the Lord who made them holy, when my holy things are in the midst of them for ever.
@@ -51,7 +51,7 @@
 - **37:21** Many copies have another form of "behold"; Oskan has "among whom they went in" in another form [12897].
 - **37:22** Oskan: "over them, *and* a king" [12898]. "Over all of them as king": in XII under the asterisk, and in 22, 23, 36, 48, 51, 62 and 231; in 88, "and a king" under the asterisk; the Syriac: "and one king shall be over all of them"; Rahlfs has only "and one prince shall be theirs".
 - **37:23** "And with their loathsome things, and with all their impieties": in XII and 88 under the asterisk, and in most others; also the Syriac; not in Rahlfs.
-- **37:24** Oskan lacks "shall walk, and shall keep my judgements, and do them" [12899]. "According to my commands" is cited from ten Armenian copies.
+- **37:24** Oskan lacks "shall walk, and shall keep my judgments, and do them" [12899]. "According to my commands" is cited from ten Armenian copies.
 - **37:25** Some copies have "for ever" in another form [12900]. "And their sons, and the sons of their sons for ever": in XII and 88 under the asterisk, and in most others; also the Syriac; not in Rahlfs.
 - **37:26** Many copies: "with them", in another form; the base manuscript lacked "my holy things in the midst of them" [12901]. "And I will give to them, and will multiply them": in XII and 88 under the asterisk, and in 22, 23, 36, 48, 51, 62 and others; the Syriac has "and I will multiply them"; not in Rahlfs.
 - **37:27** Many copies: "they shall be a people *of mine*" [12902].

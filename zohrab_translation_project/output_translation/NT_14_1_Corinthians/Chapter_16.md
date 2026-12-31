@@ -25,7 +25,7 @@
 **16:21** Give greeting to one another with a kiss of holiness.
 **16:22** That greeting is by my hand, Paul's. If anyone does not love the Lord Jesus, let him be accursed. Maranatha.
 **16:23** The grace of our Lord Jesus Christ be with you.
-**16:24** And my love be with you all in Christ Jesus. [Amen.]
+**16:24** And my love be with you all in Christ Jesus. Amen.
 
 *The first letter to the Corinthians was written from Philippi, by the hand of Stephanas and Fortunatus and Achaicus. 870 verses.*
 ## Textual & Philological Apparatus

@@ -2,7 +2,7 @@
 
 ## Translation
 
-**4:1** And while they were speaking with the people, the chief priests came upon them, and the chiefs of the temple, and the Sadducees,
+**4:1** And while they were speaking with the people, the high priests came upon them, and the chiefs of the temple, and the Sadducees,
 **4:2** enraged because they taught the people, and told through Jesus of the resurrection of the dead.
 **4:3** They laid their hands on them, and put them in prison until the next day; for it was evening.
 **4:4** But many of those who heard the word believed; and the number of the men came to be about five thousand.
@@ -24,7 +24,7 @@
 **4:20** But we cannot not speak of what we saw and heard.
 **4:21** They threatened them, and let them go, finding nothing, how they might punish them, because of the people; for all glorified God for the thing that had been done.
 **4:22** For the man was more than forty years old, upon whom this sign of healing had come to be.
-**4:23** And when they had been let go from there, they came to their own, and told all that the chief priests and the elders had said to them.
+**4:23** And when they had been let go from there, they came to their own, and told all that the high priests and the elders had said to them.
 **4:24** And when they heard it, they lifted up their voices to God, and say: You, Lord God, who made heaven and earth and the sea and everything that is in them;
 **4:25** who spoke by the mouth of our father David, your servant, and said through the Holy Spirit: Why were the heathen troubled, and the peoples thought vain things?
 **4:26** The kings of the earth stood up against him, and the rulers gathered together, about the Lord and about his Anointed.
@@ -40,7 +40,7 @@
 **4:36** Joseph, who was called Barnabas by the apostles, which is translated Son of comfort, a Levite by race, a Cypriot,
 **4:37** had a field, and sold it, and brought the price, and laid it at the feet of the apostles.
 ## Textual & Philological Apparatus
-- **4:1** "The *chief* priests": some have "the priests", [2153] as SBLGNT, the later Greek text and the Peshitta. "The chief*s* of the temple": the Greek and the Peshitta have one "chief".
+- **4:1** "The *high* priests": some have "the priests", [2153] as SBLGNT, the later Greek text and the Peshitta. "The chief*s* of the temple": the Greek and the Peshitta have one "chief".
 - **4:4** [2154] is a small difference of the article.
 - **4:5** [2155] gives small differences: some "*from* Jerusalem".
 - **4:6** [2156] is a small difference in the name.

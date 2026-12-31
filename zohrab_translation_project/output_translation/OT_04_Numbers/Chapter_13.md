@@ -4,7 +4,7 @@
 
 **13:1** And then the people set out from Aseroth, and encamped in the desert of Pharan.
 
-**13:2** The Lord spoke with Moses, and says,
+**13:2** The Lord spoke with Moses, and says:
 
 **13:3** Send men, and they shall spy out the land of the Canaanites, which I will give to the sons of Israel for a possession; one man for each tribe, by the houses of their patriarchs, you shall send them, every head man from among them.
 
@@ -14,7 +14,7 @@
 
 **13:6** Of the tribe of Simeon, Saphat son of Sure.
 
-**13:7** Of the tribe of Judah, Caleb son of Jephone.
+**13:7** Of the tribe of Judah, Caleb son of Jephunneh.
 
 **13:8** Of the tribe of Issachar, Gagham son of Joseph.
 
@@ -28,15 +28,15 @@
 
 **13:13** Of the tribe of Dan, Amiel son of Gamai.
 
-**13:14** Of the tribe of Aser, Sathur son of Michael.
+**13:14** Of the tribe of Asher, Sathur son of Michael.
 
-**13:15** Of the tribe of Nephthalim, Abi son of Jabi.
+**13:15** Of the tribe of Naphtali, Abi son of Jabi.
 
 **13:16** Of the tribe of Gad, Gudiel son of Makke.
 
 **13:17** These are the names of the men whom the Lord sent to spy out the land of the Canaanites. And Moses named Ause son of Nave Joshua.
 
-**13:18** And Moses sent them from the desert of Pharan to spy out the land of the Canaanites, and says to them, Go up through this desert, and climb the mountain;
+**13:18** And Moses sent them from the desert of Pharan to spy out the land of the Canaanites, and says to them: Go up through this desert, and climb the mountain;
 
 **13:19** and see the land, what it is; and the people that sits in it, whether it is strong or weak, whether they are few or many;
 
@@ -46,7 +46,7 @@
 
 **13:22** And they went up and spied out the land from the desert of Sinai as far as Roob, at the entrance of Ephratha.
 
-**13:23** They went up through the desert, and came as far as Khebron; and there were Akiman, and Sesi, and Thalami, and the kindreds of Enak. And Khebron had been built seven years before Tanis of the Egyptians.
+**13:23** They went up through the desert, and came as far as Hebron; and there were Akiman, and Sesi, and Thalami, and the kindreds of Enak. And Hebron had been built seven years before Tanis of the Egyptians.
 
 **13:24** And they came as far as the Valley of the cluster, and spied it out; and they cut from there a branch of a vine, and one cluster of grapes on it, and carried it on poles; and of the pomegranates, and of the figs.
 
@@ -54,19 +54,19 @@
 
 **13:26** And the sons of Israel turned back, having spied out the land, after forty days;
 
-**13:27** and they came and arrived to Moses, and to Aaron, and to all the people of the sons of Israel, in the desert of Pharan, at Kades; and they gave a report to them and to all the people. And they showed the fruit of the land,
+**13:27** and they came and arrived to Moses, and to Aaron, and to all the people of the sons of Israel, in the desert of Pharan, at Kadesh; and they gave a report to them and to all the people. And they showed the fruit of the land,
 
-**13:28** and told them, and say to him, We went to the land to which you sent us, a land that gushes with milk and honey; and this is its fruit.
+**13:28** and told them, and say to him: We went to the land to which you sent us, a land that gushes with milk and honey; and this is its fruit.
 
 **13:29** But the nation that dwelt in it was fierce; and the cities were strong, and walled, and very great; and the nation of Enak we saw there.
 
 **13:30** And Amalek dwelt in the land on the south side; and the Hittite, and the Hivite, and the Jebusite, and the Amorite dwelt by the mountains, and the Canaanite by the seashore and by the Jordan.
 
-**13:31** Caleb silenced the people from Moses, and says to them, It is not so; but going up let us go up, and inherit it; for we are able to overcome them.
+**13:31** Caleb silenced the people from Moses, and says to them: It is not so; but going up let us go up, and inherit it; for we are able to overcome them.
 
-**13:32** And the men who had gone with him said, Let us not go up, for we cannot go against the nation, for it is much stronger than we.
+**13:32** And the men who had gone with him said: Let us not go up, for we cannot go against the nation, for it is much stronger than we.
 
-**13:33** And they terrified the sons of Israel about the land that they had spied out, and say, The land through which we passed to spy it out is a land that eats men, its own inhabitants; and all the nation that we saw in it are men of huge stature.
+**13:33** And they terrified the sons of Israel about the land that they had spied out, and say: The land through which we passed to spy it out is a land that eats men, its own inhabitants; and all the nation that we saw in it are men of huge stature.
 
 **13:34** We saw there giants also; and we were in their eyes like locusts.
 

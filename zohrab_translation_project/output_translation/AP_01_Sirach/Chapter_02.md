@@ -20,8 +20,8 @@
 **2:18** Those who fear the Lord shall be obedient to his words, and those who love him keep his commandments.
 **2:19** Those who fear the Lord shall seek what is pleasing to him, and those who love him shall be filled with his law.
 **2:20** Those who fear the Lord shall prepare their hearts, and before the Lord they shall humble themselves,
-**2:22** and shall say: "Let us fall into the hands of God, and not into the hands of men;
-**2:23** for as his greatness is, so also is his mercy; and as his name is, so also are his works."
+**2:22** and shall say: Let us fall into the hands of God, and not into the hands of men;
+**2:23** for as his greatness is, so also is his mercy; and as his name is, so also are his works.
 
 ## Textual & Philological Apparatus
 

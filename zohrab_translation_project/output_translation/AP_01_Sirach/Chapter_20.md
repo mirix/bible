@@ -16,7 +16,7 @@
 **20:13** He who is wise in words makes himself beloved. The favours of fools shall be put to shame.
 **20:14** The gift of the foolish shall be of no use, for their eyes look for many in place of one.
 **20:15** He gives a little, and reproaches greatly, and opens his mouth like a herald.
-**20:17** The fool says thus: "I have no friend, and there are no thanks to me for good things."
+**20:17** The fool says thus: I have no friend, and there are no thanks to me for good things.
 **20:20** It is better to stumble with the feet than with the tongue; so the ruin of the evil shall come quickly.
 **20:21** A tale out of time is an ungracious man.
 **20:22** From the mouth of a mindless man a proverb is scorned, for he does not say it in its hour.

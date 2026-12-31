@@ -13,7 +13,7 @@
 **14:9** Jesus says to him: So long a time I am with you, and you have not known me, Philip? Whoever saw me saw the Father; and how do you say: Show us the Father?
 **14:10** Do you not believe that I am in the Father, and the Father is in me? The word that I speak with you, I do not speak of myself; but the Father who dwells in me, he does the works.
 **14:11** Do you believe me, that I am in the Father, and the Father in me?
-**14:12** If not, at least because of the works believe [me]. Amen, amen, I say to you, that whoever believes in me, the works that I do, he too shall do; and greater even than these he shall do, for I go to the Father.
+**14:12** If not, at least because of the works believe me. Amen, amen, I say to you, that whoever believes in me, the works that I do, he too shall do; and greater even than these he shall do, for I go to the Father.
 **14:13** And whatever you ask in my name, that I will do, that the Father may be glorified in the Son.
 **14:15** If you love me, you will keep my commandments.
 **14:16** And I will beg the Father, and he will give you another Comforter, that he may dwell with you for ever:

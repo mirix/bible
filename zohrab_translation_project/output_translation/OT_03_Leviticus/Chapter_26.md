@@ -14,7 +14,7 @@
 
 **26:6** And I will give peace in your land, and war shall not pass through your land; and you shall sleep, and there shall be no one to frighten you; and I will destroy the evil beasts from your land,
 
-**26:7** and pursue your enemies, and they shall fall before you by slaughter.
+**26:7** and you shall pursue your enemies, and they shall fall before you by slaughter.
 
 **26:8** And five of you shall pursue hundreds, and hundreds of you shall pursue ten thousands; and your enemies shall fall before you by the sword.
 
@@ -58,7 +58,7 @@
 
 **26:28** I too will walk with you in anger, perversely, and chastise you sevenfold, according to your sins;
 
-**26:29** and you shall eat the flesh of your sons and daughters;
+**26:29** and you shall eat the flesh of your sons, and the flesh of your daughters;
 
 **26:30** and I will overthrow your statues, and lay waste your wooden things made by hands, and throw your corpses with the corpses of your idols; and my soul shall loathe you.
 
@@ -97,13 +97,13 @@
 - **26:39** "And for the sins of their **fathers**, with which they shall waste away", with the Syriac and the Hebrew; Rahlfs has only "they shall melt away".
 - **26:11** "My **covenant**", with the LXX; the Syriac, with the Hebrew, has "my **dwelling**".
 - **26:22** "Your roads shall go **blind**" (*կուրասցին*): the LXX and the Syriac have "shall be desolate". An Armenian image for a road that is lost to sight.
-- **26:7** "And **I will pursue**"; Zohrab [1150]: others, "and **you shall** pursue", with the LXX and the Syriac.
+- **26:7** "And **I will pursue**"; Zohrab [1150]: others, "and **you shall** pursue", with the LXX and the Syriac. The other copies are followed in the text; the base manuscript has "I will pursue".
 - **26:6** Peace stands before war, as in the Syriac and the Hebrew; in Rahlfs war comes first.
 - **26:8** "Hundreds"; Zohrab [1151]: the margin, "five … **a thousand**".
 - **26:16** "You shall **howl** within yourselves" (*հաչիցէք*, literally "bark"): the LXX has "consuming your soul". Zohrab [1156]: one copy, "it shall **howl** your souls"; Oskan has a different form of the same verb. "And your **adversaries** shall eat **them**".
 - **26:19** Zohrab [1157]: the words "your heaven iron" were marked with a sign in the base manuscript.
 - **26:25** "I will **destroy** you with the sword": the LXX and the Syriac have "I will **bring** a sword upon you". "If you make yourselves **strong**": the LXX and the Syriac have "you shall **flee** to your cities".
-- **26:29** The two objects are drawn together; Zohrab [1161]: others, "of your sons, and the flesh of your daughters you shall eat", with the LXX.
+- **26:29** The two objects are drawn together; Zohrab [1161]: others, "of your sons, and the flesh of your daughters you shall eat", with the LXX. The other copies are followed in the text; the base manuscript has "the flesh of your sons and daughters".
 - **26:34–35** "In a **foreign** land" is only in the Armenian.
 - **26:41** "They shall **consent** to their sins" (*հաճեսցին*), like the LXX εὐδοκήσουσιν, "accept": they shall accept the punishment. The same verb is "take pleasure in" in vv. 34–35.
 - **26:45** "Before **all** nations": the LXX and the Syriac have "before the nations".

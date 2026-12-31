@@ -26,11 +26,11 @@
 
 **21:12** taking psaltery and lyre, and they are glad at the voice of songs.
 
-**21:13** They finished their life in good things; in rest they fell asleep in hell.
+**21:13** They finished their life in good things; in rest they fell asleep in Hades.
 
-**21:14** And he says to the Lord, "Depart from me; I do not wish to know your ways.
+**21:14** And he says to the Lord: Depart from me; I do not wish to know your ways.
 
-**21:15** ※ What gain is it that we should serve him, or what profit that we should meet him?"
+**21:15** ※ What gain is it that we should serve him, or what profit that we should meet him?
 
 **21:16** ※ In their hands were good things; and he does not look on the works of the ungodly.
 

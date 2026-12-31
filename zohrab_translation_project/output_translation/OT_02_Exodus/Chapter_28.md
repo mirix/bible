@@ -2,11 +2,11 @@
 
 ## Translation
 
-**28:1** And you, bring near to yourself Aaron your brother, and his sons with him, from the sons of Israel, to be priests to me: Aaron, and Nabad, and Abiud, and Eleazar, and Ithamar, the sons of Aaron.
+**28:1** And you, bring near to yourself Aaron your brother, and his sons with him, from the sons of Israel, to be priests to me: Aaron, and Nadab, and Abihu, and Eleazar, and Ithamar, the sons of Aaron.
 
 **28:2** And you shall make a holy garment for Aaron your brother, for honour and for glory.
 
-**28:3** And you shall speak with all those wise in mind, whom I filled with the spirit of wisdom. And you shall make a holy garment for Aaron, for the holy place, in which he shall be priest to me.
+**28:3** And you shall speak with all those wise in mind, whom I filled with the spirit of wisdom. And they shall make a holy garment for Aaron, for the holy place, in which he shall be priest to me.
 
 **28:4** And this is the pattern of the garments that they shall make: the foot-length robe, and the ephod with the shoulders and with the breast, and the linen garment, and a turban, and a girdle. And they shall make holy garments for Aaron your brother and for his sons, to be priests to me.
 
@@ -93,7 +93,7 @@
 - **28:23–28** These six verses (the rings of the tablet) are in the Syriac and the Hebrew; not in Rahlfs. The page has no asterisk. The word for "contrivances" (*մենքենայք*) is the Greek μηχανή, so the passage reached the Armenian through a Greek text that had been filled out from the Hebrew, and not through the Syriac.
 - **28:30** The first half (fringes and small shields) stands in Rahlfs as 28:29a. The Armenian therefore has both the old Greek form and the Hebrew form of the same passage.
 - **28:6** "Of **pure gold, and of blue** … scarlet", with the Syriac and the Hebrew; Rahlfs has only "of twisted linen".
-- **28:3** "The spirit of **wisdom**", with the Syriac and the Hebrew; Rahlfs has "of perception". "**You** shall make"; Zohrab [749]: others, "**they** shall make", with the LXX.
+- **28:3** "The spirit of **wisdom**", with the Syriac and the Hebrew; Rahlfs has "of perception". "**You** shall make"; Zohrab [749]: others, "**they** shall make", with the LXX. The other copies are followed in the text; the base manuscript has "you shall make".
 - **28:4** The list differs: the Armenian puts the foot-length robe first, and has the ephod "with the shoulders and with the breast" where the LXX has a separate "breastpiece". "Aaron **your brother**", with the Syriac.
 - **28:17** The first row is emerald, sard, topaz; the LXX has sard, topaz, emerald.
 - **28:19–20** "Ruby" (*սուտակ*) stands for the LXX "amethyst", and "jacinth" (*յակինթ*) for "chrysolite". The Armenian names of stones are not certain.

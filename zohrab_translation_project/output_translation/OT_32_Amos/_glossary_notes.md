@@ -2,11 +2,11 @@
 
 | Armenian | Rendering | Note |
 |---|---|---|
-| Ամովս | Amos | the same name as Isaiah's father in the Armenian (there *Amovs*) |
-| Ոզիա, Յերոբովամ, Յովաս | Ozia, Yerobovam, Yovas | |
+| Ամովս | Amos | the same name as Isaiah's father in the Armenian (there *Amoz*) |
+| Ոզիա, Յերոբովամ, Յովաս | Uzziah, Jeroboam, Joash | |
 | Հրէաստան | Judea | Յուդա is "Judah" |
 | Շամրին / Սամարիա | Samaria | *Samaria* only at 3:12 |
-| Գաղաադացիք, Գաղգաղա | Gaghaadites, Gaghgagha | |
+| Գաղաադացիք, Գաղգաղա | Gileadites, Gilgal | |
 | Եդովմ / Եդոմ | Edom | |
 | այլազգիք | foreigners | the Philistines |
 | Գամիրք | Gamirk' | Cappadocia |
@@ -14,9 +14,9 @@
 | պատգամ | oracle | |
 | ուխտաւոր | vowed one | the Nazirites |
 | քուրմ / քահանայ | priest | *k'urm* 1:15; 7:10, of other gods; *k'ahanay* 3:13 |
-| զօրութեանց / ամենակալ | of hosts / almighty | |
+| զօրութեանց / ամենակալ | of powers / almighty | |
 | կոծ | beating of the breast | |
-| դժոխք | hell | |
+| դժոխք | Hades | |
 | ապարանք | palace | where the Greek has "house" |
 
 - **Division:** the letters 1–7: 1:2; 3:1; 4:1; 5:1; 5:21; 7:1; 8:1.

@@ -2,7 +2,7 @@
 
 ## Translation
 
-**15:1** And some came down from Judaea, and taught the brothers: If you are not circumcised according to the laws of Moses, you cannot live.
+**15:1** And some came down from Judea, and taught the brothers: If you are not circumcised according to the laws of Moses, you cannot live.
 **15:2** And when there came to be no little opposition and questioning by Paul and Barnabas with them, they appointed Paul and Barnabas, and some of them, to go up to the apostles and elders in Jerusalem about that question.
 **15:3** They were sent on their way by the assembly, and went about through Phoenicia and through Samaria; they told of the turning of the heathen, and gave great joy to all the brothers.
 **15:4** And when they arrived in Jerusalem, they were received by the assembly, and by the apostles, and by the elders, and told how much God had done with them.

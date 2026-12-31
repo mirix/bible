@@ -6,10 +6,10 @@
 
 *(Chapter 3 of the Latin 4 Ezra)*
 
-**1:1** I, Salathiel, who was also called Ezra: and in Babylon, in the thirtieth year, I was on my bed,
+**1:1** I, Shealtiel, who was also called Ezra: and in Babylon, in the thirtieth year, I was on my bed,
 **1:2** and I was turning over in my mind the ruins of Zion and the building up of Babylon,
 **1:3** and at once I was stunned in my spirit, and I began to speak fearful words to the Most High.
-**1:4** And I said: "I say, Lord my God: You made the heavens and the earth and all that is in them;
+**1:4** And I said: I say, Lord my God: You made the heavens and the earth and all that is in them;
 **1:5** and after that you fashioned man with your incorruptible hands, and you breathed into him a breath of life, and he is before you;
 **1:6** and you put him in the garden of delight, which your right hand planted;
 **1:7** to whom you gave a command, that they might know that he is your work. And he transgressed it, and was deceived. Therefore you rightly and at once decreed death because of him, for him and for all who were a nation from him,
@@ -25,16 +25,16 @@
 **1:23** your laws were thrust out of their hearts, until you set over them a ruler, David your servant.
 **1:24** To him also you spoke again, to build Jerusalem, and to offer you sacrifices in it. After him you raised up his son Solomon, whom you commanded in a vision of the night to build the temple, and that all the people should make prayers in it and offer sacrifices.
 **1:25** And when that was done, the people that dwelt in the city sinned;
-**1:27** and because of this the city was delivered into the hands of the nations that were round about it. But while we were in our land, I used to say in my heart:
-**1:28** 'Do those who dwell in Babylon do anything better, and is Zion despised for that reason?'
+**1:27** and because of this the city was delivered into the hands of the heathen that were round about it. But while we were in our land, I used to say in my heart:
+**1:28** Do those who dwell in Babylon do anything better, and is Zion despised for that reason?
 **1:29** For when I came here, I saw much ungodliness, of which there is no number, and my self saw very many rebels, for these thirty years now. Therefore my heart is amazed,
 **1:30** turning over in my mind how you bear with the lawless, and have spared the ungodly, and have destroyed your people, and have spared your enemies.
 **1:31** Did Babylon do anything better than Zion?
 **1:32** Or did anyone of another nation know you more than Israel? Or what nation believed your covenant as Jacob did,
 **1:33** whose fruit did not appear? Going about, I went about among the nations, and I found them glutted, who did not remember your commands.
-**1:34** Now then, if you weigh on the scales our lawless deeds and those of the nations, it will be found on the scales of the balance to which side it leans.
+**1:34** Now then, if you weigh on the scales our lawless deeds and those of the heathen, it will be found on the scales of the balance to which side it leans.
 **1:35** When did the dwellers of this earth not sin before you? What nation kept your commands?
-**1:36** Perhaps somewhere you may find a few; but a nation, nowhere."
+**1:36** Perhaps somewhere you may find a few; but a nation, nowhere.
 
 ## Textual & Philological Apparatus
 

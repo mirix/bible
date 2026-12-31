@@ -4,12 +4,12 @@
 
 **9:1** And he cried out in my ears with a loud voice, and says: The vengeance of the city has drawn near; and each one had the tool of destruction in his hand.
 **9:2** And behold, six men were coming by the way of the high gate that looks to the north, and each one an axe in his hand; and one man in the midst of them, clothed in a robe to the feet, and a belt set with stones of sapphire about his waist; and they entered, and stood before the altar of bronze.
-**9:3** And the glory of the God of Israel rose up from the k'rovbēs into the open air that was in the midst of the temple. And he called the man who was clothed in the robe to the feet, and had the belt about his waist.
+**9:3** And the glory of the God of Israel rose up from the cherubim into the open air that was in the midst of the temple. And he called the man who was clothed in the robe to the feet, and had the belt about his waist.
 **9:4** And the Lord says to him: Pass through the midst of the city of Jerusalem, and put a sign on the forehead of the men who groan and sigh over the lawless deeds that are done in the midst of it.
 **9:5** And to those he says, in my hearing: Go after him into the city, and slaughter; and let your eyes not spare, and do not have mercy
 **9:6** on old man and child, on virgin and young man; and slaughter the women to destruction. But him upon whom the sign is, do not go near; and make the beginning from my holy places. And they began from the elder men who were inside in the temple.
 **9:7** And he says to them: Defile the house, and fill the house with corpses; and go out, slaughter, and strike the city.
-**9:8** And it came to pass, while they were slaughtering, I looked and saw, and I fell on my face, cried out, and say: Woe is me, Adovnay the Lord! See, are you wiping out the remnant of the house of Israel, in pouring out your fury upon Jerusalem?
+**9:8** And it came to pass, while they were slaughtering, I looked and saw, and I fell on my face, cried out, and say: Woe is me, Adonai the Lord! Behold, are you wiping out the remnant of the house of Israel, in pouring out your fury upon Jerusalem?
 **9:9** And he says to me: The iniquity of the house of Israel and of Judah has grown very, very great; for the land was filled with many peoples, and the city was full of lawlessness and of uncleanness; for they said: The Lord has forsaken the land, and the Lord looks no more.
 **9:10** And now my eye shall not spare it, and I will not have mercy, but will give according to their ways upon their head.
 **9:11** And behold, the man who was clothed in the robe to the feet, and had the belt about his waist, answered and says: I have done as you commanded me.

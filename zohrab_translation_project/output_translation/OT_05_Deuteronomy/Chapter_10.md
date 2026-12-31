@@ -2,7 +2,7 @@
 
 ## Translation
 
-**10:1** At that time the Lord said to me, Hew for yourself two tables of stone, like the first, and go up the mountain; and you shall make for yourself an ark of wood;
+**10:1** At that time the Lord said to me: Hew for yourself two tables of stone, like the first, and go up the mountain; and you shall make for yourself an ark of wood;
 
 **10:2** and I will write on the tables the same words that were on the first tables, which you broke; and you shall put them inside the ark.
 
@@ -22,7 +22,7 @@
 
 **10:10** And I stood on the mountain forty days and forty nights; and the Lord heard me at that time, and did not wish to destroy you.
 
-**10:11** And the Lord says to me, Go, set out before this people; and they shall enter and inherit the land that I swore to their fathers to give them.
+**10:11** And the Lord says to me: Go, set out before this people; and they shall enter and inherit the land that I swore to their fathers to give them.
 
 **10:12** And now, Israel, what does the Lord your God ask of you, but to be afraid of the Lord your God, and to go in all his ways, and to love him, and to serve the Lord your God with all your heart and with all your soul,
 

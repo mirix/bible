@@ -2,7 +2,7 @@
 
 ## Translation
 
-**12:1** And at that time Mik'ayēl shall arise, the great commander, who stands over the sons of your people; and there shall be a time of distress, distress such as has not been since there has been a nation upon the earth until that time; and at that time your people shall escape, everyone who is found written in the writing.
+**12:1** And at that time Michael shall arise, the great commander, who stands over the sons of your people; and there shall be a time of distress, distress such as has not been since there has been a nation upon the earth until that time; and at that time your people shall escape, everyone who is found written in the writing.
 **12:2** And many of those who sleep in the dust of the earth shall arise, some to everlasting life, and some to reproach and to everlasting shame.
 **12:3** And the wise shall shine like the brightness in the firmament, and many of the righteous like the stars, for ages and beyond.
 **12:4** And you, Daniel, close up these words, and seal that writing until the time of the end, until many are made holy, and knowledge is multiplied.

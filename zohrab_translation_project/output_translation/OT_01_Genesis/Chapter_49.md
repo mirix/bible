@@ -4,7 +4,7 @@
 
 ## Translation
 
-**49:1** Jacob called his sons and says, Gather together, that I may tell you what will befall you at the end of days.
+**49:1** Jacob called his sons and says: Gather together, that I may tell you what will befall you at the end of days.
 
 **49:2** Gather together and listen, sons of Jacob; listen to Israel your father.
 
@@ -22,7 +22,7 @@
 
 **49:9** A lion's whelp, Judah: from a shoot you went up, my child. You went up, you reclined, you slept like a lion, and like a lion's whelp; who raises him?
 
-**49:10** A ruler shall not fail from Judah, nor a chief from his thighs, until he comes to whom belong the things that are prepared; and he is the expectation of the nations.
+**49:10** A ruler shall not fail from Judah, nor a chief from his thighs, until he comes to whom belong the things that are prepared; and he is the expectation of the heathen.
 
 **49:11** He shall tie his colt to the vine, and to the tendril the colt of the donkey. He shall wash his robe in wine, and his garment in the blood of the grape.
 
@@ -42,9 +42,9 @@
 
 **49:19** Gad: a raiding band shall go out; and he shall go out raiding at their heels.
 
-**49:20** Aser: his bread is rich; and he shall give food to rulers.
+**49:20** Asher: his bread is rich; and he shall give food to rulers.
 
-**49:21** Nephthalim: a tree grown tall, increasing in its fruits, putting on beauty in its fruits.
+**49:21** Naphtali: a tree grown tall, increasing in its fruits, putting on beauty in its fruits.
 
 **49:22** A child increased is Joseph; a child increased, to be envied. My young child, return to me; he whom the slanderers were reviling
 
@@ -60,11 +60,11 @@
 
 **49:28** All these are the sons of Jacob, twelve tribes. And this is what their father spoke with them, and blessed them; each according to his blessing
 
-**49:29** he blessed them. And he commanded them, and says to them, I am being added to my people. Bury me with my fathers in the cave that is in the field of Ephron the Hittite; in the cave ※ that is in that field, the Double,
+**49:29** he blessed them. And he commanded them, and says to them: I am being added to my people. Bury me with my fathers in the cave that is in the field of Ephron the Hittite; in the cave ※ that is in that field, the Double,
 
-**49:30** facing Mamre in the land of the Canaanites, which Abraham acquired from Ephron the Hittite as the possession of a tomb.
+**49:30** facing Mamre in the land of the Canaanites, the cave that Abraham acquired from Ephron the Hittite as the possession of a tomb.
 
-**49:31** There they buried Abraham and Sarra his wife. There they buried Isaac and Rebekah his wife. There they buried Leah, in the possession of the field, and of the cave that is in it, from the sons of Heth.
+**49:31** There they buried Abraham and Sarah his wife. There they buried Isaac and Rebekah his wife. There they buried Leah, in the possession of the field, and of the cave that is in it, from the sons of Heth.
 
 **49:32** And Jacob ceased commanding his sons. And he drew up his feet there on the bed, and failed; and he was added to his people.
 
@@ -74,6 +74,7 @@
 - **49:19** "A raiding band shall **go out**", with the Syriac "Gad shall go out with a band"; the LXX has "a band shall raid him". An *Arm1* candidate. Zohrab [485]: the margin, with some copies, "Gad shall go out **with** a raiding band", which is exactly the Syriac.
 - **49:29** ※ "That is in that field" marks the phrase the Hebrew has in v. 30, "in the cave that is in the field of Machpelah"; Rahlfs has only "in the double cave".
 - **49:28** "Twelve **tribes**", with the Syriac; Rahlfs has "all these are the twelve sons of Jacob". Zohrab [488]: a difference of wording.
+- **49:30** The other copies are followed in the text; the base manuscript has "which Abraham acquired".
 - **49:31** "There **they** buried Leah"; the LXX and the Syriac have "**I** buried".
 - **49:3** Zohrab [478]: other copies, "with **recklessness**" for "with rebuke", with the LXX.
 - **49:4** Zohrab [479]; **49:8** [481]; **49:9** [482]; **49:13** [484]; **49:32** [490]: differences of form.

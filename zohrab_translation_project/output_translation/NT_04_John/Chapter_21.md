@@ -11,7 +11,7 @@
 **21:7** That disciple whom Jesus loved says to Peter: It is the Lord. When Simon Peter heard that it was the Lord, he threw his cloak about him, for he was naked, and threw himself into the sea.
 **21:8** And the other disciples came in the boat, for they were not far from the land, but about two hundred cubits; they dragged the net with the fish.
 **21:9** When they had come out on the land, they see a fire of coals, and one fish on it, and bread.
-**21:10** Jesus says to them: Bring me of those fish that you caught just now.
+**21:10** Jesus says to them: Bring of those fish that you caught just now.
 **21:11** Simon Peter went in, and drew the net to the land, full of very great fish, a hundred and fifty and three; and there was so much, and the net was not torn.
 **21:12** Jesus says to them: Come, eat your meal. And none of the disciples dared to ask: Who are you? for they knew that it was the Lord.
 **21:13** Jesus comes, and takes the bread, and gives it to them, and likewise the fish.
@@ -38,7 +38,7 @@
 - **21:7** [2055] is a small difference.
 - **21:8** [2056] is a small difference.
 - **21:9** "*One* fish": the Greek and the Syriac have "a fish". [2057] is a small difference.
-- **21:10** Many lack "me"; one copy has another word for "caught". [2058]
+- **21:10** Many lack "me"; one copy has another word for "caught". [2058] Many copies are followed in the text; the base manuscript has "Bring me". The Greek and the Peshitta have no "me".
 - **21:11** "*Went in*": the Greek and the Syriac have "went up". [2059] is a small difference. "So much": the Old Syriac has "with all this weight".
 - **21:12** [2060] gives small differences: some "come, *taste*".
 - **21:13** [2061] is a small difference: "the fish*es*".
@@ -65,7 +65,7 @@
 
 **8:2** And in the morning he came again into the temple; and all the crowd came to him, and he taught them.
 
-**8:3** The chief priests and the Pharisees brought a woman caught in adultery, and stood her in the midst,
+**8:3** The high priests and the Pharisees brought a woman caught in adultery, and stood her in the midst,
 
 **8:4** and say: This woman was caught; she has openly committed adultery.
 

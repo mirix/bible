@@ -2,9 +2,9 @@
 
 ## Translation
 
-**18:1** The Lord spoke with Moses, and says,
+**18:1** The Lord spoke with Moses, and says:
 
-**18:2** Speak with the sons of Israel, and say to them, I am the Lord your God.
+**18:2** Speak with the sons of Israel, and say to them: I am the Lord your God.
 
 **18:3** After all the ways of the land of the Egyptians, in which you sojourned, you shall not do; after the ways of the land of the Canaanites, to which I brought you, you shall not do; and in their laws you shall not walk.
 
@@ -16,7 +16,7 @@
 
 **18:7** The shame of your father, and the shame of your mother, you shall not uncover, for she is your mother; you shall not uncover her shame.
 
-**18:8** The shame of your father's wife you shall not uncover, for it is your mother's shame.
+**18:8** The shame of your father's wife you shall not uncover, for it is your father's shame.
 
 **18:9** The shame of your sister, whether by father or by mother, born in the house or outside, you shall not uncover her shame.
 
@@ -28,7 +28,7 @@
 
 **18:13** The shame of your mother's sister you shall not uncover, for she is kin of your mother.
 
-**18:14** The shame of your father's brother you shall not look upon openly, and to his wife you shall not go in, for she is your relative.
+**18:14** The shame of your father's brother you shall not uncover, and to his wife you shall not go in, for she is your relative.
 
 **18:15** The shame of your daughter-in-law you shall not uncover, for she is your son's wife; you shall not uncover her shame. And her son's daughter, or her daughter's daughter, you shall not take, to uncover her shame; for they are your kin; it is impiety.
 
@@ -66,8 +66,8 @@
 
 - **18:15** "And her son's daughter … it is impiety" is only in the Armenian. It has been carried here from v. 17.
 - **18:21** "To serve a **ruler**" is the LXX ἄρχοντι, which reads the Hebrew *Molech* as *melech*, "king". The Syriac has "to make a **foreign woman** conceive". "**My** holy name": the LXX has "the holy name", and the Syriac "the name of your God".
-- **18:8** "Your **mother's** shame"; Zohrab [1066]: others, "your **father's** shame", with the LXX and the Syriac.
-- **18:14** "**Look upon openly**" (*յայտ տեսցես*) is what the page prints; Zohrab [1068]: the margin, with others, has the ordinary "**uncover**" (*յայտնեսցես*).
+- **18:8** "Your **mother's** shame"; Zohrab [1066]: others, "your **father's** shame", with the LXX and the Syriac. The other copies are followed in the text; the base manuscript has "your mother's shame".
+- **18:14** "**Look upon openly**" (*յայտ տեսցես*) is what the page prints; Zohrab [1068]: the margin, with others, has the ordinary "**uncover**" (*յայտնեսցես*). The margin and the other copies are followed in the text; the base manuscript has "you shall not look upon openly".
 - **18:23** "With her **mind set** on it" (*մտաբերել ՚ի նա*) is milder than the LXX and the Syriac, "to be mounted".
 - **18:25** "The land grew **sick** of its inhabitants", with the LXX; the Syriac has "the land **emptied out** its inhabitants".
 - **18:26** The Armenian has three groups, "the native, the incomer and the sojourner"; the LXX has two.

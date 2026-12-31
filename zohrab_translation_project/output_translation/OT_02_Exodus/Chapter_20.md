@@ -20,7 +20,7 @@
 
 **20:9** Six days you shall work, and do all your works.
 
-**20:10** On the seventh day is the sabbath of the Lord your God; you shall not do on it any work of yours, you, and your son, and your daughter, your servant, and your handmaid, your ox, and your ass, and every beast of yours, and your incomer, and your sojourner who is within you.
+**20:10** On the seventh day is the sabbath of the Lord your God; you shall not do on it any work of yours, you, and your son, and your daughter, your servant, and your maidservant, your ox, and your ass, and every beast of yours, and your incomer, and the sojourner who is within you.
 
 **20:11** For in six days the Lord God made the heavens and the earth, and the sea, and everything that is in them, and rested on the seventh day; for this the Lord blessed the seventh day, and made it holy.
 
@@ -34,21 +34,21 @@
 
 **20:16** Do not witness false witness about your fellow.
 
-**20:17** Do not covet your fellow's house, nor his field. Do not covet your fellow's wife, nor his servant, nor his handmaid, nor his ox, nor his ass, nor any beast of his, nor anything that is your fellow's.
+**20:17** Do not covet your fellow's house, nor his field. Do not covet your fellow's wife, nor his servant, nor his maidservant, nor his ox, nor his ass, nor any beast of his, nor anything that is your fellow's.
 
 **20:18** And all the people was seeing the voice and the rays, and the sound of the trumpet, and the mountain smoking. All the people was struck with dread, and shrank back; it stood far off.
 
-**20:19** And they say to Moses, You speak with us, and we will hear; and let God not speak with us, lest we die.
+**20:19** And they say to Moses: You speak with us, and we will hear; and let God not speak with us, lest we die.
 
-**20:20** And Moses says to them, Take heart; for God came to you to try you, so that his fear may be in you, that you may not sin.
+**20:20** And Moses says to them: Take heart; for God came to you to try you, so that his fear may be in you, that you may not sin.
 
 **20:21** And the people stood far off; and Moses went into the mist, where God was.
 
-**20:22** And the Lord says to Moses, So shall you say to the house of Jacob, and tell the sons of Israel: You yourselves saw that I spoke with you from the heavens.
+**20:22** And the Lord says to Moses: So shall you say to the house of Jacob, and tell the sons of Israel: You yourselves saw that I spoke with you from the heavens.
 
 **20:23** Do not make for yourselves gods of gold and gods of silver.
 
-**20:24** An altar of earth you shall make to me; and on it you shall offer your burnt offerings, and your offerings of salvation, your sheep and your cattle, in every place where I name my name there; and I will come to you, and bless you.
+**20:24** An altar of earth you shall make to me; and on it you shall offer your whole burnt offerings, and your offerings of salvation, your sheep and your cattle, in every place where I name my name there; and I will come to you, and bless you.
 
 **20:25** But if you make me an altar of stones, do not build them for me hewn; for you have brought your hand's work near to it, and it is defiled.
 
@@ -59,7 +59,7 @@
 - **20:13–15** The order is kill, commit adultery, steal, with the Syriac and the Hebrew. Rahlfs has adultery, steal, kill (following Codex Vaticanus).
 - **20:17** The **house** comes before the **wife**, with the Syriac and the Hebrew; Rahlfs has the wife first. The Armenian also has "nor his field" and "nor any beast of his", with the LXX and not the Syriac; and it alone puts the field beside the house. It has both forms joined.
 - **The numbering of the ten.** The page numbers them in the margin: 1 = "I am the Lord … no other gods"; 2 = carved images; 3 = the name; 4 = the sabbath; 5 = parents; 6 kill; 7 adultery; 8 steal; 9 false witness; 10 covet. This is the old Jewish-Hellenistic and Eastern Christian count.
-- **20:10** "Your incomer, **and** your sojourner who is within you": two persons for the LXX's one, "the incomer who sojourns within you". Zohrab [670]: others leave out "your" before "sojourner".
+- **20:10** "Your incomer, **and** your sojourner who is within you": two persons for the LXX's one, "the incomer who sojourns within you". Zohrab [670]: others leave out "your" before "sojourner". The other copies are followed in the text; the base manuscript has "your sojourner".
 - **20:11** "The Lord **God** made": only in the Armenian. "The **seventh** day" is blessed, with the LXX and the Syriac; the Hebrew has "the sabbath day".
 - **20:12** "That it may be well with you … the land of goodness", with the LXX; not in the Syriac or the Hebrew.
 - **20:22** "The house of **Jacob**, and tell the sons of Israel", with the LXX; the Syriac has "those of the house of Israel".

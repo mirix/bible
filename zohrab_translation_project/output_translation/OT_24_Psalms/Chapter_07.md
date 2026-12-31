@@ -2,7 +2,7 @@
 
 ## Translation
 
-**7:1** *Psalm to David, which he said to the Lord because of the word of K'usi son of Yemini. 7.*
+**7:1** *Psalm to David, which he said to the Lord because of the word of Cushi son of Yemini. 7.*
 
 **7:2** Lord my God, in you I hoped; save me, from all my persecutors deliver me.
 
@@ -42,7 +42,7 @@
 
 ## Textual & Philological Apparatus
 
-- **7:1** Some [6589]: "which *the Lord* said because of K'usi, the K'ush, of the *sons* of Yamin"; some: "because of the *words* … Yemin". "K'usi" is Hushai of 2 Kingdoms 16–17; the Greek has "sang".
+- **7:1** Some [6589]: "which *the Lord* said because of Cushi, the K'ush, of the *sons* of Yamin"; some: "because of the *words* … Yemin". "Cushi" is Hushai of 2 Kingdoms 16–17; the Greek has "sang".
 - **7:2** Some [6590]: "I hoped, save me … *and* from all".
 - **7:3** Some [6591]: "who *may* deliver".
 - **7:4** Some [6592]: "if I *did* this, *and* if". "Lawlessnesses": the Greek has "injustice".

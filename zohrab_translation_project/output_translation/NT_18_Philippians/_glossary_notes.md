@@ -16,7 +16,7 @@
 
 **Traces of the Syriac (*Arm1*):** probably 3:1 "warning"; 3:16 "agree with". Possibly 1:19 "gifts".
 
-**From the later Greek text, in [brackets]:** none; the words it adds are in the Peshitta too.
+**Words shared with the later Greek text, not in SBLGNT or the Peshitta:** none; the words it adds are in the Peshitta too.
 
 **Peculiar to the Armenian:** 1:1 "fellow overseers"; 1:13 "public places"; 2:13 "in us"; 3:14 lacks "prize" and "upward"; 3:20 "virtue"; 4:15 "to Macedonia".
 

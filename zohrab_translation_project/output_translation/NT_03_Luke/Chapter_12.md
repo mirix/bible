@@ -39,14 +39,14 @@
 **12:35** Let your belts be fastened about your loins, and your lamps lit;
 **12:36** and you, be like men who look for their lord, when he shall return from the wedding; so that when he comes and knocks, they may open to him at once.
 **12:37** Happy shall those servants be whom the lord, when he comes, finds awake. Amen I say to you, that he shall put a belt about his loins, make them recline, pass by, and serve them.
-**12:38** And if he comes in the second or in the third watch, and finds them so, happy are those [servants].
+**12:38** And if he comes in the second or in the third watch, and finds them so, happy are those servants.
 **12:39** But know this, that if the householder knew at what hour the thief comes, he would not let his house be dug through.
 **12:40** And you, be ready; for at an hour that you do not think, the Son of Man comes.
 **12:41** Peter says: Lord, did you speak this parable to us, or to all?
 **12:42** And the Lord says: Who is the faithful and wise steward, whom his lord set over his household, to give them their food in season?
 **12:43** Happy shall that servant be whom his lord, when he comes, finds having done so.
 **12:44** Truly I say to you, that he shall set him over all his goods.
-**12:45** But if that servant says in his heart, My lord delays to come, and begins to strike the menservants and the maidservants, to eat and drink, and to be drunk,
+**12:45** But if that servant says in his heart: My lord delays to come, and begins to strike the menservants and the maidservants, to eat and drink, and to be drunk,
 **12:46** the lord of that servant shall come on a day that he does not look for, and at an hour that he does not know, and shall cut him in two, and set his portion with the unbelievers.
 **12:47** And the servant who knows the will of his lord, and does not make ready according to his will, shall drink many blows.
 **12:48** And he who does not know, and does something worthy of blows, shall drink few blows. Everyone to whom much was given, of him much shall be sought; and to whom much was entrusted, from him they shall demand still more.
@@ -58,7 +58,7 @@
 **12:54** He said to the crowds also: When you see a cloud risen from the west, at once you say: Rain is coming; and it is so.
 **12:55** And when the south wind blows, you say: There will be scorching heat; and it is so.
 **12:56** Hypocrites, you know how to test the face of heaven and of earth; but this time, how do you not test it?
-**12:57** And why did you not discern of yourselves what is fitting?
+**12:57** And why do you not discern of yourselves what is fitting?
 **12:58** When you go with your adversary to a ruler, on the way settle the account, to be freed from him; lest he drag you to the judge, and the judge hand you over to the officer, and the officer cast you into prison.
 **12:59** I say to you, you shall not go out from there until you repay the last farthing.
 
@@ -97,7 +97,7 @@
 - **12:52, 53** "From": the Greek and the Syriac have "against".
 - **12:54** "From the west": with the later Greek text and the Peshitta; SBLGNT has "over the west". [1311] is a small difference of grammar.
 - **12:56** "Heaven and earth": the Curetonian Old Syriac has the same order; the Greek and the Peshitta "earth and heaven".
-- **12:57** Many: "why *do* you not discern". [1312]
+- **12:57** Many: "why *do* you not discern". [1312] Many copies are followed in the text; the base manuscript has "did you not discern". This is the Greek and the Peshitta.
 - **12:58** [1313] is a small difference.
 - **12:59** [1314] is a difference of spelling.
 - **Scan:** pp. 695–696 read. The digital text agrees with the page.

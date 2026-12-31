@@ -4,7 +4,7 @@
 
 **10:1** And he called to himself his twelve disciples, gave them authority over unclean spirits, to cast them out, and to heal all pains and all sicknesses.
 **10:2** And of the twelve apostles these were the names: first, Simon who is named Peter, and Andrew his brother;
-**10:3** James son of Zebedee, and John his brother; Philip, and Bartholomew; Thomas, and Matthew the tax-gatherer; James son of Alphaeus, and [Lebbaeus, who was named] Thaddaeus;
+**10:3** James son of Zebedee, and John his brother; Philip, and Bartholomew; Thomas, and Matthew the tax-gatherer; James son of Alphaeus, and Lebbaeus, who was named Thaddaeus;
 **10:4** Simon the Cananaean, and Judas Iscariot, who also delivered him up.
 **10:5** These twelve Jesus sent; he charged them, and says: Do not go on the way of the heathen, and do not enter a city of the Samaritans;
 **10:6** but go rather to the lost sheep of the house of Israel.
@@ -64,7 +64,7 @@
 - **10:20** Some copies: "but the Spirit of your Father shall speak in you" [178].
 - **10:21** Some copies have a small difference of form [179].
 - **10:22** "He shall *live*": the verb is the one the Gospels use for "be saved"; so also the Peshitta and S.
-- **10:23** "*And if from that one they persecute you, flee to the other*": S has "and if in the other they persecute you flee ye to another", and Ephrem quotes the verse in the same way; not in SBLGNT, the Byzantine text or the Peshitta. Probably *Arm1*. Some copies have small differences of form [180].
+- **10:23** "*And if from that one they persecute you, flee to the other*": S has "and if in the other they persecute you flee ye to another", and Ephraim quotes the verse in the same way; not in SBLGNT, the Byzantine text or the Peshitta. Probably *Arm1*. Some copies have small differences of form [180].
 - **10:24** Some copies add "than *his* teacher, and a servant is not *greater* than" [181].
 - **10:25** Some copies: "It *is* enough for the disciple if he is" [182].
 - **10:26** Some copies have a small difference of form [183].

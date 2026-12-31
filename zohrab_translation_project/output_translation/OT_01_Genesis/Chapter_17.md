@@ -2,13 +2,13 @@
 
 ## Translation
 
-**17:1** And Abram was ninety-nine years old. And the Lord God appeared to Abram, and says to him, I am your God; be pleasing before me, and be without blemish.
+**17:1** And Abram was ninety-nine years old. And the Lord God appeared to Abram, and says to him: I am your God; be pleasing before me, and be without blemish.
 
 **17:2** And I will set my covenant between me and you, and I will multiply you exceedingly, exceedingly.
 
 **17:3** And Abram fell upon his face. And God spoke with him
 
-**17:4** and says, And I, see, my covenant is with you; and you shall be the father of a multitude of nations.
+**17:4** and says: And I, behold, my covenant is with you; and you shall be the father of a multitude of nations.
 
 **17:5** And your name shall no longer be called Abram, but your name shall be Abraham; for I have set you as father of many nations.
 
@@ -30,19 +30,19 @@
 
 **17:14** The uncircumcised male who does not circumcise the flesh of his uncircumcision on the eighth day, that person shall perish from his nation; for he has scattered my covenant.
 
-**17:15** And God says to Abraham, And Sara your wife, her name shall not be called Sara, but Sarra shall be her name.
+**17:15** And God says to Abraham: And Sarai your wife, her name shall not be called Sarai, but Sarah shall be her name.
 
 **17:16** And I will bless her, and give you a son by her; and I will bless him, and he shall be for nations, and kings of nations shall be from him.
 
-**17:17** Abraham fell upon his face and laughed; and he spoke in his heart and says, Shall one a hundred years old have a son? And shall Sarra, ninety years old, bear?
+**17:17** Abraham fell upon his face and laughed; and he spoke in his heart and says: Shall one a hundred years old have a son? And shall Sarah, ninety years old, bear?
 
-**17:18** And Abraham says to God, Let this Ishmael of mine live before you.
+**17:18** And Abraham says to God: Let this Ishmael of mine live before you.
 
-**17:19** And God says to Abraham, Yes. See, Sarra your wife shall bear you a son; and I will confirm my covenant with him, an everlasting covenant, and with his offspring after him.
+**17:19** And God says to Abraham: Yes. Behold, Sarah your wife shall bear you a son; and I will confirm my covenant with him, an everlasting covenant, and with his offspring after him.
 
-**17:20** And concerning Ishmael, see, I have heard you; and I will bless him, and increase him, and multiply him exceedingly; and he shall beget twelve nations, and I will make him into a great nation.
+**17:20** And concerning Ishmael, behold, I have heard you; and I will bless him, and increase him, and multiply him exceedingly; and he shall beget twelve nations, and I will make him into a great nation.
 
-**17:21** But my covenant I will confirm with Isaac, whom Sarra shall bear to you at this time in the next year.
+**17:21** But my covenant I will confirm with Isaac, whom Sarah shall bear to you at this time in the next year.
 
 **17:22** And he finished speaking with him; and God went up from Abraham.
 

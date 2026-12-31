@@ -8,14 +8,14 @@
 **13:4** Tell us, when shall that be? And what is the sign, when all that is about to be accomplished?
 **13:5** Jesus answered, and says to them: Beware, lest anyone deceive you.
 **13:6** For many shall come in my name, and shall say: I am the Christ; and they shall lead many astray.
-**13:7** But when you hear of wars, and rumours of wars, do not be troubled; [for] it must come to pass, but it is not yet the end.
+**13:7** But when you hear of wars, and rumours of wars, do not be troubled; for it must come to pass, but it is not yet the end.
 **13:8** For nation shall rise against nation, and kingdom against kingdom; and there shall be earthquakes in divers places, famines, and plagues, and tumults. But all that is the beginning of pangs.
 **13:9** And you yourselves they shall deliver to councils, and in gatherings you shall be tormented, and before judges and kings you shall stand for my sake, for a witness to them
-**13:10** and to all the heathen. But first this gospel must be proclaimed.
-**13:11** But when they lead you to deliver you up, do not be anxious beforehand, [and do not take it to mind,] what you shall speak; but whatever is given to you in that hour, that speak; for it is not you who speak, but the Holy Spirit.
+**13:10** and to all the heathen. But first this good news must be proclaimed.
+**13:11** But when they lead you to deliver you up, do not be anxious beforehand, and do not take it to mind, what you shall speak; but whatever is given to you in that hour, that speak; for it is not you who speak, but the Holy Spirit.
 **13:12** Brother shall deliver brother to death, and father son; and sons shall rise up against fathers, and shall kill them.
 **13:13** And you shall be hated by all for the sake of my name; but he who endures to the end, he shall live.
-**13:14** And when you see the abomination of desolation standing in the place where it is not right (he who reads, let him take it to mind), then let those who are in Judaea flee to the mountains;
+**13:14** And when you see the abomination of desolation standing in the place where it is not right (he who reads, let him take it to mind), then let those who are in Judea flee to the mountains;
 **13:15** and he who is on the roof, let him not go down into the house, nor enter to take anything from his house;
 **13:16** and he who is in the field, let him not turn back to take his garments.
 **13:17** But woe to those with child and to those who give suck in those days!

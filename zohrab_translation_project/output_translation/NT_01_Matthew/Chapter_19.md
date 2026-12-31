@@ -16,8 +16,8 @@
 **19:12** For there are eunuchs who were so born from their mother's womb; and there are eunuchs who were made eunuchs by men; and there are eunuchs who made themselves eunuchs for the kingdom of heaven. He who is able to bear it, let him bear it.
 **19:13** Then children were brought near to him, that he might lay his hand upon them, and pray; and his disciples rebuked them.
 **19:14** Jesus says: Let the children be, and do not hinder them from coming to me; for of such is the kingdom of heaven.
-**19:15** And he laid his hands upon them, went from there.
-**19:16** And behold, someone came near to him, says: Good teacher, what good shall I do, that I may receive everlasting life?
+**19:15** And he laid his hands upon them and went from there.
+**19:16** And behold, someone came near to him and says: Good teacher, what good shall I do, that I may receive everlasting life?
 **19:17** And he says to him: Why do you ask me about the good? One is good. If you wish to enter into everlasting life, keep the commandments.
 **19:18** He says to him: Which? Jesus says to him: Do not kill, and do not commit adultery, and do not steal, and do not bear false witness,
 **19:19** honour your father and mother, and you shall love your neighbour as yourself.

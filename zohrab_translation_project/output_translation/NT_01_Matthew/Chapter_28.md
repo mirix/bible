@@ -3,7 +3,7 @@
 ## Translation
 
 **28:1** And on the evening of the sabbath, as the first day of the week was dawning, Mary Magdalene came, and the other Mary, to see the tomb.
-**28:2** And behold, there was a great earthquake; for an angel of the Lord came down from heaven, came near, rolled away the rock [from the door], and sat upon it.
+**28:2** And behold, there was a great earthquake; for an angel of the Lord came down from heaven, came near, rolled away the rock from the door, and sat upon it.
 **28:3** And his appearance was like lightning, and his garment white as snow.
 **28:4** And for fear of him the guards were troubled, and became as dead.
 **28:5** The angel answered, and says to the women: Do not fear; I know that you seek Jesus the crucified.
@@ -13,7 +13,7 @@
 **28:9** And behold, Jesus met them, and says: Hail! And they came near, took hold of his feet, and bowed down to him.
 **28:10** Then Jesus says to them: Do not fear; go, say to my brothers, that they should go to Galilee, and there they shall see me.
 **28:11** When they had gone, behold, some of the soldiers came into the city, and told the high priests everything that had come to pass.
-**28:12** And they gathered with the elders, took counsel, gave much silver to the soldiers,
+**28:12** And they gathered with the elders, took counsel and gave much silver to the soldiers,
 **28:13** and say: Say that his disciples came by night, and stole him, while we were asleep.
 **28:14** And if that is heard before the governor, we will persuade him, and will make you free of care.
 **28:15** And they took the silver, and did as they were taught. And this report went out among the Jews, until this day.

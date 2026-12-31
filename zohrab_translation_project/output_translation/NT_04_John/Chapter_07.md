@@ -2,9 +2,9 @@
 
 ## Translation
 
-**7:1** And after this Jesus went about in Galilee; for he did not wish to go about in Judaea, because the Jews sought to kill him.
+**7:1** And after this Jesus went about in Galilee; for he did not wish to go about in Judea, because the Jews sought to kill him.
 **7:2** And the feast of the Jews, the Tabernacles, was near.
-**7:3** His brothers say to him: Leave here, and go to Judaea, that your disciples too may see your works that you do.
+**7:3** His brothers say to him: Leave here, and go to Judea, that your disciples too may see your works that you do.
 **7:4** For there is no one who does something in secret, and himself seeks to be known openly. If you do this, make yourself known to the world.
 **7:5** For not even his brothers had believed in him.
 **7:6** Jesus says to them: My time has not yet come; but your time is ready at every hour.
@@ -25,7 +25,7 @@
 **7:21** Jesus answered them, and says: One work I did, and you have all marvelled.
 **7:22** For this Moses gave you circumcision – not that it was from Moses, but from the fathers – and on the sabbath you circumcise a man.
 **7:23** Now if a man receives circumcision on the sabbath, that the Law of Moses may not be broken, are you angry with me, because I healed a whole man on the sabbath?
-**7:24** Do not judge by the eyes, but make a right judgement.
+**7:24** Do not judge by the eyes, but make a right judgment.
 **7:25** Some of the people of Jerusalem said: Is this not he whom they were seeking to kill?
 **7:26** And behold, he speaks openly, and they say nothing to him. Have even the rulers perhaps learned that this is the Christ?
 **7:27** But we know where this man is from; and when the Christ comes, no one knows where he is from.

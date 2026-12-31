@@ -2,28 +2,28 @@
 
 ## Translation
 
-**36:1** And it came to pass, in the fourteenth year of the reign of Hezekiah, that Senek'erim king of Assyria went up against the strong cities of Judah, and took them.
-**36:2** And the king of Assyria sent Rrap'sak from Lak'is to Jerusalem, to King Hezekiah, with a great force; and he came and stood at the conduit of the upper pool, on the way of the fullers' field.
-**36:3** And there went out to him Eghiakim of K'eghkia, who was the steward, and Sovmnas the scribe of decrees, and Yovak' of Asap', the scribe of the records.
-**36:4** And Rrap'sak says to them, "Go, say to Hezekiah: So says the great king, the king of Assyria: In what have you hoped?
+**36:1** And it came to pass, in the fourteenth year of the reign of Hezekiah, that Sennacherib king of Assyria went up against the strong cities of Judah, and took them.
+**36:2** And the king of Assyria sent Rabshakeh from Lachish to Jerusalem, to King Hezekiah, with a great force; and he came and stood at the conduit of the upper pool, on the way of the fullers' field.
+**36:3** And there went out to him Eliakim of Hilkiah, who was the steward, and Shebna the scribe of decrees, and Joah of Asaph, the scribe of the records.
+**36:4** And Rabshakeh says to them: Go, say to Hezekiah: Thus says the great king, the king of Assyria: In what have you hoped?
 **36:5** Shall a war be decided by counsel, or by the word of lips? And now, in whom have you hoped, that you do not obey me?
-**36:6** See, you have hoped in a staff of reed, a crushed one, in the Egyptians; if anyone leans on it, it breaks and goes through his hand. So is Pharaoh king of the Egyptians, and all who have hoped in him.
-**36:7** But if you say, "※We have hoped in the Lord our God" — is he not the one whose heights and whose altars Hezekiah pulled down? ※And he commanded Judah and Jerusalem ※to bow down before this altar only.
+**36:6** Behold, you have hoped in a staff of reed, a crushed one, in the Egyptians; if anyone leans on it, it breaks and goes through his hand. So is Pharaoh king of the Egyptians, and all who have hoped in him.
+**36:7** But if you say: ※We have hoped in the Lord our God — is he not the one whose heights and whose altars Hezekiah pulled down? ※And he commanded Judah and Jerusalem ※to bow down before this altar only.
 **36:8** But now, come, mix with my lord the king of Assyria; and I will give you two thousand horses, if you are able to put horsemen upon them.
 **36:9** And how will you be able to face one of the governors, the servants of my lord — you who have hoped in Egypt, in its horsemen and its horses?
-**36:10** And now, is it without the Lord that we have come to this land, to give battle against it? The Lord said to me: Go up to that land, and destroy it."
-**36:11** And Eghiakim and Sovmnas and Yovak' say to him, "Speak with your servants in Assyrian, for we understand it; and do not speak with us in Jewish. And why do you speak in the ears of the men who stand posted on the wall?"
-**36:12** Rrap'sak says to them, "Was it to your lord, or to you, that my lord sent me to speak these words? Was it not to the men who sit upon the wall? — lest they eat their dung and drink their urine together with you."
-**36:13** Rrap'sak stood up, and cried out with a loud voice in Jewish, and says, "Hear the message of the king, the great king of Assyria.
-**36:14** So says the king: Let not Hezekiah deceive you with words by which he is not able to save you.
-**36:15** And let not Hezekiah mislead you, that 'God will save you, and this city shall not be handed over into the hands of the king of Assyria.'
-**36:16** Do not listen to Hezekiah. So says the king of Assyria: If you wish to be at ease, come, go out to me; and you shall eat each man his own vine and fig tree, and drink water from your wells,
+**36:10** And now, is it without the Lord that we have come to this land, to give battle against it? The Lord said to me: Go up to that land, and destroy it.
+**36:11** And Eliakim and Shebna and Joah say to him: Speak with your servants in Assyrian, for we understand it; and do not speak with us in Jewish. And why do you speak in the ears of the men who stand posted on the wall?
+**36:12** Rabshakeh says to them: Was it to your lord, or to you, that my lord sent me to speak these words? Was it not to the men who sit upon the wall? — lest they eat their dung and drink their urine together with you.
+**36:13** Rabshakeh stood up, and cried out with a loud voice in Jewish, and says: Hear the message of the king, the great king of Assyria.
+**36:14** Thus says the king: Let not Hezekiah deceive you with words by which he is not able to save you.
+**36:15** And let not Hezekiah mislead you, that God will save you, and this city shall not be handed over into the hands of the king of Assyria.'
+**36:16** Do not listen to Hezekiah. Thus says the king of Assyria: If you wish to be at ease, come, go out to me; and you shall eat each man his own vine and fig tree, and drink water from your wells,
 **36:17** until I come and take you to a land that is like your land, a land of grain and wine, rich in bread and rich in wine.
 **36:18** Let not Hezekiah mislead you, and say that God saves you. Did the gods of the nations save each his own land from the hands of the king of Assyria?
-**36:19** Where is the god of Emat' and of Arp'at'? And where is the god of the city of Sep'aruim? Were they able to save Samaria from my hands?
-**36:20** Who of the gods of all those nations was able to save his land from my hands, that your God too should save Jerusalem from my hands?"
+**36:19** Where is the god of Hamath and of Arpad? And where is the god of the city of Sepharvaim? Were they able to save Samaria from my hands?
+**36:20** Who of the gods of all those nations was able to save his land from my hands, that your God too should save Jerusalem from my hands?
 **36:21** They were silent, and gave no answer, because of the king's command not to give an answer.
-**36:22** And Eghiakim of K'eghkia, who was the steward, and Sovmnas the scribe of decrees, and Yovak' of Asap', the scribe of the records, went in to Hezekiah with their collars torn, and told him the words of Rrap'sak.
+**36:22** And Eliakim of Hilkiah, who was the steward, and Shebna the scribe of decrees, and Joah of Asaph, the scribe of the records, went in to Hezekiah with their collars torn, and told him the words of Rabshakeh.
 
 ## Textual & Philological Apparatus
 - **Division:** the letter 33 stands beside verse 1.

@@ -14,14 +14,14 @@
 **47:10** And fishermen shall stand in it from Engadea to Engadis; there shall be drying-places of nets apart; and its fish shall be as the fish of the great sea, and a very great multitude;
 **47:11** at its going out, and at its turning back, and at its rising up, they shall not be made holy, but shall be delivered over to others.
 **47:12** And by the river there shall come up on the bank, on this side and on that side, every tree that is eaten; and it shall not grow old beside it, and its fruit shall not fail, and it shall send out its greenness early; for its waters go out from the holy places; and their fruit shall be for food, and their shoots for healing.
-**47:13** So says the Lord God: These are the bounds of the inheritance of the land, which the twelve families of the sons of Israel shall give for an inheritance, in addition of lots;
+**47:13** Thus says the Lord God: These are the bounds of the inheritance of the land, which the twelve families of the sons of Israel shall give for an inheritance, in addition of lots;
 **47:14** and they shall inherit it, each one as also his brother, for which I lifted up my hand to give it to their fathers; and that land shall fall to you for a lot of inheritance.
-**47:15** And these are the bounds of the land that is on the north side: from the great sea, which goes down and parts at the entrance of Ełładay
-**47:16** and of Emat', and of Berovt', of Sabarsima; between the bounds of Damascus and between the bounds of Emat', the dwellings of Awnan, which are in the bounds of the Awranites.
-**47:17** These are the bounds: from the sea, from the resting-place of Awnan, the bounds of Damascus; and on the north side towards the north, and the bound of Emat', the bound of the north;
-**47:18** facing the east, between the Awranites and between Damascus, between the Gaładites and between the land of Israel, the Jordan parts by the sea side of the east, by the palm-grove. This is towards the east,
-**47:19** and towards the south. And beside the south, from T'eman and from the palm-grove as far as the water of Maribovt'kadēs, which stretches to the great sea. This is the southern portion, and beside the south.
-**47:20** And this same is the portion of the great sea, which marks the bound as far as over against the entrance of Emat', as far as its coming in; these are they, towards the sea side of Emat'.
+**47:15** And these are the bounds of the land that is on the north side: from the great sea, which goes down and parts at the entrance of Eghghaday
+**47:16** and of Hamath, and of Berovt', of Sabarsima; between the bounds of Damascus and between the bounds of Hamath, the dwellings of Awnan, which are in the bounds of the Awranites.
+**47:17** These are the bounds: from the sea, from the resting-place of Awnan, the bounds of Damascus; and on the north side towards the north, and the bound of Hamath, the bound of the north;
+**47:18** facing the east, between the Awranites and between Damascus, between the Gileadites and between the land of Israel, the Jordan parts by the sea side of the east, by the palm-grove. This is towards the east,
+**47:19** and towards the south. And beside the south, from Teman and from the palm-grove as far as the water of Maribovt'kades, which stretches to the great sea. This is the southern portion, and beside the south.
+**47:20** And this same is the portion of the great sea, which marks the bound as far as over against the entrance of Hamath, as far as its coming in; these are they, towards the sea side of Hamath.
 **47:21** And you shall divide that land to them, and to the families of Israel;
 **47:22** you shall cast it into lots for yourselves, and for the incomers and the sojourners who are in your midst, who have begotten sons in your midst; and they shall be to you as the native-born in the midst of the sons of Israel; they shall be with you; they shall eat by inheritance in the midst of the families of Israel.
 **47:23** And they shall be in a family of sojourners in the midst of the sojourners who are among you; there you shall give them an inheritance, says the Lord God.
@@ -40,10 +40,10 @@
 - **47:13** The letter X (40) in the margin marks a chapter of the old list. Some copies: "which *you* shall give" [13084]. The Greek 23 and 62 add "Joseph, a double portion", the Syriac also names Joseph; not here.
 - **47:14** Oskan: "that shall fall to you by lot" [13085].
 - **47:15** Some copies have the verb in another form; Oskan: "the entrance of *Eldada*" [13086]. The page has two dotted letters, to show that the double *ł* is so written. Rahlfs has *Seddada*.
-- **47:16** Some copies: "of Emat', Berovt'"; "of the *Awranite*" [13087]. *Sabarsima*: compare *Sabareim* in the Greek 49, 90 and 306.
-- **47:17** Many copies: "from the sea to the resting-place of Awnan … and *by* the north side … and the *bounds* of Emat', the *bounds* of the north" [13088]. "Towards the north, and the bound of Emat', the bound of the north; facing the east": in XII and 88 under Origen's asterisk, and in most others; not in Rahlfs; the Hebrew and the Syriac have most of it.
+- **47:16** Some copies: "of Hamath, Berovt'"; "of the *Awranite*" [13087]. *Sabarsima*: compare *Sabareim* in the Greek 49, 90 and 306.
+- **47:17** Many copies: "from the sea to the resting-place of Awnan … and *by* the north side … and the *bounds* of Hamath, the *bounds* of the north" [13088]. "Towards the north, and the bound of Hamath, the bound of the north; facing the east": in XII and 88 under Origen's asterisk, and in most others; not in Rahlfs; the Hebrew and the Syriac have most of it.
 - **47:18** Some copies: "of the *Awranite* … of the *Gaładite* … the Jordan *parted*"; the base manuscript runs "palm-grove" and "this" together [13089].
-- **47:19** Some copies: "and by the south from Tʻemna … the water of Mariovb Kadēs" [13090].
+- **47:19** Some copies: "and by the south from Tʻemna … the water of Mariovb Kadesh" [13090].
 - **47:20** Some copies: "and *that* portion … that is, towards" [13091].
 - **47:22** Some copies have a shorter form of "native-born" [13092]. "*They shall be with you*; they shall eat": both are here; "they shall be" is the Greek 22, 23, 48, 51, 62, 88, 147 and 231, and "they shall eat" is Rahlfs.
 - **Greek apparatus:** Holmes–Parsons 4, PDF 433–435.

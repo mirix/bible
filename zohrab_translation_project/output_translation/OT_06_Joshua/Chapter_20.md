@@ -2,7 +2,7 @@
 
 ## Translation
 
-**20:1** The Lord spoke with Joshua and says, Speak with the sons of Israel, and you shall say,
+**20:1** The Lord spoke with Joshua and says: Speak with the sons of Israel, and you shall say:
 
 **20:2** Give the cities of refuge, about which I spoke with you by the hand of Moses,
 
@@ -14,9 +14,9 @@
 
 **20:6** And he shall dwell in that city until he stands before the people in court, until the high priest dies who is in those days; and then the killer shall return, and come to his place, and to his house, and to the city from which he fled.
 
-**20:7** And they set apart Kades in Galilee, in the mountain of Nephthalim; and Sichem in the mountain of Ephrem; and the city Arbok, that is Chebron, in the mountain of Judah.
+**20:7** And they set apart Kedesh in Galilee, in the mountain of Naphtali; and Sichem in the mountain of Ephraim; and the city Arbok, that is Hebron, in the mountain of Judah.
 
-**20:8** And beyond the Jordan, on the east of Jericho, they also gave Bosor in the wilderness, in the plain, from the tribe of Reuben; and Ramoth in Galaad, from the tribe of Gad; and Golan in the land of Basan, from the tribe of Manasseh.
+**20:8** And beyond the Jordan, on the east of Jericho, they also gave Bosor in the wilderness, in the plain, from the tribe of Reuben; and Ramoth in Gilead, from the tribe of Gad; and Golan in the land of Basan, from the tribe of Manasseh.
 
 **20:9** These are the appointed cities for all the sons of Israel, and for the newcomer who is joined to them: for anyone to flee there who strikes a person against his will, so that he may not die by the hands of the near kinsman of the blood, until he stands before the people in court.
 

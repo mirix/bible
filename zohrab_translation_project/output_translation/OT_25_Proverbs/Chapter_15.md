@@ -48,7 +48,7 @@
 
 **15:23** and the foolish one does not obey it, and shall not say anything fitting and good for the community.
 
-**15:24** The ways of life are in the counsels of the wise, that turning away from hell he may be delivered.
+**15:24** The ways of life are in the counsels of the wise, that turning away from Hades he may be delivered.
 
 **15:25** The Lord overthrows the houses of insulters; and he makes firm the borders of orphans and widows.
 

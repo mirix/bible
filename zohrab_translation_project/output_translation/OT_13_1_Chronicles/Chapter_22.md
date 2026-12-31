@@ -2,7 +2,7 @@
 
 ## Translation
 
-**22:1** And David says, This is the house of the Lord God; and this is the altar of the whole burnt offerings of Israel.
+**22:1** And David says: This is the house of the Lord God; and this is the altar of the whole burnt offerings of Israel.
 
 **22:2** And David said to gather all the strangers in the land of Israel; and he set stonecutters to cut hewn stones, and to build the house of God.
 
@@ -10,17 +10,17 @@
 
 **22:4** and cedar trees, of which there was no number; for the Sidonians and the Tyrians were bringing cedar trees in abundance to David.
 
-**22:5** And David says, Solomon my son is a small child; and the house that he builds for the Lord is great, and high in name, and for the glory of all the earth. I will prepare the materials for him. And David prepared in abundance before his end.
+**22:5** And David says: Solomon my son is a small child; and the house that he builds for the Lord is great, and high in name, and for the glory of all the earth. I will prepare the materials for him. And David prepared in abundance before his end.
 
 **22:6** And he called Solomon his son, and commanded him to build the house for the name of the Lord God of Israel.
 
-**22:7** And David says to Solomon, My child, it was in my mind to build a house for the name of the Lord God;
+**22:7** And David says to Solomon: My child, it was in my mind to build a house for the name of the Lord God;
 
-**22:8** and the word of the Lord came to me and says, You have shed much blood, and you have made very great wars. You shall not build a house for my name, for you have shed much blood upon the earth before me.
+**22:8** and the word of the Lord came to me and says: You have shed much blood, and you have made very great wars. You shall not build a house for my name, for you have shed much blood upon the earth before me.
 
 **22:9** Behold, a son shall be born to you, and he shall be a man of rest; and I will give him rest from all his enemies round about; for Solomon is his name; and peace and quiet I will give over Israel in his days.
 
-**22:10** He shall build a house for my name; he shall be a son to me, and I will be a father to him; and I will set up the throne of his kingdom in Jerusalem for ever.
+**22:10** He shall build a house for my name; he shall be a son to me, and I will be a father to him; and I will set up the throne of his kingdom in Israel for ever.
 
 **22:11** And now, my child, the Lord shall be with you, and shall prosper you; and you shall build the house of the Lord your God, as he spoke about you;
 
@@ -36,7 +36,7 @@
 
 **22:17** And David commanded all the commanders of Israel to help Solomon his son,
 
-**22:18** and says, Is not the Lord with you? And he has given you rest round about; for he gave into your hands the inhabitants of this land, and this land was made subject before the Lord, and before his people.
+**22:18** and says: Is not the Lord with you? And he has given you rest round about; for he gave into your hands the inhabitants of this land, and this land was made subject before the Lord, and before his people.
 
 **22:19** And now, give your hearts and your souls to seek the Lord our God. Rise, and build the holy place of the Lord our God, to bring in the ark of the covenant of the Lord, and the vessels of the holy things of God, into the house that you are building for the name of the Lord.
 
@@ -49,7 +49,7 @@
 - **22:5** "**Materials**": added in Armenian; the Syriac too says "everything that is needed for it", in other words.
 - **22:6** "For the **name** of the Lord": with A, N and others; not in Vaticanus and Rahlfs.
 - **22:9** "**Solomon** is his name; and **peace**": the play on *Shelomoh* and *shalom* is lost in Greek and in Armenian.
-- **22:10** "In **Jerusalem**": only the Armenian text; others "in **Israel**" [4368], with the Greek.
+- **22:10** "In **Jerusalem**": only the Armenian text; others "in **Israel**" [4368], with the Greek. The other copies are followed in the text; the base manuscript has "in Jerusalem".
 - **22:12** "**Understanding and wisdom**": some copies turn the order round [4369], as in the Greek.
 - **22:13** "**You** shall prosper": with A, N and most Greek manuscripts; Vaticanus "he will prosper".
 - **22:14–15** "Of which there is no **number**": with the Lucianic manuscripts and others; Rahlfs "no weight". "You shall add to this" closes 22:14 in the Greek and opens 22:15 in the Armenian.

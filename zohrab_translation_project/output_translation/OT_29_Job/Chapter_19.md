@@ -30,7 +30,7 @@
 
 **19:14** My friends have become without mercy; those near me despised me, and those who know me have forgotten my name.
 
-**19:15** ※ The neighbours of my house and my maidservants counted me a stranger; I seemed an alien before them.
+**19:15** ※ The neighbours of my house and my maidservantservants counted me a stranger; I seemed an alien before them.
 
 **19:16** I called my servant, and he did not hear; my mouth entreated,
 
@@ -56,7 +56,7 @@
 
 **19:27** of which I am aware within myself, which my eye has seen, and no other; all is brought to an end in my bosom.
 
-**19:28** ※ But if you say, "What shall we speak before him, and what root of the matter shall we find in him?"
+**19:28** ※ But if you say: What shall we speak before him, and what root of the matter shall we find in him?
 
 **19:29** ※ Fear, you too, the things that are covered. For wrath shall come upon the lawless, and then they shall know where their substance is.
 

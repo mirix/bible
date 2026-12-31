@@ -18,7 +18,7 @@
 
 **7:7** Your stature was like the palm tree, and your breasts like clusters.
 
-**7:8** You said: "I will go up into the palm tree, I will take hold of its heights." And your breasts shall be like the clusters of the vine; and the smell of your nostrils like the apple;
+**7:8** You said: I will go up into the palm tree, I will take hold of its heights. And your breasts shall be like the clusters of the vine; and the smell of your nostrils like the apple;
 
 **7:9** and your throat like fine wine, going after my brother's son in uprightness, sufficing for my lips and teeth.
 

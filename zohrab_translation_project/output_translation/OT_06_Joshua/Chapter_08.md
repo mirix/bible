@@ -2,17 +2,17 @@
 
 ## Translation
 
-**8:1** And the Lord says to Joshua, Do not fear, and do not be dismayed. Take with you all the men of war, and arise, go up to Gai. Behold, I give into your hands the king of Gai, and his people, and his city, and his land;
+**8:1** And the Lord says to Joshua: Do not fear, and do not be dismayed. Take with you all the men of war, and arise, go up to Gai. Behold, I give into your hands the king of Gai, and his people, and his city, and his land;
 
 **8:2** and you shall do to Gai and to its king as you did to Jericho and to its king; and its plunder and its cattle you shall carry off as plunder; and set for yourself men in ambush against the city, behind it.
 
 **8:3** And Joshua arose, and all the people of war, to go up to Gai; and Joshua chose thirty thousand men, mighty in power, and sent them by night.
 
-**8:4** And he commanded them and says, See that you lie in ambush behind the city, and do not be very far from the city; and stand ready, all of you;
+**8:4** And he commanded them and says: See that you lie in ambush behind the city, and do not be very far from the city; and stand ready, all of you;
 
 **8:5** and I and all the people who are with me will draw near to the city; and it shall be, when the inhabitants of Gai come out against us as at first, we will flee from their face;
 
-**8:6** and when they come out after us, we will draw them away from the city; and they will say, They have fled from our face, as at first.
+**8:6** and when they come out after us, we will draw them away from the city; and they will say: They have fled from our face, as at first.
 
 **8:7** And when we flee from their face, you shall rise from the ambush, and enter the city, and strike the city; and the Lord God of Israel will give them into our hands.
 
@@ -36,7 +36,7 @@
 
 **8:17** And none was left in Gai and in Bethel who did not hasten after Israel; and they left the city open, and rushed after Israel.
 
-**8:18** And the Lord says to Joshua, Stretch out your hand with the javelin that is in your hand over the city, for into your hands I have delivered it; and the men in ambush shall come out quickly from their place. And Joshua stretched out the javelin and his hand over the city;
+**8:18** And the Lord says to Joshua: Stretch out your hand with the javelin that is in your hand over the city, for into your hands I have delivered it; and the men in ambush shall come out quickly from their place. And Joshua stretched out the javelin and his hand over the city;
 
 **8:19** and the men in ambush arose quickly from their place, and came out when he stretched out his hand, and entered the city, and took it; and making haste they burned the city with fire.
 
@@ -62,7 +62,7 @@
 
 **8:30** Then Joshua built an altar to the Lord God of Israel on Mount Gebal,
 
-**8:31** as Moses the servant of the Lord commanded the sons of Israel, as it is written in the Law of Moses: an altar of whole stones, to which iron has not come near. And there he offered up a burnt offering to the Lord, and a sacrifice of salvation.
+**8:31** as Moses the servant of the Lord commanded the sons of Israel, as it is written in the Law of Moses: an altar of whole stones, to which iron has not come near. And there he offered up a whole burnt offering to the Lord, and a sacrifice of salvation.
 
 **8:32** And Joshua wrote upon the stones the second law, the Law of Moses, which he wrote before the sons of Israel.
 
