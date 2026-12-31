@@ -13,3 +13,6 @@ raw_sources/
 # *.sqlite
 # *.sqlite.zip
 *.sqlite
+
+# Working files of the book (tools/book/build.py)
+zohrab_translation_project/book/work/
