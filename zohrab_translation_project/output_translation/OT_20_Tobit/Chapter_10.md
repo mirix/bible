@@ -2,7 +2,7 @@
 
 ## Translation
 
-**10:1** And Tubit his father was reckoning all the days in his heart. When the days of the appointed time were completed, and they had not come,
+**10:1** And Tobit his father was reckoning all the days in his heart. When the days of the appointed time were completed, and they had not come,
 
 **10:2** [10:2–3] he also says: Is it that Gabayel has died, and no one gave him the silver? And he does not wish to come, for shame. And he was very sorrowful.
 
@@ -12,21 +12,21 @@
 
 **10:5** and says: I have no care, my child, nor anything; but why did I ever let you go, light of my eyes?
 
-**10:6** And Tubit says to her: Be silent, and do not be anxious; he is well.
+**10:6** And Tobit says to her: Be silent, and do not be anxious; he is well.
 
-**10:7** And she says to him: You be silent, and do not deceive me, for my little child is lost. And she went out daily and came to the road by which they had gone. By day she ate no bread, and by night she did not cease from mourning for Tubia her son, until the fourteen days of the wedding were completed, which Hraguel had sworn that they should spend there.
+**10:7** And she says to him: You be silent, and do not deceive me, for my little child is lost. And she went out daily and came to the road by which they had gone. By day she ate no bread, and by night she did not cease from mourning for Tobias her son, until the fourteen days of the wedding were completed, which Raguel had sworn that they should spend there.
 
-**10:8** And Tubia says to Hraguel: Release me, for my father and my mother no longer look to see me, for their cares.
+**10:8** And Tobias says to Raguel: Release me, for my father and my mother no longer look to see me, for their cares.
 
 **10:9** [10:9a] And his father-in-law says to him: Stay, remain here with me, and I will send boys to your father, and they will tell him about you.
 
-**10:10** [10:9b–10] And Tubia says: It is not so; but release me to my father. And Hraguel rose and gave him Sarra his wife, and half of his goods, and manservant and maidservant and cattle and silver;
+**10:10** [10:9b–10] And Tobias says: It is not so; but release me to my father. And Raguel rose and gave him Sarah his wife, and half of his goods, and manservant and maidservant and cattle and silver;
 
 **10:11** and he blessed them, and released them and says: The Lord God of heaven will make it prosper for you, my child, before I am dead.
 
 **10:12** And he says to his daughter: Honour, my child, both your mother-in-law and your father-in-law, for now they are your father and mother; and keep away from words of hatred. And he kissed her.
 
-**10:13** And Hednas says to Tubia: Beloved brother, may the Lord bring you in health to your house, and grant me to see offspring from Sarra my daughter, that I may rejoice before the Lord. And now, I give her into your charge, and let her be in your charge; do not grieve her after this.
+**10:13** And Hednas says to Tobias: Beloved brother, may the Lord bring you in health to your house, and grant me to see offspring from Sarah my daughter, that I may rejoice before the Lord. And now, I give her into your charge, and let her be in your charge; do not grieve her after this.
 
 ## Textual & Philological Apparatus
 

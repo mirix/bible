@@ -4,7 +4,7 @@
 
 *The bridegroom says:*
 
-**4:1** See, you stand there beautiful, my near one; see, you stand there beautiful. Your eyes are doves, besides your silence. Your locks are like flocks of goats that appeared from Gilead.
+**4:1** Behold, you stand there beautiful, my near one; behold, you stand there beautiful. Your eyes are doves, besides your silence. Your locks are like flocks of goats that appeared from Gilead.
 
 **4:2** Your teeth are like flocks of the shorn that come up from the washing; all of them are twins, and there is none childless among them.
 
@@ -38,7 +38,7 @@
 
 ## Textual & Philological Apparatus
 
-- **4:1** [8674] Some: "see, you are beautiful, my near one, see, you are beautiful ... like herds of goats". "Besides your silence" is the Greek *ektos tēs siōpēseōs sou*, a rendering of the Hebrew word for "veil"; the Syriac has the same.
+- **4:1** [8674] Some: "behold, you are beautiful, my near one, behold, you are beautiful ... like herds of goats". "Besides your silence" is the Greek *ektos tēs siōpēseōs sou*, a rendering of the Hebrew word for "veil"; the Syriac has the same.
 - **4:3** [8675] Some: "like a red cord are your lips ... like the rind of a pomegranate your cheeks, *without* your silence".
 - **4:4** [8676] Some: "are hung on it, and all the *spears* of the mighty". Thalpioth: the Hebrew word is left untranslated in the Greek.
 - **4:5** [8677] Some: "fawns of a gazelle which pasture among the lilies".

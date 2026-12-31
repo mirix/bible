@@ -2,7 +2,7 @@
 
 ## Translation
 
-**25:1** And the Lord spoke with Moses, and says,
+**25:1** And the Lord spoke with Moses, and says:
 
 **25:2** You shall say to the sons of Israel, and take for me an offering from those to whom it seems pleasing in their hearts; and you shall take my offerings.
 
@@ -36,15 +36,15 @@
 
 **25:17** And you shall make the propitiation, an incense-holder of pure gold; of two cubits and a half its length, and of a cubit and a half its breadth.
 
-**25:18** And you shall make two golden cherubs, turned work; and you shall put them on both sides of the propitiation.
+**25:18** And you shall make two golden cherubim, turned work; and you shall put them on both sides of the propitiation.
 
-**25:19** And the cherubs shall be, one on the one side, and one on the other side of the propitiation. And you shall make two cherubs on both its sides.
+**25:19** And the cherubim shall be, one on the one side, and one on the other side of the propitiation. And you shall make two cherubim on both its sides.
 
-**25:20** And the cherubs shall be with their wings spread out from above; and they shall give shade with their wings over the propitiation; and their faces toward one another, for toward the propitiation shall the faces of the cherubs look. And you shall put the propitiation on the ark, on the upper side.
+**25:20** And the cherubim shall be with their wings spread out from above; and they shall give shade with their wings over the propitiation; and their faces toward one another, for toward the propitiation shall the faces of the cherubim look. And you shall put the propitiation on the ark, on the upper side.
 
 **25:21** And you shall put into the ark the testimonies that I shall give you.
 
-**25:22** And I will be made known to you from there; and I will speak with you from above the propitiation, from between the two cherubs that are on the ark of testimony, according to everything that I commanded you for the sons of Israel.
+**25:22** And I will be made known to you from there; and I will speak with you from above the propitiation, from between the two cherubim that are on the ark of testimony, according to everything that I commanded you for the sons of Israel.
 
 **25:23** And you shall make a table of wood that does not rot; of two cubits its length, and of a cubit its breadth, and of a cubit and a half its height.
 

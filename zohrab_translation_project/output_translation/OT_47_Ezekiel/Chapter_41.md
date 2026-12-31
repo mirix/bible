@@ -19,14 +19,14 @@
 **41:15** And he measured the length of the division over against the recesses at the back of the house; and the recesses here and there, a hundred cubits in length. And the outer temple, and the corners, and the arches,
 **41:16** and the ceilings, and the latticed windows, were openings of light round about the three, for looking through; and the house, and the ceilings that were round about it, all together round about in a circle, were boarded over from the floors to the windows; and the windows opened threefold for looking through;
 **41:17** as from the inner side, so to the outer. And upon the whole house round about in a circle, and upon the whole house round about, inside and outside,
-**41:18** were carved k'erovb, and palm trees; and one palm tree in the midst of the k'erovbēs, and two k'erovbēs over against one another. Of one k'erovbē
+**41:18** were carved cherubim, and palm trees; and one palm tree in the midst of the cherubim, and two cherubim over against one another. Of one cherub
 **41:19** the face of a man on the one side of the palm tree, and the face of a lion on the other side of the palm tree; and so the whole temple was carved round about;
-**41:20** from the floors to the ceilings k'erovbēs and palm trees were carved; and the holy place and the temple were soaring
+**41:20** from the floors to the ceilings cherubim and palm trees were carved; and the holy place and the temple were soaring
 **41:21** and open, foursquare. And over against the holy places was a sight
 **41:22** like the likeness of a wooden table, three cubits in height, and two cubits in length, and two cubits in breadth; and there were horns on it; and its floors and walls were wooden. And he says to me: This is the table of the face of the Lord.
 **41:23** And there were two entrances of the temple, and two entrances of the holy places, round about the entrances of both;
 **41:24** two entrances of the one, and two entrances of the other gate;
-**41:25** and carvings upon them; and upon the entrances of the temple k'erovbēs and palm trees, carved according to the carving of the holy places; and fine woodwork facing the arch from the outer side,
+**41:25** and carvings upon them; and upon the entrances of the temple cherubim and palm trees, carved according to the carving of the holy places; and fine woodwork facing the arch from the outer side,
 **41:26** and hidden windows. And he measured on this side and on that side the ceilings of the arch, and the sides of the house joined to one another.
 
 ## Textual & Philological Apparatus
@@ -45,7 +45,7 @@
 - **41:15** Some copies: "and the *recess*" [12974].
 - **41:16** Some copies: "and the *floors* that were round about it" [12975].
 - **41:17** Oskan has small differences of form [12976]. "Upon the whole *house*": the Greek III, XII, 26, 42, 49, 68, 87, 90, 228 and 238; Rahlfs has "wall".
-- **41:18** Some copies have another plural of "k'erovbē"; Oskan: "of one k'erobin" [12977]. "And *one palm tree*": the Greek 26, 49, 62, 68, 87, 90, 91, 106 and others; also the Hebrew and the Syriac. "Two *k'erovbēs*": the Greek and the Syriac have "two faces to the cherub".
+- **41:18** Some copies have another plural of "cherub"; Oskan: "of one k'erobin" [12977]. "And *one palm tree*": the Greek 26, 49, 62, 68, 87, 90, 91, 106 and others; also the Hebrew and the Syriac. "Two *cherubim*": the Greek and the Syriac have "two faces to the cherub".
 - **41:19** The Syriac has only the face of a man; the lion is in the Greek and the Hebrew.
 - **41:20** Some copies have a small difference of form [12978]. "Soaring and open": two words of the Armenian (*tʻṙucʻeal* and *bacʻeal*) for one of the Greek ("unfolding").
 - **41:21** Oskan: "and the *entrance* opened foursquare" [12979].

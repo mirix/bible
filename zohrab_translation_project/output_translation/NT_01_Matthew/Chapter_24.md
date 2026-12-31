@@ -3,19 +3,19 @@
 ## Translation
 
 **24:1** And Jesus went out of the temple, and was going; and his disciples came near, to show him the buildings of the temple.
-**24:2** And he answered, and says to them: Do you see all that? Amen, amen, I say to you, there shall not be left there a stone upon a stone that shall not be broken down.
+**24:2** And he answered, and says to them: Do you see all that? Amen, I say to you, there shall not be left there a stone upon a stone that shall not be broken down.
 **24:3** And while he sat on the Mount of Olives, the disciples came near to him apart, and say: Tell us, when shall that be, and what is the sign of your coming, and of the end of the world?
 **24:4** Jesus answered, and says to them: Beware, lest anyone deceive you;
 **24:5** for many shall come in my name, and shall say, I am the Christ; and they shall lead many astray.
-**24:6** You are to hear of wars, and rumours of wars; beware, do not be troubled; for [all] that must come to pass, but it is not yet the end.
-**24:7** Nation shall rise against nation, and kingdom against kingdom; and there shall be famines [and plagues] and earthquakes in divers places.
+**24:6** You are to hear of wars, and rumours of wars; beware, do not be troubled; for all that must come to pass, but it is not yet the end.
+**24:7** Nation shall rise against nation, and kingdom against kingdom; and there shall be famines and plagues and earthquakes in divers places.
 **24:8** But all that is the beginning of pangs.
 **24:9** Then they shall deliver you into tribulation, and kill you; and you shall be hated by all nations for my name.
 **24:10** And then many shall stumble, and shall deliver up one another, and hate one another.
 **24:11** And many false prophets shall arise, and shall lead many astray.
 **24:12** And because lawlessness is multiplied, the love of many shall dry up.
 **24:13** But he who endures to the end, he shall live.
-**24:14** And this gospel of the kingdom shall be proclaimed throughout all the inhabited world, for a witness to all the heathen; and then shall the end come.
+**24:14** And this good news of the kingdom shall be proclaimed throughout all the inhabited world, for a witness to all the heathen; and then shall the end come.
 **24:15** Now when you see the abomination of desolation, which was spoken of by Daniel the prophet, standing in the holy place (he who reads, let him take it to mind),
 **24:16** then those who are in Judea, let them flee to the mountains;
 **24:17** and he who is on the roof, let him not come down to take anything from his house;
@@ -24,10 +24,10 @@
 **24:20** Pray that your flight may not be in winter, nor on a sabbath.
 **24:21** For then there shall be great tribulation, such as has not been from the beginning of the creation of the world until now, nor shall be again.
 **24:22** And if those days had not been shortened, no flesh would live; but for the sake of the chosen, those days shall be shortened.
-**24:23** Then if anyone says to you, Behold, here is the Christ, or there, do not believe.
+**24:23** Then if anyone says to you: Behold, here is the Christ, or there, do not believe.
 **24:24** For false christs and false prophets shall arise, and shall give great signs and wonders, so as to lead astray, if it were in any way possible, even the chosen.
 **24:25** Behold, I have told you beforehand.
-**24:26** So if they say to you, Behold, he is in the desert, do not go out; and if, Behold, he is in the storerooms, do not believe.
+**24:26** So if they say to you: Behold, he is in the desert, do not go out; and if: Behold, he is in the storerooms, do not believe.
 **24:27** For as the lightning, which comes out from the east, and appears as far as the west, so shall be the coming of the Son of Man.
 **24:28** For where the carcass is, there the eagles shall gather.
 **24:29** At once, after the tribulation of those days, the sun shall be darkened, and the moon shall not give its light, and the stars shall fall from heaven, and the powers of heaven shall be shaken.
@@ -49,14 +49,14 @@
 **24:45** Now who is the faithful servant, and wise, whom his lord has set over his servants, to give them food in season?
 **24:46** Blessed is that servant whom his lord, when he comes, finds doing so.
 **24:47** Amen, I say to you, that he shall set him over all his goods.
-**24:48** But if the evil servant says in his heart, My lord delays to come,
+**24:48** But if the evil servant says in his heart: My lord delays to come,
 **24:49** and begins to strike his fellow servants, and eats and drinks with drunkards,
 **24:50** the lord of that servant shall come on a day that he does not look for, and at an hour that he does not know,
 **24:51** and shall cut him in two, and set his portion with the hypocrites; there shall be weeping and gnashing of teeth.
 
 ## Textual & Philological Apparatus
 - **24:1** Some copies have a small difference of form [439].
-- **24:2** "*Do you see all that?*": S ("See ye all these stones?"); the Greek and the Peshitta have "do you *not* see". Some copies have a small difference of form; many have "Amen" only once [440], with the Greek and the Syriac.
+- **24:2** "*Do you see all that?*": S ("See ye all these stones?"); the Greek and the Peshitta have "do you *not* see". Some copies have a small difference of form; many have "Amen" only once [440], with the Greek and the Syriac. Many copies are followed; the base manuscript has "Amen" twice.
 - **24:3** Chapter 57 of the old list.
 - **24:4** Some copies have a small difference of form [441].
 - **24:5** Many copies have small differences of form [442].

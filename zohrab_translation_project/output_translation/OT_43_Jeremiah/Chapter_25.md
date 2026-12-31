@@ -2,7 +2,7 @@
 
 ## Translation
 
-**25:1** The word that came to Jeremiah about the people of Judah, in the fourth year of Yovakim, son of Josiah, king of Judah; that was the first year of Nabuk'odonosor king of the Babylonians:
+**25:1** The word that came to Jeremiah about the people of Judah, in the fourth year of Jehoiakim, son of Josiah, king of Judah; that was the first year of Nebuchadnezzar king of the Babylonians:
 **25:2** the word that Jeremiah the prophet spoke to all the people of Judah, and to the inhabitants of Jerusalem, saying:
 **25:3** From the thirteenth year of Josiah, son of Amon, king of Judah, until this day, these twenty-three years, since the word of the Lord came to me, I spoke with you, rising early in the mornings, and saying; and you did not hear.
 **25:4** And I sent to you my servants the prophets, sending them in the mornings; and you did not hear, and did not listen with your ears to hear.
@@ -10,7 +10,7 @@
 **25:6** And do not go after foreign gods, to serve them and to worship them; and do not provoke me to anger by the works of your hands, to torment yourselves.
 **25:7** And you did not hear me, says the Lord, so that you provoked me to anger by the works of your hands, to torment yourselves.
 **25:8** Because of this thus says the Lord of powers: Since you did not believe my words,
-**25:9** behold, I send, and I will take all the nations of the north, says the Lord, and Nabuk'odonosor king of the Babylonians, my servant; and I will bring them upon this land, and upon its inhabitants, and upon all the nations that are round about it; and I will lay them waste, and give them to ruin, and to hissing, and to everlasting reproach.
+**25:9** behold, I send, and I will take all the nations of the north, says the Lord, and Nebuchadnezzar king of the Babylonians, my servant; and I will bring them upon this land, and upon its inhabitants, and upon all the nations that are round about it; and I will lay them waste, and give them to ruin, and to hissing, and to everlasting reproach.
 **25:10** And I will destroy from them the voice of gladness and the voice of joy, and the voice of the bridegroom and the voice of the bride, the voice of the mill and the light of the lamp.
 **25:11** And all that land shall be for a waste and a ruin; and they shall serve those nations, and the king of the Babylonians, seventy years.
 **25:12** And when the seventy years are completed, I will seek vengeance from the king of the Babylonians, and from that nation, says the Lord, according to their lawless acts, and from the land of the Chaldeans; and I will set them for an everlasting ruin.
@@ -22,9 +22,9 @@
 **25:18** to Jerusalem, and the cities of Judah, and its kings, and its commanders, to make them a ruin, and a desert, and a hissing, and a curse, as on this day;
 **25:19** and to Pharaoh king of the Egyptians, and his servants, and his great men, and all his nation,
 **25:20** and all the mixed throng of his forces, and all the kings of the island, and all the kings of the land of the foreigners: of Askalon, and Gaza, and Akkaron, and the remnants of Azotus;
-**25:21** and of Edom, and the Moabites, and the sons of Amon;
+**25:21** and of Edom, and the Moabites, and the sons of Ammon;
 **25:22** and all the kings of Tyre, and all the kings of the Sidonians, and the kings of the island that is on the other side of the sea;
-**25:23** and of Dedan, and T'eman, and Bovk, and all who are cropped about the face;
+**25:23** and of Dedan, and Teman, and Bovk, and all who are cropped about the face;
 **25:24** and all the kings of the Arabians, and all the kings of the mixed peoples who lodge in the desert;
 **25:25** and all the kings of Zambri, and all the kings of Elam, and all the kings of the Persians;
 **25:26** and all the kings of the north, of the east, the near and the far, each to his brother, and all the kings of the earth that are upon the face of the earth; and king Sisak shall drink after them all.
@@ -32,7 +32,7 @@
 **25:28** And it shall be, when they are not willing to receive the cup from your hand to drink, you shall say to them: Thus says the Lord of powers: With drinking you shall drink.
 **25:29** For behold, from the city in which my name is called, in it I will make a beginning of tormenting; and shall you be cleansed with cleansing? You shall not be cleansed; for I called a sword upon all who dwell on the earth, says the Lord of powers.
 **25:30** And you shall prophesy over them all these oracles, and say to them: The Lord from the heights, from his holy place, shall give command; he shall give his voice, the word of command from his place; and they, like grape-gatherers, shall give answer upon all the inhabitants of the earth,
-**25:31** that destruction came from a side of the earth; for the Lord has a judgement among the nations, and he himself shall judge all flesh; and the impious were given to the sword, says the Lord.
+**25:31** that destruction came from a side of the earth; for the Lord has a judgment among the nations, and he himself shall judge all flesh; and the impious were given to the sword, says the Lord.
 **25:32** Thus says the Lord of powers: Behold, evils are coming from nation upon nation, and a great whirlwind shall go out from the ends of the earth.
 **25:33** And there shall be men wounded by the Lord on the day of the Lord, from one side to the other side of the earth; they shall not be mourned, and shall not be gathered; upon the face of the plain they shall be thrown like dung.
 **25:34** Cry ill tidings, shepherds, and shout, and mourn, rams of the flock; for your days are completed for slaughter, and for your scattering; you shall fall like choice rams.
@@ -44,14 +44,14 @@
 ## Textual & Philological Apparatus
 - **Division:** the letters 29 and 30 stand beside verses 1 and 32.
 - **Numbering and order:** from here on Zohrab follows the order of the Hebrew and the Syriac. In the Greek the oracles about the nations stand in the middle of this chapter: Rahlfs 25:14–20 is the oracle about Elam (Zohrab 49:34–39), and Zohrab 25:15–38 is Rahlfs 32:15–38. The Greek numbers stay different to the end of chapter 51. The Lucianic copies and MS 88 have the Greek order.
-- **25:1** "*That was the first year of Nabuk'odonosor king of the Babylonians*": from the Hebrew, with the Lucianic copies (asterisk in copies of the "Alexandrian" type), and the Syriac. [11326] Oskan: a small difference of form.
+- **25:1** "*That was the first year of Nebuchadnezzar king of the Babylonians*": from the Hebrew, with the Lucianic copies (asterisk in copies of the "Alexandrian" type), and the Syriac. [11326] Oskan: a small difference of form.
 - **25:2** "The word that *Jeremiah the prophet* spoke": from the Hebrew, with the Lucianic copies (asterisk in MS 88), and the Syriac. [11327] Some: "the word*s*".
 - **25:3** "*Amon*": with the Lucianic copies, the Hebrew and the Syriac; Rahlfs "Amos". "*Since the word of the Lord came to me*", "*and you did not hear*": from the Hebrew, with the Lucianic copies (asterisk in MS 88), and the Syriac.
 - **25:4** "*To hear*": from the Hebrew, with the Lucianic copies (asterisk in MS 88), and the Syriac. [11328] Many: a small difference of form.
 - **25:5** [11329] Some: "that I gave to your fathers".
 - **25:7** "*Says the Lord, so that you provoked me … to torment yourselves*": from the Hebrew, with the Lucianic copies (asterisk in MS 88 and in the Marchalianus), and the Syriac; not in Rahlfs.
 - **25:8** "*Of powers*": from the Hebrew, with the Lucianic copies (asterisk in MS 88), and the Syriac.
-- **25:9** "*All* the nations of the north, *says the Lord, and Nabuk'odonosor king of the Babylonians, my servant*": from the Hebrew, with the Lucianic copies (asterisk in MSS 48, 88 and 96), and the Syriac; Rahlfs only "a family from the north". [11330] Many: a small difference of form.
+- **25:9** "*All* the nations of the north, *says the Lord, and Nebuchadnezzar king of the Babylonians, my servant*": from the Hebrew, with the Lucianic copies (asterisk in MSS 48, 88 and 96), and the Syriac; Rahlfs only "a family from the north". [11330] Many: a small difference of form.
 - **25:10** "*The voice of the mill*": from the Hebrew, with the Lucianic copies, and the Syriac; Rahlfs "the scent of ointment".
 - **25:11** "*A waste*", "*and the king of the Babylonians*": from the Hebrew, with the Lucianic copies (asterisk in MS 88 and the margin of the Marchalianus), and the Syriac. [11331] Many: without "that".
 - **25:12** "*From the king of the Babylonians*", "*according to their lawless acts, and from the land of the Chaldeans*": from the Hebrew, with the Lucianic copies (asterisk in MS 88), and the Syriac. [11332] Some: small differences of form.

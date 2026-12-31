@@ -2,21 +2,21 @@
 
 ## Translation
 
-**36:1** And Beseliel, and Eliab, and every man wise in mind, to whom wisdom and knowledge were given by the Lord, to be skilled, to work every work of the service of the holy place, did according to everything as the Lord ordered.
+**36:1** And Bezalel, and Eliab, and every man wise in mind, to whom wisdom and knowledge were given by the Lord, to be skilled, to work every work of the service of the holy place, did according to everything as the Lord ordered.
 
-**36:2** And Moses called Beseliel and Eliab, and all who had wisdom in the heart, into whose hearts God had given understanding, and all who with a willing mind wished to draw near to the work and complete it.
+**36:2** And Moses called Bezalel and Eliab, and all who had wisdom in the heart, into whose hearts God had given understanding, and all who with a willing mind wished to draw near to the work and complete it.
 
 **36:3** And they took from Moses all the offerings that the sons of Israel had brought for every work of the service of the holy place, to do it. And they themselves were still receiving the offerings from the bringers, morning by morning.
 
 **36:4** And all the wise who were working the work of the holy place were coming, each in his own service, which they were working.
 
-**36:5** They spoke with Moses, and say, The people is bringing far more than enough for the needs of the service of the work that God ordered to do.
+**36:5** They spoke with Moses, and say: The people is bringing far more than enough for the needs of the service of the work that God ordered to do.
 
-**36:6** And Moses ordered a proclamation to be made in the camp, and to say, Man or woman, let them work no more for the offering of the holy place. And then the people was held back from bringing.
+**36:6** And Moses ordered a proclamation to be made in the camp, and to say: Man or woman, let them work no more for the offering of the holy place. And then the people was held back from bringing.
 
 **36:7** And what they had worked they were bringing for all the construction of the work, to work it; and they ceased.
 
-**36:8** And everyone wise in heart among the workers was working the work of the tent of ten curtains, of twisted linen, and of blue, and of purple, and of doubled scarlet; cherubs, woven work, they were working.
+**36:8** And everyone wise in heart among the workers was working the work of the tent of ten curtains, of twisted linen, and of blue, and of purple, and of doubled scarlet; cherubim, woven work, they were working.
 
 **36:9** The length of one curtain, of twenty and eight cubits; and the breadth of four cubits for one curtain; the measure was the same for all the curtains.
 
@@ -70,11 +70,11 @@
 
 **36:34** And he overlaid the two pillars with gold, and made their two rings of gold, into which the bars should go; and he overlaid the bars with gold.
 
-**36:35** And he made a veil of blue, and of purple, and of twisted scarlet, and of spun linen; woven work he worked it, with cherubs.
+**36:35** And he made a veil of blue, and of purple, and of twisted scarlet, and of spun linen; woven work he worked it, with cherubim.
 
 **36:36** And he put it on the four pillars of wood that does not rot, overlaid with gold; and their capitals of gold, and their four bases of silver.
 
-**36:37** And he made the veil of the door of the tent of testimony, of blue, and of purple, and of twisted scarlet, and of spun linen, woven work, with cherubs;
+**36:37** And he made the veil of the door of the tent of testimony, of blue, and of purple, and of twisted scarlet, and of spun linen, woven work, with cherubim;
 
 **36:38** and their five pillars, and their rings; and he overlaid their capitals with gold; and their bases of bronze, five.
 
@@ -83,9 +83,9 @@
 - **The order of chapters 36–39.** Rahlfs has here a much shorter and quite different account. In his chapter 36 the priests' garments come first (vv. 8–38), and the tent is told in a few verses of chapter 37. Zohrab's text follows the order and the length of the Hebrew, as the Syriac does. But the wording is not that of the Syriac: it repeats the Armenian of chapters 25–28, and keeps some readings found only in the Greek. It is a Greek text rebuilt after the Hebrew. The page has no asterisk in this chapter.
 - Vv. 8–34 have no parallel in Rahlfs beyond 37:1–2; vv. 35–38 = Rahlfs 37:3–6.
 - **36:23–25** South first, with the Syriac and the Hebrew. In 26:18 the Armenian had north first, with the LXX.
-- **36:37** "Woven work, **with cherubs**", with the LXX (37:5); the Syriac has "work of pictures". A Greek reading kept inside the Hebrew order.
+- **36:37** "Woven work, **with cherubim**", with the LXX (37:5); the Syriac has "work of pictures". A Greek reading kept inside the Hebrew order.
 - **36:5** "That **God** ordered"; the LXX and the Syriac have "the Lord".
 - **36:20, 34** "The **two** pillars" and "their **two** rings" are only in the Armenian.
-- **36:1** Zohrab [836]: Oskan, "Beseliel **made**", singular, as in the LXX.
+- **36:1** Zohrab [836]: Oskan, "Bezalel **made**", singular, as in the LXX.
 - **36:2** Zohrab [837]; **36:3** [838]; **36:10** [839]; **36:11** [840]; **36:19** [841]; **36:25** [842]; **36:31** [843]; **36:36** [844]; **36:38** [845]: differences of form.
 - **Scan:** printed p. 58 read against the digital text. No difference that affects the translation.

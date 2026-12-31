@@ -28,7 +28,7 @@
 
 **4:13** [4:16] More greatly by far than the daily custom, the king, full of exultation, was giving a command to dedicate banquets in the great hall for all the great ones; with a mind astray from the truth, with a lawless, defiled mouth, he was honouring, was praising the breathless, voiceless, soundless idols, and against the lawful holiness was speaking what was not worthy.
 
-**4:14** [4:17–18] And when the hour of the appointment had passed, the scribes of the census came, brought the writing before the king; they began to plead, and counted it impossible to make a writing of the census of the Jews. They say, "We do not overcome it, because of the measureless multitude; for many are those who, scattered here and there through the land, have remained without number, outside that writing they stand without number; and those in place after place, in house after house, in the parts of the land of the Egyptians, stand without number."
+**4:14** [4:17–18] And when the hour of the appointment had passed, the scribes of the census came and brought the writing before the king; they began to plead, and counted it impossible to make a writing of the census of the Jews. They say: We do not overcome it, because of the measureless multitude; for many are those who, scattered here and there through the land, have remained without number, outside that writing they stand without number; and those in place after place, in house after house, in the parts of the land of the Egyptians, stand without number.
 
 **4:15** [4:19] When the king was hearing that, he was having the scribes beaten with punishment, as broken by bribes, as if they had mingled in some wits of contrivance, that they might be able to keep them alive.
 

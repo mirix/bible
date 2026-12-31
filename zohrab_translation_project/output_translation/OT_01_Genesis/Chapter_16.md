@@ -2,33 +2,33 @@
 
 ## Translation
 
-**16:1** And Sara, Abram's wife, did not bear to him. And she had an Egyptian girl whose name was Hagar.
+**16:1** And Sarai, Abram's wife, did not bear to him. And she had an Egyptian girl whose name was Hagar.
 
-**16:2** And Sara says to Abram, in the land of the Canaanites, Since the Lord has kept me from bearing, now go in to my girl, that I may make myself a son by her. And Abram listened to Sara's voice.
+**16:2** And Sarai says to Abram, in the land of the Canaanites: Since the Lord has kept me from bearing, now go in to my girl, that I may make myself a son by her. And Abram listened to Sarai's voice.
 
-**16:3** And Sara, Abram's wife, took Hagar the Egyptian, her maidservant, after Abram had dwelt ten years in the land of the Canaanites, and gave her to Abram her husband for a wife.
+**16:3** And Sarai, Abram's wife, took Hagar the Egyptian, her maidservant, after Abram had dwelt ten years in the land of the Canaanites, and gave her to Abram her husband for a wife.
 
 **16:4** And he went in to Hagar, and she conceived. When she saw that she was with child, her mistress was despised ※ in her eyes.
 
-**16:5** And Sara says to Abram, I am wronged by you. I gave my maidservant into your bosom; and now, when she saw that she had conceived, I was despised in her eyes. May God judge between me and you.
+**16:5** And Sarai says to Abram: I am wronged by you. I gave my maidservant into your bosom; and now, when she saw that she had conceived, I was despised in her eyes. May God judge between me and you.
 
-**16:6** And Abram says to Sara, Here is your maidservant in your hands; do to her what is pleasing before your eyes. And Sara tormented her, and she fled from her face.
+**16:6** And Abram says to Sarai: Here is your maidservant in your hands; do to her what is pleasing before your eyes. And Sarai tormented her, and she fled from her face.
 
 **16:7** The angel of the Lord found her at the spring of waters in the desert, the spring that is on the road to Shur.
 
-**16:8** And the angel of the Lord says to her, Hagar, Sara's maidservant, from where do you come, or where are you going? And she says, I have fled from the face of Sara my mistress.
+**16:8** And the angel of the Lord says to her: Hagar, Sarai's maidservant, from where do you come, or where are you going? And she says: I have fled from the face of Sarai my mistress.
 
-**16:9** The angel of the Lord says to her, Return to your mistress, and be submissive under her hands.
+**16:9** The angel of the Lord says to her: Return to your mistress, and be submissive under her hands.
 
-**16:10** And the angel of the Lord says to her, Multiplying I will multiply your offspring, and it shall be without number for multitude.
+**16:10** And the angel of the Lord says to her: Multiplying I will multiply your offspring, and it shall be without number for multitude.
 
-**16:11** And the angel of the Lord says to her, See, you are with child; and you shall bear a son, and shall call his name Ishmael; for the Lord has heard your affliction.
+**16:11** And the angel of the Lord says to her: Behold, you are with child; and you shall bear a son, and shall call his name Ishmael; for the Lord has heard your affliction.
 
 **16:12** And he shall be a wild man; his hands on all, and the hands of all on him; and he shall dwell over against all his brothers.
 
-**16:13** And Hagar called the name of the Lord who spoke with her, and says, You are God, who looked on me. For she said, I saw face to face him who appeared to me.
+**16:13** And Hagar called the name of the Lord who spoke with her, and says: You are God, who looked on me. For she said: I saw face to face him who appeared to me.
 
-**16:14** Because of this she called the well, The well of him whom I saw face to face. And see, it is between Kadesh and between Barad.
+**16:14** Because of this she called the well: The well of him whom I saw face to face. And behold, it is between Kadesh and between Barad.
 
 **16:15** And Hagar bore Abram a son, and he called the name of his son, whom Hagar bore to him, Ishmael.
 

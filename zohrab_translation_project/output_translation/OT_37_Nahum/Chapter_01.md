@@ -21,7 +21,7 @@
 ## Textual & Philological Apparatus
 - **Division:** the letter 1 stands beside verse 2, 2 beside verse 15.
 - **Numbering:** 1:15 = 2:1 in Rahlfs; 2:1–13 = 2:2–14.
-- **1:1** [10676] Zohrab says that in his base manuscript there was written in red at the foot of the page: "Nahum was in the days of Ezekia." "Saying" (*arats*): Greek *lemma*, the prophets' "burden". [10677] Base manuscript: "Elkesasite".
+- **1:1** [10676] Zohrab says that in his base manuscript there was written in red at the foot of the page: "Nahum was in the days of Hezekiah." "Saying" (*arats*): Greek *lemma*, the prophets' "burden". [10677] Base manuscript: "Elkesasite".
 - **1:2** "*Seeks* vengeance from his adversaries": Greek "avenges himself on his adversaries". [10678] Oskan: "*and* the Lord is an avenger with wrath".
 - **1:3** "The wind is *his steed*": only in the Armenian. [10679] Some: "*winds* are his steed"; Oskan: "winds are his *steeds*".
 - **1:4** "*All* the flowers": with the Lucianic copies. [10680] Some: "shall fail".

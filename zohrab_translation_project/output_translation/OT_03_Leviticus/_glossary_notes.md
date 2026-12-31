@@ -6,7 +6,7 @@
 - **Leprosy (13–14):** *արած* mark; *հարած* sore, scall; *սպի* scar; *պաղպաջ* shining spot; *շլագոյն* dim; *սփռել* spread; *բորբոքեալ* flared up; *բնակ* settled; *թեփուկ* scurf; *սերմնակաթ* man with a flow.
 - **People:** *եկ* incomer; *պանդուխտ* sojourner; *բնակ* native; *այլազգի* of another nation; *ազգ* nation, kindred, generation; *ստրուկ* slave; *ծառայ* servant; *վարձկան* hired man; *վհուկ* sorcerer; *գէտ* seer.
 - **Other:** *առականք* shame (nakedness); *ոգի, անձն* soul, person ("soul" for a dead person in 19:28; 21:1); *մահու մեռցի* shall die by death; *մահապարտ* guilty of death; *կորիցէ / սատակեսցի ի ժողովրդենէ* shall perish from his people; *օրէն յաւիտենական* everlasting law; *թողութիւն* release (jubilee); *ազդեցութիւն* proclamation; *երկդրամեան* didrachm; *սկեղ* shekel; *խոտորնակ* perversely; *իշխան* ruler (= Molech, LXX).
-- **Names:** Nabad, Abiud, Eleazar, Ithamar, Misadai, Elisaphan, Eziel; Salamith, Dabri. "Manifestation and Truth"; Pasch; Fifty days; Pitching of booths.
+- **Names:** Nadab, Abihu, Eleazar, Ithamar, Misadai, Elisaphan, Eziel; Salamith, Dabri. "Manifestation and Truth"; Pasch; Fifty days; Pitching of booths.
 - ***Arm1* candidates:** 11:21 "hooks" (Syriac "claws"); 11:22 *խարագուլ* = Syriac *ḥargālā*; 19:20 "questioning"; 23:19 "sacrifice of peace".
 - **With the Syriac, not in Rahlfs:** 12:4–5; 14:39; 15:13; 17:3; 20:7; 20:20; 21:10; 22:31–32; 23:41; 24:2; 24:8; 24:14; 26:6; 26:39; 27:33.
 - **Words lost in the Armenian:** 12:5 (twice seven); 15:10; 16:9 (the Lord's goat); 25:30 ("not"); 27:20 ("not").

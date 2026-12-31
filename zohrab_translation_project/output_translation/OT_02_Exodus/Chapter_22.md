@@ -62,7 +62,7 @@
 
 **22:30** So shall you do with your cattle, and your sheep, and your ass; seven days it shall be with its mother, and on the eighth day you shall give it to me.
 
-**22:31** And you shall be holy men to me; for I am the Lord your God. Do not eat flesh torn by beasts in the open; but you shall throw it to the dogs.
+**22:31** And you shall be holy men to me. Do not eat flesh torn by beasts in the open; but you shall throw it to the dogs.
 
 ## Textual & Philological Apparatus
 
@@ -70,7 +70,7 @@
 - **22:4** "From **ox** and ass to sheep", with the Syriac and the Hebrew; Rahlfs has no ox. The word "alive" of both is missing.
 - **22:5** "He shall pay from his own field according to its yield. But if he grazes the whole field", with the LXX; not in the Syriac or the Hebrew.
 - **22:13** "He shall bring a **witness** to the **carcass**." The Syriac has "he shall bring it for testimony". The LXX has "he shall lead him to the prey". The Hebrew word can be read either way. The Armenian has both.
-- **22:31** "**For I am the Lord your God**" is not in Rahlfs, the Syriac or the Hebrew. Zohrab [695]: missing in others.
+- **22:31** "**For I am the Lord your God**" is not in Rahlfs, the Syriac or the Hebrew. Zohrab [695]: missing in others. The other copies are followed in the text; the base manuscript has "for I am the Lord your God". The others, with the Greek and the Syriac, lack these words.
 - **22:3** "He is **guilty of death**": only the Armenian adds "death".
 - **22:16** "Not betrothed"; Zohrab [690]: Oskan, "betrothed", a mistake.
 - **22:8–9** "Before **God**", with the LXX; the Syriac has "to the judges".

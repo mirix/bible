@@ -58,7 +58,7 @@
 
 **5:28** And Lamech lived a hundred and eighty-eight years, and begot a son,
 
-**5:29** and named his name Noah. He says, This one will give us rest from our works, and from the griefs of our hands, and from the earth which the Lord God cursed.
+**5:29** and named his name Noah. He says: This one will give us rest from our works, and from the griefs of our hands, and from the earth which the Lord God cursed.
 
 **5:30** And Lamech lived after his begetting Noah five hundred and sixty-five years; and he begot sons and daughters.
 

@@ -22,7 +22,7 @@
 
 **38:10** I set bounds for it, setting bolts and doors.
 
-**38:11** I said, "To that place you shall come, and you shall pass no farther; but there your waves shall be broken within you."
+**38:11** I said: To that place you shall come, and you shall pass no farther; but there your waves shall be broken within you.
 
 **38:12** Was it in your time that I ordered the light of morning? The morning star saw his order,
 
@@ -34,7 +34,7 @@
 
 **38:16** Have you come to the spring of the sea, and walked in the tracks of the abyss?
 
-**38:17** Do the gates of death open to you for fear? Do the doorkeepers of hell shudder at seeing you?
+**38:17** Do the gates of death open to you for fear? Do the doorkeepers of Hades shudder at seeing you?
 
 **38:18** Have you knowledge of the breadth of what is under heaven? Come, tell me how great it is.
 
@@ -70,7 +70,7 @@
 
 **38:34** Will you call the mist with your voice, and with trembling will it hear you, full of violent water?
 
-**38:35** Will you send out lightnings, and will they go, and say to you, "What is it?"
+**38:35** Will you send out lightnings, and will they go, and say to you: What is it?
 
 **38:36** Who gave women the wisdom of weaving, or the understanding of embroidery?
 

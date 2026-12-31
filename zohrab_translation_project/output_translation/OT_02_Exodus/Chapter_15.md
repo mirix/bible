@@ -63,21 +63,21 @@ the holy place, Lord, which your hands made ready.
 
 **15:19** For the horses of Pharaoh, with his chariots and horsemen, went into the sea, and the Lord brought upon them the waters of the sea; and the sons of Israel went on dry land through the midst of the sea.
 
-**15:20** And Mariam the prophet, the sister of Aaron, took the drum in her hand, and all the women went out after her with drums and dances.
+**15:20** And Miriam the prophet, the sister of Aaron, took the drum in her hand, and all the women went out after her with drums and dances.
 
-**15:21** And Mariam was leading, and was saying: Let us praise the Lord, for with glory he is glorified; horses and horsemen he threw into the sea.
+**15:21** And Miriam was leading, and was saying: Let us praise the Lord, for with glory he is glorified; horses and horsemen he threw into the sea.
 
 **15:22** And Moses moved the sons of Israel on from the Red Sea, and brought them into the desert of Sur. And they went three days' road in the desert, and were not finding water to drink.
 
 **15:23** They came to Merra, and were not able to drink water at Merra, for it was bitter; for this he named the name of that place Bitterness.
 
-**15:24** And the people murmured against Moses, and say, What shall we drink?
+**15:24** And the people murmured against Moses, and say: What shall we drink?
 
 **15:25** Moses cried out to the Lord; and the Lord showed him a piece of wood. And he put it into the water, and the water became sweet. And there he set for him rights and judgments; and there he tried him,
 
-**15:26** and says, If with listening you listen to the voice of the Lord your God, and do what is pleasing before him, and give ear to his commands, and keep all his rights, every sickness that I brought upon the Egyptians I will not bring upon you; for I am the Lord who heals you.
+**15:26** and says: If with listening you listen to the voice of the Lord your God, and do what is pleasing before him, and give ear to his commands, and keep all his rights, every sickness that I brought upon the Egyptians I will not bring upon you; for I am the Lord who heals you.
 
-**15:27** And they came to Alim; and there were there twelve springs of water, and seventy palm trees; and there they dwelt by the water.
+**15:27** And they came to Alim; and there were there twelve springs of water, and seventy palm trees; and there they encamped by the water.
 
 ## Textual & Philological Apparatus
 
@@ -89,6 +89,6 @@ the holy place, Lord, which your hands made ready.
 - **15:14** "Were **angry**", with the LXX; the Syriac has "trembled".
 - **15:16** "Let them **turn to stone**", with the LXX; the Syriac has "let them sink like stones".
 - **15:25** "Rights" (*իրաւունք*, δικαιώματα) are ordinances.
-- **15:27** "They **dwelt**"; Zohrab [632]: many, "they came to Elim … and there they **camped**", with the LXX and the Syriac; the base manuscript, "**he** came to Alim".
+- **15:27** "They **dwelt**"; Zohrab [632]: many, "they came to Elim … and there they **camped**", with the LXX and the Syriac; the base manuscript, "**he** came to Alim". Many copies are followed in the text; the base manuscript has "they dwelt".
 - **15:2** Zohrab [625]; **15:18** [629] (some, "the Lord reigns", with the Syriac); **15:20** [630]; **15:21** [631]: differences of form.
 - **Scan:** printed pp. 44–45 read against the digital text. The page prints the song as prose; the lines are the translator's. No difference that affects the translation; "Canaanites" in v. 14 is certain.

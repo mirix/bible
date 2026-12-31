@@ -2,13 +2,13 @@
 
 ## Translation
 
-**4:1** And the Lord spoke with Moses and with Aaron, and says,
+**4:1** And the Lord spoke with Moses and with Aaron, and says:
 
-**4:2** Take the number of the heads of the sons of Kahath from the midst of the sons of Levi, by their companies, by the houses of their patriarchs,
+**4:2** Take the number of the heads of the sons of Kohath from the midst of the sons of Levi, by their companies, by the houses of their patriarchs,
 
 **4:3** from twenty-five years old and upward to fifty years old, everyone who enters into the service to do all the work in the tent of testimony.
 
-**4:4** And this shall be the work of the sons of Kahath from the midst of the sons of Levi, by their companies, by the houses of the patriarchs, in the tent of testimony: the holy of holies.
+**4:4** And this shall be the work of the sons of Kohath from the midst of the sons of Levi, by their companies, by the houses of the patriarchs, in the tent of testimony: the holy of holies.
 
 **4:5** And Aaron and his sons shall go in when the camp moves, and they shall take down the shading veil, and cover the ark of testimony with it;
 
@@ -30,33 +30,33 @@
 
 **4:14** and they shall put on it the vessels with which they serve upon it, and the censers, and the flesh hooks, and the bowls, and the coverings, and all the vessels of the altar; and they shall throw over it a blue cover of skin, and pass the poles through it.
 
-**4:15** And they shall take a purple cloth, and cover the basin, and its bases, and throw over it a blue skin, and place it on the poles. And Aaron and his sons shall finish covering the holy things, and all the furniture of the holy place, when the camp sets out; and then the sons of Kahath shall go in to carry, and they shall not touch the holy things, that they may not die. This the sons of Kahath shall carry from the tent of testimony.
+**4:15** And they shall take a purple cloth, and cover the basin, and its bases, and throw over it a blue skin, and place it on the poles. And Aaron and his sons shall finish covering the holy things, and all the furniture of the holy place, when the camp sets out; and then the sons of Kohath shall go in to carry, and they shall not touch the holy things, that they may not die. This the sons of Kohath shall carry from the tent of testimony.
 
 **4:16** And the overseer, Eleazar son of Aaron the priest: the oil of light, and the compounded incense, and the continual sacrifice, the oil of anointing, and the furnishing of the whole tent, and whatever is in it, and what is in the holy place, and in all the holy things.
 
-**4:17** And the Lord spoke with Moses and with Aaron, and says,
+**4:17** And the Lord spoke with Moses and with Aaron, and says:
 
-**4:18** Do not destroy the company of Kahath from the midst of the Levites. This you shall do for them, and they shall live and not die
+**4:18** Do not destroy the company of Kohath from the midst of the Levites. This you shall do for them, and they shall live and not die
 
 **4:19** when they draw near to the holy of holies: Aaron and his sons shall go in, and set them in order, each one by his burden;
 
 **4:20** and they shall not go in unawares to see the holy of holies, that they may not die.
 
-**4:21** And the Lord spoke with Moses, and says,
+**4:21** And the Lord spoke with Moses, and says:
 
-**4:22** Take the count of the sons of Gethson, by the names of their patriarchs, by their companies,
+**4:22** Take the count of the sons of Gershon, by the houses of their patriarchs, by their companies,
 
 **4:23** from twenty-five years old and upward to fifty years old, and you shall make a muster of them: everyone who enters into the service to do the work of the tent of testimony.
 
-**4:24** This shall be the service of the company of Gethson, in entering into the duty and in carrying:
+**4:24** This shall be the service of the company of Gershon, in entering into the duty and in carrying:
 
 **4:25** and they shall carry the upper hangings of the tent, and the tent of testimony, and its hangings, and its blue covers that are on it from above, and the veil of the tent of testimony,
 
 **4:26** and the curtain of the court, and what is over the tent of testimony, and what is over and above, and all the furniture of the service with which they serve.
 
-**4:27** And they shall do it by the mouth of Aaron and of his sons; the service of the sons of Gethson shall be according to all their service, and according to all their work; and you shall make a muster of them by name, and of everything that is carried by them.
+**4:27** And they shall do it by the mouth of Aaron and of his sons; the service of the sons of Gershon shall be according to all their service, and according to all their work; and you shall make a muster of them by name, and of everything that is carried by them.
 
-**4:28** This shall be the service of the sons of Gethson in the tent of testimony, and their charge by the hand of Ithamar son of Aaron the priest.
+**4:28** This shall be the service of the sons of Gershon in the tent of testimony, and their charge by the hand of Ithamar son of Aaron the priest.
 
 **4:29** And of the sons of Merari, by their companies, by the houses of their patriarchs, you shall make a muster;
 
@@ -68,21 +68,21 @@
 
 **4:33** This shall be the service of the company of the sons of Merari, in all their work in the tent of testimony, by the hand of Ithamar son of Aaron the priest.
 
-**4:34** And Moses and Aaron and the rulers of Israel made a muster of the sons of Kahath, by their companies, by the houses of their patriarchs,
+**4:34** And Moses and Aaron and the rulers of Israel made a muster of the sons of Kohath, by their companies, by the houses of their patriarchs,
 
 **4:35** from twenty-five years old and upward to fifty years old, everyone who entered into the service and did work in the tent of testimony;
 
 **4:36** and their muster, by their companies, was two thousand and seven hundred and fifty.
 
-**4:37** This is the muster of the company of Kahath, everyone who entered into the service of the tent of testimony, as Moses and Aaron made the muster, by the word of the Lord by the hand of Moses.
+**4:37** This is the muster of the company of Kohath, everyone who entered into the service of the tent of testimony, as Moses and Aaron made the muster, by the word of the Lord by the hand of Moses.
 
-**4:38** And the sons of Gethson passed in the muster, by their companies, by the houses of their patriarchs,
+**4:38** And the sons of Gershon passed in the muster, by their companies, by the houses of their patriarchs,
 
 **4:39** from twenty-five years old and upward to fifty years old, everyone who entered to serve and to do work in the tent of testimony;
 
 **4:40** and their muster, by their companies, by the houses of their patriarchs, was two thousand and six hundred and thirty.
 
-**4:41** This is the muster of the company of the sons of Gethson, everyone who served in the tent of testimony, whom Moses and Aaron mustered, according to the word of the Lord by the hand of Moses.
+**4:41** This is the muster of the company of the sons of Gershon, everyone who served in the tent of testimony, whom Moses and Aaron mustered, according to the word of the Lord by the hand of Moses.
 
 **4:42** And the companies of the sons of Merari passed in the muster, by their companies, by the houses of their patriarchs,
 
@@ -102,7 +102,7 @@
 
 ## Textual & Philological Apparatus
 
-- **4:36** Kahath has 2,**750** men, with the Syriac; Rahlfs has 2,**250**. Only 2,750 gives the total of v. 48: 2,750 + 2,630 + 3,200 = 8,580.
+- **4:36** Kohath has 2,**750** men, with the Syriac; Rahlfs has 2,**250**. Only 2,750 gives the total of v. 48: 2,750 + 2,630 + 3,200 = 8,580.
 - **4:3, 23, 30, 35, 39, 43, 47** "From **twenty-five** years old", with the LXX. The Syriac has "**thirty**" every time.
 - **4:15** The sentence on the basin and its purple cloth is with the LXX (its 4:14); the Syriac does not have it.
 - **4:16** "**Overseer**" is *ոստիկան*, the LXX ἐπίσκοπος. Zohrab [1219]: a gloss over the word in the margin says that "it means *episkopos*". A good witness for the civic sense of that word: an officer in charge. The Armenian has "furnishing" where the LXX has "oversight".
@@ -111,6 +111,6 @@
 - **4:26** The LXX ends "they shall do it by them"; the Armenian joins the verb to v. 27, "and they shall do it by the mouth of Aaron".
 - **4:20** "**Unawares**" (*վայրապար*), with the LXX "suddenly". The Syriac has "when the holy place is being covered". Zohrab [1221]: others, "and they shall not go in".
 - **4:19** Zohrab [1220]: the margin, with others, "each by his **order**".
-- **4:22** "By the **names** of their patriarchs"; Zohrab [1222]: others, "by the **houses**", with the LXX and the Syriac.
+- **4:22** "By the **names** of their patriarchs"; Zohrab [1222]: others, "by the **houses**", with the LXX and the Syriac. The other copies are followed in the text; the base manuscript has "by the names".
 - **4:4** Zohrab [1215]; **4:9** [1216]; **4:12** [1217]; **4:13** [1218]; **4:25** [1223]; **4:29** [1224]; **4:31** [1225]; **4:37** [1226]: differences of form.
 - **Scan:** printed pp. 85–86 read against the digital text. One difference, in v. 16 (above).

@@ -4,9 +4,9 @@
 
 **46:1** Israel set out, he and everything that was his, and came to the Well of the Oath; and he offered a sacrifice to the God of his father Isaac.
 
-**46:2** God spoke with Israel in a vision of the night, and says, Jacob, Jacob. And he says, Who are you?
+**46:2** God spoke with Israel in a vision of the night, and says: Jacob, Jacob. And he says: Who are you?
 
-**46:3** He says, I am the God of your fathers. Do not be afraid to go down to Egypt, for I will make you a great nation there.
+**46:3** He says: I am the God of your fathers. Do not be afraid to go down to Egypt, for I will make you a great nation there.
 
 **46:4** I will go down with you to Egypt, and I will bring you up at the end; and Joseph shall lay his hands upon your eyes.
 
@@ -22,9 +22,9 @@
 
 **46:10** And the sons of Simeon: Yamuel, and Yamin, and Ahod, and Yachin, and Sahar, and Saul, son of the Canaanite woman.
 
-**46:11** And the sons of Levi: Gethson, and Kahath, and Merari.
+**46:11** And the sons of Levi: Gershon, and Kohath, and Merari.
 
-**46:12** And the sons of Judah: Er, and Onan, and Selom, and Phares, and Zara. And Er and Onan died in the land of the Canaanites. And the sons of Phares were Asrom and Yamuel.
+**46:12** And the sons of Judah: Er, and Onan, and Shelah, and Perez, and Zerah. And Er and Onan died in the land of the Canaanites. And the sons of Perez were Hezron and Yamuel.
 
 **46:13** And the sons of Issachar: Thola, and Phud, and Yasub, and Zamam.
 
@@ -34,21 +34,21 @@
 
 **46:16** And the sons of Gad: Saphon, and Megis, and Sawnia, and Thawsobam, and Ayedis, and Aroyelis, and Arielis.
 
-**46:17** And these are the sons of Aser: Yemna, and Yeusa, and Yeul, and Baria, and Sarah their sister. And the sons of Baria: Khobor, and Melchiel.
+**46:17** And these are the sons of Asher: Yemna, and Yeusa, and Yeul, and Baria, and Sarah their sister. And the sons of Baria: Khobor, and Melchiel.
 
 **46:18** These are the sons of Zelpha, whom Laban gave to Leah his daughter, who bore these to Jacob: sixteen sons.
 
 **46:19** And the sons of Rachel, Jacob's wife: Joseph, and Benjamin.
 
-**46:20** And there were sons of Joseph in the land of the Egyptians, whom Asaneth, the daughter of Petaphre, priest of the City of the Sun, bore to him: Manasseh and Ephrem. And there were sons of Manasseh, whom the Syrian concubine bore to him: Machir; and Machir begot Galaad. And the sons of Ephrem, Manasseh's brother: Sutalaam, and Taam; and the son of Sutalaam: Edem.
+**46:20** And there were sons of Joseph in the land of the Egyptians, whom Asaneth, the daughter of Petaphre, priest of the City of the Sun, bore to him: Manasseh and Ephraim. And there were sons of Manasseh, whom the Syrian concubine bore to him: Machir; and Machir begot Gilead. And the sons of Ephraim, Manasseh's brother: Sutalaam, and Taam; and the son of Sutalaam: Edem.
 
-**46:21** And the sons of Benjamin: Bala, and Bokhor, and Asbee. And the sons of Bala were Geera, and Neeman, and Anakis, and Rovs, and Mamphim, and Ophimin. And Geera begot Arad.
+**46:21** And the sons of Benjamin: Bala, and Bokhor, and Asbee. And the sons of Bala were Geera, and Naaman, and Anakis, and Rovs, and Mamphim, and Ophimin. And Geera begot Arad.
 
 **46:22** These are the sons of Rachel, whom she bore to Jacob: all the souls eighteen.
 
 **46:23** And the sons of Dan: Asom.
 
-**46:24** And the sons of Nephthalim: Asiel, and Govni, and Astar, and Silim.
+**46:24** And the sons of Naphtali: Asiel, and Govni, and Astar, and Silim.
 
 **46:25** These are the sons of Balla, whom Laban gave to Rachel his daughter, and she bore these to Jacob: all the souls seven.
 
@@ -60,21 +60,21 @@
 
 **46:29** Joseph made ready his chariot, and went out to meet Israel his father, by the City of Heroes. And when he came before him, he fell upon his neck, and wept with great weeping.
 
-**46:30** And Israel says to Joseph, Let me die from now on, since I have seen your face, that you are still living.
+**46:30** And Israel says to Joseph: Let me die from now on, since I have seen your face, that you are still living.
 
-**46:31** And Joseph says to his brothers, and to his father's house, I will go and tell Pharaoh, My brothers and my father's house, who were in the land of the Canaanites, have come to me.
+**46:31** And Joseph says to his brothers, and to his father's house, I will go and tell Pharaoh: My brothers and my father's house, who were in the land of the Canaanites, have come to me.
 
 **46:32** And the men are shepherds, and are cattle-keepers; and they have brought here their beasts, and cattle, and everything of theirs.
 
-**46:33** Now if Pharaoh calls you, and says, What is your work?
+**46:33** Now if Pharaoh calls you, and says: What is your work?
 
-**46:34** you shall say, We your servants are men who keep cattle, from childhood until now, both we and our fathers; so that you may dwell in the land of Goshen. For every shepherd of flocks is loathsome to the Egyptians.
+**46:34** you shall say: We your servants are men who keep cattle, from childhood until now, both we and our fathers; so that you may dwell in the land of Goshen. For every shepherd of flocks is loathsome to the Egyptians.
 
 ## Textual & Philological Apparatus
 
 - **46:27** **The sum does not agree with itself.** Joseph's sons are "**two**", with the Syriac and the Masoretic Hebrew; the total is "**seventy-five**", with the LXX. The LXX has "nine" and seventy-five (66 + 9); the Syriac has "two" and seventy (66 + 2, with Jacob and Joseph). The Armenian has joined one half of each count. Zohrab's note [454] records only a difference of wording, so he knew no copy with another number. "Seventy-five" is also the number in Acts 7:14.
-- **46:20** The sons and grandsons of Manasseh and Ephrem are here, with the LXX. They are absent from the Syriac and the Masoretic Hebrew. For this reason v. 22 has "eighteen", with the LXX, against "fourteen" in the Syriac.
-- **46:28** "And **he himself came** to the land of Goshen", nearer the Syriac "and he came to the land of Goshen"; not in Rahlfs, which ends with "the land of Ramesses". Zohrab [455]: a difference of form.
+- **46:20** The sons and grandsons of Manasseh and Ephraim are here, with the LXX. They are absent from the Syriac and the Masoretic Hebrew. For this reason v. 22 has "eighteen", with the LXX, against "fourteen" in the Syriac.
+- **46:28** "And **he himself came** to the land of Goshen", nearer the Syriac "and he came to the land of Goshen"; not in Rahlfs, which ends with "the land of Rameses". Zohrab [455]: a difference of form.
 - **46:28–29** "City of Heroes": *Քաջաց քաղաք*, "city of the brave", translates the LXX *Heroon polis*. The Syriac has only "Goshen".
 - **46:2** "Who are you?"; the LXX has "What is it?", and the Syriac "Here I am".
 - **46:7** "The daughters of his **daughters**"; the LXX and the Syriac have "of his sons".

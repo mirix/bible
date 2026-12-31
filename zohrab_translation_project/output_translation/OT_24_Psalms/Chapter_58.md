@@ -12,13 +12,13 @@
 
 **58:5** Neither my sins nor transgressions: without sins I ran and was upright.
 
-**58:6** Awake to meet me, and see, you, Lord of powers, God of Israel. Look, and visit all the nations; do not have mercy on all who work lawlessness.
+**58:6** Awake to meet me, and see, you, Lord of powers, God of Israel. Look, and visit all the heathen; do not have mercy on all who work lawlessness.
 
 **58:7** They shall turn back at evening, they shall hunger like dogs, and shall go round about the city.
 
 **58:8** They shall growl with their mouths, and a sword is in their lips. But now, who heard this?
 
-**58:9** For you, Lord, shall laugh at them, and shall despise all the nations.
+**58:9** For you, Lord, shall laugh at them, and shall despise all the heathen.
 
 **58:10** My power I will keep with you, for God is my helper.
 

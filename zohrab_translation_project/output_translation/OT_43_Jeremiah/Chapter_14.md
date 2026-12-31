@@ -14,9 +14,9 @@
 **14:10** Thus says the Lord to this people: So they loved to move their feet, and did not spare them; and God was not pleased with them. Now he shall remember their injustices, and make a visitation of their sins.
 **14:11** And the Lord says to me: Do not stand in prayer for that people, for good.
 **14:12** For if they fast, I will not hear their requests; and if they bring whole burnt offerings and sacrifices, I will not be pleased with that; for by sword and by famine and by death I will consume them.
-**14:13** And I say: You who are, Lord, Lord! Behold, the prophets say to them: "You shall not see the sword, and famine shall not be in your midst; for I will give truth and peace upon the land, and in this place."
+**14:13** And I say: You who are, Lord, Lord! Behold, the prophets say to them: You shall not see the sword, and famine shall not be in your midst; for I will give truth and peace upon the land, and in this place.
 **14:14** And the Lord says to me: The prophets prophesy falsely in my name. I did not send them, and did not command them, and did not speak with them; for it is false visions, and divinations, and omens, and the wishes of their hearts that they prophesy to you.
-**14:15** Because of this thus says the Lord over the prophets who prophesy in my name, and I did not send them, and did not command them, who say: "Sword and famine shall not be in this land": in the wasting sickness of death, and by the sword and by famine, those prophets shall be consumed,
+**14:15** Because of this thus says the Lord over the prophets who prophesy in my name, and I did not send them, and did not command them, who say: Sword and famine shall not be in this land: in the wasting sickness of death, and by the sword and by famine, those prophets shall be consumed,
 **14:16** and the people to whom they prophesy. And they shall be thrown down in the streets of Jerusalem, from the face of the sword and famine; and there shall be no one to bury them, themselves and their wives, and their sons and daughters; and I will pour out upon them their own evils.
 **14:17** And you shall say to them this word: Bring down tears over your eyes by day and by night, and let them not fail; for with a great breaking was broken the maiden daughter of my people, and with exceedingly painful blows.
 **14:18** If I go out to the plain, behold, those wounded by the sword; and if I enter the city, behold, the pains of famine; for prophet and priest went to a land that they did not know.
@@ -43,7 +43,7 @@
 - **14:16** "*Themselves* and their wives": from the Hebrew, with the Lucianic and hexaplaric copies, and the Syriac. [11172] Some: "to whom they *were prophesying*"; a small difference of form.
 - **14:17** "With a *great* breaking", "the *maiden* daughter": from the Hebrew, with the Lucianic copies, and the Syriac. [11173] Some: "*let* tears *come down*".
 - **14:18** "*Prophet and priest*": the order of the Lucianic copies, the Hebrew and the Syriac.
-- **14:19** "Or did *your soul* withdraw": the Greek has "from Sion", which the Armenian leaves out. [11174] Oskan: "there *was* no healing".
+- **14:19** "Or did *your soul* withdraw": the Greek has "from Zion", which the Armenian leaves out. [11174] Oskan: "there *was* no healing".
 - **14:20** "*And* the injustices": as the Syriac. [11175] Some: "the *lawless acts*".
 - **14:22** "*Lord our God*": from the Hebrew, with the hexaplaric copy (asterisk), and the Syriac. [11176] Some: "is there one among the *heathen*", without "idols".
 - **Scan:** pp. 564 and 565 read. The digital text agrees with them.

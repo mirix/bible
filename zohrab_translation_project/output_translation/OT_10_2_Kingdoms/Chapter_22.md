@@ -157,7 +157,7 @@ and my God shall be exalted, keeper of my salvation.
 disciplines peoples beneath me.
 
 **22:49** And he brings me out from my enemies,
-and above those who have risen against me he will exalt me;
+and above those who have risen against me you will exalt me;
 from the man of injustices you will rescue me.
 
 **22:50** On this account I will give thanks to you among the nations, Lord,
@@ -182,6 +182,6 @@ and does mercy to his anointed, to David, and to his seed for ever.
 - **22:35** "**made firm** my arms, a bow of bronze": with a verb that agrees with the Syriac "made firm … like a bow of bronze". The Greek has "**breaking** a bow of bronze in my arm" (B), or "bending". No Greek copy in the Cambridge edition has "made firm", though x has "setting". Oskan has "**like** a bow" [3387], which is the Syriac wording. Possible *Arm1*.
 - **22:45** The order "at the hearing of the ear they heard me; alien sons lied" is that of M, N and most manuscripts, the Hebrew of the Psalm, and the Syriac here. B, A and Rahlfs have the two halves the other way.
 - **22:46** "in their **shutting in**": so the Greek. The margin and some copies have "in their **worship**" [3391]: only two letters differ in the Armenian (*pasharumn / pashtumn*).
-- **22:49** "he will exalt me … **you** will rescue me": others, "**you** will exalt me" (so the Greek) [3392].
+- **22:49** "he will exalt me … **you** will rescue me": others, "**you** will exalt me" (so the Greek) [3392]. The other copies are followed in the text; the base manuscript has "he will exalt me".
 - **Zohrab's other notes.** 22:3 some, "**My** God shall be my keeper" (so the Greek); others, "you will save me, Lord" [3377]. 22:12 some, "and he set darkness for a covering" [3379]. 22:13 some, "**Light** before him" [3380]. 22:16 some, "at the blowing of the wind" [3381]. 22:24 Oskan, a small difference in tenses [3382]. 22:30 Oskan and some, different spellings of "lightly armed" (the margin word means "with a single belt", as the Greek) [3383]. 22:31 Oskan, "**The Lord** my mighty God" [3384]. 22:33 others, "Mighty, **who** makes me strong" [3385]. 22:34 some, a different form of "deer" [3386]. 22:41 others, "you turned back" [3388]. 22:44 some, "from the fightings", others "from the idolatry (*krots'*) of peoples" [3389]. 22:45 some, "Sons of aliens lied to me, and at the hearing of the ears they heard me" [3390]. 22:51 some, "of **his** king" (so the Greek) [3393].
 - **Scan:** printed p. 207 read against the digital text. No difference. Section letter 69 stands at 22:1, 70 at 22:26.

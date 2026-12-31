@@ -4,7 +4,7 @@
 
 **5:1** And it happened, when all the kings of the Amorites who were on the other side of the Jordan by the sea shore, and the kings of the Phoenicians who were by the sea shore, heard that the Lord God had dried up the river Jordan before the sons of Israel as they crossed, their hearts wasted away, and they were terrified, and there was no understanding in them, not any, from before the face of the sons of Israel.
 
-**5:2** At that time the Lord says to Joshua, Make for yourself a sword of flint rock; and sit, and circumcise the sons of Israel a second time.
+**5:2** At that time the Lord says to Joshua: Make for yourself a sword of flint rock; and sit, and circumcise the sons of Israel a second time.
 
 **5:3** And Joshua made for himself stone swords of flint, and circumcised the sons of Israel in a place that was called the Hill of the Uncircumcised.
 
@@ -18,7 +18,7 @@
 
 **5:8** And when all the nation was circumcised, they kept quiet and sat there in the camp until they were healed.
 
-**5:9** And the Lord says to Joshua, On this day I have taken away the reproach of the Egyptians from you. And he called the name of that place Galgala, until today;
+**5:9** And the Lord says to Joshua: On this day I have taken away the reproach of the Egyptians from you. And he called the name of that place Gilgal, until today;
 
 **5:10** and there the sons of Israel camped. And the sons of Israel kept the Pasch on the fourteenth day of the month in the evening, on the east of Jericho, in the plain;
 
@@ -26,13 +26,13 @@
 
 **5:12** On that day the manna failed, after they ate of the grain of the land; and manna was found no more for the sons of Israel; and they gathered the fruit of the land of the Phoenicians in that year.
 
-**5:13** And it happened, while Joshua was at Jericho, he lifted up his eyes and saw that a man stood before him, and a bare sword in his hand. And Joshua came near, and says to him, Are you ours, or of our enemies?
+**5:13** And it happened, while Joshua was at Jericho, he lifted up his eyes and saw that a man stood before him, and a bare sword in his hand. And Joshua came near, and says to him: Are you ours, or of our enemies?
 
-**5:14** And he says to him, I am the commander of the power of the Lord, and now I have come.
+**5:14** And he says to him: I am the commander of the power of the Lord, and now I have come.
 
-**5:15** And Joshua fell upon his face, and bowed down, and says to him, Lord, what do you order your servant?
+**5:15** And Joshua fell upon his face, and bowed down, and says to him: Lord, what do you order your servant?
 
-**5:16** And the commander of the Lord says to Joshua, Loose your shoes from your feet; for the place on which you stand is holy. And he did so.
+**5:16** And the commander of the Lord says to Joshua: Loose your shoes from your feet; for the place on which you stand is holy. And he did so.
 
 ## Textual & Philological Apparatus
 

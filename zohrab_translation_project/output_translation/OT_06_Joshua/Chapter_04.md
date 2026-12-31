@@ -2,19 +2,19 @@
 
 ## Translation
 
-**4:1** And when all the people had finished crossing the Jordan, the Lord spoke with Joshua, and says,
+**4:1** And when all the people had finished crossing the Jordan, the Lord spoke with Joshua, and says:
 
 **4:2** Take to yourself from the people twelve men, one man from each tribe,
 
-**4:3** give them order, and say, Take up for yourselves from there, from the middle of the Jordan, from the standing place of the priests' feet, twelve stones made ready, and carry them with you, and set them in the middle of your camp, where you camp this night.
+**4:3** give them order, and say: Take up for yourselves from there, from the middle of the Jordan, from the standing place of the priests' feet, twelve stones made ready, and carry them with you, and set them in the middle of your camp, where you camp this night.
 
 **4:4** And Joshua called twelve men of the notable ones of the sons of Israel, one from each tribe,
 
-**4:5** and Joshua says to them, Come near before me, facing the Lord, in the middle of the Jordan; and let each take up from there one stone upon his shoulders, according to the number of the tribes of Israel;
+**4:5** and Joshua says to them: Come near before me, facing the Lord, in the middle of the Jordan; and let each take up from there one stone upon his shoulders, according to the number of the tribes of Israel;
 
-**4:6** so that they may be for you, to stand as a sign continually; so that when your son asks you tomorrow and says, What are these stones to you?
+**4:6** so that they may be for you, to stand as a sign continually; so that when your son asks you tomorrow and says: What are these stones to you?
 
-**4:7** you shall tell your son, and say, That the river Jordan failed from before the face of the ark of the covenant of the Lord of all the earth; as it crossed the Jordan, the water ※ of the Jordan ran out; and these stones shall be to you a memorial among the sons of Israel for ever.
+**4:7** you shall tell your son, and say: That the river Jordan failed from before the face of the ark of the covenant of the Lord of all the earth; as it crossed the Jordan, the water ※ of the Jordan ran out; and these stones shall be to you a memorial among the sons of Israel for ever.
 
 **4:8** And the sons of Israel did as the Lord commanded Joshua; and they took twelve stones from the middle of the Jordan, as the Lord ordered Joshua, at the finish of the crossing of the sons of Israel; and they carried them with them to the camp, and set them there.
 
@@ -30,19 +30,19 @@
 
 **4:14** On that day the Lord made Joshua grow before all the race of Israel; and they feared him as they feared Moses, for as long a time as he lived.
 
-**4:15** And the Lord spoke with Joshua, and says,
+**4:15** And the Lord spoke with Joshua, and says:
 
 **4:16** Give order to the priests who carry the ark of the covenant of testimony to come up from the Jordan.
 
-**4:17** And Joshua gave order to the priests, and says, Come up from the Jordan.
+**4:17** And Joshua gave order to the priests, and says: Come up from the Jordan.
 
 **4:18** And it happened, when the priests who carried the ark of the covenant of the Lord came up from the middle of the Jordan, and the priests set their feet on the dry ground, the water of the Jordan rushed to its place, and went as yesterday and the day before through all its bottoms.
 
-**4:19** And the people came up from the Jordan on the tenth day of the first month; and the sons of Israel camped at Galgala, on the east side of Jericho.
+**4:19** And the people came up from the Jordan on the tenth day of the first month; and the sons of Israel camped at Gilgal, on the east side of Jericho.
 
-**4:20** And the twelve stones that they took from the Jordan Joshua set up at Galgala.
+**4:20** And the twelve stones that they took from the Jordan Joshua set up at Gilgal.
 
-**4:21** And he says to the sons of Israel, When your sons ask you tomorrow, and say, What are these stones?
+**4:21** And he says to the sons of Israel: When your sons ask you tomorrow, and say: What are these stones?
 
 **4:22** tell your sons, that Israel crossed the Jordan dry-shod,
 

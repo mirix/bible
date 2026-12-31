@@ -3,15 +3,15 @@
 ## Translation
 
 **51:1** Thus says the Lord: Behold, I will raise up over Babylon, and over her inhabitants, the heart of those who have risen up, and a burning wind that destroys.
-**51:2** And I will send revilers to Babylovn, and they shall revile her, and shall ruin her land; for there is woe upon Babylon round about on the day of her torments.
+**51:2** And I will send revilers to Babylon, and they shall revile her, and shall ruin her land; for there is woe upon Babylon round about on the day of her torments.
 **51:3** Let him who bends bend his bow, and let him who has armour put it on. Do not spare her young men, and ruin all her power.
 **51:4** And the wounded shall fall in the land of the Chaldeans, and the pierced round about her;
 **51:5** for Israel and Judah have not been widowed of their God and of the Lord Almighty; for their land was filled with lawlessness, from the holy things of Israel.
 **51:6** Flee from the midst of Babylon, and save each his own soul, and do not be overthrown for her injustices; for it is the time of her vengeance from the Lord; he himself shall repay her repayment.
-**51:7** A golden cup is Babylovn in the hand of the Lord, that makes all the earth drink of its wine. The heathen drank; therefore the nations were shaken.
-**51:8** And suddenly Babylovn was overthrown and crushed. Take up a dirge over her; take a remedy for her wounds, if perhaps she may be healed.
+**51:7** A golden cup is Babylon in the hand of the Lord, that makes all the earth drink of its wine. The heathen drank; therefore the nations were shaken.
+**51:8** And suddenly Babylon was overthrown and crushed. Take up a dirge over her; take a remedy for her wounds, if perhaps she may be healed.
 **51:9** We tended Babylon, and she was not healed. Let us leave her, and go each to his own land; for her judgments have drawn near to the heavens, they have risen up to the stars.
-**51:10** And the Lord has brought judgment upon her. Come, and let us tell in Sion the works of the Lord our God.
+**51:10** And the Lord has brought judgment upon her. Come, and let us tell in Zion the works of the Lord our God.
 **51:11** Make ready the bows, fill the quivers; for the Lord has awakened the spirit of the king of the Medes; for his wrath is over Babylon, and he shall wipe her out; for it is the vengeance of the Lord, the vengeance of his temple.
 **51:12** Over the walls of Babylon set up a sign; post guards; wake the forward watch; prepare the weapons; for he has put his hand to the work; and the Lord shall do whatever he has spoken over the inhabitants of Babylon,
 **51:13** who dwell beside many waters, over the multitude of her treasures. Your end has come; truly and surely it has entered into your belly.
@@ -25,7 +25,7 @@
 **51:21** and I will scatter by you his horsemen, and will scatter by you his chariots and riders.
 **51:22** And I will scatter by you man and woman; and I will scatter by you the old man and the young man; and I will scatter by you the chosen youth and the virgin;
 **51:23** and I will scatter by you the shepherd and his flock; and I will scatter by you the tiller of the soil and his tilling; and I will scatter by you his generals and captains.
-**51:24** And I will repay to Babylon, and to the inhabitants of the Chaldeans, according to all the evils that they did to Sion before your eyes, says the Lord.
+**51:24** And I will repay to Babylon, and to the inhabitants of the Chaldeans, according to all the evils that they did to Zion before your eyes, says the Lord.
 **51:25** Behold, I am against you, ruinous mountain, says the Lord, you who ruined all the earth; and I will stretch out my hand over you, and will roll you down from the rocks, and will make you a burned mountain;
 **51:26** and they shall no more take from you a stone for a corner, or a stone for a foundation; for you shall be a ruin for ever, says the Lord.
 **51:27** Raise a sign over the land; blow the trumpet among all the nations; summon hosts against her. Give order from me to the Ayraratean kingdoms and to the Ask'anazean host; set archers round about her; go up. She was shaken and tormented; for the counsel of the Lord has come, it has reached Babylon: steeds like a multitude of locusts.
@@ -35,8 +35,8 @@
 **51:31** Runaway shall meet runaway, and the bearer of ill tidings shall come upon the bearer of ill tidings, to bring the lament to the king of the Babylonians, that his city is taken. From the ends of his ways out
 **51:32** they were caught, and their assemblies were burned in fire; and the men of war rushed to the gates.
 **51:33** For thus says the Lord of powers, the God of Israel: The house of the Babylonians shall be threshed like a trodden threshing-floor. Yet a little while, and her harvest shall come.
-**51:34** He ate me, he came upon me, he divided me, Nabuk'odonosor, king of the Babylonians; he set me like an empty vessel; he swallowed me like a dragon; he filled his belly from my delicacies. My labours were driven out,
-**51:35** and my miseries went to Babylon, shall the inhabitant of Siovn say; and my blood is upon the inhabitants of the Chaldeans, shall Jerusalem say.
+**51:34** He ate me, he came upon me, he divided me, Nebuchadnezzar, king of the Babylonians; he set me like an empty vessel; he swallowed me like a dragon; he filled his belly from my delicacies. My labours were driven out,
+**51:35** and my miseries went to Babylon, shall the inhabitant of Zion say; and my blood is upon the inhabitants of the Chaldeans, shall Jerusalem say.
 **51:36** Therefore thus says the Lord: Behold, I will judge your adversary, and will take your vengeance, and will lay waste her sea, and will dry up her springs.
 **51:37** And Babylon shall become hills, a dwelling of dragons, a ruin and a hissing, and shall not be inhabited
 **51:38** at all. Like lions their sons made themselves ready, and like the whelps of lions.
@@ -60,7 +60,7 @@
 **51:56** For misery has come upon Babylon; her men in full armour were caught, her archers were terrified. For God is one who repays; the Lord himself repays her the repayment.
 **51:57** And he shall make drunk with drunkenness her generals and her wise men, her commanders and her captains and her mighty men; and they shall sleep an eternal sleep, and shall not awake, says the King; the Lord Almighty is his name.
 **51:58** Thus says the Lord of powers: The wall of Babylon was made broad; by overthrowing it shall be overthrown, and her high gates shall be burned with fire; and the peoples shall labour over it, and the nation of the beginning shall be destroyed.
-**51:59** The word that the Lord commanded Jeremiah the prophet to say to Sarea, son of Nerea, son of Maasa, when he went from Sedekia, king of Judah, to Babylon in the fourth year of his reign; and Sarea was his master of gifts.
+**51:59** The word that the Lord commanded Jeremiah the prophet to say to Sarea, son of Nerea, son of Maasa, when he went from Zedekiah, king of Judah, to Babylon in the fourth year of his reign; and Sarea was his master of gifts.
 **51:60** And Jeremiah wrote in one book all the evils that were to come upon Babylon, all these words that are written over Babylon.
 **51:61** And Jeremiah said to Sarea: When you come to Babylon, and see, and read all these words,
 **51:62** you shall say: Lord, you have spoken over this place to destroy it, that there should be no inhabitant in it, from man to beast; for it shall be a ruin for ever.
@@ -124,8 +124,8 @@
 - **51:56** "Her *archers*": Greek "their bow".
 - **51:57** "*Her captains and her mighty men; and they shall sleep an eternal sleep, and shall not awake*": "mighty men" and what follows from the Hebrew, with the Lucianic copies and MS 88, and the Syriac. [11780] Some: small differences of form. Many: "the Lord *of power* is his name".
 - **51:58** "*Of powers*": from the Hebrew, with the Lucianic copies (asterisk in the margin of the Marchalianus), and the Syriac. "*Shall labour*": without "not", as the Lucianic copies, MS 88 and the Hebrew; Rahlfs "shall not labour in vain". "*Over it*" (*ənd ayn*) looks like a slip for "in vain" (*əndunayn*). "*The nation of the beginning*": Greek "nations in the beginning (or: in rule) shall fail". [11781] Some: "the peoples *in vain*, and the nations in the beginning shall be *mocked*".
-- **51:59** "*Master of gifts*": as the Greek; the Hebrew "chief of the resting place", the Syriac "chief of the camp". [11782] Oskan: "when he went *with* Sedekia, king of Judah", as the Hebrew and the Syriac.
+- **51:59** "*Master of gifts*": as the Greek; the Hebrew "chief of the resting place", the Syriac "chief of the camp". [11782] Oskan: "when he went *with* Zedekiah, king of Judah", as the Hebrew and the Syriac.
 - **51:62** "Lord" once: with most Greek copies; Rahlfs "Lord, Lord".
 - **51:64** "*And thus far stand the words of Jeremiah the prophet*": from the Hebrew, with the Lucianic copies and MS 88 (asterisk in the Alexandrian edition). It is printed in small letters, outside the text of the verse. [11783] Many: "upon *her*", in another form.
-- **Closing notes** [11784] Zohrab: "All our manuscripts seal the prophecies of Jeremiah with this note, 'It is from Kingdoms' and so on, and put here their closing: 'End'. Only one copy leaves this out, and gives the words that follow a heading of this kind: 'The story of the captivity of Judaea'." The note says that chapter 52 is taken from the books of Kingdoms (4 Kingdoms 24–25).
+- **Closing notes** [11784] Zohrab: "All our manuscripts seal the prophecies of Jeremiah with this note, 'It is from Kingdoms' and so on, and put here their closing: 'End'. Only one copy leaves this out, and gives the words that follow a heading of this kind: 'The story of the captivity of Judea'." The note says that chapter 52 is taken from the books of Kingdoms (4 Kingdoms 24–25).
 - **Scan:** pp. 589 and 590 read. The digital text agrees with them.

@@ -2,7 +2,7 @@
 
 ## Translation
 
-**17:1** And the Lord spoke with Moses, and says,
+**17:1** And the Lord spoke with Moses, and says:
 
 **17:2** Speak with the sons of Israel, and you shall take from them rods, by the houses of their patriarchs, from all their rulers, by the houses of their kindreds, twelve rods; and you shall write the name of each on his rod.
 
@@ -20,11 +20,11 @@
 
 **17:9** And Moses brought out the rods from before the Lord to all the sons of Israel, and they saw; and each one took his rod.
 
-**17:10** And the Lord says to Moses, Put the rod of Aaron before the testimonies, to be kept, for a sign to the disobedient sons; and their murmuring shall cease from me, and they shall not die.
+**17:10** And the Lord says to Moses: Put the rod of Aaron before the testimonies, to be kept, for a sign to the disobedient sons; and their murmuring shall cease from me, and they shall not die.
 
 **17:11** And Moses and Aaron did it; as the Lord gave command to Moses, so they did.
 
-**17:12** And the sons of Israel spoke with Moses, and say, Behold, we are destroyed, we perish, we are consumed.
+**17:12** And the sons of Israel spoke with Moses, and say: Behold, we are destroyed, we perish, we are consumed.
 
 **17:13** Everyone who comes near the tent of testimony of the Lord dies. Shall we die to the very end?
 

@@ -8,7 +8,7 @@
 
 **11:3** And the name of that place was called Burning; for the fire from the Lord blazed up among them.
 
-**11:4** And the rabble that was in their midst longed with a longing; and sitting down, the sons of Israel wept, and said, Who shall give us flesh to eat?
+**11:4** And the rabble that was in their midst longed with a longing; and sitting down, the sons of Israel wept, and said: Who shall give us flesh to eat?
 
 **11:5** For we have remembered the fish that we ate in Egypt freely, and the melons, and the honey melons, and the leeks, and the onions, and the garlic;
 
@@ -22,31 +22,31 @@
 
 **11:10** Moses heard their weeping by their companies, each one at the door of his booth; and the Lord was very angry with fury; and before Moses it seemed evil.
 
-**11:11** And Moses says to the Lord, Why, Lord, have you made your servant suffer? And why have I not found grace before you, that you throw on me the anger of this people?
+**11:11** And Moses says to the Lord: Why, Lord, have you made your servant suffer? And why have I not found grace before you, that you throw on me the anger of this people?
 
-**11:12** Did I conceive all this people, or did I bear them, that you say to me, Take it into your bosom, as a nurse takes the sucklings, to carry it to the land that you swore to their fathers?
+**11:12** Did I conceive all this people, or did I bear them, that you say to me: Take it into your bosom, as a nurse takes the sucklings, to carry it to the land that you swore to their fathers?
 
-**11:13** And now, where have I flesh, to give to all this people? For they weep over me, and say, Give us flesh, that we may eat.
+**11:13** And now, where have I flesh, to give to all this people? For they weep over me, and say: Give us flesh, that we may eat.
 
 **11:14** I alone cannot bear this people, for the toil is heavier than I.
 
 **11:15** If you do so with me, kill me outright, if it is pleasing to you, if I have found grace and mercy with you; that I may not see my suffering.
 
-**11:16** And the Lord says to Moses, Gather to me seventy men from the elders of Israel, whom you yourself know to be the elders of the people, and their chosen men; and you shall bring them to the tent of testimony, and they shall stand there with you.
+**11:16** And the Lord says to Moses: Gather to me seventy men from the elders of Israel, whom you yourself know to be the elders of the people, and their chosen men; and you shall bring them to the tent of testimony, and they shall stand there with you.
 
 **11:17** And I will come down there and speak with you, and take from your Spirit that is on you, and put it on them; and they shall lift with you the recklessness of this people, and you shall not bear them alone.
 
-**11:18** And to the people you shall say, Make yourselves holy for tomorrow, and you shall eat flesh; for you wept before the Lord, and said, Who shall feed us with flesh? For it was well for us in Egypt. And the Lord shall give you flesh to eat, and you shall eat flesh.
+**11:18** And to the people you shall say: Make yourselves holy for tomorrow, and you shall eat flesh; for you wept before the Lord, and said: Who shall feed us with flesh? For it was well for us in Egypt. And the Lord shall give you flesh to eat, and you shall eat flesh.
 
 **11:19** Not one day shall you eat, and not two, and not five days, and not ten, and not twenty days;
 
-**11:20** but you shall eat for the days of a month, until it comes out through your nostrils, and becomes bitterness to you; because you disobeyed the Lord who is in your midst, and wept before him, and said, Why was it for us to go out of Egypt?
+**11:20** but you shall eat for the days of a month, until it comes out through your nostrils, and becomes bitterness to you; because you disobeyed the Lord who is in your midst, and wept before him, and said: Why was it for us to go out of Egypt?
 
-**11:21** And Moses says, Six hundred thousand men on foot is the people in whose midst I am; and you say, I will give them flesh, and they shall eat for the time of a month?
+**11:21** And Moses says: Six hundred thousand men on foot is the people in whose midst I am; and you say: I will give them flesh, and they shall eat for the time of a month?
 
 **11:22** Shall cattle and sheep be killed, and be enough for them? Or shall all the fish of the sea be gathered, and be enough for them?
 
-**11:23** And the Lord says to Moses, Shall the hand of the Lord not be enough? Now you shall see whether my word overtakes you or not.
+**11:23** And the Lord says to Moses: Shall the hand of the Lord not be enough? Now you shall see whether my word overtakes you or not.
 
 **11:24** And Moses went out, and spoke with the people the messages of the Lord; and he gathered seventy men from the elders of the people, and set them round about the tent.
 
@@ -54,11 +54,11 @@
 
 **11:26** And two men were left in the camp; the name of the one Eldad, and the name of the second Movdad; and the Spirit rested on them; and they were of those who had been written down, and they had not come to the tent;
 
-**11:27** and they prophesied in the camp. And a young man ran and told Moses, and says to him, Eldad and Movdad are prophesying in the camp.
+**11:27** and they prophesied in the camp. And a young man ran and told Moses, and says to him: Eldad and Movdad are prophesying in the camp.
 
-**11:28** Joshua son of Nave, the chosen minister of Moses, gave answer, and says, Lord Moses, stop them.
+**11:28** Joshua son of Nave, the chosen minister of Moses, gave answer, and says: Lord Moses, stop them.
 
-**11:29** And Moses says to him, Do not put jealousy into me. And who would make all this people of the Lord prophets, when the Lord gives his Spirit upon them!
+**11:29** And Moses says to him: Do not put jealousy into me. And who would make all this people of the Lord prophets, when the Lord gives his Spirit upon them!
 
 **11:30** And Moses went into the camp, he and the elders of Israel.
 

@@ -3,15 +3,15 @@
 | Armenian | Rendering | Note |
 |---|---|---|
 | Երեմիա, Քեղկիա | Jeremiah, K'eghkia / K'ełkia | |
-| Յովակիմ | Yovakim | father (Jehoiakim) and son (Jehoiachin, 52:31) have one name; the son is also Yek'onia |
-| Սեդեկիա, Եզեկիա | Sedekia, Ezekiah | |
-| Նաբուքոդոնոսոր | Nabuk'odonosor | |
-| Նաբուզարդան դահճապետ | Nabuzardan, the chief of the executioners | |
+| Յովակիմ | Yovakim | father (Jehoiakim) and son (Jehoiachin, 52:31) have one name; the son is also Jeconiah |
+| Սեդեկիա, Եզեկիա | Zedekiah, Hezekiah | |
+| Նաբուքոդոնոսոր | Nebuchadnezzar | |
+| Նաբուզարդան դահճապետ | Nebuzaradan, the chief of the executioners | |
 | Գոդողիա, Իսմայէլ, Յովնան | Godołia, Ismayel, Yovnan | Gedaliah, Ishmael, Johanan son of Kareah |
 | Բարուք որդի Ներեայ | Baruch son of Neria | |
 | Սելով / Սելովմ | Selov / Selovm | Shiloh, 7:12; 26:6 |
 | Սիսակ | Sisak | Sheshach, 25:26; 51:41 |
-| Մեղքովմ, Մոլոք | Mełk'ovm, Mołok' | the god of the Ammonites, 49:1–3 |
+| Մեղքովմ, Մոլոք | Milcom, Molech | the god of the Ammonites, 49:1–3 |
 | Յուդա / Հրէաստան / Հրէայք | Judah / Judea / Jews | the three words are kept apart |
 | Գամիրք | Cappadocians | 47:4, for Caphtor |
 | տիկին երկնից | the lady of heaven | chapter 44; "powers of heaven" at 7:18 |

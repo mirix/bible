@@ -10,7 +10,7 @@
 
 **6:4** and three courses of mighty stones, and one course of timber; and thus let the whole temple be built and roofed.
 
-**6:5** And the furnishings of the house of the Lord, of silver and of gold, which Nabuk'odonosor brought from the house of the Lord, from Jerusalem, and put in Babylon: now let them be given out, and let them bring them to the temple of the Lord in Jerusalem; and going let them bring them to their place, into the house of God, where they had been.
+**6:5** And the furnishings of the house of the Lord, of silver and of gold, which Nebuchadnezzar brought from the house of the Lord, from Jerusalem, and put in Babylon: now let them be given out, and let them bring them to the temple of the Lord in Jerusalem; and going let them bring them to their place, into the house of God, where they had been.
 
 **6:6** Then Darius gave the writing of this command to the commanders of the parts of the River, to Sat'rabuzan, and to his fellow servants in the parts of the River, and in the farther places besides:
 
@@ -18,7 +18,7 @@
 
 **6:8** And at my command, let no one prevent the elders of Israel from building the house of the Lord their God; and by the authority of my kingdom those who are tax-collectors of the parts of the River shall with all care give the expenses of those men, and let them not stop them;
 
-**6:9** and young bulls, and rams, and kids for whole burnt offerings to the Lord God of heaven; wheat, and salt, and wine, and oil, as the chief priests in Jerusalem shall command; and let it be given without hindrance day by day, as they shall ask;
+**6:9** and young bulls, and rams, and kids for whole burnt offerings to the Lord God of heaven; wheat, and salt, and wine, and oil, as the high priests in Jerusalem shall command; and let it be given without hindrance day by day, as they shall ask;
 
 **6:10** and they shall offer an offering for a sweet smell to the Lord God of heaven, and make prayers for the life of the king and of his sons.
 
@@ -28,7 +28,7 @@
 
 **6:13** At that time the commander of the parts of the River, and Sat'rabuzan and his fellow servants, to whom Darius the king had sent, fulfilled his commands without delay.
 
-**6:14** And the elders of the Jews, and the Levites, were building, in the times of the prophecy of Haggai and of Zak'aria son of Addo. And they built and established it by the command of the Lord God of Israel, and as Cyrus the king commanded, and Darius; and in the times of Artasasa king of the Persians.
+**6:14** And the elders of the Jews, and the Levites, were building, in the times of the prophecy of Haggai and of Zechariah son of Addo. And they built and established it by the command of the Lord God of Israel, and as Cyrus the king commanded, and Darius; and in the times of Artasasa king of the Persians.
 
 **6:15** And on the day that was the third of the month Adaba, in the sixth year of Darius the king, the temple was completed.
 
@@ -54,7 +54,7 @@ Where Zohrab numbers a verse differently, the number of Rahlfs stands in bracket
 - **6:3** The breadth, sixty cubits: with A and most; missing in Vaticanus.
 - **6:4** "**And thus let the whole temple be built and roofed**": the Greek has "and the expense shall be given from the king's house".
 - **6:6** In the Greek Darius speaks to the officials: "now you shall give … being far from there". The Armenian turned "being far" into "the farther places".
-- **6:9** "And whatever is lacking", at the start of the Greek verse, is absent. "Chief priests": Greek "priests".
+- **6:9** "And whatever is lacking", at the start of the Greek verse, is absent. "High priests": Greek "priests".
 - **6:11** "A reproach for ever": the Greek has "and his house shall be made mine"; the Lucianic text "for plunder".
 - **6:13** The name of T'at'ana is missing.
 - **6:14** "In the times of Artasasa": the Armenian parts Artaxerxes from the other two; in the Greek he too gives a command. The new section begins in the middle of the verse.

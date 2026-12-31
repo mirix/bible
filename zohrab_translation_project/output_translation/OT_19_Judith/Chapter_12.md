@@ -4,15 +4,15 @@
 
 **12:1** And he commanded to bring her into the house of the treasure. And he ordered for her a portion from his own dishes, and of the wine which he himself drank.
 
-**12:2** And Yudit' says, "I will not eat of these, lest they be to me a stumbling; but give me leave to eat of that which they brought for me from the city."
+**12:2** And Judith says: I will not eat of these, lest they be to me a stumbling; but give me leave to eat of that which they brought for me from the city.
 
-**12:3** And Hoghop'eṙnēs says to her, "If that fails, from where shall we give you the like of it? For there is no one with us of your nation."
+**12:3** And Holofernes says to her: If that fails, from where shall we give you the like of it? For there is no one with us of your nation.
 
-**12:4** And Yudit' says to him, "Your soul lives, my lord: your maidservant does not use up the food which has come with me, until he does by my hand what he has spoken." [12:5] And the servants of Hoghop'eṙn brought her into the tent; and she slept there until the middle of the night. And Yudit' rose at the morning watch,
+**12:4** And Judith says to him: Your soul lives, my lord: your maidservant does not use up the food which has come with me, until he does by my hand what he has spoken. [12:5] And the servants of Holofernes brought her into the tent; and she slept there until the middle of the night. And Judith rose at the morning watch,
 
-**12:5** [12:6] and sent to Hoghop'eṙnēs, and says, "Let my lord command that his maidservant be let go out to stand in prayer."
+**12:5** [12:6] and sent to Holofernes, and says: Let my lord command that his maidservant be let go out to stand in prayer.
 
-**12:6** [12:7a] And Hoghop'eṙnēs commanded the guards not to hinder her. And she was in the camp three days.
+**12:6** [12:7a] And Holofernes commanded the guards not to hinder her. And she was in the camp three days.
 
 **12:7** [12:7b] And she used to go out in the night to the valley of Betighua, and washed herself, in the camp, at the springs of the waters, according to the law of the Jews.
 
@@ -20,25 +20,25 @@
 
 **12:9** And she came in cleansed, and was in the tent until she took her food to herself in the evening.
 
-**12:10** And it came to pass on the fourth day, Hoghop'eṙnēs made a feast for his servants only; and he called to the feast not one of the strangers from there. [12:11] And he says to Bagu his eunuch, who was the trusted steward over all his goods, "Go, persuade", he says, "the Hebrew woman who is with you, to eat and drink with us.
+**12:10** And it came to pass on the fourth day, Holofernes made a feast for his servants only; and he called to the feast not one of the strangers from there. [12:11] And he says to Bagu his eunuch, who was the trusted steward over all his goods: Go, persuade, he says, the Hebrew woman who is with you, to eat and drink with us.
 
-**12:11** [12:12] And what mockery and jest is this, to let such a woman go from us, and not to speak with her at all? Now if we do not take this person and bring her near to us, she may make us a laughing-stock."
+**12:11** [12:12] And what mockery and jest is this, to let such a woman go from us, and not to speak with her at all? Now if we do not take this person and bring her near to us, she may make us a laughing-stock.
 
-**12:12** [12:13] And Bagu went out from the face of Hoghop'eṙn, and went in to her, and says to her, "Let not your beautiful maidservant be slow to come to my lord, and to be made glorious by him, and to drink with him the wine of joy together with us; and you shall be today as one daughter of the sons of Asur, who stand in the service of king Nabuk'odonosor."
+**12:12** [12:13] And Bagu went out from the face of Holofernes, and went in to her, and says to her: Let not your beautiful maidservant be slow to come to my lord, and to be made glorious by him, and to drink with him the wine of joy together with us; and you shall be today as one daughter of the sons of Asshur, who stand in the service of king Nebuchadnezzar.
 
-**12:13** [12:14] And Yudit' says to him, "And who am I, that I should turn against my lord?
+**12:13** [12:14] And Judith says to him: And who am I, that I should turn against my lord?
 
-**12:14** For all that is pleasing before your eyes I do with haste; and it shall be to me for a gladness until the day of my death."
+**12:14** For all that is pleasing before your eyes I do with haste; and it shall be to me for a gladness until the day of my death.
 
-**12:15** And she rose, and adorned herself with her adornment, after the adornment of women. And her maid came near, and spread for her a couch on the ground, facing Hoghop'eṙn: the skin-covered cushion which she had received from Bagu for her daily use. [12:16] And Yudit' lay down upon it.
+**12:15** And she rose, and adorned herself with her adornment, after the adornment of women. And her maid came near, and spread for her a couch on the ground, facing Holofernes: the skin-covered cushion which she had received from Bagu for her daily use. [12:16] And Judith lay down upon it.
 
-**12:16** And Hoghop'eṙnēs was beside himself for love of her face, and his soul was troubled; and he was in great desire to be with her. And Hoghop'eṙnēs sought to deceive her, from that day on which he saw her.
+**12:16** And Holofernes was beside himself for love of her face, and his soul was troubled; and he was in great desire to be with her. And Holofernes sought to deceive her, from that day on which he saw her.
 
-**12:17** And Hoghop'eṙnēs says to her, "Drink, and be joyful with us." [12:18] And Yudit' says, "Yes, lord; for my life has become great in me today, more than all the days from my birth."
+**12:17** And Holofernes says to her: Drink, and be joyful with us. [12:18] And Judith says: Yes, lord; for my life has become great in me today, more than all the days from my birth.
 
 **12:18** [12:19] And she took, and ate and drank before him, what her maidservant had prepared for her.
 
-**12:19** [12:20] And Hoghop'eṙnēs was joyful over her; and he drank wine exceedingly much, as much as he had never drunk in his days, from the day of his birth.
+**12:19** [12:20] And Holofernes was joyful over her; and he drank wine exceedingly much, as much as he had never drunk in his days, from the day of his birth.
 
 ## Textual & Philological Apparatus
 

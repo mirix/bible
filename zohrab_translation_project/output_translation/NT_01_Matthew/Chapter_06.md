@@ -5,16 +5,16 @@
 **6:1** Take heed to your almsgiving, not to do it before men, as if for some show to them; lest you receive no wages from your Father who is in heaven.
 **6:2** But when you give alms, do not sound a trumpet before you, as the hypocrites do in the gatherings and in the squares, that they may be glorified by men. Amen, I say to you: Those are their wages.
 **6:3** But you, when you give alms, let your left hand not know what your right hand does,
-**6:4** that your almsgiving may be in secret; and your Father, who sees in secret, shall repay you [openly].
+**6:4** that your almsgiving may be in secret; and your Father, who sees in secret, shall repay you openly.
 **6:5** And when you stand in prayer, do not be like the hypocrites; for they love to stand in prayer in the gatherings and in the corners of the squares, that they may appear to men. Amen, I say to you: Those are their wages.
-**6:6** But you, when you stand in prayer, enter your chamber and close your doors, and stand in prayer to your Father in secret; and your Father, who sees in secret, shall repay you [openly].
+**6:6** But you, when you stand in prayer, enter your chamber and close your doors, and stand in prayer to your Father in secret; and your Father, who sees in secret, shall repay you openly.
 **6:7** And when you stand in prayer, do not be full of words like the heathen; for they think that by their much speaking they will be heard.
 **6:8** So do not be like them; for your Father knows what you need, before you have asked anything of him.
 **6:9** And now, stand in prayer thus: Our Father, who are in heaven, may your name be holy.
 **6:10** May your kingdom come. May your will be done, as in heaven, also on earth.
 **6:11** Our continual bread give us today.
 **6:12** And forgive us our debts, as we also forgive our debtors.
-**6:13** And do not bring us into temptation, but deliver us from the evil one. [For yours is the kingdom and the power and the glory for ever, amen.]
+**6:13** And do not bring us into temptation, but deliver us from the evil one. For yours is the kingdom and the power and the glory for ever, amen.
 **6:14** For if you forgive men their trespasses, your heavenly Father shall forgive you also.
 **6:15** But if you do not forgive men their trespasses, neither shall your Father forgive you your trespasses.
 **6:16** And when you fast, do not be sorrowful like the hypocrites, who spoil their faces, that they may appear to men to be fasting. Amen, I say to you: Those are their wages.
@@ -26,7 +26,7 @@
 **6:22** The lamp of the body is the eye. If your eye is generous, all your body shall be full of light.
 **6:23** But if your eye is evil, all your body shall be dark. Now if the light that is in you is darkness, how much more the darkness!
 **6:24** No one can serve two lords: either he will hate the one and love the other, or he will honour the one and despise the other. You cannot serve God and mammon.
-**6:25** For this I say to you: Do not be anxious for your souls, what you shall eat [or what you shall drink], nor for your bodies, what you shall put on. Is not the soul more than food, and the body than clothing?
+**6:25** For this I say to you: Do not be anxious for your souls, what you shall eat or what you shall drink, nor for your bodies, what you shall put on. Is not the soul more than food, and the body than clothing?
 **6:26** Look at the birds of heaven, that they do not sow and do not reap, and do not gather into barns; and your heavenly Father feeds them. Are you not much more than they?
 **6:27** And who of you by his anxiety can add one cubit to his stature?
 **6:28** And why are you anxious about clothing? Look at the wild lily, how it grows; it does not toil, and it does not spin.
@@ -47,7 +47,7 @@
 - **6:9** One copy has another form of "stand". Oskan writes out "who *are* in heaven" [98]; the text has no verb.
 - **6:11** "Our *continual* bread", *hanapazord*: C has "our continual bread of the day", and the Acts of Thomas also has "continual". The Greek has *epiousios*, a word of uncertain meaning, the Peshitta "the bread of our need". The rendering is that of the Old Syriac: probably *Arm1*.
 - **6:12** "We *forgive*", present: the Byzantine text; SBLGNT and the Peshitta have "have forgiven", C "will forgive".
-- **6:13** The words of praise at the end stand in Zohrab without brackets, with the Byzantine text and the Peshitta. SBLGNT does not have them. C has a shorter form: "because thine is the kingdom and the glory, for ever and ever, amen" (S is lost here from 6:10 to 8:3), so that they were known in Syriac before the Byzantine revision. One copy: "do not *give* us". Some copies: "but deliver from the evil one", without "us". Oskan lacks "amen" [99].
+- **6:13** The words of praise at the end stand in Zohrab, with the Byzantine text and the Peshitta. SBLGNT does not have them. C has a shorter form: "because thine is the kingdom and the glory, for ever and ever, amen" (S is lost here from 6:10 to 8:3), so that they were known in Syriac before the Byzantine revision. One copy: "do not *give* us". Some copies: "but deliver from the evil one", without "us". Oskan lacks "amen" [99].
 - **6:14** Oskan adds "your trespasses" at the end [100].
 - **6:15** "*Their trespasses*" after "men": the Byzantine text and C; not in SBLGNT or the Peshitta. Oskan: "your *heavenly* Father" [101].
 - **6:16** Some copies have a small difference of form [102].

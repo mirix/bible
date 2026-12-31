@@ -42,7 +42,7 @@
 
 **5:13** His cheeks, like basins of incense, breathe the fragrance of the makers of oils; his lips are lilies, breathing myrrh in fullness.
 
-**5:14** His hands are golden, turned on the lathe, filled with stones of Tharshish; his belly is a tablet of ivory, set with stones of sapphire.
+**5:14** His hands are golden, turned on the lathe, filled with stones of Tarshish; his belly is a tablet of ivory, set with stones of sapphire.
 
 **5:15** His legs are pillars of marble, set firm upon golden bases. The sight of him is like the choice of the cedar trees of Lebanon.
 
@@ -66,7 +66,7 @@
 - **5:11** "Beaten work": the Greek *elatai*, "palm shoots", has been read as *elatos*, "beaten metal". "Kephaz": the Hebrew words "pure gold" are left untranslated in the Greek.
 - **5:12** [8695] Some: "like doves washed ... upon the fullness of waters". "Of waters" the second time: most Greek manuscripts, with Rahlfs; Vaticanus and the Syriac lack it.
 - **5:13** [8696] Some: "of incense anointed with oil, breathing fragrance; his lips ... pour out myrrh".
-- **5:14** [8697] Some: "his (hands), turned, golden, like the head, filled with Tharshish ... set with stones of (sapphire)". "Stones" (first time): not in the Greek; the Syriac has "stones of gold".
+- **5:14** [8697] Some: "his (hands), turned, golden, like the head, filled with Tarshish ... set with stones of (sapphire)". "Stones" (first time): not in the Greek; the Syriac has "stones of gold".
 - **5:15** [8698] Some: "pillars of plaster, set ... upon gold", or "golden, bases; his appearance is like Lebanon, chosen like the cedars"; so the Greek and the Syriac.
 - **5:16** [8699] Some: "this is my brother's *little* son".
 - **5:17** [8700] Some: "where has (your) brother's son gone ... where has he looked". In Rahlfs and the Syriac this verse is 6:1.

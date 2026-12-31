@@ -8,19 +8,19 @@
 
 **2:2** The kings of the earth stood face to face, and the rulers gathered together, because of the Lord and because of his Anointed.
 
-**2:3** "Let us break their bonds, and let us throw from us their yoke."
+**2:3** Let us break their bonds, and let us throw from us their yoke.
 
 **2:4** He who dwells in heaven shall laugh at them, and the Lord shall despise them.
 
 **2:5** Then he shall speak with them in his anger, and in his wrath he shall trouble them.
 
-**2:6** "I stood as king by him over Sion, his holy mountain, to tell me the commands of the Lord.
+**2:6** I stood as king by him over Zion, his holy mountain, to tell me the commands of the Lord.
 
-**2:7** The Lord said to me, 'You are my son, I today begot you.
+**2:7** The Lord said to me: You are my son, I today begot you.
 
 **2:8** Ask from me, and I will give you the heathen for an inheritance, and authority to you over all the ends of the earth.
 
-**2:9** You shall shepherd them with an iron staff; like the vessel of a potter you shall crush them.'"
+**2:9** You shall shepherd them with an iron staff; like the vessel of a potter you shall crush them.
 
 **2:10** Now, kings, take this to mind; be instructed, all you who judge the earth.
 
@@ -38,7 +38,7 @@
 - **2:1** Some [6557]: "thought vain things".
 - **2:2** Some [6558]: "and the rulers *of the peoples* gathered".
 - **2:3** At the end of the line some [6559] put "Pause".
-- **2:6** Some [6560]: "over the mountain of Sion, his holy one, *for* telling me". The Greek has "declaring the command of the Lord"; "to me" belongs in Greek to the next clause ("said to me"), and stands here in both.
+- **2:6** Some [6560]: "over the mountain of Zion, his holy one, *for* telling me". The Greek has "declaring the command of the Lord"; "to me" belongs in Greek to the next clause ("said to me"), and stands here in both.
 - **2:7** Some [6561] put here a separate heading, "Psalm to David", and have "*and* I today begot you". The Syriac also has "and I today".
 - **2:8** "Authority": the Greek has "your possession". The Syriac word (*'uḥdānāk*, "your holdings, your dominion") can mean both, and explains the Armenian well.
 - **2:9** "Shepherd" is the Greek reading and the Syriac *re'ī*.

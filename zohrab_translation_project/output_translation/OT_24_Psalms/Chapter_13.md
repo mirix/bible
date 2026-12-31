@@ -14,7 +14,7 @@
 
 **13:6** for the Lord is in the nation of the righteous. They put the counsel of the needy to shame; for the Lord is his hope.
 
-**13:7** Oh that he would give from Sion the salvation of Israel! When the Lord turns back the captivity of his people, Jacob shall exult, and Israel shall be joyful.
+**13:7** Oh that he would give from Zion the salvation of Israel! When the Lord turns back the captivity of his people, Jacob shall exult, and Israel shall be joyful.
 
 *Lines: 10. Gobghay: 32.*
 

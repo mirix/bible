@@ -26,7 +26,7 @@
 
 **22:12** and the eyes of the Lord keep understanding; and the lawless one scorns words.
 
-**22:13** The slack one lays down pretexts and says, "A lion holds the ways, and murderers the passages of the squares."
+**22:13** The slack one lays down pretexts and says: A lion holds the ways, and murderers the passages of the squares.
 
 **22:14** The mouth of the lawless one is a deep pit, and he who is hated by the Lord shall fall into it. There are evil ways before a man, and he does not love to turn back from them; but one ought to turn back from a crooked and from an evil way.
 
@@ -42,7 +42,7 @@
 
 **22:20** And do you write them for yourself threefold: for counsels, and for knowledge, and for understanding.
 
-**22:21** See, I teach you true words, and those of knowledge: to be obedient in giving an answer, with words of truth, to those who may draw near to you.
+**22:21** Behold, I teach you true words, and those of knowledge: to be obedient in giving an answer, with words of truth, to those who may draw near to you.
 
 **22:22** Do not use force on the needy one, for he is poor; and do not dishonour the needy one at the gates;
 
@@ -79,7 +79,7 @@
 - **22:18** [8220] Some: "that you may recognize them, that ... into your heart, they shall rejoice also on (your) lips".
 - **22:19** [8221] Some: "and he shall make known to you the ways".
 - **22:20** [8222] Some: "and you shall write them threefold ... for counsel ... and for understanding, and for breadth of your heart". "Breadth of heart" is the Greek; some Greek manuscripts, like the Armenian text, leave it out and have "understanding" (23, 106).
-- **22:21** [8223] Some: "see, I teach you a true word, and good knowledge to hear; to answer for you words of truth to those who dispute with you", nearer the Greek.
+- **22:21** [8223] Some: "behold, I teach you a true word, and good knowledge to hear; to answer for you words of truth to those who dispute with you", nearer the Greek.
 - **22:22** [8224] Some: "do not oppress the needy one, because he is poor; and do not dishonour the weak one at the gates". "Weak" is the Greek.
 - **22:23** [8225] Oskan: "*his* soul".
 - **22:25** [8226] Some: "a noose upon your soul", another case.

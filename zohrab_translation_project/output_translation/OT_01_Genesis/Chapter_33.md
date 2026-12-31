@@ -2,7 +2,7 @@
 
 ## Translation
 
-**33:1** Jacob lifted up his eyes and saw, and see, Esau his brother was coming, and with him four hundred men. And Jacob divided the children to Leah, and to Rachel, and to the two maidservants.
+**33:1** Jacob lifted up his eyes and saw, and behold, Esau his brother was coming, and with him four hundred men. And Jacob divided the children to Leah, and to Rachel, and to the two maidservants.
 
 **33:2** And he put the two maidservants and their sons in front, and Leah and her sons after, and Rachel and Joseph last of all.
 
@@ -10,27 +10,27 @@
 
 **33:4** And Esau ran to meet him, embraced him and kissed him, and fell on his neck and kissed him; and they both wept.
 
-**33:5** And looking up he saw the wives and the children, and says, What are these to you? And he says, They are my children, with whom God has had mercy on your servant.
+**33:5** And looking up he saw the wives and the children, and says: What are these to you? And he says: They are my children, with whom God has had mercy on your servant.
 
 **33:6** And the maidservants came near, and their sons, and bowed down to him.
 
 **33:7** And Leah came near and her sons, and bowed down to him; afterwards Joseph came near and Rachel, and bowed down to him.
 
-**33:8** And he says, What was all that train that met me? And he says, That your servant may find grace before you.
+**33:8** And he says: What was all that train that met me? And he says: That your servant may find grace before you.
 
-**33:9** And Esau says, I too have plenty, brother; let what is yours be yours.
+**33:9** And Esau says: I too have plenty, brother; let what is yours be yours.
 
-**33:10** And Jacob says, Not so; if I have found grace before you, accept the presents from my hands; for I have seen your face as one would see the face of God. And you shall be glad with me.
+**33:10** And Jacob says: Not so; if I have found grace before you, accept the presents from my hands; for I have seen your face as one would see the face of God. And you shall be glad with me.
 
 **33:11** And take my blessings that I have offered to you; for God has had mercy on me, and I have everything. And he pressed him, and he took them.
 
-**33:12** And he says, Let us set out, let us go, and go straight on.
+**33:12** And he says: Let us set out, let us go, and go straight on.
 
-**33:13** And he says to him, My lord himself knows that these children are tender, and the sheep and oxen are giving birth; and if I press them one day, all the flocks will die.
+**33:13** And he says to him: My lord himself knows that these children are tender, and the sheep and oxen are giving birth; and if I press them one day, all the flocks will die.
 
 **33:14** But let my lord go on ahead of his servant; and I, as I am able, and at the leisure of the road before me, and as my children recover strength, will move on, until I come to my lord in Seir.
 
-**33:15** And Esau says, Then I will leave with you some of this people that are with me. And he says, Why is that for me? It is enough that I have found grace before you, lord.
+**33:15** And Esau says: Then I will leave with you some of this people that are with me. And he says: Why is that for me? It is enough that I have found grace before you, lord.
 
 **33:16** And Esau returned on that day on his way to Seir.
 

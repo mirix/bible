@@ -3,9 +3,9 @@
 | Armenian | Rendering | Note |
 |---|---|---|
 | Միքիէ / Միքիա | Micah | *Mik'iē* at 1:1 and in the page headers |
-| Յովաթամ, Աքազ, Եզեկիա | Yovat'am, Ak'az, Ezekia | |
+| Յովաթամ, Աքազ, Եզեկիա | Jotham, Ahaz, Hezekiah | |
 | Շամրին | Samaria | |
-| Գէթ, Ակկարոն, Լաքիս, Ոդողամ | Get', Akkaron, Lak'is, Odogham | |
+| Գէթ, Ակկարոն, Լաքիս, Ոդողամ | Gath, Akkaron, Lachish, Odogham | |
 | Սենար | Senar | Shinar |
 | Բեդղահէմ, Եփրաթա | Bethlehem, Ephratha | |
 | Բաղակ, Բաղաամ | Balak, Balaam | |

@@ -26,13 +26,13 @@
 
 **1:10** Child, let not ungodly men deceive you, and do not consent
 
-**1:11** if they call you, and say, "Come with us, be a sharer in blood; let us hide in the earth a righteous man without cause;
+**1:11** if they call you, and say: Come with us, be a sharer in blood; let us hide in the earth a righteous man without cause;
 
-**1:12** let us swallow him alive as hell, and lift his memory from the earth;
+**1:12** let us swallow him alive as Hades, and lift his memory from the earth;
 
 **1:13** and let us seize his possessions of every kind; let us fill our houses with plunder.
 
-**1:14** Cast your lot with us; let us all get a common purse; let our treasury be one together."
+**1:14** Cast your lot with us; let us all get a common purse; let our treasury be one together.
 
 **1:15** Child, do not go on the way with them; turn your foot aside from their paths;
 
@@ -50,7 +50,7 @@
 
 **1:21** and on the tops of the walls she is proclaimed, and at the doors of the mighty she is often present; and in the gates of the cities she speaks boldly:
 
-**1:22** "As long as the innocent go after righteousness, they shall not be ashamed. But the mindless, desiring insults, having become ungodly, hated wisdom,
+**1:22** As long as the innocent go after righteousness, they shall not be ashamed. But the mindless, desiring insults, having become ungodly, hated wisdom,
 
 **1:23** and became liable to rebukes. Behold, I set before you the utterances of my spirit; I will teach you my words.
 
@@ -72,7 +72,7 @@
 
 **1:32** Because they were wronging them, they slaughtered the children; and reproof shall destroy the ungodly.
 
-**1:33** But he who hears me shall dwell in hope, and shall rest without fear from all evil."
+**1:33** But he who hears me shall dwell in hope, and shall rest without fear from all evil.
 
 ## Textual & Philological Apparatus
 

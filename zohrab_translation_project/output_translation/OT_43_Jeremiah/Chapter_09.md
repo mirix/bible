@@ -20,7 +20,7 @@
 **9:16** and I will scatter them among nations that they did not know, nor their fathers; and I will send the sword upon them, until I destroy them with it.
 **9:17** Thus says the Lord of powers: Consider, and call the wailers, and let them come; and send to the wise women, and let them cry out;
 **9:18** and let them make haste, and take up a lament over you; and let your eyes bring down tears, and your eyelids gush with water.
-**9:19** For a pitiful voice of ill tidings came from Sion: "How we were made wretched! We were greatly ashamed, for we left the land, and threw away our dwellings."
+**9:19** For a pitiful voice of ill tidings came from Zion: How we were made wretched! We were greatly ashamed, for we left the land, and threw away our dwellings.
 **9:20** Hear, women, the oracles of the Lord God, and let your ears receive the words of his mouth. And now, teach your daughters cries, and let each woman teach her companion laments;
 **9:21** for death came up through your windows, and entered your land, to wipe out the children from outside, and the young men from the squares.
 **9:22** Thus says the Lord: The dead bodies of men shall be a warning sign over the face of the plains of your land, and like the grass behind the harvester; and there shall be no one to gather them.

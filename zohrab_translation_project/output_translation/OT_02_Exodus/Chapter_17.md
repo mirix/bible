@@ -4,21 +4,21 @@
 
 **17:1** And all the people of the sons of Israel set out from the desert of Sin, according to their camps, by the word of the Lord; and they encamped at Raphidim. And there was no water for the people to drink.
 
-**17:2** And the people was reviling Moses, and they were saying, Give us water, that we may drink. And Moses says to them, Why do you revile me? And why do you try the Lord?
+**17:2** And the people was reviling Moses, and they were saying: Give us water, that we may drink. And Moses says to them: Why do you revile me? And why do you try the Lord?
 
-**17:3** And the people thirsted there for water; and the people murmured against Moses, and say, Why did you bring us out of Egypt, to slaughter us, and our sons, and our cattle with thirst?
+**17:3** And the people thirsted there for water; and the people murmured against Moses, and say: Why did you bring us out of Egypt, to slaughter us, and our sons, and our cattle with thirst?
 
-**17:4** And Moses cried to the Lord, and says, What shall I do to this people? Yet a little more, and they will stone me.
+**17:4** And Moses cried to the Lord, and says: What shall I do to this people? Yet a little more, and they will stone me.
 
-**17:5** And the Lord says to Moses, Go before the people, and take with you some of the elders of the people; and your staff with which you struck the river, take it in your hand, and you shall go.
+**17:5** And the Lord says to Moses: Go before the people, and take with you some of the elders of the people; and your staff with which you struck the river, take it in your hand, and you shall go.
 
 **17:6** And I, arriving, shall stand there before you, upon the rock in Horeb. And you shall strike the rock, and water shall come out of it, and the people shall drink. And Moses did so before the sons of Israel.
 
-**17:7** And he named the name of that place Trial, and Reviling, because of the revilings of the sons of Israel, and because of their trying the Lord and saying, Is the Lord among us, or not?
+**17:7** And he named the name of that place Trial, and Reviling, because of the revilings of the sons of Israel, and because of their trying the Lord and saying: Is the Lord among us, or not?
 
 **17:8** Amalek came, and was making war on Israel at Raphidim.
 
-**17:9** And Moses says to Joshua, Choose for yourself mighty men, and go out, make war on Amalek tomorrow; and see, I will come and stand upon the head of the hill, and the staff of God in my hand.
+**17:9** And Moses says to Joshua: Choose for yourself mighty men, and go out, make war on Amalek tomorrow; and behold, I will come and stand upon the head of the hill, and the staff of God in my hand.
 
 **17:10** And Joshua did as Moses said to him, and drew up battle facing Amalek. And Moses, and Aaron, and Hur went up to the head of the hill.
 
@@ -28,11 +28,11 @@
 
 **17:13** And Joshua struck Amalek and all his army with the slaughter of the sword.
 
-**17:14** And the Lord says to Moses, Write that for a memorial in a book, and give it in the ears of Joshua; for with wiping out I will wipe out the memory of Amalek from the earth under the heavens.
+**17:14** And the Lord says to Moses: Write that for a memorial in a book, and give it in the ears of Joshua; for with wiping out I will wipe out the memory of Amalek from the earth under the heavens.
 
 **17:15** And Moses built an altar to the Lord, and named its name The Lord My Refuge,
 
-**17:16** and says, For with the secret hand of the Lord the Lord wars with Amalek from generations to generations.
+**17:16** and says: For with the secret hand of the Lord the Lord wars with Amalek from generations to generations.
 
 ## Textual & Philological Apparatus
 

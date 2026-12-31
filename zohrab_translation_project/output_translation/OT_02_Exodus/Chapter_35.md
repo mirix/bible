@@ -2,13 +2,13 @@
 
 ## Translation
 
-**35:1** And Moses gathered all the people of the sons of Israel, and says to them, These are the words that the Lord said to do.
+**35:1** And Moses gathered all the people of the sons of Israel, and says to them: These are the words that the Lord said to do.
 
 **35:2** Six days you shall do work; on the seventh day you shall rest; it is a holy sabbath, the rest of the Lord. Everyone who works on it shall perish.
 
 **35:3** Let no fire be kindled in any dwelling of yours on the day of the sabbath; for I am the Lord.
 
-**35:4** And Moses spoke with all the people of the sons of Israel, and says, This is the word that the Lord commanded, and says,
+**35:4** And Moses spoke with all the people of the sons of Israel, and says: This is the word that the Lord commanded, and says:
 
 **35:5** Take from among you the due of the Lord. Everyone, as he is willing in his heart, shall bring an offering of the Lord: gold, silver, bronze, and blue,
 
@@ -32,7 +32,7 @@
 
 **35:15** and the altar of incense, and its poles, and the oil of anointing, and the compounded incense, and the veil of the door of the tent;
 
-**35:16** and the altar of burnt offerings, and its gratings of bronze, its poles, and all its furnishing; and the basin, and its bases;
+**35:16** and the altar of whole burnt offerings, and its gratings of bronze, its poles, and all its furnishing; and the basin, and its bases;
 
 **35:17** and the hanging of the court, and its pillars, and its bases;
 
@@ -60,7 +60,7 @@
 
 **35:29** And every man and woman whose minds were willing went in to work all the work that the Lord commanded to work. And by the hand of Moses the sons of Israel were bringing the offerings of the Lord.
 
-**35:30** And Moses says to the sons of Israel, See that God has called by name Beseliel the son of Uri, the son of Hur, of the tribe of Judah,
+**35:30** And Moses says to the sons of Israel: See that God has called by name Bezalel the son of Uri, the son of Hur, of the tribe of Judah,
 
 **35:31** and filled him with the divine Spirit of wisdom, and with understanding, and with knowledge in everything,
 

@@ -6,7 +6,7 @@
 
 *(Follows 3:14.)*
 
-**13:1** [3:13a] Artashēs the great king, to you who are in the regions of the Indians and Ethiopians, to rulers and chiefs, to you who are obedient,
+**13:1** [3:13a] Artashes the great king, to you who are in the regions of the Indians and Ethiopians, to rulers and chiefs, to you who are obedient,
 
 **13:2** [3:13a–b] and to all this land, I write this. It was my wish, not made proud by the wrath of my dominion, but ordering all with sweetness and lowliness, to establish the lives of those who are in obedience, at every time without doubt, the kingdom standing in peace as far as the ends of this land; and to let the peace be renewed which all men have longed for.
 
@@ -18,19 +18,19 @@
 
 **13:6** [3:13f] we have ordered now, about whom we have made known to you by this writing of ours, and by Haman, who stands established over these affairs and is our second father, to destroy them all, together with wives and sons, to uproot them by the sword of enemies, without pitying and sparing; in the twelfth month, on the fourth day, which is Adar,
 
-**13:7** [3:13f–g] in this present year, let them go down by an evil death into the underworld in one day; and after this time there shall be peace for us, when these affairs are accomplished.
+**13:7** [3:13f–g] in this present year, let them go down by an evil death into Hades in one day; and after this time there shall be peace for us, when these affairs are accomplished.
 
 **13:8** [3:14–15] And copies of the edicts were written, spread through all the provinces; and when that command went out, all were to be ready for that day. In haste that matter came also to the city of Shushan. And the king and Haman were adorning their hair; and all the city was troubled.
 
 *(Chapter 4:1 follows.)*
 
-### The prayer of Murt'k'ē
+### The prayer of Mordecai
 
 *(Follows 4:17.)*
 
-**13:8** [4:17a] And he entreated the Lord with petitions, having in mind and remembering the great works of the Lord, and says,
+**13:8** [4:17a] And he entreated the Lord with petitions, having in mind and remembering the great works of the Lord, and says:
 
-**13:9** [4:17b] "Lord God, king almighty, for everyone waits upon your command; there is no one who stands against you, when you wish to save your people Israel.
+**13:9** [4:17b] Lord God, king Almighty, for everyone waits upon your command; there is no one who stands against you, when you wish to save your people Israel.
 
 **13:10** [4:17c] For you, Lord, made the heavens and the earth and all wonderful things;
 
@@ -46,7 +46,7 @@
 
 **13:16** [4:17g] Do not overlook your portion, which you yourself redeemed for yourself from the land of the Egyptians.
 
-**13:17** [4:17h] Hear, Lord, the voice of my prayers, and be merciful to your inheritance, and turn our mourning into gladness; that we, living, may bless your great name, Lord; and do not corrupt the mouth of them who bless you."
+**13:17** [4:17h] Hear, Lord, the voice of my prayers, and be merciful to your inheritance, and turn our mourning into gladness; that we, living, may bless your great name, Lord; and do not corrupt the mouth of them who bless you.
 
 **13:18** [4:17i] And all Israel cried to the Lord with all their strength; for death was before them.
 

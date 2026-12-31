@@ -2,17 +2,17 @@
 
 ## Translation
 
-**14:1** And the Lord spoke with Moses, and says,
+**14:1** And the Lord spoke with Moses, and says:
 
-**14:2** Speak with the sons of Israel, and let them turn and encamp facing the Halting Place, between Magdol and the sea, over against Beelsepphon; facing them you shall encamp, by the shore of the sea.
+**14:2** Speak with the sons of Israel, and let them turn and encamp facing the Halting Place, between Migdol and the sea, over against Beelsepphon; facing them you shall encamp, by the shore of the sea.
 
-**14:3** And Pharaoh shall say of the sons of Israel, They have gone astray in the land, for the desert has closed them round.
+**14:3** And Pharaoh shall say of the sons of Israel: They have gone astray in the land, for the desert has closed them round.
 
 **14:4** And I will harden Pharaoh's heart, and he shall pursue them.
 
 **14:5** And I will be glorified in Pharaoh and in all his army; and all the Egyptians shall know that I am the Lord. And they did so.
 
-**14:6** And it was made known to the king of the Egyptians that the people had fled. And the heart of Pharaoh and of his servants turned against the people, and they say, What is this that we have done, that we sent the sons of Israel away, so that they may not serve us?
+**14:6** And it was made known to the king of the Egyptians that the people had fled. And the heart of Pharaoh and of his servants turned against the people, and they say: What is this that we have done, that we sent the sons of Israel away, so that they may not serve us?
 
 **14:7** And Pharaoh made ready his chariots, and took with him all his people; and he took six hundred chosen chariots, and all the horses of the Egyptians, and men in full armour over all.
 
@@ -22,19 +22,19 @@
 
 **14:10** And Pharaoh came near. And the sons of Israel, lifting up their eyes, were seeing that the Egyptians had encamped behind them; and they feared exceedingly.
 
-**14:11** And the sons of Israel cried out to the Lord. And they say to Moses, As if there were no graves in the land of the Egyptians, did you bring us out to kill us here in the desert? What is this that you have done to us, that you brought us out of Egypt?
+**14:11** And the sons of Israel cried out to the Lord. And they say to Moses: As if there were no graves in the land of the Egyptians, did you bring us out to kill us here in the desert? What is this that you have done to us, that you brought us out of Egypt?
 
 **14:12** Are not these the words that we spoke with you in the land of the Egyptians: Give us leave, that we may serve the Egyptians? For it was better for us to serve the Egyptians than to die in this desert.
 
-**14:13** And Moses says to the people, Take heart, stand firm, and you shall see the salvation from the Lord, which he will do for you today. For as you have seen the Egyptians today, you shall not go on to see them again for ever and ever.
+**14:13** And Moses says to the people: Take heart, stand firm, and you shall see the salvation from the Lord, which he will do for you today. For as you have seen the Egyptians today, you shall not go on to see them again for ever and ever.
 
 **14:14** The Lord wages war for you, and you, be silent.
 
-**14:15** And the Lord says to Moses, Why do you cry to me? Speak with the sons of Israel, and let them set out.
+**14:15** And the Lord says to Moses: Why do you cry to me? Speak with the sons of Israel, and let them set out.
 
 **14:16** And you, take your staff, and stretch out your hand over the sea, and split it; and the sons of Israel shall go into the midst of the sea on dry land.
 
-**14:17** And see, I will harden the heart of Pharaoh, and of all the Egyptians, and they shall go in after them. And I will be glorified in Pharaoh, and in all his army, and in his chariots, and in his horses.
+**14:17** And behold, I will harden the heart of Pharaoh, and of all the Egyptians, and they shall go in after them. And I will be glorified in Pharaoh, and in all his army, and in his chariots, and in his horses.
 
 **14:18** And all the Egyptians shall know that I am the Lord, when I am glorified in Pharaoh, and in his chariots, and in his horses.
 
@@ -50,9 +50,9 @@
 
 **14:24** And it came to be in the morning watch, the Lord looked upon the camp of the Egyptians with the pillar of fire and of cloud, and troubled the camp of the Egyptians;
 
-**14:25** and he bound the wheels of their chariots, and was driving them with violence. The Egyptians say, Let us flee from the face of Israel; for the Lord fights for them against the Egyptians.
+**14:25** and he bound the wheels of their chariots, and was driving them with violence. The Egyptians say: Let us flee from the face of Israel; for the Lord fights for them against the Egyptians.
 
-**14:26** And the Lord says to Moses, Stretch out your hand over the sea, and let the water be put back, and cover the Egyptians, and their chariots, and their horsemen.
+**14:26** And the Lord says to Moses: Stretch out your hand over the sea, and let the water be put back, and cover the Egyptians, and their chariots, and their horsemen.
 
 **14:27** And Moses stretched out his hand over the sea, and the water turned back at morning to its place; and the Egyptians fled from the face of the water; and the Lord shook the Egyptians off into the midst of the sea.
 

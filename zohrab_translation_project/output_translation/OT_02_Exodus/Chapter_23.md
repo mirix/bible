@@ -24,7 +24,7 @@
 
 **23:11** and in the seventh year you shall make a release, and let it rest; and the poor of your nation shall eat; and what is left of them the wild beasts shall eat. So shall you do with your vineyard and with your olive grove.
 
-**23:12** Six days you shall do your work; and on the seventh day let your ox and your ass rest, and let the son of your handmaid rest, and the sojourner.
+**23:12** Six days you shall do your work; and on the seventh day let your ox and your ass rest, and let the son of your maidservant rest, and the sojourner.
 
 **23:13** Everything that I said to you you shall keep; and do not mention the name of strange gods, and let it not be heard from your mouth.
 
@@ -40,7 +40,7 @@
 
 **23:19** The first fruits of your crops you shall bring into the house of the Lord your God. And you shall not cook a lamb in its mother's milk.
 
-**23:20** And see, I send my angel before your face, that he may keep you on the road, so as to lead you to the land that I made ready for you.
+**23:20** And behold, I send my angel before your face, that he may keep you on the road, so as to lead you to the land that I made ready for you.
 
 **23:21** Take care for yourself, and listen, and do not be disobedient to him; for he will not shrink from you; for my name is upon him.
 

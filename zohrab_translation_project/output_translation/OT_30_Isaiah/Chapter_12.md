@@ -8,11 +8,11 @@
 
 **12:3** And draw water with joy from the springs of salvation.
 
-**12:4** And you shall say on that day: Bless the Lord! Sound out his name! Tell among the nations his glories! Remember that his name was exalted!
+**12:4** And you shall say on that day: Bless the Lord! Sound out his name! Tell among the heathen his glories! Remember that his name was exalted!
 
 **12:5** Bless the name of the Lord, for he did great things! Tell this, all the earth!
 
-**12:6** Exult and be glad, you dwellers in Sion; for the Holy One of Israel was exalted in the midst of her.
+**12:6** Exult and be glad, you dwellers in Zion; for the Holy One of Israel was exalted in the midst of her.
 
 ## Textual & Philological Apparatus
 

@@ -5,10 +5,10 @@
 **2:1** They came to plan labours, and worked evils on their beds; and in the morning, with the light, they carried it out; for they did not lift up their hands to God.
 **2:2** They coveted fields, and robbed orphans, and took houses by force; they robbed a man and his house, a man and his inheritance.
 **2:3** Therefore thus says the Lord: Behold, I plan evils against this tribe of yours, from which you shall not lift up your necks, and shall not walk upright, suddenly; for the time is evil.
-**2:4** On that day I will take up a parable over you; they shall lament a lament aloud, and shall say: "With misery we have been made miserable." The portion of my people was measured with a line, and there was no one to hinder it, to turn it back; our fields were divided.
+**2:4** On that day I will take up a parable over you; they shall lament a lament aloud, and shall say: With misery we have been made miserable. The portion of my people was measured with a line, and there was no one to hinder it, to turn it back; our fields were divided.
 **2:5** Therefore there shall be no one to cast the measuring line for the lot. In the assembly of the Lord
 **2:6** do not weep with tears; and let them shed no tears over this; for he shall not drive away the reproaches.
-**2:7** He who said, "The house of Israel has angered the Spirit of the Lord": if these are his ways, his words are not good with him; and my people has not walked upright before me.
+**2:7** He who said: The house of Israel has angered the Spirit of the Lord: if these are his ways, his words are not good with him; and my people has not walked upright before me.
 **2:8** It set itself in enmity against its own peace. They shall strip off its skin, to take away hope, the ruin of war.
 **2:9** Therefore the leaders of my people shall fall from the houses of their luxury; for the evil of their ways they were driven out. Draw near to the everlasting mountains!
 **2:10** Stand up, and go, for there is no rest for you there! For your uncleanness you were corrupted with corruption;

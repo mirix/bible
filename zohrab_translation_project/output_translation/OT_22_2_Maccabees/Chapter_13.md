@@ -2,13 +2,13 @@
 
 ## Translation
 
-**13:1** In the year one hundred and forty-nine it happened, in the times of Yuda, that Antiok'os came with many troops,
+**13:1** In the year one hundred and forty-nine it happened, in the times of Judas, that Antiochus came with many troops,
 
-**13:2** together with Liwsias, to Judea: with eleven myriads of shield-bearing troops, with a band of five thousand three hundred cavalry, and with twenty-two elephants, with three hundred scythe-armed chariots.
+**13:2** together with Lysias, to Judea: with eleven myriads of shield-bearing troops, with a band of five thousand three hundred cavalry, and with twenty-two elephants, with three hundred scythe-armed chariots.
 
 **13:3** And Shimon had fallen in with them, with pretended wits, as if he were a pleader for the peace of the land; but in the counsel of his heart he had desired the high priesthood of the land.
 
-**13:4** But the King, the King of kings, greatly stirred the wrath of the anger of Antiok'os upon the lawless Shimon; and Liwsi above all was showing that this one was the cause of all the evils that were happening in the land there; he was giving a command, according to custom, to take him and destroy him in the same place.
+**13:4** But the King, the King of kings, greatly stirred the wrath of the anger of Antiochus upon the lawless Shimon; and Lysias above all was showing that this one was the cause of all the evils that were happening in the land there; he was giving a command, according to custom, to take him and destroy him in the same place.
 
 **13:5** And there was in the place there a tower built fifty cubits high, full of ashes, a work rounded on every side;
 
@@ -18,19 +18,19 @@
 
 **13:8** that he should not be worthy of earth nor of shrouds in his own dwelling land. For he had shown many evils at the altar there, where the fire of holiness stood, and the ashes; because of that, by a death of choking in ashes, he was finishing his end.
 
-**13:9** Antiok'os the king was coming with counsels grown still more savage, prepared to bring upon the Hebrews tortures more evil than those that had been under his father.
+**13:9** Antiochus the king was coming with counsels grown still more savage, prepared to bring upon the Hebrews tortures more evil than those that had been under his father.
 
-**13:10** When Yuda perceived this, he was giving an order to the peoples to call on the Lord by night and by day, that as at any other time, so now too he would be a help to those
+**13:10** When Judas perceived this, he was giving an order to the peoples to call on the Lord by night and by day, that as at any other time, so now too he would be a help to those
 
 **13:11** whom they mean to drive away from the laws of the fathers and from the holy temple; and that he would not take it upon himself to give them into the hands of the lawless heathen.
 
-**13:12** When all together, of one mind, were standing in this vow, with tears and fasts, fallen down they were rolling themselves, without ceasing, for three days, Yuda comforted them to be on their guard.
+**13:12** When all together, of one mind, were standing in this vow, with tears and fasts, fallen down they were rolling themselves, without ceasing, for three days, Judas comforted them to be on their guard.
 
-**13:13** And he himself was taking the council of elders of the people apart, he was going into counsel. "Let us make the cities strong," he says, "before the troops of the king have entered inside into Judea.
+**13:13** And he himself was taking the council of elders of the people apart, he was going into counsel. Let us make the cities strong, he says, before the troops of the king have entered inside into Judea.
 
-**13:14** And let us go out, with bravery, by the will of God, to fight to the measure of death, for the laws, for the city and the temple, for the land and the lordship." When he was saying this, they were pressing at once, together with the troops, to the side of Movdiim, a city. He was pitching camp;
+**13:14** And let us go out, with bravery, by the will of God, to fight to the measure of death, for the laws, for the city and the temple, for the land and the lordship. When he was saying this, they were pressing at once, together with the troops, to the side of Modein, a city. He was pitching camp;
 
-**13:15** he was sharing out the sign; he was committing to God himself and the troops and the victory of the band. And he was taking Aristidēs, a chosen, choice young man, with armed men; he was falling by night upon the camps of the king, inside by the curtains; he was slaughtering the night-watching door-guards, about four thousand men; and the chief of the elephants, together with the elephant-master, he was killing there; and so, having laid the door-guards flat, he was making his way back.
+**13:15** he was sharing out the sign; he was committing to God himself and the troops and the victory of the band. And he was taking Aristides, a chosen, choice young man, with armed men; he was falling by night upon the camps of the king, inside by the curtains; he was slaughtering the night-watching door-guards, about four thousand men; and the chief of the elephants, together with the elephant-master, he was killing there; and so, having laid the door-guards flat, he was making his way back.
 
 **13:16** At that time he was filling the whole camp with disturbance and trembling.
 
@@ -38,21 +38,21 @@
 
 **13:18** But the king, because of the help from heaven, having taken such a taste of the brave-heartedness, of the bravery of the band of the Hebrews, was again making trial by cunning; he was going up to the *korēs*,
 
-**13:19** and having made a raid on Bet'sovr, he was bringing guard, rampart, siege. Yet there too, having attacked, having joined battle, he was given up to defeat.
+**13:19** and having made a raid on Bethsur, he was bringing guard, rampart, siege. Yet there too, having attacked, having joined battle, he was given up to defeat.
 
-**13:20** For to those who were inside there Yuda himself was bringing in arrows and arms and stores through unseen sides.
+**13:20** For to those who were inside there Judas himself was bringing in arrows and arms and stores through unseen sides.
 
-**13:21** Of these counsels one Ṙodok by name, from the band of the Jews, was becoming a betrayer and informer to the enemy there; he was searched out, he was sought, he was found, he was punished, he was finished by the sword.
+**13:21** Of these counsels one Rodok by name, from the band of the Jews, was becoming a betrayer and informer to the enemy there; he was searched out, he was sought, he was found, he was punished, he was finished by the sword.
 
 **13:22** When warning had come to those in the stronghold of the violence of the king, he began, having left off force, to strive by guile with those in the strongholds; he was striking a treaty, and was making them take the fortresses.
 
-**13:23** There and then he was attacking to the side of the men of Yuda; and, given up to defeat from both sides, he was finding himself worsted. Then the mad goings of P'ilippē became known to him, that by violence, lordly, having come over the royal affairs, he was going about in the land. He was loosed, forsaken, grieved; he begged the Hebrews, and consented to them; he set a covenant, he made an oath, to give back to them all their rights; he established the peace of reconciliation between them; he offered a sacrifice, and honoured the temple; in compassion, in love of kindness, he was being humane to all their places.
+**13:23** There and then he was attacking to the side of the men of Judas; and, given up to defeat from both sides, he was finding himself worsted. Then the mad goings of Philip became known to him, that by violence, lordly, having come over the royal affairs, he was going about in the land. He was loosed, forsaken, grieved; he begged the Hebrews, and consented to them; he set a covenant, he made an oath, to give back to them all their rights; he established the peace of reconciliation between them; he offered a sacrifice, and honoured the temple; in compassion, in love of kindness, he was being humane to all their places.
 
-**13:24** He glorified Makabē, and set him still more richly over them than the first time. And he left there as commander over the land Hegemonidēs, from Dovra to Gerar;
+**13:24** He glorified Maccabaeus, and set him still more richly over them than the first time. And he left there as commander over the land Hegemonides, from Dora to Gerar;
 
-**13:25** he himself came, entered Ptghomayis. The citizens were very angry because of the covenants of reconciliation; they were not being quiet, but were standing in the same disturbance, that he should again undo the reconciliation of the agreement.
+**13:25** he himself came and entered Ptolemais. The citizens were very angry because of the covenants of reconciliation; they were not being quiet, but were standing in the same disturbance, that he should again undo the reconciliation of the agreement.
 
-**13:26** Liwsias himself came forward, stood before them wisely, made their minds willing, softened them. He made his return again to the parts of the Antiochians. That campaign, that raid of the king, was concluded with such a return.
+**13:26** Lysias himself came forward, stood before them wisely, made their minds willing, softened them. He made his return again to the parts of the Antiochians. That campaign, that raid of the king, was concluded with such a return.
 
 ## Textual & Philological Apparatus
 

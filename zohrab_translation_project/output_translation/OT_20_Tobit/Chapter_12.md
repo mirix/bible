@@ -2,7 +2,7 @@
 
 ## Translation
 
-**12:1** And Tubit called Tubia his son and says to him: See now, child, to the wages of the man who came with you; and it is right to add to them.
+**12:1** And Tobit called Tobias his son and says to him: See now, child, to the wages of the man who came with you; and it is right to add to them.
 
 **12:2** And he says to him: Father, I lack nothing if I give this man half of my goods which they brought;
 
@@ -24,13 +24,13 @@
 
 **12:11** Now I will not hide from you any word. For I have indeed said that to hide the counsel of a king is good, but to make known the works of God with glory.
 
-**12:12** When you stood in prayer, and your daughter-in-law Sarra, I brought the memorial of your prayers before the Holy One. And when you were burying the dead, I was with you.
+**12:12** When you stood in prayer, and your daughter-in-law Sarah, I brought the memorial of your prayers before the Holy One. And when you were burying the dead, I was with you.
 
 **12:13** And when you did not delay to rise and to leave your dinner, so as to go and to wrap up the dead man, I did not forget you as you were doing the good; but I was with you.
 
-**12:14** And God sent me to heal you and your daughter-in-law Sarra.
+**12:14** And God sent me to heal you and your daughter-in-law Sarah.
 
-**12:15** I am Hraphayel, from the seven holy angels who lift up and bring near the prayers of the holy ones, and enter in before the glory of the Holy One.
+**12:15** I am Raphael, from the seven holy angels who lift up and bring near the prayers of the holy ones, and enter in before the glory of the Holy One.
 
 **12:16** And the two were troubled, and fell upon their faces; for they were struck with great terror.
 

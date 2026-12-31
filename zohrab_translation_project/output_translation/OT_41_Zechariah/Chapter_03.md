@@ -2,15 +2,15 @@
 
 ## Translation
 
-**3:1** And the Lord showed me Yesu, the high priest, standing before the angel of the Lord; and Satan was standing at his right hand, to oppose him.
+**3:1** And the Lord showed me Joshua, the high priest, standing before the angel of the Lord; and Satan was standing at his right hand, to oppose him.
 **3:2** And the Lord says to Satan: The Lord shall rebuke you, Satan; and the Lord shall rebuke you, he who chose Jerusalem! Is not this man here like a brand snatched from the fire?
-**3:3** And Yesu was clothed in filthy clothes, and was standing before the angel of the Lord.
-**3:4** He gave answer, and says to those who were standing before him: "Take away the filthy clothes from him." And he says to him: "Behold, I have taken away from you your lawless deeds." "And clothe him in a robe down to the feet,
-**3:5** and put a clean turban on his head." And they put a clean turban on his head, and clothed him in clothes. And the angel of the Lord was standing there;
-**3:6** and the angel of the Lord bore witness to Yesu, and was saying:
+**3:3** And Joshua was clothed in filthy clothes, and was standing before the angel of the Lord.
+**3:4** He gave answer, and says to those who were standing before him: Take away the filthy clothes from him. And he says to him: Behold, I have taken away from you your lawless deeds. And clothe him in a robe down to the feet,
+**3:5** and put a clean turban on his head. And they put a clean turban on his head, and clothed him in clothes. And the angel of the Lord was standing there;
+**3:6** and the angel of the Lord bore witness to Joshua, and was saying:
 **3:7** Thus says the Lord Almighty: If you walk in my ways, and keep my commands, you shall judge my house; and if you keep my courts, I will give you men to walk in the midst of these who stand here.
-**3:8** But hear, Yesu, high priest, you and your companions who sit before you, for they are men of omens. For behold, I am bringing my servant, the Rising.
-**3:9** For the stone that I set before the face of Yesu: upon the stone are seven eyes. Behold, I will dig a pit, says the Lord Almighty, and I will search out by touch all the lawless deeds of that land in one day.
+**3:8** But hear, Joshua, high priest, you and your companions who sit before you, for they are men of omens. For behold, I am bringing my servant, the Rising.
+**3:9** For the stone that I set before the face of Joshua: upon the stone are seven eyes. Behold, I will dig a pit, says the Lord Almighty, and I will search out by touch all the lawless deeds of that land in one day.
 **3:10** On that day, says the Lord Almighty, you shall call, each one his companion, under the vine and under the fig tree.
 
 ## Textual & Philological Apparatus

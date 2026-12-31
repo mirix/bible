@@ -14,7 +14,7 @@
 
 **137:6** the Lord is high: he sees the low; the high he knows from afar.
 
-**137:7** If I go in the midst of afflictions, you shall make me live, away from the anger of the enemy. You stretched out your hand, and your right hand saved,
+**137:7** If I go in the midst of afflictions, you shall make me live, away from the anger of the enemy. You stretched out your hand, and your right hand saved me,
 
 **137:8** and the Lord shall repay with me. Lord, your mercy is for ever; do not overlook the works of your hands.
 
@@ -28,7 +28,7 @@
 - **137:4** "The words", without "all": as the Upper Egyptian.
 - **137:5** "*Praise* your ways": near the Syriac ("they shall praise the ways of the Lord"); the Greek has "sing in the ways of the Lord".
 - **137:6** Some [7692]: "*and* the Lord is high".
-- **137:7** Many [7693]: "your right hand saved *me*", as the Greek and the Syriac; some: "even though I go"; one manuscript: "away from the *height* of the enemy", a slip of one word for another (*bardzrut'enē* for *barkut'enē*).
+- **137:7** Many [7693]: "your right hand saved *me*", as the Greek and the Syriac; some: "even though I go"; one manuscript: "away from the *height* of the enemy", a slip of one word for another (*bardzrut'enē* for *barkut'enē*). Many copies are followed in the text; the base manuscript has "saved".
 - **137:8** "With me": the Greek has "for me".
 - **At the end:** 44 is the sum of the lines of Psalms 135–137 (26, 10 and 8).
 - **Scan:** page 430 of the printed edition was read. No difference from the digital text was found.

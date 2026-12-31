@@ -2,14 +2,14 @@
 
 ## Translation
 
-**34:1** The word that came to Jeremiah from the Lord. Nabuk'odonosor, king of the Babylonians, went up; and all the army, and all the land that was under the authority of his hand, and all the peoples, were fighting with Jerusalem and with all the cities of Judah. And he said:
-**34:2** Thus says the Lord, the God of Israel: Go to Sedekia, king of Judah, and you shall say to him: Thus says the Lord: By delivering, that city shall be delivered into the hands of the king of the Babylonians; and he shall take it, and shall burn it with fire.
+**34:1** The word that came to Jeremiah from the Lord. Nebuchadnezzar, king of the Babylonians, went up; and all the army, and all the land that was under the authority of his hand, and all the peoples, were fighting with Jerusalem and with all the cities of Judah. And he said:
+**34:2** Thus says the Lord, the God of Israel: Go to Zedekiah, king of Judah, and you shall say to him: Thus says the Lord: By delivering, that city shall be delivered into the hands of the king of the Babylonians; and he shall take it, and shall burn it with fire.
 **34:3** And you shall not escape from his hands, but by seizing you shall be seized, and shall be delivered into his hands; and your eyes shall see his eyes, and mouth to mouth you shall speak with him, and you shall go to Babylon.
-**34:4** Now hear the oracles of the Lord, Sedekia, king of Judah: Thus says the Lord about you: You shall not die by the sword,
+**34:4** Now hear the oracles of the Lord, Zedekiah, king of Judah: Thus says the Lord about you: You shall not die by the sword,
 **34:5** but in peace you shall die; and as they wept for your fathers, the former kings, who were before you, so they shall weep for you also: Woe, woe, lord! And they shall lament you; for I have spoken great things, says the Lord.
-**34:6** And Jeremiah the prophet spoke to Sedekia, king of Judah, all these words in Jerusalem.
-**34:7** And the army of the king of the Babylonians was fighting with Jerusalem and with all the cities of Judah that remained, with Lak'is and with Azeka; for these were left of the cities of Judah, strong cities.
-**34:8** The word that came to Jeremiah from the Lord, after King Sedekia had concluded the covenant with all the people who were in Jerusalem, to proclaim to them a release:
+**34:6** And Jeremiah the prophet spoke to Zedekiah, king of Judah, all these words in Jerusalem.
+**34:7** And the army of the king of the Babylonians was fighting with Jerusalem and with all the cities of Judah that remained, with Lachish and with Azeka; for these were left of the cities of Judah, strong cities.
+**34:8** The word that came to Jeremiah from the Lord, after King Zedekiah had concluded the covenant with all the people who were in Jerusalem, to proclaim to them a release:
 **34:9** to let go, everyone his servant, and everyone his maidservant, the Hebrew man and the Hebrew woman, free; and that no man of the race of Judah should serve his brother.
 **34:10** And all the great men, and all the people who had entered into the covenant, turned, to let go everyone his servant and everyone his maidservant, the Hebrew man and the Hebrew woman, free, and that they should serve them no more. They heard, and let them go.
 **34:11** And afterwards they turned, and brought back again the servants and the maidservants whom they had let go free, and held them as servants and maidservants.
@@ -22,13 +22,13 @@
 **34:18** and I will give you to scattering among all the kingdoms of the earth. And I will give the men who transgressed my covenant, and did not stand by the words of my covenant which they made before me, the calf which they cut, and passed between its pieces: the commanders of Judah,
 **34:19** and the commanders of Jerusalem, and the eunuchs, and the priests, and all the people of the land, who passed between the pieces of the calf.
 **34:20** I will give them into the hands of their enemies, and into the hands of those who seek their souls; and I will cast their corpses as food to the birds of heaven and to the beasts of the earth.
-**34:21** And Sedekia, king of Judea, and his commanders, I will give into the hands of their enemies, and into the hands of those who seek their souls, and into the hands of the army of the king of the Babylonians, who have come and arrived upon them.
+**34:21** And Zedekiah, king of Judea, and his commanders, I will give into the hands of their enemies, and into the hands of those who seek their souls, and into the hands of the army of the king of the Babylonians, who have come and arrived upon them.
 **34:22** Behold, I give command, says the Lord, and I will turn them back again to that city; they shall fight with it, and shall take it, and shall burn it with fire; and the cities of Judah I will give to be a desert, without their inhabitants.
 
 ## Textual & Philological Apparatus
 - **Division:** the letter 37 stands beside verse 1.
 - **Numbering:** Zohrab's chapter 34 is Rahlfs 41.
-- **34:1** "Nabuk'odonosor … *went up*": the Armenian alone. "*And all the peoples*": from the Hebrew, with the Lucianic copies (asterisk in the Greek margin of other copies), and the Syriac. [11478] Oskan: "and all *his army*", as the Greek. Many: a small difference of form.
+- **34:1** "Nebuchadnezzar … *went up*": the Armenian alone. "*And all the peoples*": from the Hebrew, with the Lucianic copies (asterisk in the Greek margin of other copies), and the Syriac. [11478] Oskan: "and all *his army*", as the Greek. Many: a small difference of form.
 - **34:2** "*The God of Israel*": from the Hebrew, with the Lucianic and hexaplaric copies, and the Syriac.
 - **34:3** "*Mouth to mouth you shall speak* with him": as the Hebrew idiom; Greek "his mouth shall speak with your mouth".
 - **34:4** "*About you: You shall not die by the sword*": from the Hebrew, with MSS 62 and 88, and the Syriac; many Greek copies have "you shall not die by the sword". Not in Rahlfs. [11479] Many: "*But* hear the *oracle*", as the Greek.

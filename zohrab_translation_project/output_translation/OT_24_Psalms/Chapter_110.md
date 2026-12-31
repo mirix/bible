@@ -14,7 +14,7 @@
 
 **110:6** the power of his works he commanded to his people,
 
-**110:7** to give them the inheritance of the gentiles; and the works of his hands are righteousness and justice.
+**110:7** to give them the inheritance of the heathen; and the works of his hands are righteousness and justice.
 
 **110:8** Faithful in everything are his commandments, made firm for ever and ever, made with truth and uprightness.
 

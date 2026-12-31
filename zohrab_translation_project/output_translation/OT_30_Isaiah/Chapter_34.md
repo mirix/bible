@@ -2,7 +2,7 @@
 
 ## Translation
 
-**34:1** Come near, you nations, and hear! Give ear, you rulers! Let the earth hear, and the inhabited world that is in it, and the peoples that are in it.
+**34:1** Come near, you heathen, and hear! Give ear, you rulers! Let the earth hear, and the inhabited world that is in it, and the peoples that are in it.
 
 **34:2** For the anger of the Lord is upon all the nations, and his wrath upon all their number, to destroy them, and to give them over to slaughter.
 
@@ -16,7 +16,7 @@
 
 **34:7** And the great ones shall be struck down with them, and the rams and the bulls; and the land shall be drunk with their blood, and their soil shall be filled with their fat.
 
-**34:8** For it is the day of the Lord's judgment, and the year of repayment for the judgment of Sion.
+**34:8** For it is the day of the Lord's judgment, and the year of repayment for the judgment of Zion.
 
 **34:9** And its ravines shall be turned to pitch, and its land to sulphur; and its land shall be like pitch burning
 

@@ -6,7 +6,7 @@
 
 **2:2** And the Lord raised up the spirit of Cyrus king of the Persians; and Cyrus commanded, in all his kingdom, to call out a proclamation and to say:
 
-**2:3** So says the king of the Persians, Cyrus: To me the king of all the world, the Lord God of Israel, the Lord most high, has revealed himself;
+**2:3** Thus says the king of the Persians, Cyrus: To me the king of all the world, the Lord God of Israel, the Lord most high, has revealed himself;
 
 **2:4** and by a sign he has revealed to me to build him a temple in Jerusalem of Judea.
 
@@ -20,21 +20,21 @@
 
 **2:9** Let all help with silver and gold, with horses and cattle; let them vow to the Lord as much as comes into their minds.
 
-**2:10** And king Cyrus had the holy vessels of the Lord brought, which Nabuk'odonosor had brought from Jerusalem and had put in keeping in the house of his idols.
+**2:10** And king Cyrus had the holy vessels of the Lord brought, which Nebuchadnezzar had brought from Jerusalem and had put in keeping in the house of his idols.
 
 **2:11** Cyrus king of the Persians had them brought, and commanded to give the vessels to Mit'ridat his treasurer;
 
-**2:12** and Mit'ridat, counting them, gave them to Samanasar, the steward of Judah.
+**2:12** and Mit'ridat, counting them, gave them to Shalmaneser, the steward of Judah.
 
 **2:13** And this was the number of the vessels of the Lord's furnishing: vessels of gold, a thousand; and vessels of silver were a thousand; silver censers, twenty-nine; and golden bowls, thirty; and silver ones, two thousand four hundred and twenty; and other furnishings, a thousand.
 
 **2:14** And all the furnishings that they brought, gold and silver, were five thousand four hundred and sixty-nine.
 
-**2:15** And giving all this into the hands of Samanasar, they took it and, with all the captivity, brought it up from Babylon to Jerusalem.
+**2:15** And giving all this into the hands of Shalmaneser, they took it and, with all the captivity, brought it up from Babylon to Jerusalem.
 
-**2:16** In the times of the kingdom of Artashes king of the Persians, those who dwelt round about Judea and Jerusalem wrote to him: Baaghsamos, and Mit'ridat, and Beghghios, and Hrrat'imos, and Beghtet'mos, and Sameghios the scribe; and many others also with them, who dwelt by the seashore: Canaanites and Tyrians, Ammonites and Moabites, and Samaritans, and many other deputies. They wrote a letter in this manner:
+**2:16** In the times of the kingdom of Artashes king of the Persians, those who dwelt round about Judea and Jerusalem wrote to him: Baaghsamos, and Mit'ridat, and Beghghios, and Hrat'imos, and Beghtet'mos, and Sameghios the scribe; and many others also with them, who dwelt by the seashore: Canaanites and Tyrians, Ammonites and Moabites, and Samaritans, and many other deputies. They wrote a letter in this manner:
 
-**2:17** King Artashes, our lord: your servants, Hrrat'imos who bows down to you, and Sameghios the scribe, and all our fellow counsellors, and the judges of the parts of the Assyrians and the Canaanites.
+**2:17** King Artashes, our lord: your servants, Hrat'imos who bows down to you, and Sameghios the scribe, and all our fellow counsellors, and the judges of the parts of the Assyrians and the Canaanites.
 
 **2:18** Now let it be known to you, our lord and king, about the Jews who came up from you to us: they have gone to Jerusalem, to the rebellious and embittering city, and are building it and its squares; and its walls they want to make strong, and its temple they want to build up very high.
 
@@ -50,7 +50,7 @@
 
 **2:24** Now we show to our lord and king that, if this city is built and its walls are raised, there will no longer be authority for you, nor a way into the parts of the Assyrians and the Canaanites.
 
-**2:25** Then Artashes the king wrote to Hrrat'emos, and Beghtet'mos, and Sameghi the scribe, and to all the others who dwell in the parts of Samaria, and of the Assyrians and the Canaanites, who had written to him.
+**2:25** Then Artashes the king wrote to Hrat'emos, and Beghtet'mos, and Sameghi the scribe, and to all the others who dwell in the parts of Samaria, and of the Assyrians and the Canaanites, who had written to him.
 
 **2:26** I have read, he says, your letter which you wrote to me, and I commanded to look in the books of records; and that city was found, from the beginning and from of old, to be against all kings;
 
@@ -60,7 +60,7 @@
 
 **2:29** that their evil may increase no more, and they oppose, and weary our kingdoms.
 
-**2:30** And then, when they had read the writing of king Artashes, Hrrat'imos, and Sameghi the scribe, and many others with them, went up with haste to Jerusalem with horses and with troops,
+**2:30** And then, when they had read the writing of king Artashes, Hrat'imos, and Sameghi the scribe, and many others with them, went up with haste to Jerusalem with horses and with troops,
 
 **2:31** and stopped the Jews from building. And the building of the temple of the Lord in Jerusalem was halted until the second year of the kingdom of Darius king of the Persians.
 
@@ -70,7 +70,7 @@ Zohrab numbers the verses as the Latin Bible does; Greek numbers in brackets are
 
 - **2:3** "The king of all the world" is here a title of God. The Greek and the Syriac have Cyrus say "the Lord … has made **me** king of the world".
 - **2:6–9** (2:4–6) In the Greek 2:7 tells what happened: the heads of the clans rose up, and the neighbours helped. In the Armenian it is still part of the proclamation.
-- **2:12** "Samanasar": the form of Vaticanus (*Samanassaros*); Rahlfs *Sanabassaros*. "Steward": *handerdzapet*, properly the keeper of the wardrobe; Greek "governor". "Counting them": only here.
+- **2:12** "Shalmaneser": the form of Vaticanus (*Samanassaros*); Rahlfs *Sanabassaros*. "Steward": *handerdzapet*, properly the keeper of the wardrobe; Greek "governor". "Counting them": only here.
 - **2:13** (2:9–10) "Censers": the Armenian word (*khmbardeayk'*, in other copies *khbardeayk'*) is rare; the sense is taken from the Greek *thyiskai*. "Two thousand four hundred and **twenty**": Greek 2,410.
 - **2:16** (2:12) "Baaghsamos" is nearest to the Lucianic *Beelsimos*. "Beghghios": Greek *Tabellios*. The list "Canaanites and Tyrians, Ammonites and Moabites" is not in the Greek, which has "dwelling in Samaria and the other places". A note in the margin over the name Artashes says: "it means Cambyses"; this is also what Josephus says [4797].
 - **2:17** "Who bows down to you": the Greek is a title, "the one (who records) what befalls". The translator, or his manuscript, read "the one who falls before": manuscript e has *ho prospipton*.

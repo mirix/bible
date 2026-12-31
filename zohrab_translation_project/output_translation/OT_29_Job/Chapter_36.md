@@ -46,7 +46,7 @@
 
 **36:22** ※ Behold, the Mighty One shall be mighty in his strength. For who is powerful like him?
 
-**36:23** Or who is it that searches his works? Or who is it that shall say, "Unrighteous is what he has done"?
+**36:23** Or who is it that searches his works? Or who is it that shall say: Unrighteous is what he has done?
 
 **36:24** Remember that his works are very great, which righteous men began.
 
@@ -56,7 +56,7 @@
 
 **36:27** ※ Numbered for him are the drops of rain, and they shall pour as rain into the clouds.
 
-**36:28** The things of old shall gush forth. He made the clouds to shade over men beyond telling; they shall be a mist over many men. ※ He set a time for the beasts, and they know the order of birth. ※ At all this, will your mind not be amazed? Will your heart not shudder in your body? ※ For he made the great things that we did not know. ※ He commands the snow, "Be upon the earth", and the wintry rains, their powers. ※ By the hand of every man he sets a seal, that every man may know his own weakness.
+**36:28** The things of old shall gush forth. He made the clouds to shade over men beyond telling; they shall be a mist over many men. ※ He set a time for the beasts, and they know the order of birth. ※ At all this, will your mind not be amazed? Will your heart not shudder in your body? ※ For he made the great things that we did not know. ※ He commands the snow: Be upon the earth, and the wintry rains, their powers. ※ By the hand of every man he sets a seal, that every man may know his own weakness.
 
 **36:29** ※ Do you understand the spreading out of the clouds, the evenness of his tent?
 

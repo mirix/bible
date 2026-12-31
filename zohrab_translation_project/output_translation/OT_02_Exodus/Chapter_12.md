@@ -2,7 +2,7 @@
 
 ## Translation
 
-**12:1** And the Lord spoke with Moses and with Aaron in the land of the Egyptians, and says,
+**12:1** And the Lord spoke with Moses and with Aaron in the land of the Egyptians, and says:
 
 **12:2** This month shall be to you the beginning of months; it shall be to you the first in the months of the year.
 
@@ -42,7 +42,7 @@
 
 **12:20** let them not eat what is leavened; in every dwelling of yours you shall eat unleavened bread.
 
-**12:21** And Moses called all the council of elders of the sons of Israel, and says to them, Go, take yourselves a sheep according to your clans, and slaughter it for the Passover.
+**12:21** And Moses called all the council of elders of the sons of Israel, and says to them: Go, take yourselves a sheep according to your clans, and slaughter it for the Passover.
 
 **12:22** And take a bunch of hyssop, dipped in the blood that is by the door, and sprinkle over the lintel and over both the doorposts, from the blood that is by the door. But do not go out, any of you, through the door of his house until morning.
 
@@ -52,9 +52,9 @@
 
 **12:25** And if you go into the land that the Lord gives you, as he said, you shall keep that worship.
 
-**12:26** And it shall be, if your sons say to you, What is this worship of yours?
+**12:26** And it shall be, if your sons say to you: What is this worship of yours?
 
-**12:27** you shall say to them, This is the sacrifice of the Lord's Passover; when he kept the houses of the sons of Israel in Egypt; while he was striking the Egyptians, and saved our houses. And the people stooped, and bowed down.
+**12:27** you shall say to them: This is the sacrifice of the Lord's Passover; when he kept the houses of the sons of Israel in Egypt; while he was striking the Egyptians, and saved our houses. And the people stooped, and bowed down.
 
 **12:28** And the sons of Israel went, did as the Lord commanded Moses and Aaron; so they did.
 
@@ -62,11 +62,11 @@
 
 **12:30** And Pharaoh rose by night, he and all his servants, and all the Egyptians; and there was a great cry in all the land of the Egyptians; for there was no house in which there was not one dead in it.
 
-**12:31** And Pharaoh called Moses and Aaron by night, and says to them, Rise, and go out from my people, both you and the sons of Israel; go, worship the Lord your God, as you say.
+**12:31** And Pharaoh called Moses and Aaron by night, and says to them: Rise, and go out from my people, both you and the sons of Israel; go, worship the Lord your God, as you say.
 
 **12:32** And take your cattle and your sheep, and go, as you said; but bless me also.
 
-**12:33** And the Egyptians were pressing the people, to put them out of the land in haste; for they were saying, We all die.
+**12:33** And the Egyptians were pressing the people, to put them out of the land in haste; for they were saying: We all die.
 
 **12:34** And the people took their dough while it was not yet leavened, their kneaded lumps wrapped in their cloths upon their shoulders.
 
@@ -74,7 +74,7 @@
 
 **12:36** And the Lord gave his people favour before the Egyptians; and they gave to them for adornment; and they despoiled the Egyptians.
 
-**12:37** And the sons of Israel set out from Ramese to Sokkhoth, six hundred thousand men on foot, besides the rest of the household.
+**12:37** And the sons of Israel set out from Rameses to Succoth, six hundred thousand men on foot, besides the rest of the household.
 
 **12:38** And a great mixed multitude went up with them; and cattle, and sheep, and beasts exceedingly many.
 
@@ -86,7 +86,7 @@
 
 **12:42** by night. It is a watch kept beforehand to the Lord, to bring them out of the land of the Egyptians; that night is a watch kept beforehand to the Lord, to be for all the sons of Israel to their generations.
 
-**12:43** The Lord spoke with Moses and with Aaron, and says, This is the law of the Passover: let no one of another nation eat of it.
+**12:43** The Lord spoke with Moses and with Aaron, and says: This is the law of the Passover: let no one of another nation eat of it.
 
 **12:44** And every servant of anyone, and one bought with silver, you shall circumcise, and then he shall eat of it.
 

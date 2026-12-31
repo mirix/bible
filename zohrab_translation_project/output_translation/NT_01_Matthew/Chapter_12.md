@@ -10,12 +10,12 @@
 **12:6** But I say to you, that one greater than the temple is here.
 **12:7** And if you knew what this is, I desire mercy, and not sacrifice, then you would not have condemned the innocent.
 **12:8** For the Son of Man is lord of the sabbath.
-**12:9** And Jesus went from there, came into their gathering.
+**12:9** And Jesus went from there and came into their gathering.
 **12:10** And there was a man there whose hand was withered. They asked him, and say: Is it right to heal on the sabbath? that they might accuse him.
 **12:11** And he says to them: What man is there among you who has one sheep, and it falls into a pit on the sabbath: will he not take hold of it and raise it?
 **12:12** And now, how much more is a man than a sheep! Therefore it is right to do good on the sabbath.
 **12:13** Then he says to the man: Stretch out your hand. And he stretched it out, and it became whole like the other.
-**12:14** But the Pharisees went out, made a plan about him, how they might destroy him.
+**12:14** But the Pharisees went out and took counsel about him, how they might destroy him.
 **12:15** And when Jesus knew it, he departed from there. And many crowds went after him, and he healed them all.
 **12:16** And he rebuked them, that they should not make him known to anyone;
 **12:17** that what was said by the hand of Isaiah the prophet might be fulfilled:
@@ -26,7 +26,7 @@
 **12:22** Then there came near to him one struck by a demon, blind and mute; and he healed him, so that the mute and blind man spoke and saw.
 **12:23** All the crowds marvelled, and said: Is not this the Christ, the son of David?
 **12:24** But when the Pharisees heard it, they say: He casts out demons by nothing but Beelzebul, the ruler of demons.
-**12:25** When [Jesus] knew their thoughts, he says to them: Every kingdom divided against itself is laid waste, and every city or house divided against itself shall not stand.
+**12:25** When Jesus knew their thoughts, he says to them: Every kingdom divided against itself is laid waste, and every city or house divided against itself shall not stand.
 **12:26** And if Satan casts out Satan, he is divided against himself; how then shall his kingdom stand?
 **12:27** And if I cast out demons by Beelzebul, by whom do your sons cast them out? For this they shall be your judges.
 **12:28** But if I cast out demons by the Spirit of God, then the kingdom of God has come upon you.
@@ -64,7 +64,7 @@
 - **12:10** Chapter 21 of the old list. "*There was ... there*": the Peshitta, and in part the Byzantine text; SBLGNT and C have "behold, a man".
 - **12:11** Some copies have a small difference of form [210].
 - **12:12** Some copies lack "therefore" in part [211].
-- **12:14** Others: "*took* counsel about him" [212], with the Greek and C.
+- **12:14** Others: "*took* counsel about him" [212], with the Greek and C. The other copies are followed; the base manuscript has "made a plan".
 - **12:15** "Many *crowds*": the Byzantine text and the Syriac; SBLGNT may have only "many". Oskan: "*the crowds* went after him". Some copies: "he healed *them*" [213].
 - **12:16** "To *anyone*": C and S; not in the Greek or the Peshitta.
 - **12:18** "My *child*", *manuk*: the Greek *pais* is "child" and "servant"; the Syriac has "my slave".

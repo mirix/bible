@@ -12,7 +12,7 @@
 
 **4:5** You are angry, and do not sin; what you say in your hearts, on your beds repent.
 
-**4:6** Offer a sacrifice of righteousness, and hope in the Lord. Many were saying, "Who will show us goodness?"
+**4:6** Offer a sacrifice of righteousness, and hope in the Lord. Many were saying: Who will show us goodness?
 
 **4:7** The light of your face was signed upon us, and you gave joy to our hearts.
 

@@ -3,9 +3,9 @@
 | Armenian | Rendering | Note |
 |---|---|---|
 | Անգէ, Անգէոս, Անգէաս | Haggai | three forms on the page |
-| Զորաբաբէլ | Zorobabel | as in Ezra; most manuscripts *Zawrababel* |
-| Սաղաթիէլ | Saghat'iel | |
-| Յեսու Յովսեդեկեայ | Yesu of Yovsedek | |
+| Զորաբաբէլ | Zerubbabel | as in Ezra; most manuscripts *Zawrababel* |
+| Սաղաթիէլ | Shealtiel | |
+| Յեսու Յովսեդեկեայ | Joshua of Jozadak | |
 | Դարեհ | Darius | |
 | ազգ | race; nation | "of the race of Judah"; "all the nations" |
 | հրեշտակ | messenger | 1:13, of the prophet |

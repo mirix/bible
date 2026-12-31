@@ -7,8 +7,8 @@
 **3:3** And he says to the man whose hand was withered: Arise, come into the midst.
 **3:4** And he says to them: What is right on the sabbath: to do a good thing, or to do evil; to save alive a soul, or to destroy it? And they were silent.
 **3:5** And Jesus looked round on them full of anger, grieved for the blindness of their hearts, says to the man: Stretch out your hand. And he stretched it out, and his hand was made whole.
-**3:6** And the Pharisees went out at once with the Herodians, made a plan about him, how they might destroy him.
-**3:7** And Jesus, together with his disciples, went to the edge of the sea. And a great multitude of the Galileans went after him; and from Judaea,
+**3:6** And the Pharisees went out at once with the Herodians and made a plan about him, how they might destroy him.
+**3:7** And Jesus, together with his disciples, went to the edge of the sea. And a great multitude of the Galileans went after him; and from Judea,
 **3:8** and from Jerusalem, and from beyond the Jordan, and those from Tyre and from Sidon: a great multitude, when they heard how much he did, came to him.
 **3:9** And he says to his disciples that a boat should stand ready for him because of the crowd, that they might not press upon him.
 **3:10** For he healed many, so that they came and thronged about him, that those who had any pains might touch him.
@@ -18,13 +18,13 @@
 **3:14** And he made twelve, that they should be with him, and that he might send them to proclaim,
 **3:15** and to have authority to heal pains and to cast out demons.
 **3:16** And he gave Simon the name Peter;
-**3:17** and James son of Zebedee, and John the brother of James: he gave them the names Banereges, which is, Sons of thunder;
+**3:17** and James son of Zebedee, and John the brother of James: he gave them the names Banereges, which is: Sons of thunder;
 **3:18** and Andrew, and Philip, and Bartholomew, and Matthew the tax-gatherer, and Thomas, and James son of Alphaeus, and Thaddaeus, and Simon the Cananaean,
 **3:19** and Judas Iscariot, who also delivered him up.
 **3:20** They come into the house; and the crowd comes with them once more, so that they had no time even to eat bread.
 **3:21** And when those who were his own heard it, they went out to take hold of him; for they thought that he was raving.
 **3:22** And the scribes who had come down from Jerusalem said: Beelzebul is in him, and by the ruler of the demons he casts out the demons.
-**3:23** And he called them to himself, spoke with them in parables: How can Satan cast out Satan?
+**3:23** And he called them to himself and spoke with them in parables: How can Satan cast out Satan?
 **3:24** And now, if a kingdom is divided against itself, that kingdom cannot stand.
 **3:25** And if a house is divided against itself, the house cannot stand.
 **3:26** And if Satan has risen up against himself, and is divided, he cannot stand, but has come to an end.

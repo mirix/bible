@@ -2,39 +2,39 @@
 
 ## Translation
 
-**17:1** And Yovsap'at his son reigned in his place. And Yovsap'at grew strong over Israel.
+**17:1** And Jehoshaphat his son reigned in his place. And Jehoshaphat grew strong over Israel.
 
 **17:2** And he gave forces in all the strong cities of Judah, and set commanders in all the cities of Ephraim that King Asa his father had taken.
 
-**17:3** And the Lord was with Yovsap'at; for he went in the first ways of his father, and did not seek the idols,
+**17:3** And the Lord was with Jehoshaphat; for he went in the first ways of his father, and did not seek the idols,
 
 **17:4** but sought the Lord God of his father, and went in his father's commandments; and his works were not like those of Israel.
 
-**17:5** And the kingdom prospered in his hands; and all Judah gave gifts to Yovsap'at; and he had greatness and much glory;
+**17:5** And the kingdom prospered in his hands; and all Judah gave gifts to Jehoshaphat; and he had greatness and much glory;
 
 **17:6** and his heart was lifted up in the ways of the Lord; and furthermore he took away the high places and the groves from the land of Judah.
 
-**17:7** And in the third year of his kingship he sent his commanders, and the sons of the forces, Abdias, and Zak'arias, and Nat'anayel, and Mik'eas, to teach in the cities of Judah;
+**17:7** And in the third year of his kingship he sent his commanders, and the sons of the forces, Abdias, and Zechariah, and Nathanael, and Micaiah, to teach in the cities of Judah;
 
-**17:8** and with them the Levites: Samuias, and Sat'anaas, and Zabdias, and Asiel, and Semiramovt', and Yovnat'an, and Adonias, and Tobadonias, Levites; and with them Eghisama and Yovram, priests;
+**17:8** and with them the Levites: Samuias, and Sat'anaas, and Zabdias, and Asiel, and Semiramovt', and Jonathan, and Adonijah, and Tobadonias, Levites; and with them Elishama and Joram, priests;
 
 **17:9** and they taught Judah, and with them was the book of the laws of the Lord; and they passed through the cities of Judah, and taught the people.
 
-**17:10** And terrors came from the Lord upon the kings of the lands that were around Judah; and they did not make war on Yovsap'at.
+**17:10** And terrors came from the Lord upon the kings of the lands that were around Judah; and they did not make war on Jehoshaphat.
 
-**17:11** And from the foreigners they brought gifts to Yovsap'at, gold, and silver, and offerings; and the Arabians brought him rams of the flock, seven thousand and seven hundred, and he-goats, seven thousand and seven hundred.
+**17:11** And from the foreigners they brought gifts to Jehoshaphat, gold, and silver, and offerings; and the Arabians brought him rams of the flock, seven thousand and seven hundred, and he-goats, seven thousand and seven hundred.
 
-**17:12** And Yovsap'at went on growing great to the height. And he built houses in Judea, strong cities;
+**17:12** And Jehoshaphat went on growing great to the height. And he built houses in Judea, strong cities;
 
 **17:13** and many works were his in Judea; and mighty men, warriors of strength, in Jerusalem.
 
 **17:14** And this was their number, by the houses of their clans. In Judah, the commanders of thousands: Ednas the commander, and with him sons mighty in force, three hundred thousand;
 
-**17:15** and with them Yovnan the commander, and with him two hundred and eighty thousand.
+**17:15** and with them Johanan the commander, and with him two hundred and eighty thousand.
 
-**17:16** And with him Maseas son of Zak'aria, who was willing for the Lord; with him two hundred thousand, mighty in strength.
+**17:16** And with him Maseas son of Zechariah, who was willing for the Lord; with him two hundred thousand, mighty in strength.
 
-**17:17** And from Benjamin, mighty in strength, Eghiada; and with him archers and slingers, two hundred thousand.
+**17:17** And from Benjamin, mighty in strength, Eliada; and with him archers and slingers, two hundred thousand.
 
 **17:18** And with them Yovzabad; and with him a hundred and eighty thousand, mighty in war.
 
@@ -54,7 +54,7 @@
 - **17:11** "**Gold**, and silver": "gold" only in the Armenian. "**And he-goats, seven thousand and seven hundred**": with A, N and most, the Hebrew and the Syriac; missing in Vaticanus and Rahlfs. Some copies of the Armenian "five thousand and five hundred" [4587].
 - **17:12** "Built houses in Judea, strong cities": the Greek "houses in Judea **and** strong cities".
 - **17:15–18** "**With** them … **with** him": the Greek "**after** him"; the two are one letter apart.
-- **17:16** "**Maseas** son of **Zak'aria**": Vaticanus "Masaias"; Rahlfs "Amasias son of Zachri"; "Zacharias" with d, p, q, t. Oskan "Amaseas" [4589].
+- **17:16** "**Maseas** son of **Zechariah**": Vaticanus "Masaias"; Rahlfs "Amaziah son of Zachri"; "Zacharias" with d, p, q, t. Oskan "Amaseas" [4589].
 - **17:17** "Slingers": some copies "shield-bearers" [4590]; see 14:8.
 - **Zohrab's other notes.** 17:2 Oskan "**put** forces" [4584]. 17:5 some, other forms of "gifts" and "much" [4585]. 17:10 some "that **were** around Judah" [4586]. 17:15 some "280,000" in figures [4588]. 17:18 the base manuscript "Yovaghadab" [4591]. 17:19 Oskan "that the king **put**" [4592].
 - **Scan:** printed p. 277 read, enlarged, against the digital text. No difference of sense. Section letter 16 at 17:1.

@@ -2,7 +2,7 @@
 
 ## Translation
 
-**48:1** And these are the bounds of the tribes: from the beginning of the north side, along the side of the steep slope that parts at the entrance of Emat', the resting-place of Awnan, the bound of Damascus towards the north, along the side of the dwelling of Emat'. And there shall be for them from the east side as far as the sea side: Dan, one portion.
+**48:1** And these are the bounds of the tribes: from the beginning of the north side, along the side of the steep slope that parts at the entrance of Hamath, the resting-place of Awnan, the bound of Damascus towards the north, along the side of the dwelling of Hamath. And there shall be for them from the east side as far as the sea side: Dan, one portion.
 **48:2** And from the bounds of Dan, from the east side as far as the sea side: Asher, one portion.
 **48:3** And from the bounds of Asher, from the eastward part as far as the sea side: Naphtali, one portion.
 **48:4** And from the bounds of Naphtali, from the eastward part as far as the sea side: Manasseh, one portion.
@@ -12,7 +12,7 @@
 **48:8** And from the bounds of Judah, from the east side as far as the sea side, there shall be the fruit of the dedicated things, twenty-five thousand in length, and ten thousand in breadth, like one of the lots, from the east sides as far as the sea side. And the holy place shall be in the midst of them:
 **48:9** the fruit that they shall dedicate to the Lord, in length twenty-five thousand cubits, and in breadth ten thousand.
 **48:10** It shall be the fruit of the holy places for the priests: on the south side, in length, twenty-five thousand; and on the sea side, in breadth, ten thousand; and to the east, in breadth, ten thousand; and on the north side, in length, twenty-five thousand. And the bound of the holy places shall be in the midst of them,
-**48:11** for the sanctified priests, the sons of Sadovk, who keep the watches of the house of the Lord, who did not stray in the straying of the sons of Israel as the Levites strayed.
+**48:11** for the sanctified priests, the sons of Zadok, who keep the watches of the house of the Lord, who did not stray in the straying of the sons of Israel as the Levites strayed.
 **48:12** And there shall be for them a fruit given from the fruit of the land, a holiness of holinesses, from the bounds of the Levites.
 **48:13** And for the Levites, who are next to the bounds of the priests, there shall be in length twenty-five thousand, and in breadth ten thousand.
 **48:14** It shall not be sold by them, and it shall not be measured, and the first of the produce of the land shall not be taken; for it is a holiness of the Lord.
@@ -29,7 +29,7 @@
 **48:25** And from the bounds of Simeon, from the east sides as far as the sea side: Issachar, one portion.
 **48:26** And from the bounds of Issachar, from the east sides as far as the sea side: Zebulun, one portion.
 **48:27** And from the bounds of Zebulun, from the east sides as far as the sea side: Gad, one portion.
-**48:28** And from the bounds of Gad as far as the south, its bounds shall be from T'eman and from the waters of Ṙabovt'kadēs, one inheritance as far as the great sea.
+**48:28** And from the bounds of Gad as far as the south, its bounds shall be from Teman and from the waters of Rabovt'kades, one inheritance as far as the great sea.
 **48:29** This is the land that you shall divide by lot to the families of Israel, and these are their portions, says the Lord God.
 **48:30** And these are the ways out of the city: on the north side, four thousand and five hundred by measure.
 **48:31** And the gates of the city are after the names of the families of Israel. Three gates on the north side: one gate of Reuben, and one gate of Judah, and one gate of Levi.
@@ -60,7 +60,7 @@
 - **48:24** Some copies have a small difference of form [13109].
 - **48:26** Some copies have the same difference [13110].
 - **48:27** Some copies have the same difference [13111].
-- **48:28** Some copies: "and the bounds … shall be … from the *water* of Ṙabovt' Kadēs" [13112].
+- **48:28** Some copies: "and the bounds … shall be … from the *water* of Ṙabovt' Kadesh" [13112].
 - **48:29** Some copies have another form of "you shall divide" [13113].
 - **48:30** Some copies have the noun in the plural [13114].
 - **48:32** "By measure": the Greek 22, 23, 36, 48, 51, 147 and 231; also the Hebrew and the Syriac; not in Rahlfs.

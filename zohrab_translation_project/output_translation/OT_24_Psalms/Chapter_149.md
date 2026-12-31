@@ -14,7 +14,7 @@
 
 **149:6** and lift God high with their mouths. Two-edged swords are in their hands,
 
-**149:7** to take repayment from the gentiles, a rebuke to all peoples;
+**149:7** to take repayment from the heathen, a rebuke to all peoples;
 
 **149:8** to bind their kings with bonds, their mighty men with an iron shackle;
 
@@ -30,7 +30,7 @@
 - **149:4** Some [7781]: "with his people", without "holy", as the Greek and the Syriac; and "he *shall* make the meek high for salvation".
 - **149:5** "In their *rest*": the Greek and the Syriac have "on their beds".
 - **149:6** "And lift God high" (a verb): with the Syriac; the Greek has "the exaltations of God are in their throat".
-- **149:7** Some [7782]: "he *gave* a two-edged *sword* into the hands … before the whole *people*". "Take repayment *from* the gentiles": with the Syriac; the Greek has "do vengeance among the nations".
+- **149:7** Some [7782]: "he *gave* a two-edged *sword* into the hands … before the whole *people*". "Take repayment *from* the heathen": with the Syriac; the Greek has "do vengeance among the nations".
 - **149:8** Some [7783]: "their *commanders*, with iron *shackles*". The Greek has "their glorious ones".
 - **149:9** Some [7784]: "to do *to* them judgments *from the scriptures*", or "written"; "are for all his saints".
 - **Scan:** page 433 of the printed edition was read. No difference from the digital text was found.

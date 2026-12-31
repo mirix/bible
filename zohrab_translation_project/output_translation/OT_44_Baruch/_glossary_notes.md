@@ -4,16 +4,16 @@
 |---|---|---|
 | Թուղթ | letter | in the title and 1:1, 1:3, 1:14; the Greek "book" |
 | Ներեայ, Մաասայ, Քեղկեայ | Nerea, Maasa, K'eghkea | |
-| Յովակիմ, Յեքոնիա, Սեդեկիա | Yovakim, Yek'onia, Sedekia | as in Jeremiah |
-| Բաղտասար | Bałtasar | Belshazzar |
+| Յովակիմ, Յեքոնիա, Սեդեկիա | Joakim, Jeconiah, Zedekiah | as in Jeremiah |
+| Բաղտասար | Baltasar | Belshazzar |
 | Սուդ | Sud | a river, 1:4 |
 | արքայ Բաբելացւոց | king of the Babylonians | as in Jeremiah |
 | կալանաւորակապք | keepers of prisoners | 1:9; as Jeremiah 24:1 |
 | մաննա | *manna* | the meal offering, 1:10 |
 | իմաստութիւն | wisdom | one word for several Greek ones, chapter 3; "she", after the Greek |
-| դժոխք | hell | the world of the dead |
+| դժոխք | Hades | the world of the dead |
 | յաւիտենականն | the Eternal | |
-| պանդուխտք Սիովնի | sojourners of Sion | 4:9, 14, 24 |
+| պանդուխտք Սիովնի | sojourners of Zion | 4:9, 14, 24 |
 | գութ արկանել | cast a plea | 2:19; as in Jeremiah |
 | պատեալ | wrapped about | 1:20; 3:4; the Greek "clung" |
 

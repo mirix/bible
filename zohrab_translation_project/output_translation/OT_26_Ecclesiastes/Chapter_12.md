@@ -2,7 +2,7 @@
 
 ## Translation
 
-**12:1** And remember him who established you, in the days of your youth, before the days of evil have come, and years arrive at which you shall say, "I have no will in them";
+**12:1** And remember him who established you, in the days of your youth, before the days of evil have come, and years arrive at which you shall say: I have no will in them;
 
 **12:2** before the sun has been darkened, and the light, and the moon, and the stars, and the clouds return after the rains;
 

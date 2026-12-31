@@ -6,13 +6,13 @@
 
 **11:2** And it came to be, as they moved from the east, they found a plain in the land of Shinar, and dwelt there.
 
-**11:3** And they say, each man to his fellow, Come, let us cast brick, and let us bake it with fire. And the brick was to them in place of stone, and pitch in place of mortar.
+**11:3** And they say, each man to his fellow: Come, let us cast brick, and let us bake it with fire. And the brick was to them in place of stone, and pitch in place of mortar.
 
-**11:4** And they say, Come, let us build for ourselves a city and a tower, whose head shall be as far as the heavens; and let us make for ourselves a name, before being scattered upon the face of all the earth.
+**11:4** And they say: Come, let us build for ourselves a city and a tower, whose head shall be as far as the heavens; and let us make for ourselves a name, before being scattered upon the face of all the earth.
 
 **11:5** And the Lord came down to see the city and the tower that the sons of men were building.
 
-**11:6** And the Lord says, See, one nation and one tongue for all, and this they have begun to work; and now nothing will be lacking to them, of all whatever they are eager to work.
+**11:6** And the Lord says: Behold, one nation and one tongue for all, and this they have begun to work; and now nothing will be lacking to them, of all whatever they are eager to work.
 
 **11:7** Come, let us go down, and there let us confuse their tongues, that they may not hear, each one, the speech of his fellow.
 
@@ -58,11 +58,11 @@
 
 **11:28** And Haran died before Terah his father, in the land in which he was born, in the country of the Chaldeans.
 
-**11:29** And Abram and Nahor took wives for themselves: the name of Abram's wife, Sara; and the name of Nahor's wife, Melka, daughter of Haran, the father of Melka and the father of Jeska.
+**11:29** And Abram and Nahor took wives for themselves: the name of Abram's wife, Sarai; and the name of Nahor's wife, Milcah, daughter of Haran, the father of Milcah and the father of Jeska.
 
-**11:30** And Sara was barren, and did not bear.
+**11:30** And Sarai was barren, and did not bear.
 
-**11:31** And Terah took Abram his son, and Nahor his son, and Lot, the son of Haran his son, and Sara his daughter-in-law, the wife of Abram his son, and brought them out of the country of the Chaldeans, to go to the land of the Canaanites; and they came as far as Haran, and dwelt there.
+**11:31** And Terah took Abram his son, and Nahor his son, and Lot, the son of Haran his son, and Sarai his daughter-in-law, the wife of Abram his son, and brought them out of the country of the Chaldeans, to go to the land of the Canaanites; and they came as far as Haran, and dwelt there.
 
 **11:32** And all the days of Terah in Haran were two hundred and five years; and Terah died in Haran.
 

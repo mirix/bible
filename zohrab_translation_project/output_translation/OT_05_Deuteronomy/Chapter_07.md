@@ -2,7 +2,7 @@
 
 ## Translation
 
-**7:1** And if the Lord your God leads you into the land into which you are to enter, to inherit it, and takes away from before your face nations very great and many: the Chettite, and the Gergesite, and the Amorite, and the Canaanite, and the Pherezite, and the Hivite, and the Jebusite, seven nations very great and mightier than you;
+**7:1** And if the Lord your God leads you into the land into which you are to enter, to inherit it, and takes away from before your face nations very great and many: the Chettite, and the Girgashite, and the Amorite, and the Canaanite, and the Perizzite, and the Hivite, and the Jebusite, seven nations very great and mightier than you;
 
 **7:2** and the Lord your God delivers them into your hands; you shall strike them, and wiping out you shall wipe them out; you shall not make a covenant with them, and you shall not have mercy on them.
 
@@ -34,7 +34,7 @@
 
 **7:16** And you shall eat all the spoil of the nations, which the Lord your God will give you; and your eye shall not spare them, and you shall not serve their gods, for that is a stumbling block to you.
 
-**7:17** But if you say in your mind, That nation is more than I; how shall I be able to destroy them?
+**7:17** But if you say in your mind: That nation is more than I; how shall I be able to destroy them?
 
 **7:18** Do not be afraid of them; remembering, you shall remember what the Lord your God did with Pharaoh, and with his servants, and with all the Egyptians;
 

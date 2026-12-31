@@ -26,19 +26,19 @@ Joshua son of Nave was of the tribe of Ephraim, a pupil of Moses. Moses had acco
 14. Achar stole from the things dedicated to the Lord, by which Israel was defeated. Joshua was disregarded until evening, so that Achar might repent; he threatened with the lot and forbore for the night; when he was exposed he was destroyed with his own, like Sapphira's people, for fear and dread to us now and afterwards.
 15. An ambush is laid against Gai, to teach the devices of war; Joshua, by raising the spear, makes known the hour of victory, and hangs the reigning sin by the mystery of the cross.
 16. He wrote the laws upon the hewn altar, so that the nations might learn; he read the blessings and the curses, for fear and for longing, to them and to us.
-17. The Canaanites agreed together to fight with Joshua; but the Gabaonites, giving themselves up, were saved by a device, as a figure of taking refuge in God.
-18. The five kings gathered to wipe out Gabaon, for Satan is angry with those who repent. They asked Joshua as a saviour; and he helped them, and defeated the fighters with the sword and with hailstones.
+17. The Canaanites agreed together to fight with Joshua; but the Gibeonites, giving themselves up, were saved by a device, as a figure of taking refuge in God.
+18. The five kings gathered to wipe out Gibeon, for Satan is angry with those who repent. They asked Joshua as a saviour; and he helped them, and defeated the fighters with the sword and with hailstones.
 19. He held back the sun and the moon, to show the weakness of the things worshipped by the nations; picturing also the signs that came upon the lights on the day of the cross of Christ.
 20. He killed the five kings and hung them on trees, and many others, of the mountains and of the plains; he struck down the twenty-nine kings, and took their country.
 21. Caleb asked for the land promised to him; and Judah and Ephraim and the half tribe of Manasseh took the portion of their inheritance.
-22. The people assembled at Selov, and set up there the tent of testimony, in the lot of Ephraim; and he divided the rest of the land to the seven other tribes.
+22. The people assembled at Shiloh, and set up there the tent of testimony, in the lot of Ephraim; and he divided the rest of the land to the seven other tribes.
 23. That they gave the Levites, from all the tribes, forty-eight cities of refuge.
 24. Joshua dwelt at Thamnasachar; and that the Lord gave Israel rest according to his promise.
 25. Joshua blessed the Reubenites, and sent them away with provisions to their lots, and commanded them to take care of the laws of the Lord.
 26. The Reubenites built an altar in their lot. Questioned about it, they answered, We set it up as a testimony to our sons, so that your sons should not reject ours from worshipping the Lord.
 27. Joshua, grown old, gathered Israel before the Lord, and reminded them in full of the favours of God, from Abraham to that place; and he warned them to worship the Lord; and when they had repeated the promise to worship the Lord, he wrote it, and set up a stone as a testimony.
 28. That Joshua died, and that they buried with him the stone swords, showing that at the death of Jesus the bodily circumcision was stopped and vanishes.
-29. Of the burial of the bones of Joseph, and of the death of Eliazar the priest, and of Phenees his son.
+29. Of the burial of the bones of Joseph, and of the death of Eleazar the priest, and of Phinehas his son.
 30. An accusation of Israel's idol worship, and of their coming under slavery.
 
 ## Notes

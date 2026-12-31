@@ -21,9 +21,9 @@
 **25:17** Likewise he who received the two gained two more.
 **25:18** And he who received the one went, dug the earth, and hid his lord's silver.
 **25:19** After much time the lord of those servants comes, and makes a reckoning among them.
-**25:20** And he who received the five talents came near, brought five talents more, and says: Lord, you gave me five talents; now behold, I have gained five talents more [besides them].
+**25:20** And he who received the five talents came near, brought five talents more, and says: Lord, you gave me five talents; now behold, I have gained five talents more besides them.
 **25:21** His lord says to him: Noble servant, good and faithful! Since you were faithful in that little, I have set you over many; enter into the joy of your lord.
-**25:22** He also who had received the two talents came near, and says: Lord, you gave me two talents; behold, two talents more, which I have gained [besides them].
+**25:22** He also who had received the two talents came near, and says: Lord, you gave me two talents; behold, two talents more, which I have gained besides them.
 **25:23** His lord says to him: Noble servant, good and faithful! Since you were faithful in that little, I will set you over many; enter into the joy of your lord.
 **25:24** He also who had received the one talent came near, and says: Lord, I knew that you are a hard man: you reap what you did not sow, and gather whence you did not scatter.
 **25:25** I was afraid, went, and hid your talent in the earth; now behold, what is yours is with you.
@@ -58,7 +58,7 @@
 - **25:12** Some copies: "Amen, *amen*, I say to you, I *never* knew you" [467].
 - **25:13** The Byzantine text adds "in which the Son of Man comes"; SBLGNT, the Syriac and the Armenian do not have it. Some copies have a small difference of form [468].
 - **25:14** Chapter 60 of the old list.
-- **25:15** Many copies lack "and to one one" [469].
+- **25:15** Many copies lack "and" before "to one, one" [469].
 - **25:16** "*At once*" belongs to the servant's going, as in SBLGNT. "*Gained*": SBLGNT; the Byzantine text has "made".
 - **25:20** "*Besides them*": the Byzantine text and the Peshitta; not in SBLGNT. The same in verse 22. S is damaged here. Some copies have a small difference of form [470].
 - **25:21** Many copies: "I *will* set you" [471], with the Greek and the Syriac, and as in verse 23.

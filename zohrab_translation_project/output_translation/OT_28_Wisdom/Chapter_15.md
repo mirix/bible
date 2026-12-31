@@ -24,7 +24,7 @@
 
 **15:11** for he did not know his Maker, nor him who breathed into him the breath of working, and who blew into him a living spirit.
 
-**15:12** But they counted our living a game, and life a market fair of gains. "For one must gain something," he says, "from wherever it may be, even though it be from evil things."
+**15:12** But they counted our living a game, and life a market fair of gains. For one must gain something, he says, from wherever it may be, even though it be from evil things.
 
 **15:13** And he knows better than all that he sins, who makes out of earthen matter vessels easily broken, and carved images.
 

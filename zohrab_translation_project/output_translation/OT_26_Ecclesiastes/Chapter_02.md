@@ -2,9 +2,9 @@
 
 ## Translation
 
-**2:1** I said in my heart: "Come, and I will try you with gladness; and I will look upon goodness." And see, this too is vanity.
+**2:1** I said in my heart: Come, and I will try you with gladness; and I will look upon goodness. And behold, this too is vanity.
 
-**2:2** To laughter I said, "Diversion"; and to gladness, "Why do you do this?"
+**2:2** To laughter I said: Diversion; and to gladness: Why do you do this?
 
 **2:3** And I considered that my heart should draw my flesh like wine; and my heart led with wisdom, and to grow strong in gladness, until I should see which is the good for the sons of men, that they should do under the sun, in the number of the days of their life.
 
@@ -22,7 +22,7 @@
 
 **2:10** And everything that my eyes asked, I did not withhold from them; and I did not keep back my heart from any gladness. For my heart was glad in all my toils; and this was my portion from all my toils.
 
-**2:11** And I looked upon all my works which my hands made, and upon the toils which I toiled to do; and see, everything is vanity and an inclination of the spirit; and there is no advantage under the sun.
+**2:11** And I looked upon all my works which my hands made, and upon the toils which I toiled to do; and behold, everything is vanity and an inclination of the spirit; and there is no advantage under the sun.
 
 **[Section 3]**
 
@@ -34,7 +34,7 @@
 
 **[Section 4]** And I knew that one chance is to befall them all.
 
-**2:15** And I said in my heart: "As is the chance of the foolish one, the same shall befall me too; and why did I become wise?" And I spoke idle things in my heart; for this very thing too is vanity; for the foolish one speaks out of idle things.
+**2:15** And I said in my heart: As is the chance of the foolish one, the same shall befall me too; and why did I become wise? And I spoke idle things in my heart; for this very thing too is vanity; for the foolish one speaks out of idle things.
 
 **2:16** For there is no memory of the wise one with the foolish one for ever; for truly in the days that are to come all things are forgotten. And how shall the wise one die with the mindless one?
 
@@ -75,7 +75,7 @@
 - **2:8** [8460] Some: "many (possessions), *more than* of kings". "Many" stands in most Armenian copies, not in the Greek.
 - **2:9** [8461] Some: "above all who had been in Jerusalem". "Was added to me": Greek "stood by me".
 - **2:10** [8462] Some: "and whatever they asked ... I was not deprived of them ... and that was".
-- **2:11** [8463] Some: "which I strove to do, and see, everything is worthless and".
+- **2:11** [8463] Some: "which I strove to do, and behold, everything is worthless and".
 - **2:12** [8464] Some: "for who is the man who shall go after *his own* counsels". "Counsel" is the Greek *boulē*; the Greek translator read a Hebrew word for "king" as "counsel". The Syriac "after the king".
 - **2:14** [8465] Oskan: "eyes in his head", another form. Some: "and I came to know that there is one occurrence in them all"; and over "I knew" the margin notes "*I said*; I came to know".
 - **2:15** [8466] Some: "that, as is the occurrence of the mindless one, it shall occur to me too ... for that very thing too ... because the mindless one speaks out of idle things". In the page the sentence on the foolish one comes last, as in most Greek manuscripts; Rahlfs puts "this too is vanity" last.

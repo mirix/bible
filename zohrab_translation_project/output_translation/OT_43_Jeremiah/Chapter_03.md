@@ -8,19 +8,19 @@
 **3:4** Did you not call me as Lord, father and ruler of your virginity?
 **3:5** Will it remain for ever, or be kept to the end? Behold, you spoke, and did all these evils, and grew strong.
 **3:6** And the Lord says to me in the days of King Josiah: Did you see what the dweller of Israel did? She went alone upon all the high mountains, and under all the leafy trees, and prostituted herself there.
-**3:7** And I said, after so much prostitution of hers: "Return to me"; and she did not return. And the covenant-breaker Judah saw her lewdness.
+**3:7** And I said, after so much prostitution of hers: Return to me; and she did not return. And the covenant-breaker Judah saw her lewdness.
 **3:8** And I saw that in all the things in which she committed adultery the dweller of Israel was caught. I sent her away, and gave her a letter of divorce into her hands. And her sister, the covenant-breaker Judah, was not afraid; but went and prostituted herself too.
 **3:9** And her prostitution came to nothing; and she stained the land, for she committed adultery with stone and with wood.
 **3:10** And upon all this her sister, the covenant-breaker Judah, did not turn back to me with all her heart, but with falsehood, says the Lord.
 **3:11** And the Lord says to me: The rebellion of Israel has justified itself beside the covenant-breaking of Judah.
 **3:12** But go, and read these oracles to the parts of the north, and say: Return to me, dweller of Israel, says the Lord; and I will not set my face against you, for I am merciful, says the Lord; and I will not keep resentment against you for ever.
 **3:13** But know your injustices, that you acted impiously against the Lord your God, and spread out your ways to strangers under all the leafy trees, and did not hear my voice, says the Lord.
-**3:14** Return to me, sons who went far away, says the Lord, for I will be your master; and I will take you, one from a city and two from a clan, and bring you to Sion;
+**3:14** Return to me, sons who went far away, says the Lord, for I will be your master; and I will take you, one from a city and two from a clan, and bring you to Zion;
 **3:15** and I will give you a shepherd according to my heart; and shepherding they shall shepherd you with wisdom.
-**3:16** And it shall be, when you multiply and increase upon the land in those days, says the Lord, they shall no more say: "The ark of the covenant of the Holy One of Israel"; and it shall not come into the heart, and it shall not be named in it, and it shall no more be sought, and it shall not be made. In those days
+**3:16** And it shall be, when you multiply and increase upon the land in those days, says the Lord, they shall no more say: The ark of the covenant of the Holy One of Israel; and it shall not come into the heart, and it shall not be named in it, and it shall no more be sought, and it shall not be made. In those days
 **3:17** and at that time they shall call Jerusalem the throne of the Lord; and all the nations shall gather in the name of the Lord to Jerusalem; and they shall no more go after the thoughts of their evil hearts.
 **3:18** In those days the house of Israel shall gather to the house of Judah; and they shall come together from the north, and from all the provinces, to the land which I gave their fathers to inherit.
-**3:19** And I say: So be it, Lord! For I will set you among sons, and give you the choice land, a renowned inheritance of God, the Almighty of the nations. And I will say: "Father" you shall call me; and you shall no more turn away from me.
+**3:19** And I say: So be it, Lord! For I will set you among sons, and give you the choice land, a renowned inheritance of God, the Almighty of the nations. And I will say: Father you shall call me; and you shall no more turn away from me.
 **3:20** But as a woman slights her husband, so did you slight me, house of Israel, says the Lord.
 **3:21** A voice from the lips cried ill tidings, of the weeping and the supplications of the sons of Israel; for they did injustice in their ways, and forgot God, their Holy One.
 **3:22** Return, sons, turn back, and I will heal your breaking. And they said: Here we stand; for you are the Lord our God.

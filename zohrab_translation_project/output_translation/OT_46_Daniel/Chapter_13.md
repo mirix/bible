@@ -4,13 +4,13 @@
 
 *Daniel of Judgments*
 
-**13:1** And there was a man dwelling in Babylon, and his name was Yovakim.
-**13:2** And he took for himself a wife, named Šušan, daughter of K'ełkia, very beautiful, fearing the Lord.
+**13:1** And there was a man dwelling in Babylon, and his name was Joakim.
+**13:2** And he took for himself a wife, named Shushan, daughter of Hilkiah, very beautiful, fearing the Lord.
 **13:3** And her parents were righteous, and they taught their daughter according to the laws of Moses.
-**13:4** And Yovakim was very rich; and he had a garden near his palace; and the Jews gathered to him, for he was more glorious than all.
+**13:4** And Joakim was very rich; and he had a garden near his palace; and the Jews gathered to him, for he was more glorious than all.
 **13:5** And there appeared two old men from the people there, judges of that year; of whom the Lord had spoken: Lawlessness went out from Babylon, from the old men, the judges, who were thought to lead the people.
-**13:6** And they were continually at the house of Yovakim; and all came to them for judgment.
-**13:7** And it was so, when the people departed at midday, that Šušan went in and walked in her husband's garden.
+**13:6** And they were continually at the house of Joakim; and all came to them for judgment.
+**13:7** And it was so, when the people departed at midday, that Shushan went in and walked in her husband's garden.
 **13:8** And the two old men saw her always, as she went in and walked; and they desired her.
 **13:9** And they turned away their minds, and turned aside their eyes, not to look to heaven, and not to remember the righteous judgments.
 **13:10** And they were both stricken with her; and they did not tell one another their pains,
@@ -25,16 +25,16 @@
 **13:19** And it came to pass, when the maids went out, the two old men rose up and rushed upon her, and say:
 **13:20** Behold, the doors of this garden are shut, and there is no one who sees us, and we have desired you; wherefore do you also consent to us, and be with us.
 **13:21** And if not, we will testify about you, that a certain young man was with you, and because of that you sent the maids away from you.
-**13:22** Šušan sighed and says: I am in straits on every side: if I do this, it is death to me; and if I do not do it, I shall not escape from your hands.
+**13:22** Shushan sighed and says: I am in straits on every side: if I do this, it is death to me; and if I do not do it, I shall not escape from your hands.
 **13:23** But it is better for me not to do this, and to fall into your hands, than to sin before the Lord.
-**13:24** And Šušan cried out with a great voice; and the two old men cried out along with her.
+**13:24** And Shushan cried out with a great voice; and the two old men cried out along with her.
 **13:25** And one ran, and opened the doors of the garden.
 **13:26** When the household heard the sound of the cry there in the garden, they fell in by the side of the door, to see what thing had happened to her.
-**13:27** And when the old men said their words, her parents were seized with great shame; for never had such words been said of Šušan. And it came to pass, on the morrow,
-**13:28** when the people came to her husband Yovakim, the two old men came too, with a lawless mind about Šušan, to kill her.
-**13:29** And they say before the people: Send for Šušan, the daughter of K'ełkia, who is the wife of Yovakim. And they sent;
+**13:27** And when the old men said their words, her parents were seized with great shame; for never had such words been said of Shushan. And it came to pass, on the morrow,
+**13:28** when the people came to her husband Joakim, the two old men came too, with a lawless mind about Shushan, to kill her.
+**13:29** And they say before the people: Send for Shushan, the daughter of Hilkiah, who is the wife of Joakim. And they sent;
 **13:30** and she came, and her parents, and her children, and all her kin.
-**13:31** And Šušan was very delicate, and beautiful in appearance.
+**13:31** And Shushan was very delicate, and beautiful in appearance.
 **13:32** And the lawless men ordered her to be uncovered, for she was veiled, so that they might be filled with her beauty.
 **13:33** And her own people were weeping, and all who knew her.
 **13:34** The two old men rose up from the midst of the people, and laid their hands upon her head.
@@ -45,7 +45,7 @@
 **13:39** Him we could not hold, for he was stronger than we; and he opened the doors and fled outside.
 **13:40** This woman, whom we seized, we asked who the young man was, and she would not tell us. This we testify.
 **13:41** And the court believed them, as old men of the people and judges; and they judged her to die.
-**13:42** Šušan cried out with a loud voice, and says: Everlasting God, knower of hidden things, who know all things before they come to be,
+**13:42** Shushan cried out with a loud voice, and says: Everlasting God, knower of hidden things, who know all things before they come to be,
 **13:43** you know that they testify falsely about me; and behold, I die, who have done nothing of what these contrive lawlessly about me.
 **13:44** And the Lord heard her voice;
 **13:45** and while they were taking her to be destroyed, God awoke the Holy Spirit upon a young child, whose name was Daniel.
@@ -66,7 +66,7 @@
 **13:60** And all the people cried out with a great voice, and blessed God, who saves those who have hoped in him.
 **13:61** And they rose up against the two old men; for Daniel had convicted them, out of their own mouths, as false witnesses; and they did with them as they too had set the evil in their minds to do to a neighbour,
 **13:62** according to the laws of Moses; and they killed them; and righteous blood was saved on that day.
-**13:63** And K'ełkia and his wife blessed God for their daughter Šušan, together with Yovakim her husband and all her kin; for no thing of loathsomeness was found in her.
+**13:63** And Hilkiah and his wife blessed God for their daughter Shushan, together with Joakim her husband and all her kin; for no thing of loathsomeness was found in her.
 **13:64** And Daniel became great before the people from that day and onward.
 
 ## Textual & Philological Apparatus

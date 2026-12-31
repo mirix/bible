@@ -10,11 +10,11 @@
 
 **25:4** For you became a helper to every humble city, and to those downcast because of want a sheltering roof; from evil men you delivered them:
 
-**25:5** refuge of the thirsty, and spirit of wronged men, ※as of men grown faint, thirsting in Sion, from ungodly men to whom you gave us over.
+**25:5** refuge of the thirsty, and spirit of wronged men, ※as of men grown faint, thirsting in Zion, from ungodly men to whom you gave us over.
 
-**25:6** And the Lord Sabaovt' shall do this to all the nations on this mountain: they shall drink gladness, they shall drink wine, they shall be anointed with oil cleared of its lees,
+**25:6** And the Lord Sabaoth shall do this to all the heathen on this mountain: they shall drink gladness, they shall drink wine, they shall be anointed with oil cleared of its lees,
 
-**25:7** and they shall be swallowed up on this mountain. Tell this to all the nations, for this counsel is upon all peoples.
+**25:7** and they shall be swallowed up on this mountain. Tell this to all the heathen, for this counsel is upon all peoples.
 
 **25:8** Death grew strong and swallowed; and again God took away every tear from every face, and he lifted the reproach of the people from all the earth; for the mouth of the Lord has spoken. ※The heat by the shade of a cloud, and the arms of the mighty, he shall bring low.
 

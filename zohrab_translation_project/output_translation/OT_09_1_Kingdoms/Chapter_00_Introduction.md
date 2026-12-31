@@ -10,7 +10,7 @@ The beginning of the book of these Kingdoms still tells of Eli, who is himself i
 
 *The list numbers the old Armenian sections, not the modern chapters. The letters in the margin of Zohrab's text refer to it.*
 
-1. Of Elkana and his two wives.
+1. Of Elkanah and his two wives.
 2. The birth of Samuel through the prayers of his mother.
 3. That they brought him, three years old, before God.
 4. That, having dedicated him to the Lord, they gave him over to Eli.
@@ -65,8 +65,8 @@ The beginning of the book of these Kingdoms still tells of Eli, who is himself i
 53. Jonathan gives signs, to make known to David by them the will of Saul.
 54. Saul is angry with Jonathan for sending David away.
 55. Jonathan gave notice by the arrow, and sent David away.
-56. David came and took provision from the priest, and Dovek the Syrian saw it.
-57. David came to Geth, and in fear changed his looks, and escaped; and he entrusted his father and mother to the king of Moab.
+56. David came and took provision from the priest, and Doeg the Syrian saw it.
+57. David came to Gath, and in fear changed his looks, and escaped; and he entrusted his father and mother to the king of Moab.
 58. Saul slaughtered the priests because of David; and Abiathar escaped and came to David.
 59. David inquired of the Lord whether to go and save Keila.
 60. David came and saved Keila, and stayed there with his men, and Saul made ready to besiege him there.
@@ -78,15 +78,15 @@ The beginning of the book of these Kingdoms still tells of Eli, who is himself i
 66. That he sent the young men of David back with insults.
 67. David set out in anger against Nabal; and his wife, coming before him with gifts, calmed David.
 68. How after a few days Nabal dies.
-69. And how David took Abigea, his wife.
+69. And how David took Abigail, his wife.
 70. Saul gave his daughters to other men, and himself going in pursuit sought David; who came upon him and took the spear and the jug, and having escaped shouted to the forces.
 71. Saul flatters deceitfully; but David, committing himself to the Lord, goes his own way.
-72. David, having come to Anchus at Geth, settles with his men and household in Sikelak.
+72. David, having come to Anchus at Gath, settles with his men and household in Ziklag.
 73. Where David's men used to raid; and that Anchus invited David after him to the war with Israel.
 74. That on Samuel's counsel Saul had removed the sorcerers; and that when the Lord turned his face from him, he turned and sought through a sorceress, and a demon came up in the likeness of Samuel.
 75. That the sorceress brought the calf and set it before Saul to eat.
 76. That the princes of the foreigners were not willing that David should go with them against Israel.
-77. That David, reaching Sikelak on the third day, found his own people taken captive, and going in pursuit overtook them.
+77. That David, reaching Ziklag on the third day, found his own people taken captive, and going in pursuit overtook them.
 78. That, having recovered the captives whole, he returned with victory.
 79. How he sent his friends portions of that spoil.
 80. That Israel was defeated in that war; and that Saul was killed, and his three sons.

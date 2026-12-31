@@ -18,7 +18,7 @@
 
 **79:8** God of powers, turn us back; show your face to us, and we shall live.
 
-**79:9** You moved a vine out of Egypt; you drove out the gentiles, and planted them,
+**79:9** You moved a vine out of Egypt; you drove out the heathen, and planted them,
 
 **79:10** and you led it. You made its roots firm, and it filled the earth.
 

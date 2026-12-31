@@ -6,17 +6,17 @@
 **3:2** And who shall endure the day of his entrance, and who shall be still at his appearing? For he shall enter like the flame of a smelting furnace, and like the soap of washers.
 **3:3** And he shall sit to purify and to smelt, as silver and as gold; and he shall purify the sons of Levi, and melt them as gold and as silver; and it shall be for the Lord that they offer sacrifices in righteousness.
 **3:4** And the sacrifice of Judah and of Jerusalem shall be pleasing to the Lord, as in the days of old, and as in the former years.
-**3:5** And I will come upon you in judgement, and will be a swift witness against sorcerers, and against women who commit adultery, and against those who swear by my name falsely, and who cut off the wages of the hired man, and who overpower widows, and beat orphans, and turn aside the right of the stranger, and who do not fear me, says the Lord Almighty.
+**3:5** And I will come upon you in judgment, and will be a swift witness against sorcerers, and against women who commit adultery, and against those who swear by my name falsely, and who cut off the wages of the hired man, and who overpower widows, and beat orphans, and turn aside the right of the stranger, and who do not fear me, says the Lord Almighty.
 **3:6** For I am the Lord your God, and I do not change. And you, sons of Jacob,
-**3:7** did not keep away from the sins of your fathers; you slipped away from my laws, and did not keep them. Return to me, and I return to you, says the Lord Almighty. And you said: "In what shall we return?"
-**3:8** Shall a man deceive God? For you deceived me; and you said: "In what did we deceive you?" For the tithes and the fruits are with you;
+**3:7** did not keep away from the sins of your fathers; you slipped away from my laws, and did not keep them. Return to me, and I return to you, says the Lord Almighty. And you said: In what shall we return?
+**3:8** Shall a man deceive God? For you deceived me; and you said: In what did we deceive you? For the tithes and the fruits are with you;
 **3:9** and with an envious eye you look, and you deceive me.
 **3:10** The year is finished, and you gathered all the produce into your storehouses; and there shall be plundering of your houses. Return in this, says the Lord Almighty. Shall I not open for you the windows of heaven, and pour out for you my blessing, until there is enough?
 **3:11** And I will take care of your foods, and will not ruin the fruit of your land; and your vine in the vineyard shall not fail, says the Lord Almighty.
 **3:12** And all the nations shall call you blessed; for you shall be to me a land of delight, says the Lord Almighty.
 **3:13** You made your words heavy against me, says the Lord;
-**3:14** and you said: "In what did we speak ill of you?" For you were saying: "Everyone who serves God is in vain; and what more is there, that we kept his observances, and that we walked as suppliants before the Lord Almighty?
-**3:15** And now we call others blessed; and all who do lawlessness are thriving, and they turned against God, and lived."
+**3:14** and you said: In what did we speak ill of you? For you were saying: Everyone who serves God is in vain; and what more is there, that we kept his observances, and that we walked as suppliants before the Lord Almighty?
+**3:15** And now we call others blessed; and all who do lawlessness are thriving, and they turned against God, and lived.
 **3:16** These things those who fear the Lord murmured, each one with his companion. And the Lord gave ear, and heard, and wrote a book of remembrance before those who fear the Lord, and who tremble at his name.
 **3:17** And they shall be mine, says the Lord Almighty, on the day in which I will make salvation; and I will cherish them, as a father cherishes the son who has served him well.
 **3:18** And you shall turn back, and see between the righteous and between the lawless, and between him who serves God and between him who does not serve.

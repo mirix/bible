@@ -7,7 +7,7 @@
 **4:3** And you shall trample the lawless; and they shall be ashes under your feet, on the day that I will make, says the Lord Almighty.
 **4:5** And behold, I am sending you Elijah the Tishbite, before the great and manifest day of the Lord has come;
 **4:6** who shall prepare the hearts of father towards son, and the hearts of a man towards his companion; lest I come and strike the land altogether.
-**4:4** Remember the laws of Moses, my servant, as I commanded him at Horeb, all the commands and the judgements.
+**4:4** Remember the laws of Moses, my servant, as I commanded him at Horeb, all the commands and the judgments.
 
 **The completion, by God, of the twelve holy prophets.**
 
@@ -19,6 +19,6 @@
 - **4:2** [10929] Some: "for you who fear *me*".
 - **4:5** "The *Tishbite*": as the Greek; the Hebrew and the Syriac "the prophet". [10930] Others: a small difference of form. Zohrab adds that the lectionaries read "the day of the Lord, great and manifest", while all the Bible manuscripts, and Oskan with them, agree with his text.
 - **4:6** "Shall *prepare* the hearts": Greek "restore the heart". "Towards *his companion*": as the Greek; the Hebrew and the Syriac "the heart of the sons towards their fathers". [10931] Some: "the *heart*", twice.
-- **4:4** "*All* the commands": Rahlfs "for all Israel, commands and judgements".
+- **4:4** "*All* the commands": Rahlfs "for all Israel, commands and judgments".
 - [10932] All the manuscripts have the closing line as here, but for one, which has: "The completion, in the Lord, of the prophecies of the Twelve." One copy puts Daniel after the Twelve, and then Jeremiah.
 - **Scan:** p. 554 read. The digital text agrees with it.

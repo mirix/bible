@@ -10,7 +10,7 @@
 
 **4:3** for I too was a son, obedient to my father, and beloved in the eyes of my mother;
 
-**4:4** who were teaching me and saying, "Let our word be made firm in your heart. Keep my commandments and live.
+**4:4** who were teaching me and saying: Let our word be made firm in your heart. Keep my commandments and live.
 
 **4:5** Get wisdom, get understanding, and do not forget. Do not despise the utterances of my mouth, and do not turn aside from the words of my lips.
 
@@ -20,7 +20,7 @@
 
 **4:8** Fence her round about, and she will raise you high; honour her, and she will throw her arms about you;
 
-**4:9** for she will give your head a crown of graces, and with a crown of comeliness she will be your overseer."
+**4:9** for she will give your head a crown of graces, and with a crown of comeliness she will be your overseer.
 
 **[Section 11]**
 

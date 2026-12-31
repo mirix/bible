@@ -28,7 +28,7 @@
 
 **28:13** Man does not know its ways, and it was not found among men.
 
-**28:14** ※ The depths said, "It is not in me"; and the sea said, "It is not with me."
+**28:14** ※ The depths said: It is not in me; and the sea said: It is not with me.
 
 **28:15** ※ No pledge shall be given for it, and no silver shall be weighed for its price.
 
@@ -44,7 +44,7 @@
 
 **28:21** It is hidden from men, and concealed from the birds of heaven.
 
-**28:22** Destruction and death said, "We have heard of its glory."
+**28:22** Destruction and death said: We have heard of its glory.
 
 **28:23** And the Lord has well commended its ways.
 

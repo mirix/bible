@@ -5,7 +5,7 @@
 **23:1** Then Jesus spoke with the crowds and with his disciples, and says:
 **23:2** On the seat of Moses sat the scribes and Pharisees.
 **23:3** Everything that they say to you, do and keep; but do not do according to their works, for they say, and do not do.
-**23:4** They bind burdens heavy [and hard to bear], and lay them on the shoulders of men; and with their own finger they will not move them.
+**23:4** They bind burdens heavy and hard to bear, and lay them on the shoulders of men; and with their own finger they will not move them.
 **23:5** And all their works they do for a show to men; they make broad their phylacteries, and make long the fringes of their garments.
 **23:6** They love the first places at suppers, and the first seats in the gatherings, and the greetings in the squares,
 **23:7** and to be called by men, Rabbi, Rabbi.
@@ -19,7 +19,7 @@
 **23:16** Woe to you, blind guides! For you say: He who swears by the temple, it is nothing; but he who swears by the gold that is in the temple is liable.
 **23:17** Fools and blind, which is greater: the gold, or the temple that hallows the gold?
 **23:18** And: He who swears by the altar, it is nothing; but he who swears by the offering that is upon it is liable.
-**23:19** [Senseless and] blind, which is greater: the offering, or the altar that hallows the offering?
+**23:19** Senseless and blind, which is greater: the offering, or the altar that hallows the offering?
 **23:20** Now he who swore by the altar swore by it, and by all that is upon it;
 **23:21** and he who swore by the temple swore by it, and by him who dwells in it;
 **23:22** and he who swore by heaven swears by the throne of God, and by him who sits upon it.

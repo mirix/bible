@@ -2,7 +2,7 @@
 
 ## Translation
 
-**8:1** Who would grant you, my brother's son, to gaze at the breasts of my mother? Finding (you) outside, I will kiss you, and you shall not despise me.
+**8:1** Who would grant you, my brother's son, to suck the breasts of my mother? Finding (you) outside, I will kiss you, and you shall not despise me.
 
 **8:2** I will take and lead you into the house of my mother, and into the chamber of her who conceived me. I will give you to drink of the wine of the makers of oils, of the juice of my pomegranate trees.
 
@@ -16,7 +16,7 @@
 
 *The bridegroom says to the bride:* Under the apple tree I woke you. There your mother was in labour with you; there she who bore you was in labour with you.
 
-**8:6** Set me as a seal on your heart, and as a ring on your right hand; for love is strong as death, and jealousy hard as hell. Its flights are like the flights of a flame of fire.
+**8:6** Set me as a seal on your heart, and as a ring on your right hand; for love is strong as death, and jealousy hard as Hades. Its flights are like the flights of a flame of fire.
 
 **8:7** Many waters shall not be able to quench love, and rivers shall not hold it back. If a man should give all his living for love, with contempt they will despise him.
 
@@ -62,7 +62,7 @@
 
 ## Textual & Philological Apparatus
 
-- **8:1** [8722] Many: "who will grant you ... to *suck* the breasts"; so the Greek and the Syriac. "Gaze" (*ditel*) is a slip for "suck" (*diel*), one letter apart. "You shall not despise me": the Greek manuscript 106 has "you despise me"; Rahlfs, "they will not despise me". The page has "finding outside, I will kiss you"; the digital text adds "you" to "finding".
+- **8:1** [8722] Many: "who will grant you ... to *suck* the breasts"; so the Greek and the Syriac. "Gaze" (*ditel*) is a slip for "suck" (*diel*), one letter apart. "You shall not despise me": the Greek manuscript 106 has "you despise me"; Rahlfs, "they will not despise me". The page has "finding outside, I will kiss you"; the digital text adds "you" to "finding". Many copies are followed in the text; the base manuscript has "to gaze at".
 - **8:2** After "conceived me" Alexandrinus does not have, but the manuscripts 23, 147, 157, 159 and the Syro-Hexapla (under the asterisk ※) do have, "you will teach me"; the Armenian lacks it, as do Vaticanus and Rahlfs.
 - **8:3** [8723] Some: another word for "left hand", and "shall enfold me" with an active verb.
 - **8:4** [8724] Some: "I put you under oath ... by the powers and the strong ones of the field". Oskan: "I am putting you under oath". The words after "field" read literally "if you raise, waken love"; the sense wanted is that of 2:7 and 3:5.

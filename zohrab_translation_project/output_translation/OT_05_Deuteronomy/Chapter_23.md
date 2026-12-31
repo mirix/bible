@@ -36,7 +36,7 @@
 
 **23:17** There shall not be a whore of the daughters of Israel, and there shall not be a fornicator of the sons of Israel. There shall not be a votive woman of the daughters of Israel, nor any dedicated man of the sons of Israel.
 
-**23:18** You shall not bring the hire of a whore, nor the price of a dog, into the house of your God for any vow; for both are unclean before your God.
+**23:18** You shall not bring the hire of a whore, nor the price of a dog, into the house of your God for any vow; for both are unclean before the Lord your God.
 
 **23:19** You shall not give your brother silver at interest, nor food at usury, nor at increase.
 
@@ -64,7 +64,7 @@
 - **23:14** "Your **enemies**", with the Syriac; Rahlfs has "your enemy"; so some copies, Zohrab [1953].
 - **23:15** "Is **added** to you", with the LXX; the Syriac has "**fled** to you".
 - **23:17** The second sentence stands in the LXX also, but not in the Syriac. "Votive woman" is *ձաւնի*, the word of 16:22; "dedicated" is *նուիրեալ*. The LXX has terms of the pagan mysteries, "a woman who brings to completion … a man who is being initiated".
-- **23:18** "The house of **your God** … before **your God**": the LXX and the Syriac have "the Lord your God" both times; Zohrab [1954]: others have it the second time. "**Unclean before**", with the Syriac; the LXX has "an abomination to".
+- **23:18** "The house of **your God** … before **your God**": the LXX and the Syriac have "the Lord your God" both times; Zohrab [1954]: others have it the second time. "**Unclean before**", with the Syriac; the LXX has "an abomination to". The other copies are followed in the text; the base manuscript has "before your God".
 - **23:19** "Nor at **increase**": the LXX and the Syriac have "nor the interest of any thing that you lend".
 - **23:23** "To **your God**": they have "to the Lord your God". Zohrab [1957]: some, "and you shall do the **vow** that you vowed".
 - **23:24–25** The harvest first and then the vineyard, with Rahlfs; the Syriac has them the other way round.

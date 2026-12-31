@@ -16,7 +16,7 @@
 **17:12** A throne of glory exalted from the beginning is the place of our holiness.
 **17:13** Expectation of Israel, Lord: all who left you shall be put to shame. Those who went away shall be taken captive in the land; for they left the Lord, the spring of the water of life.
 **17:14** Heal me, Lord, and I shall be healed; save me, Lord, and I shall be saved; for you are my boast.
-**17:15** Behold, they say to me: "Where is the word of the Lord? Let it come here!"
+**17:15** Behold, they say to me: Where is the word of the Lord? Let it come here!
 **17:16** But I did not grow weary of coming after you, and I did not desire the day of man; you yourself know. Whatever comes out through my lips is before your face.
 **17:17** Do not become estrangement to me; spare me in the day of evil.
 **17:18** Let my persecutors be put to shame, and let me not be put to shame; let them be terrified, and let me not be terrified. Bring upon them an evil day; with a double breaking break them.

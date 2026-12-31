@@ -2,7 +2,7 @@
 
 ## Translation
 
-**8:1** The Lord spoke with Moses, and says,
+**8:1** The Lord spoke with Moses, and says:
 
 **8:2** Take Aaron and his sons, and their garments, and the oil of anointing, and the bullock for sins, and the two rams, and the tray of unleavened bread;
 
@@ -10,7 +10,7 @@
 
 **8:4** And Moses did as the Lord ordered him; and he gathered the people in assembly to the tent of testimony.
 
-**8:5** And Moses says to the people, This is the word that the Lord commanded to do.
+**8:5** And Moses says to the people: This is the word that the Lord commanded to do.
 
 **8:6** And Moses brought Aaron and his sons, and washed them with water;
 
@@ -20,7 +20,7 @@
 
 **8:9** And he put the turban on his head; and he put on the turban, on the front side, the golden plate, dedicated and holy, as the Lord commanded Moses.
 
-**8:10** And Moses, taking of the oil of anointing, sprinkled it with his finger on the altar seven times,
+**8:10** And Moses, taking of the oil of anointing, sprinkled it on the altar seven times,
 
 **8:11** and anointed the altar, and made it holy, and all its vessels, and the basin, and its bases, and made them holy; and he anointed the tent, and everything that is in it, and made it holy.
 
@@ -36,13 +36,13 @@
 
 **8:17** And the bullock, and its hide, and the flesh, and the dung he burned with fire outside the camp, as the Lord ordered Moses.
 
-**8:18** And Moses brought the ram for a burnt offering; and Aaron and his sons put their hands on the head of the ram;
+**8:18** And Moses brought the ram for a whole burnt offering; and Aaron and his sons put their hands on the head of the ram;
 
 **8:19** and Moses killed the ram, and poured the blood round about the altar;
 
 **8:20** and he cut up the ram limb by limb; and Moses took the head, and the cut limbs, and the fat, and the belly, and the feet,
 
-**8:21** and washed them with water. And Moses offered up the whole ram on the altar, a burnt offering for a sweet smell to the Lord; for it is a fruit offering of the Lord, as the Lord ordered Moses.
+**8:21** and washed them with water. And Moses offered up the whole ram on the altar, a whole burnt offering for a sweet smell to the Lord; for it is a fruit offering of the Lord, as the Lord ordered Moses.
 
 **8:22** And Moses brought the second ram, the ram of completion; and Aaron and his sons put their hands on the head of the ram;
 
@@ -56,13 +56,13 @@
 
 **8:27** and he put it all on the hands of Aaron, and on the hands of his sons, and brought it as a dedicated gift before the Lord.
 
-**8:28** And Moses took it from their hands, and offered it up on the altar as a burnt offering of completion, which is for a sweet smell, a fruit offering of the Lord, as the Lord commanded.
+**8:28** And Moses took it from their hands, and offered it up on the altar as a whole burnt offering of completion, which is for a sweet smell, a fruit offering of the Lord, as the Lord commanded.
 
 **8:29** And Moses, taking the breast, offered it up as a dedicated gift before the Lord, from the ram of completion; and it was Moses' for a portion, as the Lord commanded Moses.
 
 **8:30** And Moses, taking of the oil of anointing, and of the blood that was on the altar, sprinkled it on Aaron and on his garments, and on his sons and on their garments;
 
-**8:31** and he made holy Aaron and his garments, and his sons and the garments of his sons with him. And Moses says to Aaron and to his sons, Cook the flesh in the court of the tent of testimony, in a holy place, and there you shall eat it, and the loaves that are in the tray of completion, as the Lord ordered me, and says, Aaron and his sons shall eat it.
+**8:31** and he made holy Aaron and his garments, and his sons and the garments of his sons with him. And Moses says to Aaron and to his sons: Cook the flesh in the court of the tent of testimony, in a holy place, and there you shall eat it, and the loaves that are in the tray of completion, as the Lord ordered me, and says: Aaron and his sons shall eat it.
 
 **8:32** And what is left of the bread and the flesh you shall burn with fire.
 
@@ -76,7 +76,7 @@
 
 ## Textual & Philological Apparatus
 
-- **8:10** "Sprinkled it **with his finger** on the altar": the page has *մատամբ*, "with his finger", which the digital text leaves out. The LXX and the Syriac do not have it, and Zohrab [948] says that others leave it out.
+- **8:10** "Sprinkled it **with his finger** on the altar": the page has *մատամբ*, "with his finger", which the digital text leaves out. The LXX and the Syriac do not have it, and Zohrab [948] says that others leave it out. The other copies are followed in the text; the base manuscript has "with his finger".
 - **8:26** The Armenian has two loaves; the LXX and the Syriac add a third thing, "and one wafer".
 - **8:2** "**Their** garments"; the LXX has "his", and the Syriac only "garments".
 - **8:28** "**As the Lord commanded**" is not in the LXX or the Syriac.

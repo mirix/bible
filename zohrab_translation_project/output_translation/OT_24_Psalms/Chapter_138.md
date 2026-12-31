@@ -16,7 +16,7 @@
 
 **138:7** Where shall I go from your spirit, and from your face where shall I flee?
 
-**138:8** If I go up to the heavens, you are there; and if I go down to hell, there too you are near.
+**138:8** If I go up to the heavens, you are there; and if I go down to Hades, there too you are near.
 
 **138:9** If I take my wings at morning and dwell at the edges of the sea,
 

@@ -63,7 +63,7 @@ Mark: Lofty rampart, or: Upon the roofs.
 
 ## Notes
 
-- **The list of chapters** is not in the digital text; it was translated from the printed page. Beside each chapter that page gives the numbers of the matching chapters of the other gospels; they are not reproduced here.
+- **The list of chapters** is in a separate file of the digital text (`84_Book_84.md`); it was translated from the printed page. Beside each chapter that page gives the numbers of the matching chapters of the other gospels; they are not reproduced here.
 - **The two countings.** The 48 chapters of the list are the old Greek ones (*kephalaia*); the 233 "chapters" of the preface are the sections of Ammonius and Eusebius.
 - **"The temptation on the mountain":** the gospel has the wilderness.
 - **"In the Egyptian tongue":** a late opinion; the gospel was written in Greek.

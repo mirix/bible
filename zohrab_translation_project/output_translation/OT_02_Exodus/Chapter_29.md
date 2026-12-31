@@ -30,13 +30,13 @@
 
 **29:14** And the flesh of the bullock, and its skin, and its dung they shall burn outside the camp; for that is for sins.
 
-**29:15** And you shall take the one ram; and the priests, the sons of Aaron, shall put their hands on the head of the ram;
+**29:15** And you shall take the one ram; and Aaron and his sons shall put their hands on the head of the ram;
 
 **29:16** and you shall slaughter the ram, and take its blood, and pour it round about the altar.
 
 **29:17** And you shall cut up the ram limb by limb, and wash its inwards and its feet with water, and put them on the cut pieces, with its head.
 
-**29:18** And you shall offer up the whole ram on the altar, a burnt offering to the Lord for a sweet smell; it is a sacrifice of the Lord.
+**29:18** And you shall offer up the whole ram on the altar, a whole burnt offering to the Lord for a sweet smell; it is a sacrifice of the Lord.
 
 **29:19** And you shall take the second ram; and Aaron and his sons shall put their hands on the head of the ram.
 
@@ -50,7 +50,7 @@
 
 **29:24** And you shall put them all on the hands of Aaron, and on the hands of his sons, and offer them as an offering before the Lord.
 
-**29:25** And you shall take them from their hands, and offer them up on the altar of burnt offerings, for a sweet smell before the Lord; for it is an offering of fruit of the Lord.
+**29:25** And you shall take them from their hands, and offer them up on the altar of whole burnt offerings, for a sweet smell before the Lord; for it is an offering of fruit of the Lord.
 
 **29:26** And you shall take the breast from the ram of completion, which is Aaron's, and offer it as an offering before the Lord; and it shall be yours for a portion.
 
@@ -101,7 +101,7 @@
 - **29:20** The verse names the ears of the sons twice: once where the Syriac and the Hebrew have them (before Aaron's hand), and once where the LXX has them (after Aaron's foot). Two orders have been joined. Zohrab [763]: "upon the lobes of the right ears of his sons" was missing from the base manuscript.
 - **29:23** "One loaf, **and one cake** … and one wafer", three things, with the Syriac; Rahlfs has two.
 - **29:45** "I will be **called by name** among", with the LXX; the Syriac has "I will **dwell** among", and so in v. 46.
-- **29:15** "The **priests, the sons** of Aaron"; Zohrab [761]: others, "Aaron and his sons", with the LXX and the Syriac.
+- **29:15** "The **priests, the sons** of Aaron"; Zohrab [761]: others, "Aaron and his sons", with the LXX and the Syriac. The other copies are followed in the text; the base manuscript has "the priests, the sons of Aaron".
 - **29:24** "**Offer** as an offering": the LXX has "set apart". "Complete the hands" (v. 9) is the LXX phrase for ordaining a priest; the Hebrew has "fill the hands".
 - **29:28** "Of **completion**": the verse division falls in mid-sentence, as on the page; so also at 29:36–37 and 29:41–42.
 - **29:36** "On the day of **making holy**"; the LXX has "of cleansing" and the Syriac "for propitiation".

@@ -2,7 +2,7 @@
 
 ## Translation
 
-**88:1** *Wisdom of Heman the Jezraelite. 88.*
+**88:1** *Wisdom of Heman the Jezreelite. 88.*
 
 **88:2** Your mercies, Lord, I will praise for ever; from generation to generation I will tell your truths with my mouth.
 
@@ -98,7 +98,7 @@
 
 **88:48** Now then remember, see who is my rest. Did you create all the sons of men for nothing?
 
-**88:49** Who is the man who shall live and not see death, or shall redeem his soul from the hands of hell?
+**88:49** Who is the man who shall live and not see death, or shall redeem his soul from the hands of Hades?
 
 **88:50** Where are your former mercies, Lord, which you swore to David by your truth?
 
@@ -112,7 +112,7 @@
 
 ## Textual & Philological Apparatus
 
-- **88:1** "Heman": with R and other copies; the others have "Ethan". "Jezraelite": 1219 has this form; the others have "Israelite".
+- **88:1** "Heman": with R and other copies; the others have "Ethan". "Jezreelite": 1219 has this form; the others have "Israelite".
 - **88:3** **"The world shall be built with mercy"**: this is the Syriac, word for word (*ʿālmā b-ṭaybūthā nethbnē*). The Greek has "for ever shall mercy be built". The Syriac word means both "age" and "world"; compare 72:12 and 80:16. A clear trace of the older layer (*Arm1*).
 - **88:4** Some [7272]: "my chosen *ones*", as the Greek. The singular is the Syriac.
 - **88:5** Some [7273]: "*you established* your seed, and I will build". "Pause" is missing here and in verse 38.

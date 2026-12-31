@@ -3,7 +3,7 @@
 ## Translation
 
 **8:1** Into their bosoms like earth, and like an eagle upon the house of the Lord; because they have transgressed my covenant, and have been ungodly against my laws.
-**8:2** To me they shall cry: "God, we know you."
+**8:2** To me they shall cry: God, we know you.
 **8:3** For Israel turned away from good things; they pursued the enemy.
 **8:4** By themselves they made kings, and not by me; they ruled, and did not make it known to me. Of their silver and gold they made idols for themselves, that they may perish.
 **8:5** Shatter your calf, Samaria! My anger has grown hot against it. Until when shall they not be able to become clean in Israel?

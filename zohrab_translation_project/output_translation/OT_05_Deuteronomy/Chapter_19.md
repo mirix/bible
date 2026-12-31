@@ -14,7 +14,7 @@
 
 **19:6** that the near one of the blood may not press after the slayer while his heart is burning, and reach him, if the way is long, and strike his soul; and he has no judgment of death, for he did not hate him yesterday and the day before.
 
-**19:7** Because of this I command you these words, and say, Three cities you shall separate for yourself.
+**19:7** Because of this I command you these words, and say: Three cities you shall separate for yourself.
 
 **19:8** And if the Lord your God makes your borders wide for you, as the Lord also swore to your fathers, and the Lord gives you all the land that he promised to give to your fathers;
 

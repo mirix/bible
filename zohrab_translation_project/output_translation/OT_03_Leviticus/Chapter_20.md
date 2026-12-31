@@ -2,9 +2,9 @@
 
 ## Translation
 
-**20:1** The Lord spoke with Moses, and says,
+**20:1** The Lord spoke with Moses, and says:
 
-**20:2** Speak with the sons of Israel, and say, If anyone of the sons of Israel, or of the incomers who sojourn in Israel, gives his seed to a ruler, he shall die by death; and the peoples of the land shall stone him with stones.
+**20:2** Speak with the sons of Israel, and say: If anyone of the sons of Israel, or of the incomers who sojourn in Israel, gives his seed to a ruler, he shall die by death; and the peoples of the land shall stone him with stones.
 
 **20:3** And I will set my face against that man, and destroy him from his people; for he gave of his seed to the ruler, to make unclean my holy things, and to make loathsome the name of my sanctified ones.
 
@@ -48,7 +48,7 @@
 
 **20:23** And you shall not walk after the laws of the nations whom I drove out from you; for all this they did, and I loathed them;
 
-**20:24** and I said to you, You shall inherit that land, and I shall give it to you for a possession, a land that flows with milk and honey. I am the Lord your God, who parted you from all nations.
+**20:24** and I said to you: You shall inherit that land, and I shall give it to you for a possession, a land that flows with milk and honey. I am the Lord your God, who parted you from all nations.
 
 **20:25** And you shall set yourselves apart between beasts clean and unclean, and between birds clean and unclean; and do not make yourselves unclean with beasts, and with birds, and with all the crawling things of the earth, which I set apart for you as uncleanness.
 

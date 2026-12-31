@@ -2,11 +2,11 @@
 
 ## Translation
 
-**15:1** And Antiok'os, son of king Demetr, sent letters from those islands to Shmawon, the high priest and governor of the nation of the Jews, and to all his nations;
+**15:1** And Antiochus, son of king Demetrius, sent letters from those islands to Simon, the high priest and governor of the nation of the Jews, and to all his nations;
 
-**15:2** and the letters were after this pattern: King Antiok'os to Shmawon the great high priest, and to the governor of the nation of the Jews, greeting.
+**15:2** and the letters were after this pattern: King Antiochus to Simon the great high priest, and to the governor of the nation of the Jews, greeting.
 
-**15:3** Since some lawless men came and laid violent hold of the kingdom of my fathers; and now see, I am seeking to build again, to set up, to establish that same kingdom as it was before. Now I have mustered troops, with many forces, and prepared ships of war,
+**15:3** Since some lawless men came and laid violent hold of the kingdom of my fathers; and now behold, I am seeking to build again, to set up, to establish that same kingdom as it was before. Now I have mustered troops, with many forces, and prepared ships of war,
 
 **15:4** to go up and seek the vengeance of my fathers from the nations that harmed our land, and who laid waste our very great cities;
 
@@ -20,21 +20,21 @@
 
 **15:9** But when we attain to our lordship, we will glorify you and your nation, and your temple, with the glory of greatness, so that your glory shall be known through all the earth.
 
-**15:10** In the hundred and seventy-fourth year Antiok'os came and arrived in the land of his fathers. All the troops gathered to him, and only a few remained with Trip'on.
+**15:10** In the hundred and seventy-fourth year Antiochus came and arrived in the land of his fathers. All the troops gathered to him, and only a few remained with Trypho.
 
-**15:11** And Antiok'os pursued him, and drove him and threw him into Dovra by the sea;
+**15:11** And Antiochus pursued him, and drove him and threw him into Dora by the sea;
 
 **15:12** and all the troops left him, when they saw the evils that came upon him.
 
-**15:13** Antiok'os came and encamped around Dovra with twelve thousand men, fighters of war, and eight thousand horsemen in full armour;
+**15:13** Antiochus came and encamped around Dora with twelve thousand men, fighters of war, and eight thousand horsemen in full armour;
 
 **15:14** and he closed the side of the sea with ships, and brought the city into straits from the sea and from the dry land; and they let no one go out.
 
-**15:15** And Numēnios came, and those who were with him; they brought letters from the city of Rome to the kings of the land, in which it was written thus:
+**15:15** And Numenios came, and those who were with him; they brought letters from the city of Rome to the kings of the land, in which it was written thus:
 
-**15:16** Ghewkios, consul of the Romans, to king Ptghomēos, greeting.
+**15:16** Ghewkios, consul of the Romans, to king Ptolemy, greeting.
 
-**15:17** Your elders came to us from Judea to renew the former love of friendship, as allies and supports to us, sent to us by Shmawon the high priest and by the troop of the Jews;
+**15:17** Your elders came to us from Judea to renew the former love of friendship, as allies and supports to us, sent to us by Simon the high priest and by the troop of the Jews;
 
 **15:18** they brought us a golden shield of five thousand talents.
 
@@ -42,17 +42,17 @@
 
 **15:20** It seemed pleasing to us to take the shield from them.
 
-**15:21** Now if there are any lawless men who have fled from their land, give them into the hands of Shmawon the high priest, that he may be able to seek vengeance according to their own laws.
+**15:21** Now if there are any lawless men who have fled from their land, give them into the hands of Simon the high priest, that he may be able to seek vengeance according to their own laws.
 
-**15:22** And he wrote so to king Demetr, and to Atagha, and to Ariarēt', and to Arshak,
+**15:22** And he wrote so to king Demetrius, and to Atagha, and to Ariaret', and to Arshak,
 
-**15:23** in all the provinces, whatever may seem good to the Spartans, and in Deghos, and in Midovna, and in Sikiovna, and in Karada, and in Samon, and in Pamp'ila, and in Ghidia, and in Yaghikarnakos, and in Rodon, and in P'aseghida, and in Sidēn, and in Saradon, and in Portwnia, and in Knidos, and in Kiwpros, and in Kiwrēn.
+**15:23** in all the provinces, whatever may seem good to the Spartans, and in Deghos, and in Midovna, and in Sikiovna, and in Karada, and in Samon, and in Pamp'ila, and in Ghidia, and in Yaghikarnakos, and in Rodon, and in P'aseghida, and in Siden, and in Saradon, and in Portwnia, and in Knidos, and in Cyprus, and in Cyrene.
 
-**15:24** And the copy of the letters they wrote to Shmawon the high priest.
+**15:24** And the copy of the letters they wrote to Simon the high priest.
 
-**15:25** And king Antiok'os came and besieged Dovra; and on the day after he brought engines up to it, and laid hands upon it; and he kept Trip'on shut in and besieged within; and there was for no one any going out from inside, nor any coming in from outside.
+**15:25** And king Antiochus came and besieged Dora; and on the day after he brought engines up to it, and laid hands upon it; and he kept Trypho shut in and besieged within; and there was for no one any going out from inside, nor any coming in from outside.
 
-**15:26** And Shmawon sent to him in support chosen men, fighters of war, two thousand in full armour, and gifts richly prepared, gold and silver.
+**15:26** And Simon sent to him in support chosen men, fighters of war, two thousand in full armour, and gifts richly prepared, gold and silver.
 
 **15:27** But he dishonoured all the words that he had covenanted with him, and became a stranger to him.
 
@@ -64,23 +64,23 @@
 
 **15:31** But if not, give in place of it five hundred talents of silver; and for the withheld taxes of the cities, which until today you have withheld, another five thousand talents. But if not, we will come, we will strike, we will rout, we will destroy the land.
 
-**15:32** And when At'enobios, the friend of the king, came to Jerusalem, he saw the glory of Shmawon, and the vessels of gold and of silver, and the gear of the array of many troops; he stood up before him, and with splendour he gave the message of the king.
+**15:32** And when At'enobios, the friend of the king, came to Jerusalem, he saw the glory of Simon, and the vessels of gold and of silver, and the gear of the array of many troops; he stood up before him, and with splendour he gave the message of the king.
 
-**15:33** Shmawon gave him answer and said: We have not entered into the land of any stranger, nor has a hand been thrust by force into anyone's share, wrongfully. From the lots of inheritance of our fathers we had been driven out wrongfully by enemies to whom we owed nothing;
+**15:33** Simon gave him answer and said: We have not entered into the land of any stranger, nor has a hand been thrust by force into anyone's share, wrongfully. From the lots of inheritance of our fathers we had been driven out wrongfully by enemies to whom we owed nothing;
 
 **15:34** with valour, when we found the time, we sought them back.
 
 **15:35** But concerning the city of the people of Joppa, and Gazar, which you seek: they did much harm in the midst of our land, and we sought vengeance; for that let us pay a hundred talents. And he gave him no answer to the words,
 
-**15:36** and he turned back in anger to the king, and told him of the glory of Shmawon, and of all the array that he had seen of his attendants; and he angered the king greatly.
+**15:36** and he turned back in anger to the king, and told him of the glory of Simon, and of all the array that he had seen of his attendants; and he angered the king greatly.
 
-**15:37** And Trip'on fled to Ort'osia.
+**15:37** And Trypho fled to Ort'osia.
 
-**15:38** And the king mustered Kendēbos, the commander of the people by the sea, and many troops, horsemen and footmen, with him;
+**15:38** And the king mustered Kendebos, the commander of the people by the sea, and many troops, horsemen and footmen, with him;
 
-**15:39** he gave him command that he should dwell facing Judea; and that they should build the strongholds, in preparation for the battle of war with the troops of the Israelites. And the king himself was in pursuit of Trip'on.
+**15:39** he gave him command that he should dwell facing Judea; and that they should build the strongholds, in preparation for the battle of war with the troops of the Israelites. And the king himself was in pursuit of Trypho.
 
-**15:40** Kendēbos marched, he went, he came and arrived in the parts of Yamnia, and began to stir up the troops, and to thrust into Judea, to take captive and to kill. And he built Kedron,
+**15:40** Kendebos marched, he went, he came and arrived in the parts of Yamnia, and began to stir up the troops, and to thrust into Judea, to take captive and to kill. And he built Kedron,
 
 **15:41** and he mustered many troops of horse there, that they should thrust into Judea and beset their roads, as the king had given command.
 
@@ -89,11 +89,11 @@
 The verse numbers are those printed by Zohrab, taken from the Latin Bible; the number of Rahlfs stands in brackets where it differs. "The Greek" is Rahlfs' text; other Greek copies are quoted from the CATSS file of the Göttingen edition: A = Alexandrinus, S = Sinaiticus, V = Venetus, L and l = the "Lucianic" groups, q = a further group. The Armenian of this book is free and full, and often gives two or three words for one; only the differences that change the sense are noted.
 
 - **15:1** Some [5983]: "and to all *their* nations". The Greek has "from the islands *of the sea*" and "to all the nation".
-- **15:2** Oskan [5984]: "And the letters *had*"; some have small differences of form: "to Shmawon the great high priest, to the governor".
+- **15:2** Oskan [5984]: "And the letters *had*"; some have small differences of form: "to Simon the great high priest, to the governor".
 - **15:3** Some [5985]: "see, *I seek* to build".
 - **15:5** One copy [5986]: "now I have *prepared* you"; Oskan: "I *establish* to you every". The Greek has "whatever other *gifts* they remitted to you".
 - **15:6–7** Some [5987]: "in your land, *in* Jerusalem … *it* shall be free of everything … which you have fortified". In the Greek "Jerusalem" begins the next sentence: "Jerusalem and the holy things shall be free".
-- **15:11** Some [5988]: "and threw him into Dovra", without "drove". "Dovra": the Greek has "Dōra". The Greek has "and he came to Dōra, *fleeing*".
+- **15:11** Some [5988]: "and threw him into Dora", without "drove". "Dora": the Greek has "Dōra". The Greek has "and he came to Dōra, *fleeing*".
 - **15:12** The Greek has "for he knew that the evils had been heaped upon him, and the troops left him".
 - **15:13** Oskan [5989] has a small difference. "Twelve *thousand*": so V, 46 and 340, and perhaps A; Rahlfs has "twelve *ten-thousands*", a hundred and twenty thousand.
 - **15:14** In the base manuscript [5990]: "he closed it with *them*, and brought the *dry land* into straits … and they let go out", a slip. Some add "or come in", as the Greek has.

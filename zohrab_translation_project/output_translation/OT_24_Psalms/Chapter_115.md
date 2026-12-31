@@ -14,7 +14,7 @@
 
 **115:15** Precious before the Lord is the death of his saints.
 
-**115:16** O Lord, I am your servant, a servant and the son of your handmaid.
+**115:16** O Lord, I am your servant, a servant and the son of your maidservant.
 
 **115:17** You cut my bonds; to you I will offer the offering of praise, and I will call the name of the Lord.
 

@@ -4,31 +4,31 @@
 
 *Fourth Vision*
 
-**3:1** In the eighteenth year of Nabuk'odonosor the king he made an image of gold; its height, sixty cubits, and its breadth, six cubits; and he set it up in the plain of Deera, in the land of the Babylonians.
-**3:2** And he sent to gather the generals, and the captains, and the governors, the heads, and the rulers, and the officials, and all the commanders of the lands, to come to the dedication of the image that Nabuk'odonosor the king had set up.
-**3:3** And there gathered the governors, the generals and the captains, the heads and the rulers, the great men, the officials, and all the commanders of the lands, to come to the dedication of the image that Nabuk'odonosor the king had set up; and they stood before the image that Nabuk'odonosor the king had set up.
+**3:1** In the eighteenth year of Nebuchadnezzar the king he made an image of gold; its height, sixty cubits, and its breadth, six cubits; and he set it up in the plain of Deera, in the land of the Babylonians.
+**3:2** And he sent to gather the generals, and the captains, and the governors, the heads, and the rulers, and the officials, and all the commanders of the lands, to come to the dedication of the image that Nebuchadnezzar the king had set up.
+**3:3** And there gathered the governors, the generals and the captains, the heads and the rulers, the great men, the officials, and all the commanders of the lands, to come to the dedication of the image that Nebuchadnezzar the king had set up; and they stood before the image that Nebuchadnezzar the king had set up.
 **3:4** And the herald proclaimed with power, and said: To you it is said, nations, and peoples, and tongues:
-**3:5** when you hear the sound of the trumpet, of the pipe, of the drum, and of the lyre, and of the harp, and of the concert of songs, and of all kinds of musicians, you shall fall down and worship the image that Nabuk'odonosor the king has set up.
+**3:5** when you hear the sound of the trumpet, of the pipe, of the drum, and of the lyre, and of the harp, and of the concert of songs, and of all kinds of musicians, you shall fall down and worship the image that Nebuchadnezzar the king has set up.
 **3:6** And whoever does not fall down and worship shall in the same hour be cast into the furnace of blazing fire.
-**3:7** And it came to pass, when the nations heard the sound of the trumpet, of the pipe, of the harp, and of the instruments, and of all kinds of musicians, all the nations, and peoples, and tongues fell down, and worshipped the image of gold that Nabuk'odonosor the king had set up.
-**3:8** Then Chaldean men came near, and became slanderers of the Jews before Nabuk'odonosor,
+**3:7** And it came to pass, when the nations heard the sound of the trumpet, of the pipe, of the harp, and of the instruments, and of all kinds of musicians, all the nations, and peoples, and tongues fell down, and worshipped the image of gold that Nebuchadnezzar the king had set up.
+**3:8** Then Chaldean men came near, and became slanderers of the Jews before Nebuchadnezzar,
 **3:9** and say: King, live for ever!
 **3:10** You gave an order to every man who hears the sound of the trumpet, of the pipe, and of the lyre, and of the harp, and of the instruments, and of all kinds of musicians;
 **3:11** and whoever does not fall down and worship the image of gold shall fall into the furnace of blazing fire.
-**3:12** Now there are here Jewish men, whom you have set over the works of this land of the Babylonians, Sedrak', Misak', and Abednagov, who did not obey your order, O king; and they do not serve your gods, and do not worship the image of gold that you have set up.
-**3:13** Then Nabuk'odonosor in wrath and anger ordered Sedrak', Misak', and Abednagov to be brought; and they brought them before the king.
-**3:14** Nabuk'odonosor gave answer, and says to them: Is it truly so, Sedrak', Misak', and Abednagov, that you will not serve my gods, and will not worship the image of gold that I have set up?
+**3:12** Now there are here Jewish men, whom you have set over the works of this land of the Babylonians, Shadrach, Meshach, and Abednego, who did not obey your order, O king; and they do not serve your gods, and do not worship the image of gold that you have set up.
+**3:13** Then Nebuchadnezzar in wrath and anger ordered Shadrach, Meshach, and Abednego to be brought; and they brought them before the king.
+**3:14** Nebuchadnezzar gave answer, and says to them: Is it truly so, Shadrach, Meshach, and Abednego, that you will not serve my gods, and will not worship the image of gold that I have set up?
 **3:15** But now, if you are ready, when you hear the sound of the trumpet, of the pipe, and of the drum, and of the lyre, and the concert of all kinds of musicians, to fall down and worship the image that I made — but if you do not worship, in the same hour you shall fall into the furnace of blazing fire; and who is the God that delivers you out of my hands?
-**3:16** Sedrak', Misak', and Abednagov gave answer, and say to the king Nabuk'odonosor: There is no need to give you an answer about this word.
+**3:16** Shadrach, Meshach, and Abednego gave answer, and say to the king Nebuchadnezzar: There is no need to give you an answer about this word.
 **3:17** For we have our God in heaven, whom we ourselves serve; he is able to deliver us from this furnace of blazing fire, and to save us out of your hands, O king.
 **3:18** And if not, let this be plain to you, O king: your gods we do not serve, and the image of gold that you have set up we do not worship.
-**3:19** Then Nabuk'odonosor was filled with wrath, and the colour of his face was changed over Sedrak', Misak', and Abednagov; and he says: Heat the furnace sevenfold, that they may be burned to the end.
-**3:20** And let five men, mighty in strength, bind Sedrak', Misak', and Abednagov, to cast them into the furnace of blazing fire.
+**3:19** Then Nebuchadnezzar was filled with wrath, and the colour of his face was changed over Shadrach, Meshach, and Abednego; and he says: Heat the furnace sevenfold, that they may be burned to the end.
+**3:20** And let five men, mighty in strength, bind Shadrach, Meshach, and Abednego, to cast them into the furnace of blazing fire.
 **3:21** Then those men were bound with their tunics and trousers, with their tiaras and leggings, and were cast into the midst of the furnace of blazing fire.
 **3:22** For the king's order was severe, and the furnace was blazing sevenfold, exceedingly.
-**3:23** And those three, Sedrak', Misak', and Abednagov, fell bound into the midst of the furnace.
+**3:23** And those three, Shadrach, Meshach, and Abednego, fell bound into the midst of the furnace.
 **3:24** They walked in the midst of the fire; they blessed and praised the Lord God.
-**3:25** Azaria rose up, and stood in prayer thus; he opened his mouth in the midst of the fire, and says:
+**3:25** Azariah rose up, and stood in prayer thus; he opened his mouth in the midst of the fire, and says:
 **3:26** Blessed are you, Lord God of our fathers; praised and glorified is your name for ever.
 **3:27** For you are righteous in all that you have brought upon us, and all your works are true; and your ways are straight, and all your judgments truth.
 **3:28** And you did judgments of truth according to all that you did to us, and to the holy city of our fathers, Jerusalem. For in truth and rightly you brought all this, because of our sins;
@@ -52,7 +52,7 @@
 **3:46** And those who had cast them in, the king's servants, did not cease from making the furnace blaze with naphtha, and oil, and tow, and vine-wood.
 **3:47** And the flame rose, it towered above the furnace forty-nine cubits;
 **3:48** and it went about, it surrounded the furnace; and it burned those whom it found there of the Chaldeans.
-**3:49** And the angel of God came down, stood with Azaria and his companions there in the furnace, and shook off the flame of the fire from the furnace.
+**3:49** And the angel of God came down, stood with Azariah and his companions there in the furnace, and shook off the flame of the fire from the furnace.
 **3:50** And he made in the midst of the furnace as it were a wind that breathes with dew; and the fire did not come near them at all; it did not grieve them, and did not distress them.
 **3:51** Then the three, as from one mouth, blessed and praised and glorified God in the midst of the furnace, and said:
 **3:52** Blessed are you, Lord God of our fathers, praised and exceedingly exalted for ever; and blessed is the holy name of your glory, praised and exceedingly exalted for ever.
@@ -89,27 +89,27 @@
 **3:85** Bless the Lord, you servants of the Lord; bless him and exalt him for ever.
 **3:86** Bless the Lord, you spirits and breaths of the righteous; bless him and exalt him for ever.
 **3:87** Bless the Lord, you holy ones and humble in heart; bless him and exalt him for ever.
-**3:88** Bless the Lord, Anania, Azaria, and Misayel; bless him and exalt him for ever. For he delivered us from hell, and saved us out of the hands of death; and he delivered us from this furnace, and from the midst of this blazing flame; and from the midst of this fire he delivered us.
+**3:88** Bless the Lord, Hananiah, Azariah, and Mishael; bless him and exalt him for ever. For he delivered us from Hades, and saved us out of the hands of death; and he delivered us from this furnace, and from the midst of this blazing flame; and from the midst of this fire he delivered us.
 **3:89** Give thanks to the Lord, for he is sweet; for his mercy is for ever.
 **3:90** Bless, all you ministers of the Lord, the God of gods; bless and give thanks, for his mercy is for ever.
-**3:91** And Nabuk'odonosor, when he heard their blessings, was astonished; he rose up in distress, and says to his great men: Did we not cast three men bound into the midst of the fire? And they say to the king: Yes, you say rightly, O king.
+**3:91** And Nebuchadnezzar, when he heard their blessings, was astonished; he rose up in distress, and says to his great men: Did we not cast three men bound into the midst of the fire? And they say to the king: Yes, you say rightly, O king.
 **3:92** And the king says: But I see four men loose, and they are walking in the midst of the fire, and there is no corruption at all in them; and the appearance of the fourth is like a son of God.
-**3:93** Then Nabuk'odonosor came near to the door of the furnace of blazing fire, and says: Sedrak', Misak', and Abednagov, servants of the Most High God, come out, and come here. And Sedrak', Misak', and Abednagov came out from the midst of the fire.
+**3:93** Then Nebuchadnezzar came near to the door of the furnace of blazing fire, and says: Shadrach, Meshach, and Abednego, servants of the Most High God, come out, and come here. And Shadrach, Meshach, and Abednego came out from the midst of the fire.
 **3:94** And there gathered the nobles, and the governors, and the generals, and the mighty men of the king; and they saw the men, that the fire had not had power over their bodies, and the hair of their heads was not singed, and their trousers were not discoloured, and there was no smell of fire in them.
-**3:95** And the king worshipped the Lord before them. And Nabuk'odonosor gave answer, and says: Blessed is the God of Sedrak', Misak', and Abednagov, who sent his angel and delivered his servants, because they hoped in him, and despised the king's word, and gave their bodies to the fire, that they might not serve and might not worship any gods, but only their God.
-**3:96** And now I give an order: All nations, and peoples, and tongues, who speak blasphemy about the God of Sedrak', Misak', and Abednagov, shall be given over to destruction, and their houses to plunder; for there is no other god who is able to deliver so.
-**3:97** Then the king made Sedrak', Misak', and Abednagov more splendid in the land of the Babylonians, and raised them up; and he asked them to be commanders of all the Jews who were in his kingdom.
+**3:95** And the king worshipped the Lord before them. And Nebuchadnezzar gave answer, and says: Blessed is the God of Shadrach, Meshach, and Abednego, who sent his angel and delivered his servants, because they hoped in him, and despised the king's word, and gave their bodies to the fire, that they might not serve and might not worship any gods, but only their God.
+**3:96** And now I give an order: All nations, and peoples, and tongues, who speak blasphemy about the God of Shadrach, Meshach, and Abednego, shall be given over to destruction, and their houses to plunder; for there is no other god who is able to deliver so.
+**3:97** Then the king made Shadrach, Meshach, and Abednego more splendid in the land of the Babylonians, and raised them up; and he asked them to be commanders of all the Jews who were in his kingdom.
 
 *Fifth Vision*
 
-**3:98** Nabuk'odonosor the king, to all nations and tongues that dwell in all the earth: peace be multiplied to you!
+**3:98** Nebuchadnezzar the king, to all nations and tongues that dwell in all the earth: peace be multiplied to you!
 **3:99** The signs and the wonders that the Most High did with me, it seemed pleasing before me to tell you,
 **3:100** how great and mighty they are: his kingdom is an everlasting kingdom, and his dominion is to generations of generations.
 
 ## Textual & Philological Apparatus
 - **Division:** "Fourth Vision" at verse 1, with margin letter 5; "Fifth Vision" before verse 98, with margin letter 6. Verses 98–100 are 4:1–3 of the Greek (Rahlfs), 3:31–33 of the Hebrew.
 - **The refrain** of verses 52–87 is mostly shortened in print ("bless …"); it is given in full here.
-- **3:1** "In the eighteenth year": as the Greek; not in the Hebrew or the Syriac. "Of Nabuk'odonosor the king *he made*": the Greek has the name as the subject. [12077] Some: "Dehera".
+- **3:1** "In the eighteenth year": as the Greek; not in the Hebrew or the Syriac. "Of Nebuchadnezzar the king *he made*": the Greek has the name as the subject. [12077] Some: "Dehera".
 - **3:2–3** The titles do not answer one by one to the Greek (consuls, generals, governors, leaders, rulers, those in authority). In verse 3 the Armenian parts "great men" from "rulers"; the Greek has "great rulers". [12078] Some: small differences of form.
 - **3:4** "*Nations*": here and in verse 7 *azgk'*; the Greek "peoples, tribes, tongues".
 - **3:5** The Greek list: trumpet, pipe, lyre, *sambukē*, psaltery, *symphonia* and every kind of music. The Armenian has no name for the *sambukē*, and has a "drum" which the Greek does not name. "The concert of songs" is *symphonia*, taken by its meaning. "Of *gold*" of the Greek is missing here; the edition and most Armenian copies (Holmes–Parsons) agree in this.
@@ -123,7 +123,7 @@
 - **3:16** "There is no need": the Greek "we have no need".
 - **3:17** "*Our* God *in heaven*": with most Greek copies (Holmes–Parsons); Rahlfs "there is a God, whom we serve"; the Syriac "our God".
 - **3:19** "The *colour* of his face": the Greek "appearance"; the Syriac "brightness". "That *they* may be burned to the end": the verb is plural, of the men; the Greek "until *it* burn to the end", of the furnace. "Heat …" as direct speech: with many Greek copies. [12084] One copy: "with wrath *and anger*".
-- **3:20** "*Five* men": in no other witness; Holmes–Parsons quotes it from two Armenian witnesses. "*Let* them bind": the Greek "he ordered" men to bind them. [12085] Some: "*they bound* Sedrak'".
+- **3:20** "*Five* men": in no other witness; Holmes–Parsons quotes it from two Armenian witnesses. "*Let* them bind": the Greek "he ordered" men to bind them. [12085] Some: "*they bound* Shadrach".
 - **3:21** The order differs: the Greek "with their trousers, and tiaras, and leggings, and clothes". [12086] Some: a small difference of form.
 - **3:22** "*Sevenfold*": with many Greek copies; Rahlfs only "exceedingly". Many Greek copies add that the flame killed the men who had thrown them in; the Syriac, that it killed the men who had slandered them. This is missing in the Armenian and in Rahlfs.
 - **3:23** "Of blazing fire" of the Greek and the Syriac is missing.
@@ -163,14 +163,14 @@
 - **3:81** [12110] Oskan: a small difference of form.
 - **3:83** "*Let* Israel bless": with many Greek copies; Rahlfs "bless, Israel".
 - **3:84** Without "of the Lord", as some Greek copies.
-- **3:88** "*Hell*": *džoxk'*, the Greek *hadēs*.
+- **3:88** "*Hades*": *džoxk'*, the Greek *hadēs*.
 - **3:89** [12111] Some: another form of the word for "mercy".
 - **3:90** [12112] The same.
 - **3:90** "*Ministers* of the Lord": the Greek "those who revere the Lord"; the Syriac "those who fear God".
 - **3:91** "*When he heard their blessings*": this clause, which joins the hymn to the story, is in the Greek; the Hebrew and the Syriac do not have it (3:24 there). "In *distress*": the Greek "in haste"; the Syriac "in great fear". "*Yes*, you say rightly": the Greek "truly, O king"; the Syriac "yes, truly, O king".
 - **3:92** "*But* I see": as the text printed by Holmes–Parsons (*ho de egō*); Rahlfs and the Syriac "behold, I see".
 - **3:94** "Their *trousers*": as the Greek and the Syriac. [12113] Some: the generals before the governors, as the Greek.
-- **3:95** "*And the king worshipped the Lord before them*": with almost all Greek copies; not in Rahlfs, the Hebrew, or the Syriac. "*Despised* the king's word": the Greek "changed"; the Syriac "rejected". "*Any gods*": the Greek "any god". [12114] Some: "Blessed God of Sedrak'"; and small differences of form.
+- **3:95** "*And the king worshipped the Lord before them*": with almost all Greek copies; not in Rahlfs, the Hebrew, or the Syriac. "*Despised* the king's word": the Greek "changed"; the Syriac "rejected". "*Any gods*": the Greek "any god". [12114] Some: "Blessed God of Shadrach"; and small differences of form.
 - **3:97** "*And raised them up*": with part of the Greek tradition; not in Rahlfs or the Syriac. "Asked them to be commanders of all the Jews": as the Greek; not in the Hebrew or the Syriac.
 - **3:98** "Tribes" of the Greek is missing, as in most Armenian copies (Holmes–Parsons). [12115] Oskan: a small difference of form.
 - **3:99** "The Most High": the Greek "the Most High God".

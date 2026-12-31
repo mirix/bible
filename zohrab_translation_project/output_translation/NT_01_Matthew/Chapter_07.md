@@ -5,7 +5,7 @@
 **7:1** Do not judge, that you may not be judged.
 **7:2** For with what judgment you judge, you are to be judged; and with what measure you measure, it shall be measured to you.
 **7:3** Why do you see the splinter in your brother's eye, and do not perceive the beam in your own eye?
-**7:4** Or how do you say to your brother, Let me take the splinter out of your eye, and behold, there is a beam in your own eye?
+**7:4** Or how do you say to your brother: Let me take the splinter out of your eye, and behold, there is a beam in your own eye?
 **7:5** Hypocrite, take first the beam out of your eye, and then you will look to take the splinter out of your brother's eye.
 **7:6** Do not give the holy thing to dogs, and do not cast your pearl before swine, lest they trample them under foot, and turn again and tear you.
 **7:7** Ask, and it shall be given to you; seek, and you shall find; knock, and it shall be opened to you.
@@ -22,7 +22,7 @@
 **7:18** A good tree cannot make evil fruit, nor can an evil tree make good fruit.
 **7:19** Every tree that does not make good fruit is cut down and cast into the fire.
 **7:20** Then by their fruit you shall know them.
-**7:21** Not everyone who says to me, Lord, Lord, shall enter the kingdom of heaven, but he who does the will of my Father who is in heaven.
+**7:21** Not everyone who says to me: Lord, Lord, shall enter the kingdom of heaven, but he who does the will of my Father who is in heaven.
 **7:22** Many will say to me on that day: Lord, Lord, did we not prophesy in your name, and in your name cast out demons, and in your name do many mighty works?
 **7:23** And then I will say to them: I never knew you; depart from me, all you who were working lawlessness.
 **7:24** Everyone who hears these words of mine and does them shall be like a wise man, who built his house upon the rock.

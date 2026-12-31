@@ -2,11 +2,11 @@
 
 ## Translation
 
-**3:1** *Psalm to David, at the time when he had fled from the face of Abisoghom his son. 3.*
+**3:1** *Psalm to David, at the time when he had fled from the face of Absalom his son. 3.*
 
 **3:2** Lord, how many my afflicters have become! Many rose against me.
 
-**3:3** Many were saying about my soul, "There is no salvation for this one with his God."
+**3:3** Many were saying about my soul: There is no salvation for this one with his God.
 
 **3:4** But you, Lord, are my helper, my glory and the lifter up of my head.
 

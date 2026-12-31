@@ -32,7 +32,7 @@
 
 **101:15** Your servants were pleased with its stones, and they shall have pity on its dust.
 
-**101:16** The gentiles shall fear your name, and all the kings of the earth your glory.
+**101:16** The heathen shall fear your name, and all the kings of the earth your glory.
 
 **101:17** The Lord builds Zion, and he shall appear in his glory in it.
 

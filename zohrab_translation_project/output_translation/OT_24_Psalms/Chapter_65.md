@@ -14,9 +14,9 @@
 
 **65:6** Who turned the sea into dry land, and through rivers they shall pass on foot. There we shall be glad in him
 
-**65:7** who rules by his power from eternity. His eyes look upon the nations; those who embittered him, let them not be high in themselves.
+**65:7** who rules by his power from eternity. His eyes look upon the heathen; those who embittered him, let them not be high in themselves.
 
-**65:8** Bless our God, nations; make heard the voice of his praise.
+**65:8** Bless our God, heathen; make heard the voice of his praise.
 
 **65:9** He gave my soul into life, and did not give trembling to my feet.
 
@@ -30,7 +30,7 @@
 
 **65:14** which my lips promised you, which my mouth spoke in affliction.
 
-**65:15** Whole burnt offerings full of marrow I will offer you, with rams and with incense; and to you I will offer bullocks and he-goats.
+**65:15** Whole whole burnt offerings full of marrow I will offer you, with rams and with incense; and to you I will offer bullocks and he-goats.
 
 **65:16** Come, hear me, and I will tell you, all who fear God, what he did for my soul.
 

@@ -26,13 +26,13 @@
 
 **17:12** ※ They made night day; the light is driven away from the face of darkness.
 
-**17:13** For if I endure, hell is my house; in the gloom my bed is spread.
+**17:13** For if I endure, Hades is my house; in the gloom my bed is spread.
 
 **17:14** I have called death my father, and corruption my mother and sister.
 
 **17:15** Now where is my hope? Or shall I see my good things?
 
-**17:16** Or shall they go down with me into hell, or shall we go down together into the dust?
+**17:16** Or shall they go down with me into Hades, or shall we go down together into the dust?
 
 ## Textual & Philological Apparatus
 

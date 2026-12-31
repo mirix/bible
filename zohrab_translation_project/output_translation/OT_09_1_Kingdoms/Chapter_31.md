@@ -2,13 +2,13 @@
 
 ## Translation
 
-**31:1** And the foreigners were at war with Israel; and the men of Israel fled from the face of the foreigners; and they were falling wounded on the mountain of Geghbua.
+**31:1** And the foreigners were at war with Israel; and the men of Israel fled from the face of the foreigners; and they were falling wounded on the mountain of Gilboa.
 
 **31:2** And the foreigners came upon Saul and his sons; and the foreigners struck Jonathan, and Aminadab, and Melk'isave, sons of Saul;
 
 **31:3** and the war grew heavy upon Saul; and strong men, archers, found him; and he was wounded inward, in the flanks.
 
-**31:4** And Saul says to his armour-bearer, Draw your sword, and pierce me with it, lest the uncircumcised come and pierce me through, and make sport of me. And the armour-bearer was not willing, for he was very afraid. And Saul took his sword, and fell upon it.
+**31:4** And Saul says to his armour-bearer: Draw your sword, and pierce me with it, lest the uncircumcised come and pierce me through, and make sport of me. And the armour-bearer was not willing, for he was very afraid. And Saul took his sword, and fell upon it.
 
 **31:5** When the armour-bearer saw that Saul was dead, he too fell upon his sword, and died with him.
 
@@ -16,17 +16,17 @@
 
 **31:7** And when the men of Israel who were on the other side of the valleys, and who were on the other side of the Jordan, saw that the men of Israel had fled, and that Saul was dead, and his sons, they left their cities and fled; and the foreigners went up, and lived in them.
 
-**31:8** And it came to pass on the morrow, the foreigners came to strip the dead; and they found Saul and his three sons fallen on the mountain of Geghbua;
+**31:8** And it came to pass on the morrow, the foreigners came to strip the dead; and they found Saul and his three sons fallen on the mountain of Gilboa;
 
 **31:9** they turned him over, and stripped off his garments, and cut off his head; and they sent into the land of the foreigners round about bearers of good news to their idols and to the people.
 
 **31:10** And they laid his gear in the Astartion, and hung their bodies from the wall of Bethsan.
 
-**31:11** And the inhabitants of Jabis of the Gaghaadites heard concerning them what the foreigners had done with Saul;
+**31:11** And the inhabitants of Jabesh of the Gileadites heard concerning them what the foreigners had done with Saul;
 
-**31:12** and all the men of strength rose, and went all the night, and took the body of Saul, and the body of Jonathan his son, from the wall of Bethsan, and brought them to Jabis, and burned them there.
+**31:12** and all the men of strength rose, and went all the night, and took the body of Saul, and the body of Jonathan his son, from the wall of Bethsan, and brought them to Jabesh, and burned them there.
 
-**31:13** And they took their bones, and buried them under the ploughland of Jabis; and they fasted seven days.
+**31:13** And they took their bones, and buried them under the ploughland of Jabesh; and they fasted seven days.
 
 The First of the Kingdoms is finished.
 

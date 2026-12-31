@@ -2,13 +2,13 @@
 
 ## Translation
 
-**3:1** And the serpent was wiser than all the beasts that are upon the earth, which the Lord God had made. And the serpent says to the woman, Why is it that God said, Of all the trees that are within this garden you shall not eat?
+**3:1** And the serpent was wiser than all the beasts that are upon the earth, which the Lord God had made. And the serpent says to the woman: Why is it that God said: Of all the trees that are within this garden you shall not eat?
 
-**3:2** And the woman says to the serpent, Of the fruit of the trees of the garden we shall eat;
+**3:2** And the woman says to the serpent: Of the fruit of the trees of the garden we shall eat;
 
-**3:3** but of the fruit of the tree that is in the midst of the garden, God said, You shall not eat of it, nor come near it, lest you die.
+**3:3** but of the fruit of the tree that is in the midst of the garden, God said: You shall not eat of it, nor come near it, lest you die.
 
-**3:4** And the serpent says to the woman, You shall not die by death;
+**3:4** And the serpent says to the woman: You shall not die by death;
 
 **3:5** for God knew that in whatever day you eat of it your eyes will be opened, and you will be as gods, to know good and evil.
 
@@ -18,23 +18,23 @@
 
 **3:8** And they heard the sound of the Lord God walking in the garden at evening; and Adam and his wife hid from the face of the Lord God in the midst of the trees of the garden.
 
-**3:9** And the Lord God called Adam and says to him, Where are you?
+**3:9** And the Lord God called Adam and says to him: Where are you?
 
-**3:10** And he says, I heard your sound here in the garden and was afraid, for I was naked, and I hid.
+**3:10** And he says: I heard your sound here in the garden and was afraid, for I was naked, and I hid.
 
-**3:11** And he says to him, Who told you that you are naked? Unless you have eaten of the tree of which I commanded you, of that alone, not to eat?
+**3:11** And he says to him: Who told you that you are naked? Unless you have eaten of the tree of which I commanded you, of that alone, not to eat?
 
-**3:12** And Adam says, This woman whom you gave with me, she gave me of the tree, and I ate.
+**3:12** And Adam says: This woman whom you gave with me, she gave me of the tree, and I ate.
 
-**3:13** And the Lord God says to the woman, ※ What is this you have done? And the woman says, The serpent deceived me, and I ate.
+**3:13** And the Lord God says to the woman: ※ What is this you have done? And the woman says: The serpent deceived me, and I ate.
 
-**3:14** And the Lord God says to the serpent, Because you did this, cursed be you among all the cattle and among all the beasts of the earth. Upon your breast and belly you shall go, and soil you shall eat all the days of your life.
+**3:14** And the Lord God says to the serpent: Because you did this, cursed be you among all the cattle and among all the beasts of the earth. Upon your breast and belly you shall go, and soil you shall eat all the days of your life.
 
 **3:15** And I will put enmity between you and between the woman, and between your offspring and between her offspring. He shall watch for your head, and you shall watch for his heel.
 
-**3:16** And to the woman he says, Multiplying I will multiply your griefs and your groaning; in grief you shall bear children; and to your husband is your turning, and he shall be lord over you.
+**3:16** And to the woman he says: Multiplying I will multiply your griefs and your groaning; in grief you shall bear children; and to your husband is your turning, and he shall be lord over you.
 
-**3:17** And to Adam he says, Because you heard the voice of your wife, and ate of the tree of which I commanded you, of that alone, not to eat, and you ate of it, cursed be the earth in your works; in grief you shall eat of it all the days of your life.
+**3:17** And to Adam he says: Because you heard the voice of your wife, and ate of the tree of which I commanded you, of that alone, not to eat, and you ate of it, cursed be the earth in your works; in grief you shall eat of it all the days of your life.
 
 **3:18** Thorn and thistle it shall make sprout for you, and you shall eat the herbage of the field.
 
@@ -44,7 +44,7 @@
 
 **3:21** And the Lord God made for Adam and his wife garments of skin, and clothed them.
 
-**3:22** And the Lord God says, See, Adam has become as one of us, to know good and evil. And now, lest he stretch out a hand and take of the tree of life, eat, and live for ever.
+**3:22** And the Lord God says: Behold, Adam has become as one of us, to know good and evil. And now, lest he stretch out a hand and take of the tree of life, eat, and live for ever.
 
 **3:23** And the Lord God sent him out of the garden of delight, to work the earth from which he was taken.
 

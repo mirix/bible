@@ -6,7 +6,7 @@
 **11:2** But John, when he heard in the prison the works of the Christ, sent by the hand of his disciples,
 **11:3** and says to him: Are you he who is to come, or shall we look for another?
 **11:4** Jesus answered, and says to them: Go, tell John what you have heard and seen:
-**11:5** the blind see, the lame walk, lepers are cleansed, and the deaf hear, and the dead rise, and the poor have the gospel told to them.
+**11:5** the blind see, the lame walk, lepers are cleansed, and the deaf hear, and the dead rise, and the poor have the good news told to them.
 **11:6** And blessed is he who shall not stumble in me.
 **11:7** And when they had gone, Jesus began to speak to the crowds about John: What did you go out to see in the wilderness? A reed shaken by the wind?
 **11:8** But what did you go out to see? A man adorned in garments of softness? Behold, those who wear soft things are in the houses of kings.
@@ -24,7 +24,7 @@
 **11:20** Then he began to reproach the cities in which his many mighty works had been done, and they had not repented:
 **11:21** Woe to you, Chorazin! Woe to you, Bethsaida! For if the mighty works that were done in you had been done in Tyre and Sidon, they would long ago have repented in sackcloth and ashes.
 **11:22** But I say to you: It shall be easier for the land of Tyre and Sidon on the day of judgment than for you.
-**11:23** And you, Capernaum, be not exalted to heaven; but you shall go down to hell. For if the mighty works that were done in you had been done in Sodom, they would be standing until today.
+**11:23** And you, Capernaum, be not exalted to heaven; but you shall go down to Hades. For if the mighty works that were done in you had been done in Sodom, they would be standing until today.
 **11:24** But I say to you, that it shall be easier for the land of the Sodomites on the day of judgment than for you.
 **11:25** At that time Jesus answered, and says: I thank you, Father, Lord of heaven and earth, that you hid this from the wise and from the knowing, and revealed it to children.
 **11:26** Yes, Father, for so it was pleasing before you.
@@ -36,7 +36,7 @@
 ## Textual & Philological Apparatus
 - **11:2** Chapter 20 of the old list. "*By the hand of* his disciples": SBLGNT ("through") and, word for word, the Peshitta; the Byzantine text has "*two* of his disciples". "Of the *Christ*": C and S have "Jesus".
 - **11:4** Oskan: "Go *and* tell" [192]. "Have *heard* and seen": the Greek and the Peshitta in this order; C and S have "see ... hear".
-- **11:5** S lacks "and the poor have the gospel told to them".
+- **11:5** S lacks "and the poor have the good news told to them".
 - **11:6** Some copies have another word for "blessed" [193].
 - **11:7** Some copies have a small difference in "reed" [194].
 - **11:8** "In *garments* of softness": the Byzantine text and the Syriac also name the garments; SBLGNT has only "in soft things".

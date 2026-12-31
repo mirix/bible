@@ -6,11 +6,11 @@
 **8:2** And behold, a leper came near, bowed down to him, and said: Lord, if you will, you are able to cleanse me.
 **8:3** Jesus stretched out his hand and touched him, and says: I will; be cleansed. And at once the leprosy was cleansed from him.
 **8:4** And Jesus says to him: Take heed, tell no one; but go, show yourself to the priest, and offer the gift that Moses commanded, for a witness to them.
-**8:5** And when he had entered Capernaum, a centurion came near to him, begged him,
+**8:5** And when he had entered Capernaum, a centurion came near to him and begged him,
 **8:6** and said: Lord, my boy lies in the house paralysed, grievously tormented.
 **8:7** Jesus says to him: I will come and heal him.
 **8:8** The centurion answered, and says: Lord, I am not sufficient that you should enter under my roof; but say it with a word, and my boy shall be healed.
-**8:9** For I too am a man under authority; I have soldiers under me; I say to this one, Go, and he goes; and to another, Come, and he comes; and to my servant, Do this, and he does it.
+**8:9** For I too am a man under authority; I have soldiers under me; I say to this one: Go, and he goes; and to another: Come, and he comes; and to my servant: Do this, and he does it.
 **8:10** When Jesus heard, he marvelled, and says to those who were going after him: Amen, I say to you, not even in Israel did I ever find such faith.
 **8:11** But I say to you, that many shall come from the east and from the west, and shall recline with Abraham and with Isaac and with Jacob in the kingdom of heaven;
 **8:12** and the sons of the kingdom shall go out into the outer darkness; there shall be weeping and gnashing of teeth.
@@ -29,11 +29,11 @@
 **8:25** And the disciples came near, roused him, and say: Lord, save us, for we are perishing.
 **8:26** And he says to them: Why are you fainthearted, you of little faith? Then he rose, rebuked the winds and the sea, and there was a great calm.
 **8:27** And the men marvelled, and said: What manner of man is this, that even the winds and the sea obey him?
-**8:28** And when they had crossed to the other side, to the land of the [Gergesenes], there met him two men struck by demons, who had come out of the tombs, exceedingly fierce, so that it was not possible for anyone to pass by that way.
-**8:29** And behold, they cried out, and say: What have we to do with you, [Jesus,] Son of God? Have you come before the time to torment us?
+**8:28** And when they had crossed to the other side, to the land of the Gergesenes, there met him two men struck by demons, who had come out of the tombs, exceedingly fierce, so that it was not possible for anyone to pass by that way.
+**8:29** And behold, they cried out, and say: What have we to do with you, Jesus, Son of God? Have you come before the time to torment us?
 **8:30** And there was, at some distance from them, a herd of swine feeding.
-**8:31** And the demons begged him, and said: If you cast us out from here, [give us leave to go] into the herd of swine.
-**8:32** And he says to them: Go. And they came out, and went into the [herd of] swine; and all the herd rushed from the cliff into the sea, and died in the waters.
+**8:31** And the demons begged him, and said: If you cast us out from here, give us leave to go into the herd of swine.
+**8:32** And he says to them: Go. And they came out, and went into the herd of swine; and all the herd rushed from the cliff into the sea, and died in the waters.
 **8:33** And the swineherds fled, and went into the city and told all, and the affairs of those struck by demons.
 **8:34** And behold, all the city went out to meet Jesus; when they saw him, they begged that he would go from their borders.
 

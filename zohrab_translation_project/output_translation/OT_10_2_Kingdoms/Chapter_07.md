@@ -4,17 +4,17 @@
 
 **7:1** And it came to be, when David was sitting in his house, and the Lord had given him rest from all his enemies round about,
 
-**7:2** that the king says to Nathan the prophet, Behold, I am dwelling in a house of cedar wood, and shall the ark of God go about in the midst of a tent?
+**7:2** that the king says to Nathan the prophet: Behold, I am dwelling in a house of cedar wood, and shall the ark of God go about in the midst of a tent?
 
-**7:3** And Nathan says to the king, All that is in your heart, go and do; for the Lord is with you.
+**7:3** And Nathan says to the king: All that is in your heart, go and do; for the Lord is with you.
 
-**7:4** And it came to be, on that night, that the word of the Lord came to Nathan and says,
+**7:4** And it came to be, on that night, that the word of the Lord came to Nathan and says:
 
-**7:5** Go and say to my servant David, Thus says the Lord: You shall not build me a house to dwell in;
+**7:5** Go and say to my servant David: Thus says the Lord: You shall not build me a house to dwell in;
 
 **7:6** for I have not dwelt in a house from the day when I brought the sons of Israel up out of Egypt until this day; and I was going about with a lodging, with a tent,
 
-**7:7** everywhere that I went about in the midst of all Israel. Did I ever speak, speaking, with one tribe of Israel, whom I commanded to shepherd my people Israel, saying, Why have you not built me a house of cedar wood?
+**7:7** everywhere that I went about in the midst of all Israel. Did I ever speak, speaking, with one tribe of Israel, whom I commanded to shepherd my people Israel, saying: Why have you not built me a house of cedar wood?
 
 **7:8** And now, thus shall you say to my servant David: Thus says the Lord Almighty: I took you from the folds of the flocks, to be a leader over my people Israel;
 
@@ -36,7 +36,7 @@
 
 **7:17** According to all these words, and according to all this vision, so Nathan spoke with David.
 
-**7:18** And King David went in, and sat before the Lord, and says, Who am I, my Lord, Lord, and what is my house, that you have loved me as far as this?
+**7:18** And King David went in, and sat before the Lord, and says: Who am I, my Lord, Lord, and what is my house, that you have loved me as far as this?
 
 **7:19** And I was not made a little small before you, my Lord, Lord; and you spoke of the house of your servant far off. And this is the law of man, my Lord, Lord.
 
@@ -56,7 +56,7 @@
 
 **7:27** for you are the Lord Almighty, God of Israel.
 
-And now, as you spoke, let your name be magnified for ever, says the Lord Almighty, God of Israel. You revealed it in the ear of your servant, and said, I will build you a house. Because of this your servant found his heart to stand in prayer to you with this prayer.
+And now, as you spoke, let your name be magnified for ever, says the Lord Almighty, God of Israel. You revealed it in the ear of your servant, and said: I will build you a house. Because of this your servant found his heart to stand in prayer to you with this prayer.
 
 **7:28** And now, my Lord, Lord, you are God; and your words shall be true, and all these good things that you spoke of your servant.
 

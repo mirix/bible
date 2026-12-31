@@ -10,15 +10,15 @@
 
 **34:4** ※ Let us choose judgment for ourselves; and let us know among ourselves that it is good.
 
-**34:5** For Job said, "I am righteous, and the Lord has cast away my rights,
+**34:5** For Job said: I am righteous, and the Lord has cast away my rights,
 
-**34:6** and has been false to my judgment. ※ My arrow is by violence, without unrighteousness."
+**34:6** and has been false to my judgment. ※ My arrow is by violence, without unrighteousness.
 
 **34:7** Who is like Job, who drinks scorn like water,
 
 **34:8** not having sinned and not having been ungodly, or having had part in the way of those who work lawlessness, to go with the ungodly?
 
-**34:9** Do not say, "There is no visitation upon a man", when there is visitation for him from the Lord.
+**34:9** Do not say: There is no visitation upon a man, when there is visitation for him from the Lord.
 
 **34:10** Therefore, you of understanding hearts, hear me. Far be it from me to be ungodly before the Lord, and to confuse what is right before the Almighty.
 
@@ -36,7 +36,7 @@
 
 **34:17** If you take no account of him who hates unrighteousness and destroys the evil: the righteous live for ever. Ungodly is
 
-**34:18** he who says to a king, "You are unjust"; more ungodly than the rulers,
+**34:18** he who says to a king: You are unjust; more ungodly than the rulers,
 
 **34:19** he who did not stand in awe of an honourable face, and did not know how to set honour and to magnify their faces.
 
@@ -62,9 +62,9 @@
 
 **34:30** He makes a hypocrite king because of the hardness of the people.
 
-**34:31** ※ For he who says against the Mighty One, "I have taken, and I have seized a pledge without you;
+**34:31** ※ For he who says against the Mighty One: I have taken, and I have seized a pledge without you;
 
-**34:32** if you have seen it, show me; and if I did unrighteousness, I will not do it again":
+**34:32** if you have seen it, show me; and if I did unrighteousness, I will not do it again:
 
 **34:33** ※ will anyone require it from you, that you refuse it? You have chosen, and not I; and if you know anything, speak.
 

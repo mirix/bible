@@ -6,7 +6,7 @@
 
 **19:2** May the Lord hear you in the day of distress; may the name of the God of Jacob be your helper.
 
-**19:3** May the Lord send you help from his holiness, from Sion, and may he receive you.
+**19:3** May the Lord send you help from his holiness, from Zion, and may he receive you.
 
 **19:4** May the Lord remember all your sacrifices, and make your vows acceptable.
 
@@ -26,7 +26,7 @@
 
 ## Textual & Philological Apparatus
 
-- **19:3** In the base manuscript [6695] "from his holiness, from Sion" was missing. The word "Lord" is only in the Armenian.
+- **19:3** In the base manuscript [6695] "from his holiness, from Zion" was missing. The word "Lord" is only in the Armenian.
 - **19:4** "The Lord": also in one group of the later Greek text, 1219 and the Syriac. "Vows": the Greek has "burnt offering", and "make fat". 
 - **19:5** "The Lord": with R, the Latin, the later Greek text, A and the Syriac.
 - **19:7** "You have known" (plural): the Greek has "I knew", the Syriac "it is known". "He heard": so the Syriac; the Greek has "he will hear".

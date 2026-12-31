@@ -2,7 +2,7 @@
 
 ## Translation
 
-**1:1** And it happened after the death of Moses, the servant of the Lord, the Lord spoke with Joshua son of Nave, the minister of Moses, and says,
+**1:1** And it happened after the death of Moses, the servant of the Lord, the Lord spoke with Joshua son of Nave, the minister of Moses, and says:
 
 **1:2** Moses my servant has died. Now rise and cross that Jordan, you and all your people, into the land that I will give to the sons of Israel.
 
@@ -18,21 +18,21 @@
 
 **1:8** And you shall not put away the writing of these laws from your mouth, and you shall ponder on them by day and by night, so that you may know to do all that is written in it; and then you shall prosper, and make your ways straight, and then you shall be understanding.
 
-**1:9** Look, I command you: be strong, and be brave; do not lose courage, and do not be afraid; for the Lord your God is with you in every place where you go.
+**1:9** Behold, I command you: be strong, and be brave; do not lose courage, and do not be afraid; for the Lord your God is with you in every place where you go.
 
-**1:10** And Joshua commanded the scribes of the people, and says,
+**1:10** And Joshua commanded the scribes of the people, and says:
 
-**1:11** Go into the middle of the camp of the people, and give order to the people, and say, Prepare for yourselves ※ provisions; for yet three days, and you cross that Jordan, to go in and take the land that the Lord God of your fathers will give you as an inheritance.
+**1:11** Go into the middle of the camp of the people, and give order to the people, and say: Prepare for yourselves ※ provisions; for yet three days, and you cross that Jordan, to go in and take the land that the Lord God of your fathers will give you as an inheritance.
 
-**1:12** And with Reuben, and with Gad, and with the half tribe of Manasseh Joshua spoke, and says,
+**1:12** And with Reuben, and with Gad, and with the half tribe of Manasseh Joshua spoke, and says:
 
-**1:13** Remember the word of the Lord that Moses his servant commanded you, and says, The Lord your God has settled you, and has given you this land.
+**1:13** Remember the word of the Lord that Moses his servant commanded you, and says: The Lord your God has settled you, and has given you this land.
 
 **1:14** Let your wives and your children and your cattle dwell in this land that ※ Moses gave you on this side of ※ the Jordan. But you shall cross armed in front of your brothers, everyone mighty ※ in power; and you shall be fellow fighters with them,
 
 **1:15** until the Lord your God settles your brothers as he has you, and they too inherit the land that the Lord our God will give them; and you shall return each to his inheritance, and inherit it, which Moses the servant of the Lord gave you on this side of the Jordan, on the east.
 
-**1:16** And they answered and say to Joshua, All that you command us we will do,
+**1:16** And they answered and say to Joshua: All that you command us we will do,
 
 **1:17** and to every place where you send us we will go; and according to everything, as we listened to Moses, ※ so we will listen to you also. Only let the Lord our God be with you, as he was with Moses.
 

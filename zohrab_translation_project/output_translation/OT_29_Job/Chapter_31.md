@@ -58,11 +58,11 @@
 
 **31:28** then let that be counted to me for a great lawlessness, that I lied before the Lord Most High; from him is power and might, wisdom and understanding.
 
-**31:29** If I trampled upon the fall of my enemy, and said in my heart, "Well done!":
+**31:29** If I trampled upon the fall of my enemy, and said in my heart: Well done!:
 
 **31:30** then let my ear hear my own curses; let me too then be loathed, reviled by my people.
 
-**31:31** If my maidservants often said of me, "Who would grant us to be filled with his flesh?", for I was very sweet to them;
+**31:31** If my maidservants often said of me: Who would grant us to be filled with his flesh? for I was very sweet to them;
 
 **31:32** no stranger lodged outside, for my door was open to everyone who came.
 

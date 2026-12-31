@@ -4,8 +4,8 @@
 
 **27:1** And the word of the Lord came to me, and says:
 **27:2** Son of man, take up a lament over Tyre,
-**27:3** and you shall say to Tyre: You who dwell at the entrances of the sea, gainful market of nations, from many islands! So says the Lord, the Lord to Tyre: You used to say: I have adorned myself with the adornment of my beauty,
-**27:4** in the heart of the sea, Bēēlimay. Your neighbours, your sons, adorned you.
+**27:3** and you shall say to Tyre: You who dwell at the entrances of the sea, gainful market of nations, from many islands! Thus says the Lord, the Lord to Tyre: You used to say: I have adorned myself with the adornment of my beauty,
+**27:4** in the heart of the sea, Beelimay. Your neighbours, your sons, adorned you.
 **27:5** Cedars from Mount Sanayir were built for your planking, and boards of cypress were taken from Lebanon, to make you masts of fir.
 **27:6** From Basan they made the oars of your ships, and your temples they built of ivory, shady palaces from the islands of the K'etimeans.
 **27:7** Fine linen with brocade was worked for you, for coverlets, from Egypt, to cast about you for glory; and clothing of purple and blue from the islands of the Elimeans was for the adornment of your finery.
@@ -15,17 +15,17 @@
 **27:11** The sons of the men of Arad with their forces stood round about your walls, and kept your towers; they used to hang their quivers round about upon your walls; and it was they who made your beauty complete.
 **27:12** The Carthaginians were your merchants, from the multitude of all your strength; silver and gold and bronze and iron and tin and lead they gave for your wares.
 **27:13** The Greeks, and all that were round about them, were your sellers of men; and vessels of bronze they gave for your wares.
-**27:14** And from the house of T'orgom they filled your wares with horses and riders and mules.
+**27:14** And from the house of Togarmah they filled your wares with horses and riders and mules.
 **27:15** The sons of the Rhodians, your merchants, multiplied your wares from the islands with tusks of ivory; and to those who came and went you gave men for a price.
-**27:16** And your wares were multiplied from your trafficking: from Ap'ek the balsam, and many-coloured braids from T'aršiš; and Ramovt' and Kark'ovd filled your wares.
+**27:16** And your wares were multiplied from your trafficking: from Ap'ek the balsam, and many-coloured braids from Tarshish; and Ramoth and Kark'ovd filled your wares.
 **27:17** Judea and the sons of Israel, your merchants, with wheat, and spices, and cassia, and the choicest of choice honey, and oil, and resin, filled the traffickings of your wares.
-**27:18** Damascus were your merchants, of many traffics and out of your great strength: wine from K'ełbovn, and wool from Miletus.
-**27:19** Dan and Yawan from Mēovzen brought you wine for your wares; from Asel worked iron, wheels made ready, for your wares.
+**27:18** Damascus were your merchants, of many traffics and out of your great strength: wine from K'eghbovn, and wool from Miletus.
+**27:19** Dan and Javan from Meovzen brought you wine for your wares; from Asel worked iron, wheels made ready, for your wares.
 **27:20** The men of Dedan, your merchants, brought choice chariots together with mules.
-**27:21** The Arabs, and all the princes of Kedar, they also were merchants under your hand: camels and rams and lambs they traded in you.
+**27:21** The Arabians, and all the princes of Kedar, they also were merchants under your hand: camels and rams and lambs they traded in you.
 **27:22** Saba and Regma, they also were your merchants; fragrant oils and precious stones and gold they gave for your wares.
-**27:23** Xaran, and K'anan, and Dadan, they also were your merchants; Saba, and Assur, and K'ałman were your merchants,
-**27:24** who bring you wares with Mak'łim and with Galim: hyacinth, and red, and blue, and many-coloured braids, and choice treasures bound with cords,
+**27:23** Xaran, and Chenaanah, and Dadan, they also were your merchants; Saba, and Asshur, and K'aghman were your merchants,
+**27:24** who bring you wares with Mak'ghim and with Galim: hyacinth, and red, and blue, and many-coloured braids, and choice treasures bound with cords,
 **27:25** in ships of cypress in which your merchandise was; ships in the multitude of your wares; and from the abundance of your trafficking you were filled, you were made very heavy. Into the heart of the sea,
 **27:26** into many waters, your rowers drove you; a wind of the south broke you to pieces in the heart of the sea.
 **27:27** And your forces, and your payments, and those of your mixed crowds, and your rowers, and your pilots, and your counsellors, and the mixed crowds of your mixed crowds, and all your men of war who are in you, and all the gatherings that are in your midst, shall fall into the heart of the sea in the day of your ruin.
@@ -41,7 +41,7 @@
 
 ## Textual & Philological Apparatus
 - **Heading:** the printed page has "Laments over Tyre", in small type.
-- **27:4** Many copies lack "Bēēlimay. Your neighbours" [12712]. The first word is the Greek *tō Beeleim*, the Hebrew *gebulayik*, "your borders", taken as a name; "your neighbours" (literally "sharers of the border") is a second rendering of the same Hebrew word, as in the margin of the Greek XII and 238 ("your border-sharers").
+- **27:4** Many copies lack "Beelimay. Your neighbours" [12712]. The first word is the Greek *tō Beeleim*, the Hebrew *gebulayik*, "your borders", taken as a name; "your neighbours" (literally "sharers of the border") is a second rendering of the same Hebrew word, as in the margin of the Greek XII and 238 ("your border-sharers").
 - **27:5** Some copies: "from Mount Sanir"; Oskan: "and boards and cypresses" [12713].
 - **27:6** "Of your ships" stands only here. *K'etimeans*: the men of Kittim.
 - **27:7** Many copies: "was worked for you, coverlets from Egypt"; one copy: "for the adornment of your *robes*" [12714]. *Elimeans*: Greek *Elisai*.
@@ -55,12 +55,12 @@
 - **27:16** Many copies: "from Ap'ek balsam", in another spelling; Oskan: "and Kork'od filled" [12719]. "From Ap'ek": the Greek 62, 88 and 147 have *en aphek*, the Hebrew word *nophek*, "turquoise", taken as a place. "Filled" is in all the Armenian copies cited; the Greek has "gave".
 - **27:17** Some copies: "the traffickings of wares" [12720]. "Honey": "first" in the Greek.
 - **27:18** Some copies: "and from much traffic and from your manifold strength … from Melita"; Oskan: "from much traffic and from much" [12721].
-- **27:19** Many copies: "wheels *bound*" [12722]. "Dan and Yawan from Mēovzen": in XII, 22, 23, 36, 48, 51, 68, 87, 91 and others, in 88 with the asterisk before the last name; the Syriac has "Dan and Yawan from Uzal"; not in Rahlfs. "Made ready" is cited from seven Armenian copies.
+- **27:19** Many copies: "wheels *bound*" [12722]. "Dan and Javan from Meovzen": in XII, 22, 23, 36, 48, 51, 68, 87, 91 and others, in 88 with the asterisk before the last name; the Syriac has "Dan and Javan from Uzal"; not in Rahlfs. "Made ready" is cited from seven Armenian copies.
 - **27:20** Some copies: "the men of Deden" [12723].
 - **27:21** Oskan lacks from "under your hand" to the end of the verse [12724].
 - **27:22** Some copies spell *Regama* [12725].
 - **27:23** Some copies: "and Dedan" [12726]. "And Dadan" and "Saba": in most Greek copies, in 88 under the asterisk; the Syriac has "Eden" and "Saba"; not in Rahlfs.
-- **27:24** The margin has "braids" in another form [12727]. "With Mak'łim and with Galim" is the Greek *en Machalim kai en Galima* of 22, 36, 48, 51 and 231, in 88 and Alex. under the asterisk: two Hebrew words, "in splendid garments, in cloaks", kept as names; not in Rahlfs. "Red": "purple" in III, 26, 42, 49 and others; "many-coloured": in 88 under the asterisk.
+- **27:24** The margin has "braids" in another form [12727]. "With Mak'ghim and with Galim" is the Greek *en Machalim kai en Galima* of 22, 36, 48, 51 and 231, in 88 and Alex. under the asterisk: two Hebrew words, "in splendid garments, in cloaks", kept as names; not in Rahlfs. "Red": "purple" in III, 26, 42, 49 and others; "many-coloured": in 88 under the asterisk.
 - **27:25** Some copies: "in ships, in the multitude … and" [12728]. "In which your merchandise was": in 88 under the asterisk, and in XII, 22, 36, 48 and others; not in Rahlfs. The Greek names here again the Carthaginians.
 - **27:27** The base manuscript passed over "and your payments" in the text and left an empty space; its margin says that the words are to be supplied, as in the others. Many copies: "and your mixed crowds from the mixed crowds" [12729]. "Mixed crowds": the Greek *symmiktoi*, "mingled people", for the Hebrew "wares".
 - **27:29** Oskan: "on the shore of the sea" [12730].

@@ -2,29 +2,29 @@
 
 ## Translation
 
-**21:1** And the Lord visited Sarra as he had said; and the Lord did to Sarra as he had spoken.
+**21:1** And the Lord visited Sarah as he had said; and the Lord did to Sarah as he had spoken.
 
-**21:2** And Sarra conceived and bore Abraham a son of old age, at the time, as God had spoken with him.
+**21:2** And Sarah conceived and bore Abraham a son of old age, at the time, as God had spoken with him.
 
-**21:3** And Abraham called the name of his son, whom Sarra bore to him, Isaac.
+**21:3** And Abraham called the name of his son, whom Sarah bore to him, Isaac.
 
 **21:4** And Abraham circumcised Isaac his son on the eighth day, as the Lord God commanded him.
 
 **21:5** And Abraham was a hundred years old when Isaac his son came to be for him.
 
-**21:6** And Sarra says, God has made me laughter; for whoever hears shall be glad with me.
+**21:6** And Sarah says: God has made me laughter; for whoever hears shall be glad with me.
 
-**21:7** And she says, Who will tell Abraham that Sarra is nursing a child? For I have borne a son in my old age.
+**21:7** And she says: Who will tell Abraham that Sarah is nursing a child? For I have borne a son in my old age.
 
 **21:8** And the child grew, and was weaned from the breast; and Abraham made a great rejoicing on the day when Isaac his son was weaned from the breast.
 
-**21:9** And Sarra saw the son of Hagar the Egyptian, who was born to Abraham, playing with Isaac her son, and says to Abraham,
+**21:9** And Sarah saw the son of Hagar the Egyptian, who was born to Abraham, playing with Isaac her son, and says to Abraham:
 
 **21:10** Cast out this maidservant and her son; for the son of this maidservant shall not inherit with my son Isaac.
 
 **21:11** And the word seemed hard before Abraham, because of his son.
 
-**21:12** And God says to Abraham, Let it not seem hard before you because of the child and because of the maidservant. In all that Sarra says to you, listen to her voice; for in Isaac shall offspring be called for you.
+**21:12** And God says to Abraham: Let it not seem hard before you because of the child and because of the maidservant. In all that Sarah says to you, listen to her voice; for in Isaac shall offspring be called for you.
 
 **21:13** But the son of this maidservant I will make into a great nation, for he is your seed.
 
@@ -32,9 +32,9 @@
 
 **21:15** And the water in the skin ran out, and she cast the child under a fir tree,
 
-**21:16** and went and sat over against him at a distance, as far as a bowshot; for she said, I will not see the death of my son. And she was sitting over against him. The child lifted up his voice and wept.
+**21:16** and went and sat over against him at a distance, as far as a bowshot; for she said: I will not see the death of my son. And she was sitting over against him. The child lifted up his voice and wept.
 
-**21:17** And God heard the voice of the child from the place where he was. And God called Hagar from heaven, and says to her, What is it, Hagar? Do not fear; for God has heard the voice of your son from the place where he is.
+**21:17** And God heard the voice of the child from the place where he was. And God called Hagar from heaven, and says to her: What is it, Hagar? Do not fear; for God has heard the voice of your son from the place where he is.
 
 **21:18** Rise, take your child, and strengthen him with your hand; for I will make him into a great nation.
 
@@ -44,23 +44,23 @@
 
 **21:21** And he was dwelling in the desert of Paran; and his mother took him a wife from the land of the Egyptians.
 
-**21:22** And it came to be at that time, Abimelech spoke, and Ochozath his chamberlain, and Phikol the commander of his forces, and they say to Abraham, God is with you in all, whatever you do.
+**21:22** And it came to be at that time, Abimelech spoke, and Ochozath his chamberlain, and Phikol the commander of his forces, and they say to Abraham: God is with you in all, whatever you do.
 
 **21:23** Now swear to me by God that you will not sin against me, nor against my offspring, nor against my name; but according to the righteousness that I did with you, you shall do with me, and with this land in which you have dwelt.
 
-**21:24** And Abraham says, I swear.
+**21:24** And Abraham says: I swear.
 
 **21:25** And Abraham reproved Abimelech because of the well of waters that Abimelech's servants had taken away.
 
-**21:26** And Abimelech says to him, I did not know who did that thing; and you did not tell me, and I had not heard until today.
+**21:26** And Abimelech says to him: I did not know who did that thing; and you did not tell me, and I had not heard until today.
 
 **21:27** And Abraham took oxen and sheep, and gave them to Abimelech; and the two set a covenant with one another.
 
 **21:28** And Abraham set seven ewe lambs of the sheep apart.
 
-**21:29** And Abimelech says to Abraham, What are these seven ewe lambs of the sheep, which you have set apart?
+**21:29** And Abimelech says to Abraham: What are these seven ewe lambs of the sheep, which you have set apart?
 
-**21:30** And he says, These seven ewe lambs you shall take from me, that it may be a witness for me that I dug this well.
+**21:30** And he says: These seven ewe lambs you shall take from me, that it may be a witness for me that I dug this well.
 
 **21:31** Because of this he named the name of that place the Well of the Oath;
 

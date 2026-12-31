@@ -12,14 +12,14 @@
 **5:8** Servants became lords over us; and he who would deliver us out of their hands is not among us.
 **5:9** Come, let us bring in provisions, because of the sword of the desert.
 **5:10** Our skins were drawn together like an old oven, because of the anger of the famine.
-**5:11** They put to shame the women in Sion, and the virgins in the cities of Judah.
+**5:11** They put to shame the women in Zion, and the virgins in the cities of Judah.
 **5:12** They hung the elders by their hands, and did not spare the old women.
 **5:13** The choicest lifted up their voice and wailed, and the young men, beaten at the wood, grew weak.
-**5:14** The elders departed from the writings, and the choicest fell silent from the songs of blessing.
+**5:14** The elders departed from the doors, and the choicest fell silent from the songs of blessing.
 **5:15** Our hearts grew faint of gladness, and the songs of our dances turned to mourning.
 **5:16** The crown fell from our heads. Woe to us, woe to us, for we have become poor.
 **5:17** Because of this a heart full of pain has been given to us; because of this our eyes also have grown dark,
-**5:18** over the mountain of Sion, for it has turned to a ruin, and foxes went in and out in its courts.
+**5:18** over the mountain of Zion, for it has turned to a ruin, and foxes went in and out in its courts.
 **5:19** And you, Lord, stand for ever, and your throne from generation to generation.
 **5:20** Why have you forgotten us to the end? You struck, you left; and will you forsake us for long times?
 **5:21** Turn us back, Lord, and we shall be turned back; renew us, Lord, like the first days.
@@ -39,7 +39,7 @@ The end, in the Lord, of the prophecy of Jeremiah.
 - **5:9** "*Come, let us bring in provisions*": the Greek "at the risk of our lives we shall bring in our bread".
 - **5:12** "They hung the *elders*": the Greek and the Syriac "commanders were hung". "Did not spare the *old women*": the Greek "elders were not honoured".
 - **5:13** "*Lifted up their voice and wailed*": as Rahlfs ("took up weeping"); the Lucianic copies, the Hebrew and the Syriac "ground at the mill". [11978] Some: a small difference of form.
-- **5:14** "From the *writings*" (*groc'*): the Greek and the Syriac "from the gate". [11979] In the margin: "from the *courts*" (*dprac'n*); some: "from the *doors*" (*dranc'n*), as the Greek; others: "from the writings of the doors". The first reading is a slip.
+- **5:14** "From the *writings*" (*groc'*): the Greek and the Syriac "from the gate". [11979] In the margin: "from the *courts*" (*dprac'n*); some: "from the *doors*" (*dranc'n*), as the Greek; others: "from the writings of the doors". The first reading is a slip. Some copies are followed in the text; the base manuscript has "from the writings".
 - **5:15** "The *songs of blessing* of our dances": the Greek "our dance". [11980] Some: another order of words.
 - **5:16** "We have *become poor*" (*ałk'atac'ak'*): [11981] Many: "we have *sinned*" (*mełak'*), as the Greek and the Syriac.
 - **5:18** [11982] Some: a small difference of form. "*In its courts*": the Greek and the Syriac "in it"; an Old Latin copy has "in its palaces".

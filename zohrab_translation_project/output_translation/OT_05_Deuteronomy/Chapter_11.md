@@ -48,7 +48,7 @@
 
 **11:23** the Lord will put those nations away from before your face; and you shall inherit nations very great and mightier than you.
 
-**11:24** Every place where the goings of your feet tread shall be yours: from the desert as far as the Aner of Libanus, and from the great river, the river Euphrates, as far as the sea of the west, shall be your borders.
+**11:24** Every place where the goings of your feet tread shall be yours: from the desert as far as the Aner of Lebanon, and from the great river, the river Euphrates, as far as the sea of the west, shall be your borders.
 
 **11:25** And no one shall turn against you; the dread and the fear of you the Lord your God will put upon the face of all the land on which you tread, as the Lord spoke with you.
 
@@ -60,7 +60,7 @@
 
 **11:29** And it shall be, when the Lord your God leads you into the land into which you cross the Jordan, to inherit it, you shall give the blessing on Mount Garizin, and the curses on Mount Gebal.
 
-**11:30** Is it not on the far side of the Jordan, beyond the way of the west, in the land of the Canaanites, whose dwelling toward the west is near Galgal, by the high oak?
+**11:30** Is it not on the far side of the Jordan, beyond the way of the west, in the land of the Canaanites, whose dwelling toward the west is near Gilgal, by the high oak?
 
 **11:31** And you cross the Jordan, to enter, to inherit the land that the Lord God is going to give you for an inheritance, for all the days; and you shall inherit it, and dwell in it.
 
@@ -69,7 +69,7 @@
 ## Textual & Philological Apparatus
 
 - **11:1** "And his **commandments**", with the Syriac; not in Rahlfs. "All the days **of your life**": the LXX and the Syriac have "all the days".
-- **11:24** "**As far as the Aner of Libanus**": Rahlfs has "from the desert **and Antilibanus**", the Syriac "and Libanus". On "Aner" see 1:7.
+- **11:24** "**As far as the Aner of Lebanon**": Rahlfs has "from the desert **and Antilibanus**", the Syriac "and Lebanon". On "Aner" see 1:7.
 - **11:4** "After **us**": the LXX and the Syriac have "after **you**".
 - **11:7** "**Until** this day": Rahlfs has "today"; the Syriac lacks it.
 - **11:16** "Lest your hearts **grow slack**" (*յուլանայցեն*): the LXX has "be **made wide**", the Syriac "be enticed".
@@ -78,7 +78,7 @@
 - **11:18** "This **word**": the LXX has "these words", the Syriac "these commandments".
 - **11:21** "To give **you**": the LXX and the Syriac have "to give **them**".
 - **11:22** "The Lord **your** God", with the Syriac; Rahlfs has "our God". The Armenian lacks "**all**" before "his ways". **11:23** It lacks "all" before "those nations"; Zohrab [1799]: some, "**all** the nations", with the LXX and the Syriac.
-- **11:30** "**Galgal**": Zohrab [1803], some, "Golgol", which is nearer to Rahlfs. "By the **high** oak", with the LXX; the Syriac has "by the oak **of Mamre**".
+- **11:30** "**Gilgal**": Zohrab [1803], some, "Golgol", which is nearer to Rahlfs. "By the **high** oak", with the LXX; the Syriac has "by the oak **of Mamre**".
 - **11:31** "The Lord **God**": the LXX and the Syriac have "the Lord **your** God". "For all the days", with Rahlfs; not in the Syriac.
 - **11:2** The sentence is broken in the LXX also: "that it is not your children…" has no verb.
 - **11:3** Zohrab [1789]: some, "and his signs and his **works**", with the Syriac. **11:6** [1790]; **11:7** [1791]; **11:8** [1792]; **11:10** [1793]; **11:12** [1794] (some, "tends **you**"); **11:14** [1795]; **11:16** [1796]; **11:18** [1797]; **11:20** [1798]; **11:24** [1800]; **11:25** [1801]; **11:29** [1802]; **11:31** [1804]: differences of form.

@@ -13,13 +13,13 @@
 **18:9** And if I speak an end to a nation and a kingdom, to build and to plant,
 **18:10** and they do evil things before me, not hearing my voice, I too will repent of the good things that I spoke of doing to them.
 **18:11** And now speak with the men of Judah and with the inhabitants of Jerusalem, and say: Thus says the Lord: Behold, I am weaving evils over you, and devising a device over you. Now let each one turn back from his evil way, and make straight your goings and your ways.
-**18:12** And they say: "Take courage! Let us go after our rebellions, and let us each do the likings of his evil heart."
+**18:12** And they say: Take courage! Let us go after our rebellions, and let us each do the likings of his evil heart.
 **18:13** Because of this thus says the Lord: Come now, ask among the nations who heard such horrors as the virgin of Israel has done exceedingly.
 **18:14** Shall breasts fail from a rock, or snow from Lebanon? Or shall waters turn back by force from the violence of the wind?
 **18:15** For my people forgot me; they offered incense for nothing; and they shall grow weak in their ways, in the lots of eternity, going up on paths that are no road for walking,
 **18:16** to set their land to ruin and to an everlasting hissing. All who pass through it shall wonder, and shake their heads.
 **18:17** Like a burning wind I will scatter them before their enemies, on the neck and not on the face; I will show them the day of their destruction.
-**18:18** And they said: "Come, let us devise a device against Jeremiah; for the law shall not perish from the priest, and counsel from the wise, and the word from the prophet. Come, and let us strike him with the tongue, and we will not listen to all his words."
+**18:18** And they said: Come, let us devise a device against Jeremiah; for the law shall not perish from the priest, and counsel from the wise, and the word from the prophet. Come, and let us strike him with the tongue, and we will not listen to all his words.
 **18:19** Hear me, Lord, and listen to the voice of my right.
 **18:20** Shall evil be repaid in place of good? For they devised words together about my person, and hid their torments. Let my standing before you be remembered by you, to speak good for them, to turn back your wrath from them.
 **18:21** Because of that, give their sons to famine, and gather them into the hands of the sword. Let their wives be childless and widows, and let their men be slaughtered by death, and their young men fallen by the sword in battle.

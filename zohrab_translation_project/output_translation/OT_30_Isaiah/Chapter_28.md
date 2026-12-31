@@ -10,7 +10,7 @@
 
 **28:4** And the flower of hope shall be shaken off from that glory upon the head of the high mountain, like the early ripe fig: when someone has seen it, before he has taken it in his hand, he will want to swallow it.
 
-**28:5** On that day the Lord of hosts shall be a crown of hope, wrought for the glory of the remnant of the people;
+**28:5** On that day the Lord of powers shall be a crown of hope, wrought for the glory of the remnant of the people;
 
 **28:6** for they shall remain with a spirit of judgment, and with judgment and strength they shall be kept back from sloth.
 
@@ -30,21 +30,21 @@
 
 **28:14** Therefore hear the word of the Lord, you afflicted men, rulers of this people in Jerusalem!
 
-**28:15** For you said: "We have made a covenant with hades, and forged a pact with death. If a storm rises raging, it shall not come upon us; for we have made falsehood our hope, and by falsehood we shall be covered."
+**28:15** For you said: We have made a covenant with Hades, and forged a pact with death. If a storm rises raging, it shall not come upon us; for we have made falsehood our hope, and by falsehood we shall be covered.
 
-**28:16** Therefore thus says the Lord, the Lord: Behold, I lay for the foundations of Sion a stone of great worth, chosen, the head of the corner, the precious one for its foundations; and he who believes in it shall not be ashamed.
+**28:16** Therefore thus says the Lord, the Lord: Behold, I lay for the foundations of Zion a stone of great worth, chosen, the head of the corner, the precious one for its foundations; and he who believes in it shall not be ashamed.
 
-**28:17** And I will set judgment for a hope, and my mercy on the scales; and you who have trusted vainly in falsehood, that "the storm shall not reach us,
+**28:17** And I will set judgment for a hope, and my mercy on the scales; and you who have trusted vainly in falsehood, that the storm shall not reach us,
 
-**28:18** and shall not take away our covenant that is with death": your hope that is in hades shall not stand firm. For if a storm comes raging upon you, you shall be a trampling-place for it.
+**28:18** and shall not take away our covenant that is with death: your hope that is in Hades shall not stand firm. For if a storm comes raging upon you, you shall be a trampling-place for it.
 
 **28:19** For when it passes by, it shall take you. Morning by morning it shall pass; by day and by night there shall be dread of evils. Learn to hear, you afflicted!
 
 **28:20** We can fight no more, for we have grown weak in our gathering together,
 
-**28:21** like the mountain of the ungodly. The Lord shall arise as in the valley of the Gabavonites, full of wrath; he shall do his work, a work of bitterness; for his anger shall judge strangely, and his bitterness shall come strangely.
+**28:21** like the mountain of the ungodly. The Lord shall arise as in the valley of the Gibeonites, full of wrath; he shall do his work, a work of bitterness; for his anger shall judge strangely, and his bitterness shall come strangely.
 
-**28:22** And you, do not exult, and let not your bonds grow strong; for I heard from the Lord of things settled and cut short, which the Lord of hosts is to do upon all the earth.
+**28:22** And you, do not exult, and let not your bonds grow strong; for I heard from the Lord of things settled and cut short, which the Lord of powers is to do upon all the earth.
 
 **28:23** Give ear, and hear my voice! Pay heed, and hear my words!
 
@@ -58,7 +58,7 @@
 
 **28:28** and the cumin is eaten with bread. For I will not be angry with you for ever, and the voice of my bitterness shall not trample you.
 
-**28:29** And these signs came out from Sabaovt' the Lord. Now take counsel; put away from you your vain comfort.
+**28:29** And these signs came out from Sabaoth the Lord. Now take counsel; put away from you your vain comfort.
 
 ## Textual & Philological Apparatus
 
@@ -80,8 +80,8 @@
 - **28:16** [9886] Some have other forms of "therefore", and "a chosen head of the corner, precious". "The Lord, the Lord": so Vaticanus; Rahlfs once.
 - **28:17** [9887] One copy: "judgment into the *light*, and my *righteousness* on the scales". "Righteousness" agrees with the Syriac and the Hebrew; the Greek word can mean both "mercy" and "righteousness". "Light" for "hope" is a change of one letter in Armenian.
 - **28:18** [9888] Some: "*and* your hope that is in"; Oskan: "and your hope" as object. "*Our* covenant": so some Greek copies; Rahlfs "your".
-- **28:21** [9889] Some: "The Lord shall arise in the valley of Gabavon … he shall do". "The Lord" is in Vaticanus, not in Rahlfs.
-- **28:22** [9890] Some: "I heard from the Lord of hosts of things settled and cut short, which".
+- **28:21** [9889] Some: "The Lord shall arise in the valley of Gibeon … he shall do". "The Lord" is in Vaticanus, not in Rahlfs.
+- **28:22** [9890] Some: "I heard from the Lord of powers of things settled and cut short, which".
 - **28:25** [9891] Some: "then *shall* sow a little". "Millet": in Vaticanus, not in Rahlfs.
 - **28:27** [9892] Some have a fuller form of "is shaken out".
 - **28:29** "Put away": the Greek "raise up".

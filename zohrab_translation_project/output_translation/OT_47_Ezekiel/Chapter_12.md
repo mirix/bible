@@ -11,7 +11,7 @@
 **12:7** And I did so, according to all that the Lord commanded me; and I put on the clothing of captivity by day, and dug at evening through the wall with my hand, and went by stealth, bent down, before them.
 **12:8** And the word of the Lord came upon me in the morning, and says:
 **12:9** Son of man, did not the house of Israel, the embittering house, say to you: What is it that you are doing?
-**12:10** And now say to them: So says the Lord, the Lord, to the princes and to the leaders of Jerusalem, and to all the house of Israel who are in the midst of them,
+**12:10** And now say to them: Thus says the Lord, the Lord, to the princes and to the leaders of Jerusalem, and to all the house of Israel who are in the midst of them,
 **12:11** that I will do a sign in the midst of it. As you did, so shall it be to it; for into exile and into captivity they shall go.
 **12:12** And the prince in the midst of them shall go bent down, shall move about by stealth, shall cut through the wall and go out, shall go with covered face, and shall not see the land.
 **12:13** And I will throw my net over him, and he shall be wrapped in the toils in the siege; and I will bring him to Babylon, to the land of the Chaldeans; and that land he shall not see, and there he shall come to his end.
@@ -20,16 +20,16 @@
 **12:16** And I will leave of them men, few by number, from famine, and from the sword, and from death, that they may tell all their lawless deeds in the midst of the nations into which they enter there; and they shall know that I am the Lord.
 **12:17** And the word of the Lord came to me, and says:
 **12:18** Son of man, your bread you shall eat in want, and your water you shall drink with torments and with distress.
-**12:19** And you shall say to the people of the land: So says Adovnay the Lord to the dwellers of Jerusalem in the land of Israel: Their bread they shall eat in want, and their water they shall drink in ruin; for the land shall be ruined with its fulness, because all its dwellers are in impiety.
+**12:19** And you shall say to the people of the land: Thus says Adonai the Lord to the dwellers of Jerusalem in the land of Israel: Their bread they shall eat in want, and their water they shall drink in ruin; for the land shall be ruined with its fulness, because all its dwellers are in impiety.
 **12:20** And their inhabited cities shall be laid waste, and their land shall be a ruin; and you shall know that I am the Lord.
 **12:21** And the word of the Lord came to me, and says:
 **12:22** Son of man, what is this proverb of yours in the land of the Israelites, that they say: The days are far off, and all visions have perished?
-**12:23** Therefore say to them: So says Adovnay the Lord: I will turn back this proverb, and the house of Israel shall say this proverb no more; for you shall speak to them: The days have come, and the oracles of all visions.
+**12:23** Therefore say to them: Thus says Adonai the Lord: I will turn back this proverb, and the house of Israel shall say this proverb no more; for you shall speak to them: The days have come, and the oracles of all visions.
 **12:24** For there shall no more be any false vision, nor any who speaks by divination and flatteries in the midst of the sons of Israel.
-**12:25** For I, the Lord, have spoken my words; I have spoken, and will do, and will delay no more; for in your days, embittering house, I have spoken the word, and will do it, says Adovnay the Lord.
+**12:25** For I, the Lord, have spoken my words; I have spoken, and will do, and will delay no more; for in your days, embittering house, I have spoken the word, and will do it, says Adonai the Lord.
 **12:26** And the word of the Lord came to me, and says:
 **12:27** Son of man, behold, the house of Israel, the embittering house, say: The vision that this man sees is for many days, and for far-off times to come is that which he prophesies.
-**12:28** Therefore say to them: So says Adovnay the Lord: No more shall any of my words that I speak be delayed; but what I speak I will do, says Adovnay the Lord.
+**12:28** Therefore say to them: Thus says Adonai the Lord: No more shall any of my words that I speak be delayed; but what I speak I will do, says Adonai the Lord.
 
 ## Textual & Philological Apparatus
 - **12:2** "Of their lawless deeds": so Rahlfs; the Greek 22, 23, 36, 48, 51 and 231, the Hebrew and the Syriac have "of the embittering house".

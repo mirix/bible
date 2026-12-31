@@ -2,11 +2,11 @@
 
 ## Translation
 
-**16:1** Is the mountain of the daughter of Sion a waste rock?
+**16:1** Is the mountain of the daughter of Zion a waste rock?
 
 **16:2** And the daughter of the Moabites shall be like a chick left behind by a bird that has flown.
 
-**16:3** But now you too, Aṙnovn, devise something more, to make shelters for their mourning. Always at noon they shall flee as though in darkness.
+**16:3** But now you too, Arnovn, devise something more, to make shelters for their mourning. Always at noon they shall flee as though in darkness.
 
 **16:4** They were terrified; and you shall not be led away. For the fugitives of Moab shall sojourn with you; they shall be a refuge for you from the face of the persecutor; for your companion in battle was taken away, and the ruler who trampled the earth has perished.
 
@@ -16,9 +16,9 @@
 
 **16:7** and not such as the soothsaying in Moab! For in Moab they shall all wail for those who dwell in Deset'; they shall murmur and shall not be ashamed.
 
-**16:8** The fields of Esebon shall mourn, and the vines of Sebima that swallowed the nations. Trample its vines as far as Yazer, and do not arrive! You strayed in the desert. Its messengers fainted, for they passed through the sea.
+**16:8** The fields of Heshbon shall mourn, and the vines of Sebima that swallowed the nations. Trample its vines as far as Yazer, and do not arrive! You strayed in the desert. Its messengers fainted, for they passed through the sea.
 
-**16:9** Therefore I will make the vines of Sebima weep as with the weeping of Yazer; and Esebon and Eliila cut down your plantation. For I will trample your harvests and your vintages, and all shall be cast down.
+**16:9** Therefore I will make the vines of Sebima weep as with the weeping of Yazer; and Heshbon and Eliila cut down your plantation. For I will trample your harvests and your vintages, and all shall be cast down.
 
 **16:10** And gladness and exultation shall be taken from the vineyards, and in your vineyard there shall be no gladness; and they shall not tread wine into your presses, for it has ceased.
 

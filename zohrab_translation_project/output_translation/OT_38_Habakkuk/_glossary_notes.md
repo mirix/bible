@@ -5,8 +5,8 @@
 | Ամբակում | Habakkuk | Ambakum, from the Greek |
 | առած | saying | as Nahum 1:1 |
 | Քաղդէացիք | Chaldeans | |
-| Արաբացիք | Arabs | 1:8 |
-| Թեման, Մադիամ | T'eman, Madiam | 3:3, 3:7 |
+| Արաբացիք | Arabians | 1:8 |
+| Թեման, Մադիամ | Teman, Midian | 3:3, 3:7 |
 | հանգիստ | Rest | Greek *diapsalma* |
 | ցանց / ուռկան | net / seine | |
 | կուռք | idols | |

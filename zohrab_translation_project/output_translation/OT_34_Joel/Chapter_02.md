@@ -2,7 +2,7 @@
 
 ## Translation
 
-**2:1** Sound the trumpet in Sion; make proclamation on the mountain of my holiness! All the inhabitants of the land shall be gathered together; for the day of the Lord has come; for it is near,
+**2:1** Sound the trumpet in Zion; make proclamation on the mountain of my holiness! All the inhabitants of the land shall be gathered together; for the day of the Lord has come; for it is near,
 **2:2** a day of darkness and gloom, a day of cloud and mist. Like the morning there shall be spread upon the mountains an army, many and mighty; there has been none like it from eternity, and after it there shall be none again, for generations upon generations.
 **2:3** Before it a consuming fire, and behind it a kindled flame; like a garden of delight is the earth before it, and after it a plain of ruin; and there shall be no one saved from it.
 **2:4** Like the sight of horses is its sight; like horsemen they shall charge.
@@ -16,15 +16,15 @@
 **2:12** And now, says the Lord your God, turn back to me with all your heart, with fasting, and weeping, and beating of the breast!
 **2:13** Rend your hearts, and not your garments, and turn back to the Lord your God! For he is merciful and compassionate, long-suffering, and of great mercy, and he repents over the evils of men.
 **2:14** Who knows if he will turn, and repent, and leave behind him a blessing, and sacrifices and slaughter-offerings for the Lord our God?
-**2:15** Sound the trumpet in Sion; hallow a fast; proclaim supplications!
+**2:15** Sound the trumpet in Zion; hallow a fast; proclaim supplications!
 **2:16** Gather the people; hallow the assembly; choose the elders; gather the infants at the breast! Let the bridegroom come out of his chamber, and the bride out of her bridal room!
-**2:17** At the steps and at the altar the priests and the ministers of the Lord shall weep, and shall say: "Spare your people, Lord, and do not give your inheritance to reproach, for the nations to rule over it; that they may not say among the heathen, 'Where is their God?'"
+**2:17** At the steps and at the altar the priests and the ministers of the Lord shall weep, and shall say: Spare your people, Lord, and do not give your inheritance to reproach, for the nations to rule over it; that they may not say among the heathen: Where is their God?
 **2:18** And the Lord was jealous for his land, and spared his people.
-**2:19** And the Lord answered his people, and said: "Behold, I send you wheat and wine and oil, and you shall be filled with them; and I will no more give you to the reproach of the nations.
-**2:20** And the northerner I will chase away from you, and drive him into a waterless land; and I will ruin his front into the first sea, and his rear into the last sea; and his rottenness shall go up, and his stench shall spread; for his works have grown great."
+**2:19** And the Lord answered his people, and said: Behold, I send you wheat and wine and oil, and you shall be filled with them; and I will no more give you to the reproach of the nations.
+**2:20** And the northerner I will chase away from you, and drive him into a waterless land; and I will ruin his front into the first sea, and his rear into the last sea; and his rottenness shall go up, and his stench shall spread; for his works have grown great.
 **2:21** Take courage, earth! Rejoice and be glad! For the Lord has made great his dealing with you.
 **2:22** Take courage, wild beasts! For the plains of the desert have grown green; for the tree has given its fruit, the vine and the fig tree have given their strength.
-**2:23** Sons of Sion, exult, and be glad in the Lord your God! For the Lord has given you the food of righteousness; and he shall rain down for you rain, early and late, as at the first.
+**2:23** Sons of Zion, exult, and be glad in the Lord your God! For the Lord has given you the food of righteousness; and he shall rain down for you rain, early and late, as at the first.
 **2:24** And the threshing floors shall be filled with wheat, and the winepresses shall overflow with wine and oil.
 **2:25** And I will repay you for the years in which the locust and the young locust and the caterpillar ate: my great army, which I sent upon you.
 **2:26** And you shall eat, and eat, and be filled; and you shall bless the name of the Lord your God, who has done wonders with you; and my people shall no more be put to shame for ever.
@@ -33,7 +33,7 @@
 **2:29** And upon my menservants and upon my maidservants in those days I will pour out of my Spirit, and they shall prophesy.
 **2:30** And I will give signs in the heavens above, and signs on the earth below, blood and fire and a whirl of smoke.
 **2:31** The sun shall be turned to darkness, and the moon to blood, before the great and manifest day of the Lord has come.
-**2:32** And it shall be that everyone who calls upon the name of the Lord shall live. For on Mount Sion and in Jerusalem there shall be one who is saved, as the Lord has said; and good news to those whom the Lord shall call to himself.
+**2:32** And it shall be that everyone who calls upon the name of the Lord shall live. For on Mount Zion and in Jerusalem there shall be one who is saved, as the Lord has said; and good news to those whom the Lord shall call to himself.
 
 ## Textual & Philological Apparatus
 - **Division:** the letter 2 stands beside verse 1, 3 beside verse 28.

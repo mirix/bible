@@ -4,7 +4,7 @@
 
 **13:1** And if a prophet, or a dreamer of dreams, arises in your midst, and gives you a sign or a wonder,
 
-**13:2** and the sign or the wonder that he spoke to you comes to be, and he says, Let us go, let us serve foreign gods, whom you do not know,
+**13:2** and the sign or the wonder that he spoke to you comes to be, and he says: Let us go, let us serve foreign gods, whom you do not know,
 
 **13:3** you shall not listen to the words of that prophet, or of the dreamer of dreams; for the Lord God is trying you, to know whether you love the Lord our God with all your heart, and with all your soul.
 
@@ -12,7 +12,7 @@
 
 **13:5** And that prophet, or the dreamer of dreams, shall die; for he spoke to make you rebel from the Lord your God, who brought you out of the land of the Egyptians, who redeemed you from the land of slavery, to thrust you out of the way that the Lord your God commanded you to go in; and you shall take away the evil one from your midst.
 
-**13:6** And if your brother, of your father or of your mother, or your son, or your daughter, or the wife of your bosom, or a friend equal to your own soul, entreats you in secret, and says, Let us go, let us serve foreign gods, whom you did not know, you and your fathers,
+**13:6** And if your brother, of your father or of your mother, or your son, or your daughter, or the wife of your bosom, or a friend equal to your own soul, entreats you in secret, and says: Let us go, let us serve foreign gods, whom you did not know, you and your fathers,
 
 **13:7** of the gods of the nations that are round about you, of those near to you or of those far off, from the ends of the earth to the ends of the earth,
 
@@ -24,9 +24,9 @@
 
 **13:11** And all Israel, hearing, shall be terrified, and they shall not go on to do like that evil matter in your midst any more.
 
-**13:12** And if you hear in one of the cities that the Lord your God will give you to dwell in, it being said,
+**13:12** And if you hear in one of the cities that the Lord your God will give you to dwell in, it being said:
 
-**13:13** Lawless men have gone out from us, and have made all the dwellers of their city rebel, and say, Let us go and serve foreign gods, whom you do not know;
+**13:13** Lawless men have gone out from us, and have made all the dwellers of their city rebel, and say: Let us go and serve foreign gods, whom you do not know;
 
 **13:14** you shall examine, and ask, and search out thoroughly; and behold, if the matter is true and certain, and the loathsome thing has come to be among you,
 

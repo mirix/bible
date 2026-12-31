@@ -24,7 +24,7 @@
 
 **42:11** And all his brothers and his sisters heard all the things that had befallen him, and they came to him, and all who had known him before. They ate and drank with him, and comforted him, and marvelled at all that the Lord had brought upon him. And each one gave him a ewe lamb, and an uncoined gold piece of four drachmas.
 
-**42:12** And the Lord blessed Job's latter end more than the first. And his flocks were: sheep, ten thousand and four hundred; camels, six thousand; yokes of oxen, a thousand; she-asses at pasture, a thousand.
+**42:12** And the Lord blessed Job's latter end more than the first. And his flocks were: sheep, ten thousand and four thousand; camels, six thousand; yokes of oxen, a thousand; she-asses at pasture, a thousand.
 
 **42:13** And there were born to him seven sons and three daughters.
 
@@ -34,7 +34,7 @@
 
 **42:16** And he lived after the scourges a hundred and seventy years; ※ and all the years that he lived were two hundred and forty-eight. ※ And Job saw his sons, and the sons of his sons, to the fourth generation. And Job died, old and full of days. And it is written of him that he is to rise with those whom the Lord raises up.
 
-**42:17** This man is explained out of the Syriac book. He lived in the land of Ausid, on the borders of the Edomites and the Arabians. Before this his name was Yobab. And having taken an Arabian wife, he fathered a son whose name was Ennov. And his father was Zareh, a son of the sons of Esau, and his mother was from Bosora; so that he was the fifth from Abraham. And these are the kings who reigned in Edom: first Baghak, son of Beovr, and the name of his city was Denaba. After Baghak, Yobab, who was called Job. After him Asovm, who was commander in the land of the Temanites. After him Adad son of Barad, who cut down Madiam in the plain of Moab; and the name of his city was Get'em. And the friends who came to him were: Eghip'az, of the sons of Esau, king of the Temanites; Baghdat, ruler of the Sauchites; Sovp'ar, king of the Mineans.
+**42:17** This man is explained out of the Syriac book. He lived in the land of Ausid, on the borders of the Edomites and the Arabians. Before this his name was Yobab. And having taken an Arabian wife, he fathered a son whose name was Ennov. And his father was Zerah, a son of the sons of Esau, and his mother was from Bosora; so that he was the fifth from Abraham. And these are the kings who reigned in Edom: first Baghak, son of Beovr, and the name of his city was Denaba. After Baghak, Yobab, who was called Job. After him Asovm, who was commander in the land of the Temanites. After him Adad son of Barad, who cut down Midian in the plain of Moab; and the name of his city was Get'em. And the friends who came to him were: Eghip'az, of the sons of Esau, king of the Temanites; Baghdat, ruler of the Sauchites; Sovp'ar, king of the Mineans.
 
 Here ends the book of Job.
 
@@ -47,7 +47,7 @@ Here ends the book of Job.
 - **42:8** Two asterisks stand beside lines of this verse, the first at "For if regard were not had", the second at "speak the truth". Göttingen marks the first of these. The digital text leaves both out.
 - **42:8** "If regard were not had": the Greek "I will accept none but him", literally "take his face".
 - **42:11** [9580] One copy: "and all his *friends* heard all the things that". Some have another form of "that befell him".
-- **42:12** [9581] Some: "ten thousand and four *thousand*". This is the Greek and the Syriac; "four hundred" is a slip in Armenian numbers.
+- **42:12** [9581] Some: "ten thousand and four *thousand*". This is the Greek and the Syriac; "four hundred" is a slip in Armenian numbers. Some copies are followed in the text; the base manuscript has "four hundred".
 - **42:14** [9582] Some: "Maght'eghjiwr". The Greek name means "Horn of Amaltheia"; *-eghjewr* is the Armenian word for "horn".
 - **42:15** [9583] Some have other forms of "nobler" and "inheritance".
 - **42:16** "Two hundred and forty-eight": so most of the Greek; "eight" is missing in Vaticanus and is set apart in Rahlfs.

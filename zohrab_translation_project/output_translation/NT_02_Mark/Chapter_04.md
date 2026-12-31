@@ -9,10 +9,10 @@
 **4:5** And other fell on rocky ground, where there was not much earth, and at once it sprouted, because there was no moisture in the earth;
 **4:6** and when the sun rose, it was scorched; and because there were no roots, it dried up.
 **4:7** And other fell among thorns; the thorns came up and choked it, and it gave no fruit.
-**4:8** And other fell on good earth, and came up, grew, gave fruit; and brought, for one, thirty, and for one, sixty, and for one, a hundred.
+**4:8** And other fell on good earth, and came up, grew and gave fruit; and brought, for one, thirty, and for one, sixty, and for one, a hundred.
 **4:9** And he said: He who has ears to hear, let him hear.
 **4:10** And when he was alone, those who were about him, together with the disciples, asked him about the parables.
-**4:11** And he says to them: To you it is given [to know] the mysteries of the kingdom of God; but to those who are outside, everything is in parables;
+**4:11** And he says to them: To you it is given to know the mysteries of the kingdom of God; but to those who are outside, everything is in parables;
 **4:12** that seeing they may see, and not see; and hearing they may hear, and not take it to mind; lest at any time they should turn, and it should be forgiven them.
 **4:13** And he says to them: Do you not know this parable? And how will you know all the parables?
 **4:14** He who sows, sows the word.
@@ -25,7 +25,7 @@
 **4:21** And he says to them: Does a lamp come that it may be put under a bushel, or under a bed? Is it not that it may be put upon a lampstand?
 **4:22** For there is nothing hidden that shall not be revealed; nor did anything come to be secret, but that it should come to light.
 **4:23** If anyone has ears to hear, let him hear.
-**4:24** And he says to them: See what you hear, and it shall be added to you [who hear]. With what measure you measure, with the same it shall be measured to you.
+**4:24** And he says to them: See what you hear, and it shall be added to you who hear. With what measure you measure, with the same it shall be measured to you.
 **4:25** He who has, it shall be given to him; and he who has not, even what he has shall be taken from him.
 **4:26** And he said: So is the kingdom of God, as if a man should cast seed on the earth,
 **4:27** and should sleep, and rise, night and day, and the seed should sprout and grow; and he does not know
@@ -41,7 +41,7 @@
 **4:37** And there was a great storm of wind, and it was pouring the waves into the boat, until it was almost full;
 **4:38** and he was sleeping in the stern of the boat upon a pillow. They woke him, and said: Teacher, do you not care that behold, we are perishing?
 **4:39** And he awoke, rebuked the wind, and says to the sea: Cease, be silent. And the wind ceased, and there was a great calm.
-**4:40** And he says to them: Why are you [so] faint-hearted? Have you not yet faith? And they feared a great fear, and said to one another: Who then is this, that both wind and sea obey him?
+**4:40** And he says to them: Why are you so faint-hearted? Have you not yet faith? And they feared a great fear, and said to one another: Who then is this, that both wind and sea obey him?
 
 ## Textual & Philological Apparatus
 - **4:1** Many: "all the crowd", in another form. [624] "Many crowds": the plural also in the Peshitta.

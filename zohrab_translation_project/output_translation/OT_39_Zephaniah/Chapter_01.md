@@ -2,7 +2,7 @@
 
 ## Translation
 
-**1:1** The word that came to Zephaniah, the son of K'usi, the son of Goghgolia, of Amaria, of Ezekia, in the days of Josiah, the son of Amovn, king of Judah.
+**1:1** The word that came to Zephaniah, the son of Cushi, the son of Golgolia, of Amaria, of Hezekiah, in the days of Josiah, the son of Amon, king of Judah.
 **1:2** Let everything utterly fail from the face of the earth, says the Lord.
 **1:3** Let man and beast fail; let the birds of heaven fail, and the fish of the sea; and the ungodly shall grow weak, and I will take away the lawless from the face of the earth, says the Lord.
 **1:4** And I will stretch out my hand over Judah, and over all the inhabitants of Jerusalem; and I will take away from that place the name of Baal, and the name of the idol-priests together with the priests,
@@ -13,7 +13,7 @@
 **1:9** And I will seek vengeance openly from all before the thresholds on that day, who filled the house of the Lord their God with ungodliness and deceit.
 **1:10** And there shall be on that day, says the Lord, a voice of crying from the gate of the pierced, and wailing from the second gate, and a great breaking from the hills.
 **1:11** Lament, you inhabitants of the slaughtered! For all the people became like the Canaanites; all who were proud of silver perished.
-**1:12** And it shall be on that day: I will search Jerusalem with a lamp, and I will seek vengeance from the men who despised their charge, who were saying in their hearts: "The Lord does nothing good, and nothing evil."
+**1:12** And it shall be on that day: I will search Jerusalem with a lamp, and I will seek vengeance from the men who despised their charge, who were saying in their hearts: The Lord does nothing good, and nothing evil.
 **1:13** And their power shall be for plunder, and their houses for ruin. They shall build houses, and not dwell in them; they shall plant vineyards, and not drink their wine.
 **1:14** For the great day of the Lord is near; it is near, and very swift. The voice of the day of the Lord is harsh and bitter; a mighty one is set in array.
 **1:15** That day is a day of wrath, a day of affliction and distress, a day of misery and ruin, a day of darkness and gloom, a day of cloud and fog,
@@ -23,7 +23,7 @@
 
 ## Textual & Philological Apparatus
 - **Division:** the letter 1 stands beside verse 2.
-- **1:1** "Goghgolia": Greek "Godolia". [10739] Many: "The word *of the Lord* that came … K'usi, the son of *Godolia*", as the Greek. Oskan: "the son of K'usi … the son of Amaria, the son of Ezekia".
+- **1:1** "Golgolia": Greek "Godolia". [10739] Many: "The word *of the Lord* that came … Cushi, the son of *Godolia*", as the Greek. Oskan: "the son of Cushi … the son of Amaria, the son of Hezekiah".
 - **1:3** "And the ungodly shall grow weak": with most Greek copies; not in Rahlfs. The Hebrew has something about stumbling-blocks here; the Syriac "I will bring stumbling upon the sinners". "The *lawless*": with most Greek copies; Rahlfs, the Hebrew and the Syriac "men".
 - **1:4** "Together with the priests": with the Lucianic copies and others, the Hebrew and the Syriac; not in Rahlfs. [10740] Some: "and the name*s* of the idol-priests", as the Greek.
 - **1:5** "By the name of the Lord, their king": Greek "by the Lord, and those who swear by their king". Many witnesses lose the first of the two phrases; "by the name of the Lord" is also in the Ethiopic. For "their king" the Lucianic copies and the Syriac have the god Milcom.

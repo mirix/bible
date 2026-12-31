@@ -24,11 +24,11 @@
 
 **7:11** and on the upper side with precious stones, by the same measure, hewn. And with cedar
 
-**7:12** the great court round about, three cubits of hewn stones, and one row joined with cedar. And he built the court of the house of the Lord, the inner one of the arches of the house of the Lord, opposite the temple.
+**7:12** the great court round about, three rows of hewn stones, and one row joined with cedar. And he built the court of the house of the Lord, the inner one of the arches of the house of the Lord, opposite the temple.
 
-**7:13** And King Solomon sent, and took K'iram from Tyre,
+**7:13** And King Solomon sent, and took Hiram from Tyre,
 
-**7:14** the son of a widow; and he was from the tribe of Nep't'aghim, and his father was a man of Tyre, a master worker of bronze, and full of craft and wisdom and knowledge, to do every work of bronze. And he came in to King Solomon, and did all the work.
+**7:14** the son of a widow; and he was from the tribe of Naphtali, and his father was a man of Tyre, a master worker of bronze, and full of craft and wisdom and knowledge, to do every work of bronze. And he came in to King Solomon, and did all the work.
 
 **7:15** And he cast both the pillars of the arched porch of the house: eighteen cubits the height of the pillar, and round it a measure of fourteen cubits round about, the thickness of the pillar; and of four fingers the flutings; and so also the second pillar.
 
@@ -80,7 +80,7 @@
 
 **7:39** And he put five menk'enovt' at the shoulder of the house on the right, and five at the shoulder of the house on the left; and the sea at the shoulder of the house on the right, toward the east, on the south side.
 
-**7:40** And K'iram made the cauldrons, and the heaters, and the bowls; and K'iram finished doing all the work that he did for King Solomon in the house of the Lord:
+**7:40** And Hiram made the cauldrons, and the heaters, and the bowls; and Hiram finished doing all the work that he did for King Solomon in the house of the Lord:
 
 **7:41** two pillars, and rings of carved work for the pillars on the heads of the pillars; two and two nettings, to cover both the rings of carved work that were on the pillars;
 
@@ -90,9 +90,9 @@
 
 **7:44** and the one sea, and the twelve oxen under the sea;
 
-**7:45** and the cauldrons, and the three heaters, and the bowls, and all the vessels that K'iram made for King Solomon for the house of the Lord. And the pillars were forty and eight, of the king's house and of the house of the Lord. All the king's work K'iram prepared wholly of bronze; and there was no weight of the bronze with which he made all those works, for its very great multitude; and there was no measure to the weight of the shining bronze.
+**7:45** and the cauldrons, and the three heaters, and the bowls, and all the vessels that Hiram made for King Solomon for the house of the Lord. And the pillars were forty and eight, of the king's house and of the house of the Lord. All the king's work Hiram prepared wholly of bronze; and there was no weight of the bronze with which he made all those works, for its very great multitude; and there was no measure to the weight of the shining bronze.
 
-**7:46** By the bank of the Jordan he cast it for the king, in the thickness of the earth, between Sokk'ovt' and Sirart'am.
+**7:46** By the bank of the Jordan he cast it for the king, in the thickness of the earth, between Succoth and Sirart'am.
 
 **7:47** And King Solomon gave all the vessels, for it was exceedingly great in multitude; and there was no count of the bronze.
 
@@ -110,7 +110,7 @@ And King Solomon brought the holy things of David his father, and all the holy t
 
 "Cambridge" is the large Cambridge Septuagint (Brooke, McLean and Thackeray, 1930). "Rahlfs" stands close to Vaticanus (B) in this book. "The Hexaplaric manuscripts" are A and x, with the Syro-Hexapla, the Syriac version of Origen's Greek text; they carry Origen's additions from the Hebrew; "the Lucianic manuscripts" are b, o, c₂, e₂. "(asterisk)" means words that Origen added from the Hebrew; such words are not *Arm1* evidence.
 
-- **Order of the chapter.** Rahlfs, with most Greek manuscripts, tells first of K'iram's bronze work (Rahlfs 7:1–37) and then of Solomon's own house (7:38–50). The Armenian puts the king's house first, as do the Hebrew, the Syriac, A and x. A Greek marginal note says that this is the order of the Hexapla. The Armenian order is therefore Origen's, not the oldest Greek one.
+- **Order of the chapter.** Rahlfs, with most Greek manuscripts, tells first of Hiram's bronze work (Rahlfs 7:1–37) and then of Solomon's own house (7:38–50). The Armenian puts the king's house first, as do the Hebrew, the Syriac, A and x. A Greek marginal note says that this is the order of the Hexapla. The Armenian order is therefore Origen's, not the oldest Greek one.
 - **7:30** Zohrab prints Origen's **asterisk** (※) before "and shoulders cast". The words down to "square and not round" in 7:31 and the start of 7:32 are absent from Rahlfs and stand only in A, x and the Armenian. The Cambridge edition gives the Armenian sign as evidence. "**Like a man**, to those beside them": the Greek of A and x has *andros*, "of a man"; the Hebrew speaks of wreaths beside each. The meaning is lost in all three languages.
 - **7:21–22**, **7:24**, **7:26** "and the work of the pillars was finished", "two rows of props, cast", "it held about two thousand *mar*": also from the Hebrew, with A and x (an asterisk stands in Greek c₂ at the last). Zohrab prints no asterisk there. The *mar* is a liquid measure; the Hebrew has "bath", the Greek *choeis*.
 - **7:15** "**Fourteen** cubits round about": with the Greek; the Hebrew and the Syriac have twelve. **7:23** "Thirty and **three** cubits": with the Greek; the Hebrew and the Syriac have thirty. These are old Greek numbers that the Hexaplaric revision did not remove.
@@ -120,7 +120,7 @@ And King Solomon brought the holy things of David his father, and all the holy t
 - **7:48** "The **altars**, of gold": the Greek has "the golden altar", one. Others "the golden altar" [3523].
 - **7:49** "Of pure gold": Armenian and Hebrew; Rahlfs "of gold, closed up".
 - **7:9** "Lengthwise" (*yerkaravor*): the scribe of the base manuscript put a double dot over one letter, perhaps to make it "earthly" (*yerkravor*), as the man who copied it understood; all other copies have the text as printed [3505].
-- **7:12** "Three **cubits** of hewn stones": others "three **rows**" [3506], which agrees with the Greek, the Hebrew and the Syriac.
+- **7:12** "Three **cubits** of hewn stones": others "three **rows**" [3506], which agrees with the Greek, the Hebrew and the Syriac. The other copies are followed in the text; the base manuscript has "three cubits".
 - *Menk'enovt'* (7:27–43) is the Hebrew *mekhonoth*, "stands", copied as letters by the Greek and the Armenian. They were wheeled stands for the basins. Others write *mek'enovt'*, almost always, here and elsewhere [3514]. The syllable *men-* is a scribe's form; Zohrab's own text has *mek'enovt'* once, at 7:43.
 - *Kamar* "arch", *kamarakap* "arch-built" stand for the Greek *ailam*, the Hebrew "porch". The Armenian translator gives a plain word where the Greek leaves the Hebrew one.
 - **7:4–5, 7:20, 7:28–36** The building terms are obscure already in the Greek. "Barriers", "partitions", "recesses", "axles", "hands" keep the Armenian word by word; the translation does not try to make the structure clear.

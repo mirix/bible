@@ -2,7 +2,7 @@
 
 ## Translation
 
-**9:1** And when all this was completed, the commanders came near to me and say, The people of Israel, and the priests and the Levites, have not separated themselves from the peoples, and from the land, those who are farther off than they: the Canaanite, and the Hittite, and the Perizzite, and the Jebusite, and the Ammonite, and the Moabite, and the Egyptian, and the Amorite.
+**9:1** And when all this was completed, the commanders came near to me and say: The people of Israel, and the priests and the Levites, have not separated themselves from the peoples, and from the land, those who are farther off than they: the Canaanite, and the Hittite, and the Perizzite, and the Jebusite, and the Ammonite, and the Moabite, and the Egyptian, and the Amorite.
 
 **9:2** For they have taken wives of their daughters, they and their sons; and the seed of their holiness has been mingled and defiled with the people of that land; and the beginning of this lawlessness came from the commanders.
 
@@ -12,7 +12,7 @@
 
 **9:5** And at the evening sacrifice I rose up from my affliction, and with my garments torn, bowing down I bent upon my knees; and spreading out and lifting up my hands to the Lord God,
 
-**9:6** I say, My God and Lord, we are ashamed and are terrified before you. Lift up, Lord my God, my face to you; for our lawlessnesses have multiplied above our heads, and our sins have grown great and risen as far as heaven,
+**9:6** I say: My God and Lord, we are ashamed and are terrified before you. Lift up, Lord my God, my face to you; for our lawlessnesses have multiplied above our heads, and our sins have grown great and risen as far as heaven,
 
 **9:7** from the years and the times of our fathers; and we are in very great sins until today. And because of our sins you delivered us, and our kings, and our sons, into the hand of the kings of the heathen, both to the sword, and to captivity, and to plunder; and we have come to the shame of our faces until this day.
 
@@ -30,7 +30,7 @@
 
 **9:14** And we again turned aside, transgressing your laws, and mingled with the filthinesses of the heathen of the land; and you were not angry with us to destroy us until now, so that there should not remain a root and seed of our name.
 
-**9:15** Lord God of Israel, you are just and true, who did not make an end of our seed; but there has remained to us a root and seed until today. And now, look, we are today before you in our lawlessnesses, and we are no longer able to lift up our head and stand before your face; for our lawlessnesses and evils have multiplied more than our heads.
+**9:15** Lord God of Israel, you are just and true, who did not make an end of our seed; but there has remained to us a root and seed until today. And now, behold, we are today before you in our lawlessnesses, and we are no longer able to lift up our head and stand before your face; for our lawlessnesses and evils have multiplied more than our heads.
 
 ## Textual & Philological Apparatus
 

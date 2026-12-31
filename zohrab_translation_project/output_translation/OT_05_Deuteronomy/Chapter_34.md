@@ -2,13 +2,13 @@
 
 ## Translation
 
-**34:1** And Moses went up from Araboth of Moab to Mount Nabau, to the peak of Phogor, which is facing Jericho; and the Lord showed him all the land of Galaad as far as Dan,
+**34:1** And Moses went up from Araboth of Moab to Mount Nebo, to the peak of Phogor, which is facing Jericho; and the Lord showed him all the land of Gilead as far as Dan,
 
-**34:2** and all the land of Nephthalim, and all the land of Ephraim and Manasseh, and all the land of Judah as far as the last sea,
+**34:2** and all the land of Naphtali, and all the land of Ephraim and Manasseh, and all the land of Judah as far as the last sea,
 
-**34:3** and the wilderness, and round about Jericho, and the cities of palms, as far as Segor.
+**34:3** and the wilderness, and round about Jericho, and the cities of palms, as far as Zoar.
 
-**34:4** And the Lord says to Moses, This is the land that I swore to Abraham and Isaac and Jacob, saying, To your offspring I will give it. I showed it to your eyes, and there you shall not enter.
+**34:4** And the Lord says to Moses: This is the land that I swore to Abraham and Isaac and Jacob, saying: To your offspring I will give it. I showed it to your eyes, and there you shall not enter.
 
 **34:5** And Moses, the servant of the Lord, died in the land of Moab by the word of the Lord.
 

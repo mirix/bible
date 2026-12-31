@@ -6,7 +6,7 @@
 **12:2** Behold, I am setting Jerusalem as shaking doorposts for all the peoples that are around it; and in Judea there shall be a siege of Jerusalem.
 **12:3** And it shall be on that day, I will set Jerusalem as a stone trampled by all the heathen. Everyone who tramples it shall mock with mocking; and all the nations of the earth shall gather against it.
 **12:4** On that day, says the Lord Almighty, I will strike all the horses with panic, and their riders with madness; and upon the house of Judah I will open my eyes; and all the horses of the nations I will strike with blindness.
-**12:5** And the captains of thousands of Judah shall say in their hearts: "Let us find the inhabitants of Jerusalem, through the Lord Almighty their God."
+**12:5** And the captains of thousands of Judah shall say in their hearts: Let us find the inhabitants of Jerusalem, through the Lord Almighty their God.
 **12:6** On that day I will set the captains of thousands of Judah like brands of fire among wood, and like torches of fire among reeds; and they shall eat up on the right and on the left all the peoples round about; and Jerusalem shall again dwell by herself in Jerusalem.
 **12:7** And the Lord shall save the tents of Judah that were from the beginning, so that the boast of the house of David and the pride of the inhabitants of Jerusalem do not talk big over the house of Judah.
 **12:8** And it shall be on that day, the Lord shall protect all the inhabitants of Jerusalem. And it shall be, he who is weak on that day shall be like David; and the house of David like the house of God, like the angel of the Lord before them.

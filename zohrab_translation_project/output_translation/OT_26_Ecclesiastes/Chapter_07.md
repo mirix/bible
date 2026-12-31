@@ -26,7 +26,7 @@
 
 **[Section 19]**
 
-**7:11** Do not say, "What happened? For the former days are better than these days." For it was not with wisdom that you asked about this.
+**7:11** Do not say: What happened? For the former days are better than these days. For it was not with wisdom that you asked about this.
 
 **7:12** Good is wisdom with an inheritance, and an addition to those who see the sun;
 
@@ -56,7 +56,7 @@
 
 **[Section 21]**
 
-**7:24** All this I tried with wisdom, and I said, "Come, I will grow wise." And she withdrew far from me,
+**7:24** All this I tried with wisdom, and I said: Come, I will grow wise. And she withdrew far from me,
 
 **7:25** farther than what was; and the depth of the depths, who shall be able to know it?
 
@@ -64,7 +64,7 @@
 
 **7:27** And I found him; and I say that he is more bitter than death, together with the woman; who is a snare and a trap of his heart, and there are bonds in his hands. He who is good before the face of God shall be delivered from her, and he who is a sinner shall be caught in her.
 
-**7:28** See, all this I found, says Ecclesiastes, one by one, to find thoughts,
+**7:28** Behold, all this I found, says Ecclesiastes, one by one, to find thoughts,
 
 **7:29** which my soul sought, and I did not find. One man out of thousands I found; but a woman, none at all.
 

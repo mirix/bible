@@ -6,8 +6,8 @@
 **2:2** The Lord answered me, and says: Write this vision plainly upon tablets, that he who reads may read boldly.
 **2:3** For the vision is still for the times; and it shall dawn at the end, and not for vanity. But if he should be late, wait for him; for he who is to come shall come, and shall not be late.
 **2:4** And if anyone wavers, my soul shall not be pleased with him. For my righteous one shall live by my faith.
-**2:5** But the conceited and the despiser is a haughty man, and shall bring nothing to its end. He has widened his soul like hell, and has been insatiable like death; and he has gathered to himself all the heathen, and shall sweep all the nations together to himself.
-**2:6** Shall they not speak all this as a parable about him, and put him into a song, and say: "Woe to him who heaps up for himself what is not his! And how long does he make his collar heavy with weight?"
+**2:5** But the conceited and the despiser is a haughty man, and shall bring nothing to its end. He has widened his soul like Hades, and has been insatiable like death; and he has gathered to himself all the heathen, and shall sweep all the nations together to himself.
+**2:6** Shall they not speak all this as a parable about him, and put him into a song, and say: Woe to him who heaps up for himself what is not his! And how long does he make his collar heavy with weight?
 **2:7** For suddenly his biters shall rise up, and his plotters shall awake; and you shall be plunder for them.
 **2:8** For you stripped many nations, and all the remnants of the peoples shall strip you, because of the blood of men, and the ungodliness of the land and of the city and of all its inhabitants.
 **2:9** Woe to him who covets an evil coveting for his house, to set his nest on the heights, to pluck himself out of the hands of the evil!
@@ -20,7 +20,7 @@
 **2:16** The fill of dishonour instead of glory: drink it, you too! Shake, and tremble! The cup of the right hand of the Lord has encircled you, and dishonour has gathered upon your glory.
 **2:17** For the ungodliness of Lebanon shall cover you, and the misery of the wild beasts shall terrify you, because of the blood of men, and the ungodliness of the land and of the city and of all its inhabitants.
 **2:18** What use is a carved image, that they carved it? They formed it, a molten image, a false appearance; for he who formed it hoped in the thing he formed, to make for himself useless idols.
-**2:19** Woe to him who says to the wood: "Sober up, and awake!", and to the stone: "Rise up!" It is an appearance before the eyes, and it is beaten work of silver and gold, and there is no breath in them at all.
+**2:19** Woe to him who says to the wood: Sober up, and awake! and to the stone: Rise up! It is an appearance before the eyes, and it is beaten work of silver and gold, and there is no breath in them at all.
 **2:20** But the Lord is in the temple of his holiness; and let all the earth fear before his face!
 
 ## Textual & Philological Apparatus

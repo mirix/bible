@@ -132,17 +132,17 @@
 
 **28:65** But also among those nations he will not give you rest, and there shall be no standing for the soles of your feet; and he will give you there a sad heart, and fading eyes, and a worn soul.
 
-**28:66** And your Life shall be hanging before your eyes; and you shall be terrified night and day; and they shall not believe your life.
+**28:66** And your Life shall be hanging before your eyes; and you shall be terrified night and day; and you shall not believe your life.
 
-**28:67** In the mornings you shall say, When will it be evening? and in the evenings you shall say, When will it be morning? from the terrors of your heart with which you are afraid, and from the sights of your eyes that you see.
+**28:67** In the mornings you shall say: When will it be evening? and in the evenings you shall say: When will it be morning? from the terrors of your heart with which you are afraid, and from the sights of your eyes that you see.
 
-**28:68** And the Lord will turn you back again to Egypt in ships, with forces of thousands; and by the same way you shall not go on to see it; and you shall sell yourselves there to your enemies as servants and as handmaids; and there shall be no one to buy.
+**28:68** And the Lord will turn you back again to Egypt in ships, with forces of thousands; and by the same way you shall not go on to see it; and you shall sell yourselves there to your enemies as servants and as maidservants; and there shall be no one to buy.
 
 ## Textual & Philological Apparatus
 
 - **28:61** "All the blows **which are written** in the book": the LXX and the Syriac have "**not** written". The printed page has no "not", and Zohrab gives no copy that has it.
 - **28:1** After "it shall be" Rahlfs has "**when you cross the Jordan into the land that the Lord your God gives you**"; the Armenian, like the Syriac, does not have it.
-- **28:66** "Your **Life** shall be hanging before your eyes": the page prints *Կեանք*, "Life", with a **capital letter** in the middle of the sentence, since Christian readers took it of Christ on the cross. "**They** shall not believe your life": the LXX and the Syriac have "**you** shall not believe in your life"; so others, Zohrab [2020].
+- **28:66** "Your **Life** shall be hanging before your eyes": the page prints *Կեանք*, "Life", with a **capital letter** in the middle of the sentence, since Christian readers took it of Christ on the cross. "**They** shall not believe your life": the LXX and the Syriac have "**you** shall not believe in your life"; so others, Zohrab [2020]. The other copies are followed in the text; the base manuscript has "they shall not believe".
 - **28:68** "**With forces of thousands**": not in the LXX or the Syriac. Zohrab [2021]: the base manuscript has "to Egypt on **wheels**" (*անուաւք*), "perhaps because the words for ship and wheel sound alike"; all his other copies, except one that leaves it out, have "in ships" (*նաւօք*), with the Greek, "as we have put". "**By the same way** you shall not go on to see it": the LXX has "by the way **of which I said**, You shall not see it again".
 - **28:22** "With **fear**": Rahlfs has "with **murder**". The two Greek words differ by one letter (*phobos*, *phonos*), so the translator seems to have read, or misread, "fear". The Syriac has "sword". Zohrab [2001]: one copy, "with stabs, and with sores".
 - **28:57** "Of them she shall **roast**": not in the LXX or the Syriac, which have "she shall eat them **in secret**" (LXX) and "when she eats them" (Syriac). The Armenian has "she shall **hide** it".

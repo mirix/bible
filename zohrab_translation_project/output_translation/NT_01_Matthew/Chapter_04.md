@@ -5,18 +5,18 @@
 **4:1** Then Jesus was led into the wilderness by the Spirit, to be tempted by Satan.
 **4:2** And when he had fasted forty days and forty nights, then he hungered.
 **4:3** And the tempter came near, and says to him: If you are the Son of God, say that these stones become bread.
-**4:4** He answered, and says: It is written, Not by bread alone shall man live, but by every word that goes out of the mouth of God.
+**4:4** He answered, and says: It is written: Not by bread alone shall man live, but by every word that goes out of the mouth of God.
 **4:5** Then Satan takes and brings him to the holy city, and sets him upon the tower of the temple,
-**4:6** and says to him: If you are the Son of God, cast yourself down from here; for it is written, He has commanded his angels concerning you, and upon their hands they shall bear you up, that you may never strike your foot against a stone.
-**4:7** Jesus says to him again: It is written, You shall not tempt the Lord your God.
+**4:6** and says to him: If you are the Son of God, cast yourself down from here; for it is written: He has commanded his angels concerning you, and upon their hands they shall bear you up, that you may never strike your foot against a stone.
+**4:7** Jesus says to him again: It is written: You shall not tempt the Lord your God.
 **4:8** Again Satan takes and brings him to an exceedingly high mountain, and shows him all the kingdoms of the world, and their glory,
 **4:9** and says to him: All these I will give to you, if you fall down and bow down to me.
-**4:10** Then Jesus says to him: Go behind me, Satan; for it is written, To the Lord your God you shall bow down, and him alone shall you serve.
+**4:10** Then Jesus says to him: Go behind me, Satan; for it is written: To the Lord your God you shall bow down, and him alone shall you serve.
 **4:11** Then Satan left him; and behold, angels came near, and were serving him.
 **4:12** And when Jesus heard that John was delivered up, he departed and went to Galilee;
-**4:13** and leaving Nazareth, he came and dwelt in Capernaum by the seashore, in the borders of Zabulon and Nephthalim,
+**4:13** and leaving Nazareth, he came and dwelt in Capernaum by the seashore, in the borders of Zebulun and Naphtali,
 **4:14** that the word might be fulfilled which was said by the hand of Isaiah the prophet:
-**4:15** Land of Zabulon and land of Nephthalim, the way of the sea, beyond the Jordan, Galilee of the heathen:
+**4:15** Land of Zebulun and land of Naphtali, the way of the sea, beyond the Jordan, Galilee of the heathen:
 **4:16** the people that sat in darkness saw a great light; and to those who sat in the land and in the shadows of death, a light has dawned.
 **4:17** From then on Jesus began to proclaim, and to say: Repent, for the kingdom of heaven has drawn near.
 **4:18** While Jesus was walking by the edge of the sea of the Galileans, he saw two brothers, Simon who was called Peter, and Andrew his brother, who had cast a net into the sea; for they were fishermen.
@@ -24,7 +24,7 @@
 **4:20** And they at once left their gear, and went after him.
 **4:21** And going forward from there, he saw two other brothers, James son of Zebedee and John his brother, in a boat, together with Zebedee their father, while they were mending their nets; and he called them.
 **4:22** They at once left the boat and their father, and went after him.
-**4:23** And Jesus went about through all the region of the Galileans; he was teaching in their gatherings, and proclaiming the gospel of the kingdom, and healing all sicknesses and all infirmities among the people.
+**4:23** And Jesus went about through all the region of the Galileans; he was teaching in their gatherings, and proclaiming the good news of the kingdom, and healing all sicknesses and all infirmities among the people.
 **4:24** And the report of him went out through all the land of the Syrians; and they brought to him all the sick who were afflicted with various pains and torments, and those struck by demons, and the moonstruck, and the paralysed; and he healed them.
 **4:25** And many crowds went after him from Galilee, and from Decapolis, and from Jerusalem, and from Judea, and from beyond the Jordan; and he healed them.
 

@@ -2,11 +2,11 @@
 
 ## Translation
 
-**20:1** And the sons of Israel came with all the people into the desert of Sinai, in the first month; and the people encamped at Kades. And Mariam died there, and there she was buried.
+**20:1** And the sons of Israel came with all the people into the desert of Sinai, in the first month; and the people encamped at Kadesh. And Miriam died there, and there she was buried.
 
 **20:2** And there was no water there for the people to drink; and they gathered against Moses and Aaron.
 
-**20:3** And the people reviled Moses, and say, It would be better if we had died in the destruction of our brothers before the Lord.
+**20:3** And the people reviled Moses, and say: It would be better if we had died in the destruction of our brothers before the Lord.
 
 **20:4** And why do you bring the people of the Lord into this desert, to slaughter us and our beasts?
 
@@ -14,39 +14,39 @@
 
 **20:6** And Moses and Aaron went from before the people to the door of the tent of testimony, and fell on their faces. And the glory of the Lord appeared over them.
 
-**20:7** And the Lord spoke with Moses, and says,
+**20:7** And the Lord spoke with Moses, and says:
 
 **20:8** Take the rod, and assemble the people, you and Aaron your brother; and speak to the rock in front of them, and it shall give its waters; and you shall bring out water for them from the rock, and give drink to the people and to their beasts.
 
 **20:9** And Moses took the rod that was before the Lord, as the Lord ordered him.
 
-**20:10** And Moses and Aaron gathered the people opposite the rock, and he says to them, Hear me, you disobedient. Shall we bring out water for you from this rock?
+**20:10** And Moses and Aaron gathered the people opposite the rock, and he says to them: Hear me, you disobedient. Shall we bring out water for you from this rock?
 
 **20:11** And Moses lifted up his hand and struck the rock twice; and much water came out, and the people drank, and their beasts.
 
-**20:12** And the Lord says to Moses and to Aaron, Because you did not believe me, to make me holy before the sons of Israel, for this you shall not bring this people into the land that I gave them.
+**20:12** And the Lord says to Moses and to Aaron: Because you did not believe me, to make me holy before the sons of Israel, for this you shall not bring this people into the land that I gave them.
 
 **20:13** This is the Water of revilings, for the sons of Israel reviled before the Lord; and he was made holy among them.
 
-**20:14** And Moses sent messengers from Kades to the king of Edom, and says, So says your brother Israel: You yourself know all the toils that found us,
+**20:14** And Moses sent messengers from Kadesh to the king of Edom, and says: Thus says your brother Israel: You yourself know all the toils that found us,
 
 **20:15** and how our fathers went down to Egypt, and we sojourned in Egypt many days, and the Egyptians ill-treated us and our fathers;
 
-**20:16** and we cried out to the Lord, and the Lord heard our voice, and sent an angel and brought us out of Egypt. And now we are at the city of Kades, on one side of your borders.
+**20:16** and we cried out to the Lord, and the Lord heard our voice, and sent an angel and brought us out of Egypt. And now we are at the city of Kadesh, on one side of your borders.
 
 **20:17** And now, let us pass through your land; and we will not pass through your fields, nor through your vineyards, nor drink water from your wells. We will go by the royal road; we will not turn aside to the right or to the left, until we pass your borders.
 
-**20:18** And Edom says to him, You shall not pass through me; if not, I will come out against you with war.
+**20:18** And Edom says to him: You shall not pass through me; if not, I will come out against you with war.
 
-**20:19** And the sons of Israel say to him, We will pass by the mountains; and if we drink of your water, I and my flocks, we will give you the price. Now the matter is nothing; we will pass by the mountains.
+**20:19** And the sons of Israel say to him: We will pass by the mountains; and if we drink of your water, I and my flocks, we will give you the price. Now the matter is nothing; we will pass by the mountains.
 
-**20:20** And he says, You shall not pass through me. And Edom came out against them with a heavy throng and a strong hand.
+**20:20** And he says: You shall not pass through me. And Edom came out against them with a heavy throng and a strong hand.
 
 **20:21** And Edom was not willing to give Israel passage through his borders; and Israel turned away from him.
 
-**20:22** And they set out from Kades; and the sons of Israel came with all the people to Mount Hor.
+**20:22** And they set out from Kadesh; and the sons of Israel came with all the people to Mount Hor.
 
-**20:23** And the Lord spoke with Moses and with Aaron on Mount Hor, on the borders of the land of the Edomites, and says,
+**20:23** And the Lord spoke with Moses and with Aaron on Mount Hor, on the borders of the land of the Edomites, and says:
 
 **20:24** Let Aaron be added to his people, for he shall not enter into the land that I gave to the sons of Israel; because you angered me at the Water of revilings.
 

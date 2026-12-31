@@ -2,9 +2,9 @@
 
 ## Translation
 
-**15:1** The Lord spoke with Moses and with Aaron, and says,
+**15:1** The Lord spoke with Moses and with Aaron, and says:
 
-**15:2** Speak with the sons of Israel, and say to them, Any man, any man, if he has a flow from his body, his flow is unclean.
+**15:2** Speak with the sons of Israel, and say to them: Any man, any man, if he has a flow from his body, his flow is unclean.
 
 **15:3** And this shall be the law of his cleanness: he whose seed flows from his body, or if his body melts from the flowing, his uncleanness is in him all the days of the flowing of his body; or if his body melts from that flowing, it is an uncleanness of the body.
 
@@ -30,7 +30,7 @@
 
 **15:14** And on the eighth day he shall take two turtledoves or two young pigeons, and bring them before the Lord to the door of the tent of testimony, and give them to the priest.
 
-**15:15** And the priest shall offer the one for sins, and the one for a burnt offering; and the priest shall make propitiation for him before the Lord from his flowing.
+**15:15** And the priest shall offer the one for sins, and the one for a whole burnt offering; and the priest shall make propitiation for him before the Lord from his flowing.
 
 **15:16** And any man from whom an issue of seed goes out shall wash all his body with water, and be unclean until evening.
 
@@ -60,7 +60,7 @@
 
 **15:29** And on the eighth day she shall take for herself two turtledoves or two young pigeons, and bring them to the priest, to the door of the tent of testimony.
 
-**15:30** And the priest shall offer the one for sins, and the one for a burnt offering; and the priest shall make propitiation for her before the Lord from the flowing of her uncleanness.
+**15:30** And the priest shall offer the one for sins, and the one for a whole burnt offering; and the priest shall make propitiation for her before the Lord from the flowing of her uncleanness.
 
 **15:31** And you shall make the sons of Israel careful of their uncleannesses; and they shall not die for their uncleanness, by making unclean my tent that is among them.
 

@@ -34,7 +34,7 @@
 
 **8:16** who fed you with manna in the desert, which your fathers did not know, that he might torment you, and try you, and do good to you at your end.
 
-**8:17** Do not say in your heart, My power and the strength of my hand made me this great power;
+**8:17** Do not say in your heart: My power and the strength of my hand made me this great power;
 
 **8:18** but you shall remember the Lord your God; for he gives you strength to make power, that he may establish his covenant, which he swore to your fathers, as also today.
 

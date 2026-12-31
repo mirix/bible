@@ -4,7 +4,7 @@
 
 ## Introduction to the Second Law
 
-This is the cause of the book that is called the Repeating of the Law. Moses had come near to his end, for two months more were wanting to fill the forty years of his leading after the going out from there. Therefore he takes care for the people, that they should not grow slack and loose from the law. And because the first ones had died, to whom, as grown men, the law was given, now, so that those not grown should not think the law foreign to themselves, he repeats the whole law to the later ones, who were to inherit the land; so that by reason of this second writing they might take care of what was written before also. Beginning then from their passing through the sea, until the fortieth year, at the coming in of the eleventh month, he repeats the history of the time, and the giving of the law. In it he prophesies many things about Christ. And for greater care he sets before them blessings for keeping, and grievous curses for transgressing, that they might easily run to the gospel. He wrote also prophetic blessings for each of the tribes; he entrusted the people to Joshua, and went up Mount Nabau of Moab, and died. And this book has the measure of time of two months, in which he repeated the histories of the forty years that had passed. And the whole five books of Moses have the measure of time, from the going out from the garden to the end of Moses, of 3,726 years.
+This is the cause of the book that is called the Repeating of the Law. Moses had come near to his end, for two months more were wanting to fill the forty years of his leading after the going out from there. Therefore he takes care for the people, that they should not grow slack and loose from the law. And because the first ones had died, to whom, as grown men, the law was given, now, so that those not grown should not think the law foreign to themselves, he repeats the whole law to the later ones, who were to inherit the land; so that by reason of this second writing they might take care of what was written before also. Beginning then from their passing through the sea, until the fortieth year, at the coming in of the eleventh month, he repeats the history of the time, and the giving of the law. In it he prophesies many things about Christ. And for greater care he sets before them blessings for keeping, and grievous curses for transgressing, that they might easily run to the gospel. He wrote also prophetic blessings for each of the tribes; he entrusted the people to Joshua, and went up Mount Nebo of Moab, and died. And this book has the measure of time of two months, in which he repeated the histories of the forty years that had passed. And the whole five books of Moses have the measure of time, from the going out from the garden to the end of Moses, of 3,726 years.
 
 ## Chapters of the Second Law
 
@@ -15,9 +15,9 @@ This is the cause of the book that is called the Repeating of the Law. Moses had
 3. He lays on them the cause of the sending of the spies; and that, You listened to those who made you afraid, and murmured against God; and the Lord was angry, and said, You shall not enter the rest.
 4. That because you made the Lord angry, and then wished to go up and inherit the land, you were beaten by the Amorites, for the Lord was not with you.
 5. That thirty-eight years after the matter of the spies, the Lord said to turn and enter the land; but not to provoke Edom or Moab in passing.
-6. That the Lord delivered Seon and Og into their hands, and gave their land as an inheritance to Reuben and Gad.
+6. That the Lord delivered Sihon and Og into their hands, and gave their land as an inheritance to Reuben and Gad.
 7. That he ordered those same two tribes and the half to arm as a vanguard before Joshua, on the far side of the Jordan, until the land should be settled under hand.
-8. Wishing to make the land desirable to them, he says, I entreated the Lord to enter Mount Sion, and the Lord disregarded me because of you.
+8. Wishing to make the land desirable to them, he says, I entreated the Lord to enter Mount Zion, and the Lord disregarded me because of you.
 9. He says not to add anything to the law or cut off from it, but to keep it, for their own praise and profit.
 10. He reminds them of the fearful appearing of God on the day of the assembly, and commands them not to make idols, works of hands.
 11. He makes the favours greater still: With me the Lord was angry, that I should not enter the land, and you enter to inherit it; now be careful, for God is a consuming fire.
@@ -115,7 +115,7 @@ This is the cause of the book that is called the Repeating of the Law. Moses had
 103. The Lord came down in the cloud to give command to Joshua; and he foretold to Moses what the people would do; and he ordered him to write the song of blessing, for a witness against the lawless, when their evils find them.
 104. Moses, having encouraged Joshua, wrote the song of blessing in the book, and gave it to the Levites to keep.
 105. Moses received a command to go up the mountain, to see the land, and to die; and before he went up, he went forward and blessed Israel, all together, and tribe by tribe, except Simeon.
-106. Moses went up Mount Nabau; he saw the land that Israel was to have, and died.
+106. Moses went up Mount Nebo; he saw the land that Israel was to have, and died.
 107. That Joshua stood in the place of Moses as leader of the people.
 
 ## Notes

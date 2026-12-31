@@ -4,21 +4,21 @@
 
 **15:1** Oracle upon the Moabites. By night the Moabite shall be destroyed; by night the wall of the Moabite shall be cast down.
 
-**15:2** Mourn over yourselves, for Gedebon has perished, the place of your temple. There you shall go up to weep, at Nabaw of the Moabites. Wail! For every head is baldness, and all arms are broken.
+**15:2** Mourn over yourselves, for Gedebon has perished, the place of your temple. There you shall go up to weep, at Nebo of the Moabites. Wail! For every head is baldness, and all arms are broken.
 
 **15:3** In her streets put on sackcloth, and on her roofs lament, and in her lanes wail with weeping.
 
-**15:4** For Esebon cried the alarm, and Eleila; as far as Yasa their voices were heard. Therefore the Moabite cries out long, and his soul shall know it;
+**15:4** For Heshbon cried the alarm, and Eleila; as far as Yasa their voices were heard. Therefore the Moabite cries out long, and his soul shall know it;
 
-**15:5** the heart of the Moabite cries out within him as far as Segovr, for she is a three-year-old heifer. And at the ascent of Ghovit' they shall come up to you with weeping. On the way of Aroniim, ruin and quaking cry out.
+**15:5** the heart of the Moabite cries out within him as far as Zoar, for she is a three-year-old heifer. And at the ascent of Ghovit' they shall come up to you with weeping. On the way of Aroniim, ruin and quaking cry out.
 
 **15:6** The water of Nemerim shall fail and be dried up; and its grass shall wither, and no green herb shall be found there.
 
-**15:7** Shall it be saved even so? For I will bring the Arabs upon the ravines, and they shall take it;
+**15:7** Shall it be saved even so? For I will bring the Arabians upon the ravines, and they shall take it;
 
 **15:8** for the cry of the borders of the Moabite was joined with the cry of the Gaghimite; and its wailing reaches to the well of Elim, its wailing.
 
-**15:9** And the water of Ṙemovn shall be filled with blood; for I will bring the Arabs upon Ṙemovn, and I will take away the seed of Moab, and Ariel, and the remnant of Adema; I will send them like creeping things over the land.
+**15:9** And the water of Removn shall be filled with blood; for I will bring the Arabians upon Removn, and I will take away the seed of Moab, and Ariel, and the remnant of Adema; I will send them like creeping things over the land.
 
 ## Textual & Philological Apparatus
 

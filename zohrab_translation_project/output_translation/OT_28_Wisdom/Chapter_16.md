@@ -26,7 +26,7 @@
 
 **16:12** For neither herbs nor plasters healed them, but your word, Lord, which heals all things.
 
-**16:13** For you have the authority of life and of death; you bring down to hell, and you bring up.
+**16:13** For you have the authority of life and of death; you bring down to Hades, and you bring up.
 
 **16:14** But a man kills by his wickedness; and the soul that has gone out does not return, nor is the breath released that has been seized.
 
@@ -73,7 +73,7 @@
 - **16:10** [8992] Some: "of *venomous ones*, of dragons ... came between and *healed* them"; "healed" is the Greek.
 - **16:11** [8993] Some: "to remember ... lest they *fell* ... of your *help*". "Stung" (*patuastēin*) is literally "grafted", which the Greek verb also means. "Without shelter" follows *aperistatoi*, as in Venetus and 766; Rahlfs *aperispastoi*, "undistracted".
 - **16:12** [8994] Some: "nor the *applying* of plasters healed"; so also the manuscript 766 in Greek. The page has *dirk'*, "applying"; the digital text of the note has *girk'*, "books".
-- **16:13** "To hell": 766 and some others, with the Armenian; Rahlfs "to the *gates* of Hades".
+- **16:13** "To Hades": 766 and some others, with the Armenian; Rahlfs "to the *gates* of Hades".
 - **16:14** [8995] Some: "nor does the seized breath *take shape*". The verb in the text (*parani*) properly means "dances, moves round"; the Greek "he does not release the soul that has been received".
 - **16:16** [8996] Some: "the ungodly deny you".
 - **16:17** [8997] Oskan: "in the water that quenches all it worked the more *the power of fire*; for it is the warrior of the righteous".

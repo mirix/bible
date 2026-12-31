@@ -10,9 +10,9 @@
 
 **11:4** The Lord destroys all the guileful lips and the big-talking tongues,
 
-**11:5** those who said, "We will make our tongues great, our lips are with us; and now, who is our lord?"
+**11:5** those who said: We will make our tongues great, our lips are with us; and now, who is our lord?
 
-**11:6** "Because of the hardships of the needy and the groaning of the poor, now I will arise," says the Lord; "I will set my salvation, and I will be bold in them."
+**11:6** Because of the hardships of the needy and the groaning of the poor, now I will arise, says the Lord; I will set my salvation, and I will be bold in them.
 
 **11:7** The words of the Lord are holy words, like silver chosen and tried by the earth, purified and cleared sevenfold from the dust.
 

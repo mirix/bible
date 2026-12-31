@@ -28,11 +28,11 @@
 
 **17:13** And all the people, hearing, shall be afraid, and shall not be impious any more.
 
-**17:14** And if you enter the land that the Lord your God will give you, and inherit it, and dwell in it, and say, I will set over me a ruler, like the other nations also that are around me;
+**17:14** And if you enter the land that the Lord your God will give you, and inherit it, and dwell in it, and say: I will set over me a ruler, like the other nations also that are around me;
 
 **17:15** setting, you shall set over you a ruler, whom the Lord your God shall choose; of your brothers you shall set a ruler for yourself; and you shall not have power to set for yourself a foreign man who is not your brother;
 
-**17:16** that he may not multiply horses for himself, and not turn the people back to Egypt; for the Lord said, You shall not go on to turn back by the same way any more.
+**17:16** that he may not multiply horses for himself, and not turn the people back to Egypt; for the Lord said: You shall not go on to turn back by the same way any more.
 
 **17:17** And he shall not multiply wives for himself, that his heart may not turn aside; and silver and gold he shall not multiply greatly for himself.
 

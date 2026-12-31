@@ -2,41 +2,41 @@
 
 ## Translation
 
-**15:1** And it came to pass after some days, in the days of the wheat harvest, Samphson paid a visit to his wife, bringing a kid of the goats, and says, I will go in to my wife, into the chamber. And her father did not let him go in to her.
+**15:1** And it came to pass after some days, in the days of the wheat harvest, Samson paid a visit to his wife, bringing a kid of the goats, and says: I will go in to my wife, into the chamber. And her father did not let him go in to her.
 
-**15:2** And her father says, I said, saying, that you hated her, and I gave her to your companion. Look, is not her younger sister better than she? Let this one be yours instead of her.
+**15:2** And her father says: I said, saying, that you hated her, and I gave her to your companion. Behold, is not her younger sister better than she? Let this one be yours instead of her.
 
-**15:3** And Samphson says, I am altogether guiltless toward you foreigners, if I do evil to them.
+**15:3** And Samson says: I am altogether guiltless toward you foreigners, if I do evil to them.
 
-**15:4** And Samphson went and caught three hundred foxes; and he took torches, and bound them to one another tail to tail, and set the torches in the midst of the two tails, and bound the torches in the middle.
+**15:4** And Samson went and caught three hundred foxes; and he took torches, and bound them to one another tail to tail, and set the torches in the midst of the two tails, and bound the torches in the middle.
 
 **15:5** And he kindled fire in the torches, and sent them out among the sheaves of the foreigners; and he burned the corn, and what had been reaped before, from the stacks to what was standing, and to the vineyards and the olive trees.
 
-**15:6** And the foreigners say, Who did this? And they say, Samphson, the son-in-law of the Thamnathite; for he took away his wife and gave her to his companion. And the foreigners went up, and burned the house of her father, and the woman and her father, with fire.
+**15:6** And the foreigners say: Who did this? And they say: Samson, the son-in-law of the Thamnathite; for he took away his wife and gave her to his companion. And the foreigners went up, and burned the house of her father, and the woman and her father, with fire.
 
-**15:7** And Samphson says to them, Though you do the same measure again, even so I will not be satisfied; but I will require my vengeance from each one of you.
+**15:7** And Samson says to them: Though you do the same measure again, even so I will not be satisfied; but I will require my vengeance from each one of you.
 
 **15:8** And he struck them from the shins to the thighs, very great blows. And he went down and dwelt by the torrent, in the cave of Etem.
 
 **15:9** And the foreigners went up and encamped against Judah, and fell upon Elkeu.
 
-**15:10** And the man of Judah says to them, Why have you come up against me? And the foreigners say, We have come up to bind Samphson, and to do to him as he did to us.
+**15:10** And the man of Judah says to them: Why have you come up against me? And the foreigners say: We have come up to bind Samson, and to do to him as he did to us.
 
-**15:11** And three thousand from Judah went down to the hole of the rock of Etem, and say to Samphson, Do you not know that the foreigners rule us? And why have you done that to us? And Samphson says to them, As they did to me, so I did to them.
+**15:11** And three thousand from Judah went down to the hole of the rock of Etem, and say to Samson: Do you not know that the foreigners rule us? And why have you done that to us? And Samson says to them: As they did to me, so I did to them.
 
-**15:12** And they say to him, We have come down to bind you and to deliver you into the hands of the foreigners. And Samphson says to them, Swear to me yourselves not to kill me, and give me to them; and do not yourselves ever fall upon me.
+**15:12** And they say to him: We have come down to bind you and to deliver you into the hands of the foreigners. And Samson says to them: Swear to me yourselves not to kill me, and give me to them; and do not yourselves ever fall upon me.
 
-**15:13** And they swore to him and say, No; but binding we will bind you, and give you into their hands; but with death we will not kill you. And they bound him with three new ropes, and brought him out of the rock.
+**15:13** And they swore to him and say: No; but binding we will bind you, and give you into their hands; but with death we will not kill you. And they bound him with three new ropes, and brought him out of the rock.
 
 **15:14** And he came as far as Jawbone; and the foreigners cried out and ran against him. And the Spirit of the Lord prospered upon him; and the ropes on his arms became like tow when it smells fire, and the bonds melted from his arms.
 
 **15:15** And he found a jawbone of an ass, thrown away; he stretched out his hand and took it, and struck with it a thousand men.
 
-**15:16** And Samphson says, With the jawbone of an ass, wiping out I will wipe them out; for with the jawbone of an ass I have cut down a thousand men.
+**15:16** And Samson says: With the jawbone of an ass, wiping out I will wipe them out; for with the jawbone of an ass I have cut down a thousand men.
 
 **15:17** And it came to pass, when he had finished speaking, he threw the jawbone from his hand, and called the place Slaughter of the Jawbone.
 
-**15:18** And he was very thirsty, and cried out to the Lord and says, You have prospered this great salvation by the hand of your servant; and now shall we die of thirst, and shall I fall into the hands of the uncircumcised?
+**15:18** And he was very thirsty, and cried out to the Lord and says: You have prospered this great salvation by the hand of your servant; and now shall we die of thirst, and shall I fall into the hands of the uncircumcised?
 
 **15:19** And the Lord opened the hole of the jawbone, and water came out of it, and he drank; and his breath returned to him, and he was refreshed. For this he called its name Spring Named of the Jawbone, until this day.
 

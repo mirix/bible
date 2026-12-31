@@ -10,7 +10,7 @@
 
 **24:4** but let the lawless be ashamed in their emptiness. Show me, Lord, your ways, and teach me your paths.
 
-**24:5** Lead me in your truth and teach me, for you are God my saviour; and for you I was patient every day.
+**24:5** Lead me in your truth and teach me, for you are God my Saviour; and for you I was patient every day.
 
 **24:6** Remember, Lord, your pities, and the mercies that are from everlasting.
 

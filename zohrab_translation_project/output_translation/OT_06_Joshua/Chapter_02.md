@@ -2,13 +2,13 @@
 
 ## Translation
 
-**2:1** And Joshua son of Nave sent from Satim two young men to spy out the land secretly, and says, Go up, spy out the land, and Jericho. And the two young men went, and came to Jericho, and went into the house of a certain prostitute woman, whose name was Rahab; and there they took lodging.
+**2:1** And Joshua son of Nave sent from Satim two young men to spy out the land secretly, and says: Go up, spy out the land, and Jericho. And the two young men went, and came to Jericho, and went into the house of a certain prostitute woman, whose name was Rahab; and there they took lodging.
 
-**2:2** And it became known to the king of Jericho, ※ and they say, Look, men have come in here by night from the sons of Israel to spy out the land.
+**2:2** And it became known to the king of Jericho, ※ and they say: Behold, men have come in here by night from the sons of Israel to spy out the land.
 
-**2:3** And the king of Jericho sent, and says to Rahab, Bring here the men who have come in to you, who came to your house by night; for they came to spy out ※ all the land.
+**2:3** And the king of Jericho sent, and says to Rahab: Bring here the men who have come in to you, who came to your house by night; for they came to spy out ※ all the land.
 
-**2:4** And the woman took the two men and hid them, and spoke with them, and says, Men came in to me, and I did not know where they were from.
+**2:4** And the woman took the two men and hid them, and spoke with them, and says: Men came in to me, and I did not know where they were from.
 
 **2:5** And at the closing of the gate, in the dusk of the morning, the men went out, and I do not know where they went. Pursue quickly after them; perhaps you will catch up with them.
 
@@ -16,11 +16,11 @@
 
 **2:7** And the men pursued after them by the way of the Jordan, to the ford; and the gate was shut. And it happened, when those who sought after them had gone out,
 
-**2:8** and they had not yet gone to sleep, she went up to them on the roof, and says to them,
+**2:8** and they had not yet gone to sleep, she went up to them on the roof, and says to them:
 
 **2:9** I know that the Lord has given you the land; for the fear of you has fallen upon us, ※ and all who dwell in this land have wasted away from before your face.
 
-**2:10** For we heard that the Lord dried up the Red Sea from before your face at your coming out of Egypt, and what you did to the two kings of the Amorites who were on the other side of the Jordan, to Sehon and to Og, whom you destroyed.
+**2:10** For we heard that the Lord dried up the Red Sea from before your face at your coming out of Egypt, and what you did to the two kings of the Amorites who were on the other side of the Jordan, to Sihon and to Og, whom you destroyed.
 
 **2:11** And when we heard, we were terrified in our hearts, and there is no breath any more in any of us from before your face; for the Lord your God, he is God in heaven above and on the earth below.
 
@@ -28,27 +28,27 @@
 
 **2:13** and keep alive my father's house, and my mother, and my brothers, and my sisters, and all that is theirs, and rescue my soul from death.
 
-**2:14** And the men say to her, Our souls in place of yours to death, ※ if you do not tell this matter of ours. And she says, Let it be, when the Lord delivers this city to you, you shall do mercy and truth with me.
+**2:14** And the men say to her: Our souls in place of yours to death, ※ if you do not tell this matter of ours. And she says: Let it be, when the Lord delivers this city to you, you shall do mercy and truth with me.
 
 **2:15** And she let them down with a rope through the window; for her house was in the wall, and she dwelt in the wall.
 
-**2:16** And she says to them, Go by the mountain, the mountain, lest the seekers meet you; and hide there three days, until the seekers after you turn back; and then go your way.
+**2:16** And she says to them: Go by the mountain, the mountain, lest the seekers meet you; and hide there three days, until the seekers after you turn back; and then go your way.
 
-**2:17** And the men say to her, We are clear of this oath of yours ※ that you made us swear.
+**2:17** And the men say to her: We are clear of this oath of yours ※ that you made us swear.
 
-**2:18** Look, we shall come in to some part of the city; and you shall set as a sign this red cord, and tie it from the window by which you let us down; and your father, and your mother, and your brothers, and all your father's house you shall gather to yourself into this house.
+**2:18** Behold, we shall come in to some part of the city; and you shall set as a sign this red cord, and tie it from the window by which you let us down; and your father, and your mother, and your brothers, and all your father's house you shall gather to yourself into this house.
 
 **2:19** And it shall be that everyone who goes outside from your house shall himself be guilty of himself, and we shall be clear of this oath of yours; and whoever is with you in your house, we shall be the guilty ones, ※ if anyone's hand touches him.
 
 **2:20** But if anyone does wrong to us, and you reveal these words of ours, we shall be clear of this oath of yours.
 
-**2:21** And she says, Let it be according to your word; so let it be. And she sent them away, and they went. And she tied a red sign in the window.
+**2:21** And she says: Let it be according to your word; so let it be. And she sent them away, and they went. And she tied a red sign in the window.
 
 **2:22** And they went and came to the mountain side, and stayed there three days, until the seekers turned back; and the seekers searched the whole way, and did not find them.
 
 **2:23** And the two young men turned back, and came down from the mountain, and came to the other side; and they arrived at Joshua son of Nave, and told him all the happenings that had happened to them;
 
-**2:24** and they say to Joshua, The Lord God has delivered all the land into our hands, and all the inhabitants of the land are terrified of us.
+**2:24** and they say to Joshua: The Lord God has delivered all the land into our hands, and all the inhabitants of the land are terrified of us.
 
 ## Textual & Philological Apparatus
 

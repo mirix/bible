@@ -4,7 +4,7 @@
 
 **15:1** *Psalm, inscription on a pillar, to David. 15.* Keep me, God, for I hoped in you.
 
-**15:2** I said to the Lord, "You are Lord, and my good things are to me from you."
+**15:2** I said to the Lord: You are Lord, and my good things are to me from you.
 
 **15:3** To your holy ones who are in your land you made wonderful all my wishes in them.
 

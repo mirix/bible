@@ -6,11 +6,11 @@
 
 **95:2** Praise the Lord, and praise his name; bring the good news of his salvation from day to day.
 
-**95:3** Tell among the gentiles his glory, among all the peoples his wonders.
+**95:3** Tell among the heathen his glory, among all the peoples his wonders.
 
 **95:4** Great is the Lord and greatly praised; he is fearsome over all the idols.
 
-**95:5** All the idols of the gentiles are demons, and the Lord made the heavens.
+**95:5** All the idols of the heathen are demons, and the Lord made the heavens.
 
 **95:6** Thanksgiving and splendour are before him, holiness and great splendour in his holy place.
 
@@ -20,7 +20,7 @@
 
 **95:9** worship the Lord in the courts of his holiness; and let all the earth be troubled before his face.
 
-**95:10** Say among the gentiles that the Lord became king; he made the world firm, that it may not be shaken, and he judges his peoples with uprightness.
+**95:10** Say among the heathen that the Lord became king; he made the world firm, that it may not be shaken, and he judges his peoples with uprightness.
 
 **95:11** Let the heavens be glad, and let the earth exult; let the sea with its fullness be merry.
 

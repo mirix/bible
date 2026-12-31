@@ -18,15 +18,15 @@
 
 **33:8** Yet you spoke in my ears, and I heard the sound of your words;
 
-**33:9** for you said, "I am pure, and did not sin; I am blameless, for I did no lawlessness.
+**33:9** for you said: I am pure, and did not sin; I am blameless, for I did no lawlessness.
 
 **33:10** He found a fault in me; he counted me as an adversary.
 
-**33:11** He put my foot in the stocks; he watched all my ways."
+**33:11** He put my foot in the stocks; he watched all my ways.
 
-**33:12** How do you say, "I am righteous, and he did not hear me"? For eternal is he who is over men.
+**33:12** How do you say: I am righteous, and he did not hear me? For eternal is he who is over men.
 
-**33:13** And you say, "Why has he still not heard my judgment?" In every word
+**33:13** And you say: Why has he still not heard my judgment? In every word
 
 **33:14** the Lord shall speak at one time, and at the second time by a dream,
 
@@ -44,7 +44,7 @@
 
 **33:21** until his flesh rots, and he shows his bones bare.
 
-**33:22** His soul came near to death, and his life to hell.
+**33:22** His soul came near to death, and his life to Hades.
 
 **33:23** If there are a thousand death-bringing angels, not one of them shall wound him,
 
@@ -54,7 +54,7 @@
 
 **33:26** When he prays to the Lord, it shall be acceptable to him; he shall come in with the bright face of confession; he shall render righteousness to men.
 
-**33:27** Then a man shall be a blamer; he shall say to himself, "What things I did! And he did not punish me in the measure of my sins."
+**33:27** Then a man shall be a blamer; he shall say to himself: What things I did! And he did not punish me in the measure of my sins.
 
 **33:28** ※ He delivered my soul, that it should not go into corruption, and my life shall see the light.
 

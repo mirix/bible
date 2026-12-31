@@ -18,11 +18,11 @@
 
 **15:8** but opening wide, you shall loose your hand to him, and giving, you shall give him a loan, as much as he asks in his need.
 
-**15:9** Be careful of yourself, lest there be a hidden word of lawlessness in your heart, and you say, The seventh year is near, the year of release; and your eye be evil toward your brother in need, and you do not give to him; and he cry out about you to the Lord, and those be great sins for you.
+**15:9** Be careful of yourself, lest there be a hidden word of lawlessness in your heart, and you say: The seventh year is near, the year of release; and your eye be evil toward your brother in need, and you do not give to him; and he cry out about you to the Lord, and those be great sins for you.
 
 **15:10** But granting, you shall grant to him, and giving, you shall give him a loan, as much as is needful; and do not be sad in your heart after your giving to him; for because of this matter the Lord your God will bless you in all your works, and in everything to which you put your hand;
 
-**15:11** for one in need does not fail from the land. Because of this I command these words, and say, Opening wide, you shall loose your hand to the poor, and to your distressed brother who is in your land.
+**15:11** for one in need does not fail from the land. Because of this I command these words, and say: Opening wide, you shall loose your hand to the poor, and to your distressed brother who is in your land.
 
 **15:12** And if your brother, a Hebrew, is sold to you, or a Hebrew woman, he shall serve you six years; and in the seventh year you shall send him free from you.
 
@@ -32,9 +32,9 @@
 
 **15:15** And you shall remember that you also were a servant in the land of the Egyptians, and the Lord your God redeemed you from there; because of this I command you to do these words.
 
-**15:16** But if he says to you, I do not go out from you, for he loved you and your house, because it is good for him with you,
+**15:16** But if he says to you: I do not go out from you, for he loved you and your house, because it is good for him with you,
 
-**15:17** you shall take the awl, and bore his ear upon the doorposts of the door, and he shall be your slave for ever; and with your handmaid you shall do likewise.
+**15:17** you shall take the awl, and bore his ear upon the doorposts of the door, and he shall be your slave for ever; and with your maidservant you shall do likewise.
 
 **15:18** And let it not seem hard before you when you send them free from you; for year by year, at the wage of a hireling, he served you six years; and the Lord your God will bless you in everything, whatever you do.
 

@@ -2,7 +2,7 @@
 
 ## Translation
 
-**7:1** In the first year of Bałtasar, king of the Chaldeans, Daniel saw a dream, and the vision of his head on his bed; and he wrote the dream.
+**7:1** In the first year of Baltasar, king of the Chaldeans, Daniel saw a dream, and the vision of his head on his bed; and he wrote the dream.
 **7:2** I, Daniel, was looking, in the vision of the night; and behold, the four winds of heaven beat upon the great sea.
 **7:3** And four great beasts came up out of the sea, different in form from one another.
 **7:4** The first was like a winged lioness, and its wings like an eagle's. I looked until its wings were stripped off, and it was wiped away from the earth; and it stood as upon the feet of a man, and the heart of a man was given to it.
@@ -20,7 +20,7 @@
 **7:16** And I came near to one of those who stood there, and sought to learn the truth about all that; and he told me the truth, and showed me the interpretation of the words.
 **7:17** Those great beasts: four kingdoms shall arise upon the earth;
 **7:18** they shall be taken away; and the holy ones of the Most High shall receive the kingdom, and shall hold it for ages of ages.
-**7:19** And I inquired truly about the fourth beast; for it was far more different in form than all the beasts that were before it, and very fearful; and its teeth were of iron, and its claws of bronze; it ate and ground small, and broke the remnant to pieces under foot;
+**7:19** And I inquired truly about the fourth beast; for it was far more different in form than all the beasts, and very fearful; and its teeth were of iron, and its claws of bronze; it ate and ground small, and broke the remnant to pieces under foot;
 **7:20** and about the ten horns that were on its head; and about the other that came up and shook off the three; which had eyes, and a mouth that spoke great things; and its look was greater than that of the others.
 **7:21** I was looking, and that horn made war with the holy ones, and prevailed over them,
 **7:22** until the Ancient of days came, and gave justice to the holy ones of the Most High. The time came, and the holy ones laid hold of the kingdom.
@@ -49,7 +49,7 @@
 - **7:15** "My *body* shuddered within me" (literally "in my soul"): the Greek "my *spirit* shuddered in my frame"; the Syriac "my spirit was grieved in the midst of my bed".
 - **7:16** "One of *those who stood there*": as the Greek; the Syriac "one of the servants". "*To learn*": with the text printed by Holmes–Parsons. [12189] One copy: a small difference of form.
 - **7:17–18** "Those great beasts": the Greek and the Syriac add "the four". "They shall be taken away": as the Greek; not in the Syriac. [12190] One copy: "four *kings* shall arise … *they shall take away*, and *the holy one* of the Most High shall receive the kingdom". The Syriac also has "kings".
-- **7:19** "*All the beasts that were before it*": [12191] these words are missing in many copies. The Greek has only "than every beast".
+- **7:19** "*All the beasts that were before it*": [12191] these words are missing in many copies. The Greek has only "than every beast". Many copies are followed in the text; the base manuscript has "that were before it".
 - **7:20** "Shook off the three": the Greek "shook out three of the former ones". [12192] Many: "that *are* on its head". Some: a stronger form of the verb … "and *its mouth*", or "and *the mouth* spoke".
 - **7:21** [12193] Some: "I saw *that* that horn"; Oskan: "*for* that horn".
 - **7:22** [12194] Some: "and *set* justice".

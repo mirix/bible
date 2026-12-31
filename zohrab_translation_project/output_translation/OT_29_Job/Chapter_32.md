@@ -14,7 +14,7 @@
 
 **32:6** Eghius the Barak'ielite, the Buzite, answering again, says: I am young in time, and you are older; therefore I was silent, fearing to tell the wisdom of my own soul.
 
-**32:7** I said, "Those of long time are the ones who shall speak, and by many years they shall know wisdom."
+**32:7** I said: Those of long time are the ones who shall speak, and by many years they shall know wisdom.
 
 **32:8** And it is not so; but there is a spirit in men, and it is the breath of the Almighty that teaches.
 
@@ -26,7 +26,7 @@
 
 **32:12** if by you I may come to understand. ※ And behold, there was none of you who reproved Job, and gave answer to his words.
 
-**32:13** ※ Lest you say, "We have found wisdom, being joined to the Lord."
+**32:13** ※ Lest you say: We have found wisdom, being joined to the Lord.
 
 **32:14** And you made bold to speak such words to a man.
 

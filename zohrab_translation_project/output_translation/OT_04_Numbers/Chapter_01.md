@@ -2,7 +2,7 @@
 
 ## Translation
 
-**1:1** And the Lord spoke with Moses in the desert of Sinai, in the tent of testimony, on the first of the second month, in the second year of their going out from the land of the Egyptians; he says,
+**1:1** And the Lord spoke with Moses in the desert of Sinai, in the tent of testimony, on the first of the second month, in the second year of their going out from the land of the Egyptians; he says:
 
 **1:2** Take the number of all the people of the sons of Israel, by kindreds, by the houses of the patriarchs, by number, by name, by their heads,
 
@@ -14,23 +14,23 @@
 
 **1:6** Of Simeon, Salamiel son of Surisadai.
 
-**1:7** Of Judah, Naasson son of Aminadab.
+**1:7** Of Judah, Nahshon son of Aminadab.
 
 **1:8** Of Issachar, Nathanael son of Sogar.
 
 **1:9** Of Zebulun, Eliab son of Chellon.
 
-**1:10** Of the sons of Joseph: of Ephraim, Elisama son of Emiud; of Manasseh, Gamaliel son of Phadasur.
+**1:10** Of the sons of Joseph: of Ephraim, Elishama son of Emiud; of Manasseh, Gamaliel son of Phadasur.
 
-**1:11** Of Benjamin, Abidan son of Gedeon.
+**1:11** Of Benjamin, Abidan son of Gideon.
 
 **1:12** Of Dan, Achiezer son of Misadan.
 
-**1:15** Of Nephthalim, Achire son of Enan.
+**1:15** Of Naphtali, Achire son of Enan.
 
 **1:14** Of Gad, Eliasphan son of Raguel.
 
-**1:13** Of Aser, Phagiel son of Echran.
+**1:13** Of Asher, Phagiel son of Echran.
 
 **1:16** These are the named men of the people, rulers of the tribes by patriarchs, commanders of thousands of Israel.
 
@@ -76,17 +76,17 @@
 
 **1:39** from the tribe of Dan, was sixty-two thousand seven hundred.
 
-**1:42** And of the sons of Nephthalim, by their kindreds, by their companies, by the houses of their patriarchs, by the number of their names, by their heads, every male from twenty years old and upward, everyone who went out in force, their muster,
+**1:42** And of the sons of Naphtali, by their kindreds, by their companies, by the houses of their patriarchs, by the number of their names, by their heads, every male from twenty years old and upward, everyone who went out in force, their muster,
 
-**1:43** from the tribe of Nephthalim, was fifty-three thousand four hundred.
+**1:43** from the tribe of Naphtali, was fifty-three thousand four hundred.
 
 **1:36** And of the sons of Gad, by their kindreds, by their companies, by the houses of their patriarchs, by the number of their names, by their heads, every male from twenty years old and upward, everyone who went out in force, their muster,
 
 **1:37** from the tribe of Gad, was forty-five thousand six hundred and fifty.
 
-**1:40** And of the sons of Aser, by their kindreds, by their companies, by the houses of their patriarchs, by the number of their names, by their heads, every male from twenty years old and upward, everyone who went out in force, their muster,
+**1:40** And of the sons of Asher, by their kindreds, by their companies, by the houses of their patriarchs, by the number of their names, by their heads, every male from twenty years old and upward, everyone who went out in force, their muster,
 
-**1:41** from the tribe of Aser, was forty-one thousand four hundred.
+**1:41** from the tribe of Asher, was forty-one thousand five hundred.
 
 **1:44** This is the muster that Moses and Aaron and the rulers of Israel made, twelve rulers; there was one man for each kindred, by the tribes of the houses of their patriarchs.
 
@@ -96,7 +96,7 @@
 
 **1:47** But the Levites, of the tribe of their kindred, did not pass in the muster with the sons of Israel.
 
-**1:48** The Lord spoke with Moses, and says,
+**1:48** The Lord spoke with Moses, and says:
 
 **1:49** See that you do not mingle the kindred of Levi with them in the muster, and you shall not take their number among the sons of Israel;
 
@@ -113,8 +113,8 @@
 ## Textual & Philological Apparatus
 
 - **1:33, 46** Manasseh has 32,**300** men, and the total is 603,**650**. The LXX and the Syriac have 32,**200** and 603,**550**. The Armenian numbers agree with each other here and in 2:21, 24, 32, so this is a changed text and not a slip in one place.
-- **1:41** Aser has 41,**400** in the main text; Zohrab [1186]: the margin and others, 41,**500**, with the LXX and the Syriac. Only 41,500 gives the total 603,650, and the main text itself has it in 2:28.
-- **1:13–15, 36–43** The order of the last four tribes is Dan, Nephthalim, Gad, Aser. Zohrab [1182] [1185]: other copies have the order Gad, Dan, Aser, Nephthalim after Benjamin. He keeps the usual verse numbers, which therefore run out of order.
+- **1:41** Asher has 41,**400** in the main text; Zohrab [1186]: the margin and others, 41,**500**, with the LXX and the Syriac. Only 41,500 gives the total 603,650, and the main text itself has it in 2:28. The margin and the other copies are followed in the text; the base manuscript has "four hundred".
+- **1:13–15, 36–43** The order of the last four tribes is Dan, Naphtali, Gad, Asher. Zohrab [1182] [1185]: other copies have the order Gad, Dan, Asher, Naphtali after Benjamin. He keeps the usual verse numbers, which therefore run out of order.
 - **1:18** "In the second **year**": the LXX has "of the second month of the year"; the Syriac has no year.
 - **1:14** "**Eliasphan**": the LXX has Elisaph, the Syriac Eliasaph. **1:12** "**Misadan**": the LXX has Amisadai. The names follow the Greek forms, not the Syriac.
 - **1:53** "There shall be no **sins**", with the LXX; the Syriac has "no **anger** on the congregation".

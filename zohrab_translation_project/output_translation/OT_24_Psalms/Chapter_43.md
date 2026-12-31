@@ -6,7 +6,7 @@
 
 **43:2** God, with our ears we heard what our fathers told us: the work which you worked in their days, in the days of old.
 
-**43:3** Your hand rooted out the nations, and them you planted; you tormented the peoples and drove them out.
+**43:3** Your hand rooted out the heathen, and them you planted; you tormented the peoples and drove them out.
 
 **43:4** Not by their sword did they inherit the land, nor did their arm save them, but your right hand, and your arm, and the light of your face, for you were pleased with them.
 
@@ -24,13 +24,13 @@
 
 **43:11** You turned us back before our enemies, and those who hate us plundered us.
 
-**43:12** You gave us like sheep to slaughter, and among the nations you scattered us.
+**43:12** You gave us like sheep to slaughter, and among the heathen you scattered us.
 
 **43:13** You sold your people without price, and there is no number to our outcry.
 
 **43:14** You made us a reproach to our neighbours, a laughing-stock and a mockery to those who were round about us.
 
-**43:15** You made us a proverb of the nations, at which the peoples shake their heads.
+**43:15** You made us a proverb of the heathen, at which the peoples shake their heads.
 
 **43:16** All the day my reproaches are before me, and the shame of my face covered me,
 

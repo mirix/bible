@@ -4,13 +4,13 @@
 
 **13:1** On that day every place shall be opened for the house of David, for removal and for sprinkling.
 **13:2** And it shall be on that day, the Lord shall take away the names of the idols from the land, and there shall be no more memory of them; and the false prophets and the defiled spirits I will take away from the land.
-**13:3** And it shall be, if anyone still prophesies, his father and his mother who bore him shall say to him: "You shall not live, for you spoke a lie in the name of the Lord." And his father and his mother who bore him shall hinder him from prophesying.
+**13:3** And it shall be, if anyone still prophesies, his father and his mother who bore him shall say to him: You shall not live, for you spoke a lie in the name of the Lord. And his father and his mother who bore him shall hinder him from prophesying.
 **13:4** And it shall be on that day, the prophets shall be ashamed, each one of his vision, when they prophesy; and they shall clothe themselves in cloaks of hair, because they lied.
-**13:5** And he shall say: "I am not a prophet, but I am a man who works the land; and a man begot me, from my childhood."
-**13:6** And I said to him: "What are those wounds of yours in the midst of your hands?" And he shall say: "Those with which I was wounded in the house of my beloved."
+**13:5** And he shall say: I am not a prophet, but I am a man who works the land; and a man begot me, from my childhood.
+**13:6** And I said to him: What are those wounds of yours in the midst of your hands? And he shall say: Those with which I was wounded in the house of my beloved.
 **13:7** Awake, O sword, against my Shepherd, and against the man, his companion, says the Lord Almighty! I will strike the Shepherd, and the flocks shall be scattered; and I will turn my hand upon the shepherds.
 **13:8** And it shall be on that day, says the Lord, two parts in it shall perish and fail; and the third shall be left in it.
-**13:9** And I will bring the third part through fire, and heat them as silver is heated, and test them as gold is tested. He shall call my name, and I will hear him; and I will say: "This is my people"; and he shall say: "You are the Lord my God."
+**13:9** And I will bring the third part through fire, and heat them as silver is heated, and test them as gold is tested. He shall call my name, and I will hear him; and I will say: This is my people; and he shall say: You are the Lord my God.
 
 ## Textual & Philological Apparatus
 - **Division:** the letter 13 stands beside verse 7.

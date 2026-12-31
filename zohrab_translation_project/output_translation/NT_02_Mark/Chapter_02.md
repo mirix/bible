@@ -10,14 +10,14 @@
 **2:6** And there were some of the scribes who were sitting there, and were thinking in their hearts:
 **2:7** What is this, that he speaks blasphemies? Who can forgive sins, except one, God?
 **2:8** And Jesus knew in his spirit that they were thinking so in their hearts, and says: Why do you think that in your hearts?
-**2:9** Which is easier, to say to the paralysed man, Let your sins be forgiven you; or to say, Arise, take your bed, and go to your house?
+**2:9** Which is easier, to say to the paralysed man: Let your sins be forgiven you; or to say: Arise, take your bed, and go to your house?
 **2:10** But that you may know that the Son of Man has authority on earth to forgive sins—he says to the paralysed man:
 **2:11** I say to you, arise, take your bed, and go to your house.
 **2:12** And he arose, and at once took the bed, went out before them all, so that they all marvelled, and glorified God, and said: We never saw such a thing.
 **2:13** And he went out again to the edge of the sea; and all the crowd was coming to him, and he taught them.
-**2:14** And as he passed by, he saw Levi son of Alphaeus, who was sitting at the tax-gathering; and he says to him: Come after me. And he arose, went after him.
+**2:14** And as he passed by, he saw Levi son of Alphaeus, who was sitting at the tax-gathering; and he says to him: Come after me. And he arose and went after him.
 **2:15** And it came to pass, when he was reclining in his house, that many tax-gatherers and sinners were reclining with Jesus and with his disciples; for there were many who went after him.
-**2:16** And when the scribes and the Pharisees saw that he eats with tax-gatherers and with sinners, they say to his disciples: Why is it that you eat [and drink] with sinners and with tax-gatherers?
+**2:16** And when the scribes and the Pharisees saw that he eats with tax-gatherers and with sinners, they say to his disciples: Why is it that you eat and drink with sinners and with tax-gatherers?
 **2:17** When Jesus heard it, he says to them: The healthy have no need of a physician, but the sick; I have not come to call the righteous, but sinners.
 **2:18** And the disciples of John and the Pharisees were fasting. They come and say to him: Why do the disciples of John and the Pharisees fast, and your disciples do not fast?
 **2:19** And Jesus says to them: Is it at all possible for the sons of the bridechamber to fast while the bridegroom is with them? As long as they have the bridegroom with them, it is not possible to fast.
@@ -41,12 +41,12 @@
 - **2:9** "And go to your house": the Greek and the Peshitta have "and walk"; the words come from verse 11.
 - **2:12** Some: "And he arose at once, took". [595]
 - **2:14** Chapter 6 of the old list.
-- **2:15** Oskan lacks "tax-gatherers and sinners … reclining". [596]
+- **2:15** Oskan lacks "and sinners". [596]
 - **2:16** "The scribes and the Pharisees": with the later Greek text and the Peshitta; SBLGNT: "the scribes of the Pharisees". "And drink" is in the later Greek text and the Peshitta. "You eat": the Greek and the Peshitta have "he eats" (compare Luke 5:30); so also some of Zohrab's copies: "For he eats and drinks with tax-gatherers and with sinners". [597]
 - **2:17** Without "to repentance", which the later Greek text adds; so also SBLGNT and the Peshitta. [598] is a difference in the order of words.
 - **2:19** Some: "for the children", for "for the sons". [599]
 - **2:20** "On that day": with SBLGNT and the Peshitta; the later Greek text has "in those days". Some lack "the bridegroom". [600]
-- **2:21** "By its fullness": the Greek has "the fullness takes away from it". Some lack "a patch of new, unfulled cloth". [601]
+- **2:21** "By its fullness": the Greek has "the fullness takes away from it". Some lack "new". [601]
 - **2:22** "The wine is poured out, and the wineskins perish": with the later Greek text and both Syriac versions; SBLGNT: "the wine perishes, and the wineskins". Not a late change, since the Old Syriac has it. "Is to be put" is in the later Greek text; the Old Syriac has "they put". One copy has another form of "bursts"; many have "*the* wine is poured out", with the article. [602]
 - **2:23** "And to eat": the Greek has "began to make their way, plucking the ears"; the Old Syriac has "were eating the ears" (compare Matthew 12:1).
 - **2:24** "Your disciples": so also the Old Syriac, but not the Greek or the Peshitta. [603] is a small difference of grammar.

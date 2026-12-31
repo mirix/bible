@@ -11,7 +11,7 @@
 **8:7** And they had a few fishes; and those also he blessed, and commanded to set them out.
 **8:8** They ate, and were filled, and took up what was left of the fragments, seven hampers.
 **8:9** And those who ate were about four thousand; and he sent them away.
-**8:10** And at once he went into the boat together with the disciples, came to the parts of Dalmanunea.
+**8:10** And at once he went into the boat together with the disciples and came to the parts of Dalmanunea.
 **8:11** The Pharisees came, and began to dispute with him, and sought from him a sign from heaven, tempting him.
 **8:12** And he was angered in his spirit, and says: Why is it that this generation seeks a sign? Amen, I say to you, no sign shall be given to this generation.
 **8:13** He left them; again he went into the boat, and went to the other side.
@@ -27,16 +27,16 @@
 **8:23** And he took the blind man by the hand, led him outside the village, spat into his eyes, and laid a hand upon him; and he asked him whether he saw anything.
 **8:24** He opened them, and said: I see men, that they walk about like trees.
 **8:25** Again he laid his hands upon his eyes; he opened them, and saw; he was made whole, and saw everything clearly.
-**8:26** He sent him away to his house, and says: Do not enter the village, but go to your house; [and when you enter the village, tell no one in the village].
+**8:26** He sent him away to his house, and says: Do not enter the village, but go to your house; and when you enter the village, tell no one in the village.
 **8:27** And Jesus went out, together with the disciples, into the villages of Caesarea of Philip; and on the way he asked the disciples, and said: Who do men say about me that I am?
 **8:28** They answered, and say: John the baptizer; and others, Elijah; and others, one of the prophets.
 **8:29** He says to them: And you, who do you say about me that I am? Peter answered, and says to him: You are the Christ.
 **8:30** And he rebuked them, that they should tell no one about him.
 **8:31** And he began to teach them, that the Son of Man must suffer many torments, and be rejected by the elders and by the high priests and by the scribes, and die, and on the third day rise;
-**8:32** and he spoke the word openly. And Peter took him aside, began to rebuke him.
+**8:32** and he spoke the word openly. And Peter took him aside and began to rebuke him.
 **8:33** And he turned, saw the disciples, rebuked Peter, and says: Go behind me, Satan; for you do not think the things of God, but the things of men.
-**8:34** And he called to himself the crowd together with the disciples, says to them: If anyone wishes to come after me, let him deny himself, and take up his cross, and come after me.
-**8:35** For he who wishes to save alive his life shall lose it; and he who loses his life because of the gospel shall save it alive.
+**8:34** And he called to himself the crowd together with the disciples and says to them: If anyone wishes to come after me, let him deny himself, and take up his cross, and come after me.
+**8:35** For he who wishes to save alive his life shall lose it; and he who loses his life because of the good news shall save it alive.
 **8:36** What profit is it to a man, if he gains the whole world, and forfeits his life?
 **8:37** For what shall a man give in exchange for his life?
 **8:38** For whoever is ashamed of me and of my words in this adulterous and sinful generation, the Son of Man also shall put him to shame, when he comes in the glory of his Father and of the holy angels.
@@ -69,7 +69,7 @@
 - **8:31** "On the third day": so both Syriac versions; the Greek has "after three days". "Die": the Greek and the Syriac have "be killed". Probably *Arm1* for the first.
 - **8:33** Oskan: "he turned and saw"; some: "but of men". [736]
 - **8:34** "Come after me" at the end: so both Syriac versions; the Greek has "follow me".
-- **8:35** "Because of the gospel": SBLGNT, the later Greek text and the Peshitta have "because of me and the gospel"; the Old Syriac has "because of my gospel". Some: "to make live his life", with the Syriac verb. [737]
+- **8:35** "Because of the good news": SBLGNT, the later Greek text and the Peshitta have "because of me and the good news"; the Old Syriac has "because of my good news". Some: "to make live his life", with the Syriac verb. [737]
 - **8:36** Some: "this whole world". [738]
 - **8:38** "And of the holy angels": SBLGNT, the later Greek text and the Peshitta have "*with* the holy angels"; the Old Syriac has "and the holy angels". Probably *Arm1*. [739] is a small difference of grammar.
 - **8:39** In other Bibles this is 9:1.

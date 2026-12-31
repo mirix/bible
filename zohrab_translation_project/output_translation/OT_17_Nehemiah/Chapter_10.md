@@ -2,43 +2,43 @@
 
 ## Translation
 
-**10:1** (10:2) And these are they who seal this writing of faithfulness to you: Neemia, son of Ak'aghia; and Sedekia, son of
+**10:1** (10:2) And these are they who seal this writing of faithfulness to you: Nehemiah, son of Ak'aghia; and Zedekiah, son of
 
-**10:2** (10:3) Sarera; and Azaria, and Eremia,
+**10:2** (10:3) Sarera; and Azariah, and Jeremiah,
 
-**10:3** (10:4) and P'asur, Amaria, Mik'ia,
+**10:3** (10:4) and Pashhur, Amaria, Micaiah,
 
-**10:4** (10:5) Attus, Asabania, Maghuk',
+**10:4** (10:5) Attus, Asabania, Malluch,
 
-**10:5** (10:6) Emat', Meramovt', Abdia,
+**10:5** (10:6) Hamath, Meramovt', Abdia,
 
 **10:6** (10:7) Daniel, Kanat'on, Baruk',
 
 **10:7** (10:8) Mesugham, Abia, Miamin,
 
-**10:8** (10:9) Madia, Beghgee, Semei. These all are priests;
+**10:8** (10:9) Madia, Beghgee, Shimei. These all are priests;
 
-**10:9** (10:10) and Levites: Yesus, son of Azania; Bania, of the son of Enadada; Gaghmiel;
+**10:9** (10:10) and Levites: Joshua, son of Azania; Bania, of the son of Enadada; Gaghmiel;
 
 **10:10** (10:11) and his brothers Sebania, Oduia, Kaghitan, P'eghiaman,
 
-**10:11** (10:12) Mik'a, Hrovba, Sebi,
+**10:11** (10:12) Micah, Hrovba, Sebi,
 
-**10:12** (10:13) Zak'ur, Sarabia, Satania;
+**10:12** (10:13) Zaccur, Sarabia, Satania;
 
 **10:13** (10:14) the sons of Banunea.
 
-**10:14** (10:15) The commanders of the people: P'orkh, P'aradmovab, Egham, Zatt'ura.
+**10:14** (10:15) The commanders of the people: P'orkh, P'aradmovab, Elam, Zatt'ura.
 
-**10:15** (10:16) The sons of Banea: Azurat', Berayi,
+**10:15** (10:16) The sons of Benaiah: Azurat', Berayi,
 
-**10:16** (10:17) Adonia, Badu, Eginater,
+**10:16** (10:17) Adonijah, Badu, Eginater,
 
-**10:17** (10:18) Ezekia, Azuiayida,
+**10:17** (10:18) Hezekiah, Azuiayida,
 
 **10:18** (10:19) Asam, Besei,
 
-**10:19** (10:20) Arip', Anat'ovt', Novra,
+**10:19** (10:20) Arip', Anathoth, Novra,
 
 **10:20** (10:21) Modap'es, Mesugham, Ezr,
 
@@ -60,11 +60,11 @@
 
 **10:30** (10:31) And let us not give our daughters to the sons of strange peoples, and the daughters of the heathen let us not take for our sons.
 
-**10:31** (10:32) And the people of this land shall not bring wares to us on the day of the Sabbath, and we will not buy from them on the Sabbath; for it is a holy day, and holy let us keep the seventh day.
+**10:31** (10:32) And the people of this land shall not bring wares to us on the day of the sabbath, and we will not buy from them on the sabbath; for it is a holy day, and holy let us keep the seventh day.
 
 **10:32** (10:33) And let us give the alms, the third of a didrachma, year by year, for the tribute of the house of God,
 
-**10:33** (10:34) and the bread of the presence, and the sacrifices at their times, and the burnt offerings on all the feasts, and at the yearly days, and on the Sabbaths, and at the new months, and at the dedications, and for the holy things, and for sins, which are for the expiation of Israel, and for the works of the temple of the Lord our God.
+**10:33** (10:34) and the bread of the presence, and the sacrifices at their times, and the whole burnt offerings on all the feasts, and at the yearly days, and on the sabbaths, and at the new months, and at the dedications, and for the holy things, and for sins, which are for the expiation of Israel, and for the works of the temple of the Lord our God.
 
 **10:34** (10:35) And let us cast lots about the inheritance of the wood which goes to the priests and the Levites; and let the people bring it to the house of our God, to the houses of our fathers, at the times, year by year, that which is fitting to burn on the altar of the sacrifices of the Lord our God, as it is written in the laws of Moses.
 
@@ -83,9 +83,9 @@
 Where Zohrab numbers a verse differently, the number of Rahlfs stands in brackets. The Cambridge edition does not quote the Armenian for this book. In it b (= 19 and 108) and e₂ (= 93), often with y, are the Lucianic manuscripts; h goes with Vaticanus.
 
 - The verse numbers are those of the page; Rahlfs runs one ahead.
-- **10:1** "Of faithfulness to you" is not in the Greek. The Armenian has no title "At'ersast'a" for Neemia here, as Vaticanus, A and Sinaiticus.
-- **10:1–2** "Sedekia, son of Sarera": Greek "Sedekias, son of Saraia".
-- **Names.** Greek forms behind the less clear ones: Mik'ia, *Melchia*; Emat', *Iram*; Kanat'on, *Ganathon*; Madia, *Maazia*; Beghgee, *Belgai*; Gaghmiel, *Kadmiēl*; Kaghitan, *Kalita*; P'eghiaman, *Pheleia* and *Anan* run together; Satania, *Sebania*; P'orkh, *Phoros*; Zatt'ura, *Zathouia*; Azurat', *Asgad*; Berayi, *Bēbai*; Eginater, *Ēdin* and *Atēr* run together; Azuiayida, *Azour* and *Odouia* run together; Modap'es, *Magaphēs*; Edovk', *Ieddoua*; Asee, *Ōsēe*; Maghus, *Malouch*; Hreum, *Reoum*.
+- **10:1** "Of faithfulness to you" is not in the Greek. The Armenian has no title "At'ersast'a" for Nehemiah here, as Vaticanus, A and Sinaiticus.
+- **10:1–2** "Sedekia, son of Sarera": Greek "Sedekias, son of Seraiah".
+- **Names.** Greek forms behind the less clear ones: Micaiah, *Melchia*; Hamath, *Iram*; Kanat'on, *Ganathon*; Madia, *Maazia*; Beghgee, *Belgai*; Gaghmiel, *Kadmiēl*; Kaghitan, *Kalita*; P'eghiaman, *Pheleia* and *Anan* run together; Satania, *Sebania*; P'orkh, *Phoros*; Zatt'ura, *Zathouia*; Azurat', *Asgad*; Berayi, *Bēbai*; Eginater, *Ēdin* and *Atēr* run together; Azuiayida, *Azour* and *Odouia* run together; Modap'es, *Magaphēs*; Edovk', *Ieddoua*; Asee, *Ōsēe*; Maghus, *Malouch*; Hreum, *Reoum*.
 - **10:11** The three names are in A and most; Vaticanus does not have the verse.
 - **10:13** Greek "Ōdouia, sons of Banounai"; Ōdouia is missing.
 - **10:23** *Hasoub* is missing, and all of 10:24 (*Alōēs, Phalai, Sōbēk*). **10:27** *Baana* is missing.
@@ -99,5 +99,5 @@ Where Zohrab numbers a verse differently, the number of Rahlfs stands in bracket
 - **10:36** "The **didrachmas** of the firstborn of our sons": only in the Armenian; it explains the redemption of the firstborn.
 - **10:38** "A priest… who shall tithe the Levites": Greek "the priest, the son of Aaron, shall be with the Levite in the tithe". "For the **great priest**" is only in the Armenian.
 - **10:39** Freely recast. The Greek ends "and we will not forsake the house of our God"; the provision of the Levites is taken from 13:10–11.
-- **Zohrab's other notes.** **10:8** some copies another form of "these" [5134]. **10:9** some copies "Yesu, son of **Azaria**" [5135]. **10:12–13** some copies "Satania, **Sebania, Odovia**; the sons of Banuea", as the Greek; Oskan repeats the names from Kaghitan on [5136]. **10:14** in the margin, above P'orkh: "it means Korkh" (Korah) [5137]. **10:16–18** Oskan "Egin, Ater… Azu, Ayida", as the Greek [5138]. **10:22** some copies "P'aghtia, Anan, Anania" [5139]. **10:23–24** Oskan adds "Asub; Aloes, Pila, Sop'ek" [5140]. **10:27** Oskan adds "Baana" [5141]. **10:31** some copies "the **peoples** of this land… from them **on** the Sabbath" [5142]. **10:35** others "first-offerings" [5143]. **10:37** some copies "**these** Levites" [5144]. **10:39** some copies "shall stand for the storehouses to be treasured"; many "of the singers of **psalms**, and let their **provisions** never fail from the house of God"; Oskan has the verb in the plural [5145].
-- **Scan:** printed p. 312 read, the names enlarged. The digital text has the numbers 10–25 wrong: on the page the Levites are 9, "his brothers" 10, Zak'ur 12, the sons of Banunea 13, the commanders 14, and so on, as given here (some numbers are not printed). The names agree.
+- **Zohrab's other notes.** **10:8** some copies another form of "these" [5134]. **10:9** some copies "Joshua, son of **Azariah**" [5135]. **10:12–13** some copies "Satania, **Sebania, Odovia**; the sons of Banuea", as the Greek; Oskan repeats the names from Kaghitan on [5136]. **10:14** in the margin, above P'orkh: "it means Korkh" (Korah) [5137]. **10:16–18** Oskan "Egin, Ater… Azu, Ayida", as the Greek [5138]. **10:22** some copies "P'aghtia, Anan, Anania" [5139]. **10:23–24** Oskan adds "Asub; Aloes, Pila, Sop'ek" [5140]. **10:27** Oskan adds "Baana" [5141]. **10:31** some copies "the **peoples** of this land… from them **on** the Sabbath" [5142]. **10:35** others "first-offerings" [5143]. **10:37** some copies "**these** Levites" [5144]. **10:39** some copies "shall stand for the storehouses to be treasured"; many "of the singers of **psalms**, and let their **provisions** never fail from the house of God"; Oskan has the verb in the plural [5145].
+- **Scan:** printed p. 312 read, the names enlarged. The digital text has the numbers 10–25 wrong: on the page the Levites are 9, "his brothers" 10, Zaccur 12, the sons of Banunea 13, the commanders 14, and so on, as given here (some numbers are not printed). The names agree.

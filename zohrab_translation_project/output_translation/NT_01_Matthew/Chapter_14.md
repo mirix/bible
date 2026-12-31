@@ -13,7 +13,7 @@
 **14:9** And the king was grieved; but because of the oaths, and of those who sat at table, he commanded it to be given to her.
 **14:10** And he sent, and beheaded John in the prison.
 **14:11** And his head was brought upon a dish, and was given to the girl, and she carried it to her mother.
-**14:12** And his disciples came near, took up the body and buried it; and they came and told Jesus.
+**14:12** And his disciples came near and took up the body and buried it; and they came and told Jesus.
 **14:13** And when Jesus heard it, he went from there by boat to a desert place apart. When the crowds heard, they went after him on foot from the cities.
 **14:14** And when he went out, he saw a great crowd, and had compassion on them, and healed their sick.
 **14:15** When it was evening, the disciples came near to him, and say: This place is desert, and the day is past; send the crowds away, that they may go into the villages round about and buy food for themselves.
@@ -43,7 +43,7 @@
 - **14:1** Chapter 25 of the old list.
 - **14:2** The margin of the base manuscript marks the words as questions: "Is that John the baptizer? Has he risen from the dead?" [262].
 - **14:3** In the base manuscript a space is left after "Herodias" and marked, perhaps to point to a longer form of the name, which a few copies have [263]. The same in verse 6; there Oskan has "company" in the plural [265].
-- **14:5** The base manuscript lacks "And he wished to kill him" [264].
+- **14:5** The base manuscript lacks "him" in "And he wished to kill him" [264].
 - **14:9** Some copies: "was *greatly* grieved" [266]. "*To her*": the Peshitta; not in the Greek.
 - **14:11** Many copies have a small difference of form [267].
 - **14:12** "The *body*": the Byzantine text; SBLGNT and the Peshitta have "the corpse".

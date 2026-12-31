@@ -2,45 +2,45 @@
 
 ## Translation
 
-**21:1** Twelve years old was Manase when he began to reign, and fifty and nine years he reigned in Jerusalem; and the name of his mother was Ep'siba.
+**21:1** Twelve years old was Manasseh when he began to reign, and fifty and nine years he reigned in Jerusalem; and the name of his mother was Ep'siba.
 
 **21:2** And he did evil before the Lord, according to the loathing of the nations whom the Lord removed from before the sons of Israel.
 
-**21:3** And he turned and built the heights that Hezekiah his father had overthrown; and he set up the altar of Baal, and made groves, as Ak'aab king of Israel had made; and he bowed down to all the force of heaven, and served them.
+**21:3** And he turned and built the heights that Hezekiah his father had overthrown; and he set up the altar of Baal, and made groves, as Ahab king of Israel had made; and he bowed down to all the force of heaven, and served them.
 
-**21:4** And he built an altar in the house of the Lord, as the Lord said, In Jerusalem I have set my throne.
+**21:4** And he built an altar in the house of the Lord, as the Lord said: In Jerusalem I have set my throne.
 
 **21:5** And he built an altar to all the force of heaven in all the courts of the house of the Lord.
 
 **21:6** And he made his sons pass through the fire; and he practised divination, and took omens from birds, and made sorcerers and seers; and he did evil more and more before the Lord, to provoke him to anger.
 
-**21:7** And he set the carved images of the groves in the house of the Lord, of which the Lord said to David and to Solomon his son, In this house, and in Jerusalem, which I chose out of all the tribes of Israel, I have set my name for ever;
+**21:7** And he set the carved images of the groves in the house of the Lord, of which the Lord said to David and to Solomon his son: In this house, and in Jerusalem, which I chose out of all the tribes of Israel, I have set my name for ever;
 
 **21:8** and I will no more move the foot of Israel from the land that I gave to their fathers, those who take care to do everything that I commanded them, and according to every commandment of the word that my servant Moses commanded them; and they did not listen.
 
-**21:9** And Manase led them astray to do evil before the Lord, more than the nations whom the Lord destroyed from before the sons of Israel.
+**21:9** And Manasseh led them astray to do evil before the Lord, more than the nations whom the Lord destroyed from before the sons of Israel.
 
-**21:10** And the Lord spoke by the hand of his servants the prophets, and says,
+**21:10** And the Lord spoke by the hand of his servants the prophets, and says:
 
-**21:11** Because Manase king of Judah did these evil loathings, more than all that the Amorite did before me, and Judah transgressed with their idols,
+**21:11** Because Manasseh king of Judah did these evil loathings, more than all that the Amorite did before me, and Judah transgressed with their idols,
 
-**21:12** therefore so says the Lord, the God of Israel: See, I am bringing evils upon Jerusalem and upon Judah, so that everyone who hears, both his ears shall ring.
+**21:12** therefore thus says the Lord, the God of Israel: Behold, I am bringing evils upon Jerusalem and upon Judah, so that everyone who hears, both his ears shall ring.
 
-**21:13** And I will stretch over Jerusalem the measure of Samaria, and the weight of the house of Ak'aab. And I will wipe out Jerusalem as a flask is wiped out that is overturned upon its face.
+**21:13** And I will stretch over Jerusalem the measure of Samaria, and the weight of the house of Ahab. And I will wipe out Jerusalem as a flask is wiped out that is overturned upon its face.
 
 **21:14** And I will reject the remnant of my inheritance, and hand them over into the hands of their enemies; and they shall be plunder and spoil to all their enemies,
 
 **21:15** because they did evil before me, and were provoking me to anger from the day when I brought them out of Egypt until this day.
 
-**21:16** And Manase also shed innocent blood, very much indeed, until he filled Jerusalem from end to end; apart from his sins with which he made Judah sin, to do evil before the Lord.
+**21:16** And Manasseh also shed innocent blood, very much indeed, until he filled Jerusalem from end to end; apart from his sins with which he made Judah sin, to do evil before the Lord.
 
-**21:17** And the rest of the words of Manase, and everything that he did, and his sins that he sinned, see, are they not written in the book of the words of the days of the kings of Judah?
+**21:17** And the rest of the words of Manasseh, and everything that he did, and his sins that he sinned, behold, are they not written in the book of the words of the days of the kings of Judah?
 
-**21:18** And Manase fell asleep with his fathers, and was buried in the garden of his house, in the garden of Oza; and Amon his son reigned in his place.
+**21:18** And Manasseh fell asleep with his fathers, and was buried in the garden of his house, in the garden of Uzzah; and Amon his son reigned in his place.
 
 **21:19** Twenty and two years old was Amon when he began to reign, and twelve years he reigned in Jerusalem; and the name of his mother was Mesoghomit', daughter of Arusa of Yetebel.
 
-**21:20** And he did evil before the Lord, as Manase his father did.
+**21:20** And he did evil before the Lord, as Manasseh his father did.
 
 **21:21** And he went in all the ways in which his father went, and served the idols that his father served, and bowed down to them.
 
@@ -50,9 +50,9 @@
 
 **21:24** And all the people struck all who had gathered against King Amon; and the people of the land made Josiah his son king in his place.
 
-**21:25** And the rest of the words of Amon that he did, see, are they not written in the book of the words of the days of the kings of Judah?
+**21:25** And the rest of the words of Amon that he did, behold, are they not written in the book of the words of the days of the kings of Judah?
 
-**21:26** And Amon fell asleep with his fathers, and they buried him in his tomb in the garden of Oza. And Josiah his son reigned in his place.
+**21:26** And Amon fell asleep with his fathers, and they buried him in his tomb in the garden of Uzzah. And Josiah his son reigned in his place.
 
 ## Textual & Philological Apparatus
 

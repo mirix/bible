@@ -48,7 +48,7 @@ U = the London papyrus psalter; Sy = the Syro-Hexapla (not the Peshitta). An obe
 - 136:3 "said to us"; 137:5 "praise your ways"; 139:9 "let their plans not be fulfilled"; 141:8 "your righteous"
 - 143:2 "the peoples"; 143:6 "trouble them … scatter them"; 144:13 "righteous he is in all his works"
 - 145:7 "bread"; 145:8 "opens the eyes of the blind"; 146:10 "the mighty man"; 147:18 "winds"; 147:20 "all the nations"
-- 148:6 "gave a command"; 148:8 "wind and storm"; 149:6 "lift God high" (verb); 149:7 "from the gentiles"
+- 148:6 "gave a command"; 148:8 "wind and storm"; 149:6 "lift God high" (verb); 149:7 "from the heathen"
 
 Only the places marked "clear" have wording that is distinctively Syriac; the others agree with the Syriac against the Greek known here.
 
@@ -56,7 +56,7 @@ Only the places marked "clear" have wording that is distinctively Syriac; the ot
 
 **Psalm 118:** *awrēnk'* laws; *zardarut'iwnk'* righteous ordinances; *irawunk'* judgments; *vkayut'iwnk'* testimonies; *patuirank'* commandments; *khawsk' im* my talk; *ambartawank'* the proud.
 
-**More renderings:** *aylazgik'* foreigners; *het'anosk'* gentiles; *azgk'* nations; *apawēn* refuge; *zōrut'iwn* power; *ekeghets'i* assembly; *dzhokhk'* hell; *ketsuts'anel* make live; *phrkel* save, redeem; *anbits* spotless; *tnank / aghk'at* needy / poor; *erkiwghatsk'* those who fear; *kurk'* idols; *Ōrhnut'iwnk' Ashtichanats'* Praises of the steps; *erg ch'uots'* song of the journeys; *Awrhnel* praise (also of singing).
+**More renderings:** *aylazgik'* foreigners; *het'anosk'* heathen; *azgk'* nations; *apawēn* refuge; *zōrut'iwn* power; *ekeghets'i* assembly; *dzhokhk'* Hades; *ketsuts'anel* make live; *phrkel* save, redeem; *anbits* spotless; *tnank / aghk'at* needy / poor; *erkiwghatsk'* those who fear; *kurk'* idols; *Ōrhnut'iwnk' Ashtichanats'* Praises of the steps; *erg ch'uots'* song of the journeys; *Awrhnel* praise (also of singing).
 
 **Canons** (gobghays, psalms, lines as printed): 1 = Ps 1–17 (7, 17, 238); 2 = 18–35 (290 lines); 3 = 36–54 (7, 19, 320); 4 = 55–71 (7, 17, 280); 5 = 72–88 (7, 17, 348); 6 = 89–105 (7, 17, 314); 7 = 106–118 (7, 13, 362); 8 = 119–150 (348 lines; the *gobghays* add up to 338). Whole Psalter as printed: 2,462 lines. Sums that do not agree: Psalms 54, 81, 130, 134, 144, 150 (see there).
 

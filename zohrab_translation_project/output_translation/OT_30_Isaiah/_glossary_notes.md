@@ -2,9 +2,9 @@
 
 | Armenian | Rendering | Note |
 |---|---|---|
-| Եսայի, Ամովս | Isaiah, Amovs | the father's name is spelt like the prophet Amos |
+| Եսայի, Ամովս | Isaiah, Amoz | the father's name is spelt like the prophet Amos |
 | Եզեկիա | Hezekiah | chapters 36–39 |
-| Սիովն, Երուսաղէմ | Sion, Jerusalem | |
+| Սիովն, Երուսաղէմ | Zion, Jerusalem | |
 | Սենեքերիմ, Ռափսակ | Senek'erim, Rrap'sak | Sennacherib, the Rabshakeh |
 | Սովմնաս / Սոմնաս | Sovmnas / Somnas | Shebna; both spellings occur |
 | Հայկ | Hayk | Orion |
@@ -12,7 +12,7 @@
 | ուխտ | covenant | |
 | եկեղեցի | assembly | |
 | մեհեան | temple | of other gods |
-| զօրութեանց | of hosts | *Sabaovt'* is kept where the Armenian has it |
+| զօրութեանց | of powers | *Sabaoth* is kept where the Armenian has it |
 | անօրէն, անօրէնութիւնք | lawless, lawless acts | |
 | ամպարիշտ | ungodly | |
 | մանուկ | servant, child | "child" at 52:13 |
@@ -23,7 +23,7 @@
 | դրօշեալ / ձուլածոյ | carved / cast image | |
 | կուռք | idols | |
 | հրեշտակ | messenger; angel | "angel" at 37:36 |
-| դժոխք | hell | |
+| դժոխք | Hades | |
 | այցելու | overseer | 60:17 |
 | սոս (սաւս), սարդ, սարոյ | plane tree, laurel, fir | 41:19; 44:14; 60:13; the names of trees are partly uncertain |
 | յիշատակք | memorials | 65:4, where the Greek has "tombs" |

@@ -2,7 +2,7 @@
 
 ## Translation
 
-**26:1** And you shall make a tent of ten curtains, of twisted linen, and of blue, and of purple, and of doubled scarlet; with cherubs, woven work, you shall make them.
+**26:1** And you shall make a tent of ten curtains, of twisted linen, and of blue, and of purple, and of doubled scarlet; with cherubim, woven work, you shall make them.
 
 **26:2** The length of one curtain shall be of twenty-eight cubits, and the breadth of one curtain of four cubits; the measure shall be the same for all the curtains.
 
@@ -62,7 +62,7 @@
 
 **26:30** And you shall set up the tent of testimony after the pattern that was shown to you on the mountain.
 
-**26:31** And you shall make a veil of blue, and of purple, and of twisted scarlet, and of spun linen; woven work you shall make it, with cherubs.
+**26:31** And you shall make a veil of blue, and of purple, and of twisted scarlet, and of spun linen; woven work you shall make it, with cherubim.
 
 **26:32** And you shall put it on four pillars that do not rot, overlaid with gold; and their capitals of gold, and their bases of silver.
 

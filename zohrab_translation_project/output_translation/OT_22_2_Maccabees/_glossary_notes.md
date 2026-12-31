@@ -6,7 +6,7 @@
 
 **Style of the translation into Armenian:** very free. It piles up synonyms, adds small scenes and prefers the continuous past ("he was sending"), which is kept in English. Numbers often differ from the Greek (12:33 ten times as large).
 
-**Names as spelled:** Yuda (Makabē / Makabēos), Onea / Onia, Yason, Meneghawos (the Greek Menelaus is "Shimon" in chapter 13, and Lysias in 11:29), Simon / Shmawon, Heghiodoros, Apoghonios, Antiok'os, Selewkos, Demetr / Demetrios, Liwsias, Timot'ēos, Nikanovr, Gorgē / Gorgi, P'ilippos, Dovsit'ēos, Aghkimos, Eghiazaros, Hṙak's (Razis), Ptghomēos, Bet'sovra, Movdiim, Ezekia, Senek'erim, Eremia.
+**Names as spelled:** Judas (Makabē / Makabēos), Onea / Onia, Jason, Meneghawos (the Greek Menelaus is "Shimon" in chapter 13, and Lysias in 11:29), Simon / Shmawon, Heliodorus, Apollonius, Antiochus, Selewkos, Demetr / Demetrios, Liwsias, Timothy, Nicanor, Gorge / Gorgias, Philip, Dositheus, Aghkimos, Eleazar, Hṙak's (Razis), Ptolemy, Bethsur, Modein, Hezekiah, Sennacherib, Jeremiah.
 
 **Gods:** Ormizd = Zeus (also "the feast of Ormizd" for the month name in 11:21, 11:38, and "the Ormizd-gods" for Dionysus in 14:33), Vanatur = Zeus Xenios, Spandaramet = Dionysus, Vahagn = Heracles. The names are the old Armenian ones and are kept.
 

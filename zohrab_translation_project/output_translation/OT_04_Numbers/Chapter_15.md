@@ -2,21 +2,21 @@
 
 ## Translation
 
-**15:1** The Lord spoke with Moses, and says,
+**15:1** The Lord spoke with Moses, and says:
 
-**15:2** Speak with the sons of Israel, and you shall say to them, When you enter into the land of your dwelling, which I will give you,
+**15:2** Speak with the sons of Israel, and you shall say to them: When you enter into the land of your dwelling, which I will give you,
 
-**15:3** and make a burnt offering to the Lord, and a whole gift for a sacrifice, to magnify a vow, or of free will, or at your feasts, to make a sweet smell to the Lord, whether from the herd or from the flocks,
+**15:3** and make a whole burnt offering to the Lord, and a whole gift for a sacrifice, to magnify a vow, or of free will, or at your feasts, to make a sweet smell to the Lord, whether from the herd or from the flocks,
 
 **15:4** he who offers his offering to the Lord shall bring a sacrifice of fine flour, a tenth of a measure, kneaded with the fourth of a jar of oil;
 
-**15:5** and wine for a dedicated gift, the fourth of a jar, you shall make, with the sacrifice or with the burnt offering; for one lamb you shall make so much, a gift for a sweet smell to the Lord.
+**15:5** and wine for a dedicated gift, the fourth of a jar, you shall make, with the sacrifice or with the whole burnt offering; for one lamb you shall make so much, a gift for a sweet smell to the Lord.
 
-**15:6** And for a ram, when you make it a burnt offering or a sacrifice, you shall make a sacrifice of fine flour, two tenths, kneaded with the second of a jar of oil;
+**15:6** And for a ram, when you make it a whole burnt offering or a sacrifice, you shall make a sacrifice of fine flour, two tenths, kneaded with the second of a jar of oil;
 
 **15:7** and wine for a dedicated gift, the second of a jar, you shall offer for a sweet smell to the Lord.
 
-**15:8** But if you make a burnt offering or a sacrifice from the herd, to magnify a vow, for salvation to the Lord,
+**15:8** But if you make a whole burnt offering or a sacrifice from the herd, to magnify a vow, for salvation to the Lord,
 
 **15:9** he shall offer with the bullock a sacrifice of fine flour, three tenths, kneaded with half a jar of oil;
 
@@ -32,9 +32,9 @@
 
 **15:15** One and the same law shall stand for you and for the incomers who join themselves to you, an everlasting law for your generations. As you are, so shall the incomer be before the Lord. One and the same law shall stand, and one and the same right shall there be, for you and for the incomer who has joined himself to you.
 
-**15:16** The Lord spoke with Moses, and says,
+**15:16** The Lord spoke with Moses, and says:
 
-**15:17** Speak with the sons of Israel, and you shall say to them,
+**15:17** Speak with the sons of Israel, and you shall say to them:
 
 **15:18** At your entering into the land into which I will bring you,
 
@@ -48,7 +48,7 @@
 
 **15:23** as the Lord gave command to you by the hand of Moses, from the day from which the Lord gave you command, and onward, for the times of your generations:
 
-**15:24** it shall be, if anything escapes the eyes of the people unwillingly, the people shall make one bullock from the herd without blemish for a burnt offering, for a sweet smell to the Lord, and a sacrifice with it, and a dedicated gift with it, by its terms, and one he-goat from the goats for sins.
+**15:24** it shall be, if anything escapes the eyes of the people unwillingly, the people shall make one bullock from the herd without blemish for a whole burnt offering, for a sweet smell to the Lord, and a sacrifice with it, and a dedicated gift with it, by its terms, and one he-goat from the goats for sins.
 
 **15:25** And the priest shall make propitiation for all the people of the sons of Israel, and it shall be forgiven them, for it is unwilling. And they shall offer their offering as a gift to the Lord, for their sins, before the Lord, on account of what they did unwillingly;
 
@@ -70,11 +70,11 @@
 
 **15:34** And they put him in keeping, for they had not decided what they should do to him.
 
-**15:35** And the Lord spoke with Moses, and says, The man shall die by death; all the people shall stone him with stones.
+**15:35** And the Lord spoke with Moses, and says: The man shall die by death; all the people shall stone him with stones.
 
 **15:36** And all the people brought him out of the camp; and all the people stoned him outside the camp, as the Lord ordered Moses.
 
-**15:37** The Lord spoke with Moses, and says,
+**15:37** The Lord spoke with Moses, and says:
 
 **15:38** Speak with the sons of Israel, and you shall say to them, that they shall make for themselves tassels on the hems of their clothes, for their generations; and you shall put on the tassels of the hems a blue thread;
 

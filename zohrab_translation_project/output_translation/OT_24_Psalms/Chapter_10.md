@@ -4,7 +4,7 @@
 
 **10:1** *To the end. Psalm to David. 10.*
 
-**10:2** [Greek 1] In the Lord I hoped; how will you say to my soul, "Remove to the mountains like a sparrow"?
+**10:2** [Greek 1] In the Lord I hoped; how will you say to my soul: Remove to the mountains like a sparrow?
 
 **10:3** [2] For behold, the sinners bent their bows; they made ready arrows in quivers, to shoot in the dark at those who are upright in heart.
 

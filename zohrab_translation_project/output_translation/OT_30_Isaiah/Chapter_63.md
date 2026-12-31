@@ -2,18 +2,18 @@
 
 ## Translation
 
-**63:1** But who is this who comes rushing from Edovm, the red of his clothes from Bosor, beautiful in his robe and mighty in strength? "I speak righteousness and judgments of salvation."
-**63:2** "Why are your clothes red, and your garments like a wine-treader's, from the treading of a full winepress?"
-**63:3** "I trod the winepress alone, and of the nations there was no one with me. I trampled them in fury, and crushed them in anger, and brought them down to the earth; and all my garments I shook out.
+**63:1** But who is this who comes rushing from Edom, the red of his clothes from Bosor, beautiful in his robe and mighty in strength? I speak righteousness and judgments of salvation.
+**63:2** Why are your clothes red, and your garments like a wine-treader's, from the treading of a full winepress?
+**63:3** I trod the winepress alone, and of the heathen there was no one with me. I trampled them in fury, and crushed them in anger, and brought them down to the earth; and all my garments I shook out.
 **63:4** For the day of repayment had come upon them, and the year of redemption had come and arrived.
 **63:5** I looked, and there was no one who helped; I took it to mind, and there was no one who came to my support. My arm saved them, and my fury alone stood its ground.
-**63:6** I trampled them in my anger, and slaughtered them in my fury, and brought them down to the earth."
+**63:6** I trampled them in my anger, and slaughtered them in my fury, and brought them down to the earth.
 **63:7** I remembered the mercy of the Lord; I will call to mind the valour of the Lord, in all that the Lord repays to us. The Lord is a kind judge to the house of Israel, who brings upon us according to his mercy, and according to his great righteousness.
-**63:8** And he said, "My sons are my people, and shall not dishonour me." And he became for them salvation
+**63:8** And he said: My sons are my people, and shall not dishonour me. And he became for them salvation
 **63:9** from all their affliction. No ambassador and no messenger, but the Lord himself saved them; because he loved them and spared them, he himself redeemed them, and took them up, and raised them high, all the days of old.
 **63:10** But they disobeyed, and made his Holy Spirit angry. And the Lord turned to enmity against them; the Lord himself gave them battle.
-**63:11** And he remembered the days of old: where are Movses and his people? He who brought up from the land the shepherd of the flock, where is he who put in them the Holy Spirit?
-**63:12** Who lifted up Movses with his right hand; and the arm of his glory overcame the waters before his face, to make himself an everlasting name.
+**63:11** And he remembered the days of old: where are Moses and his people? He who brought up from the land the shepherd of the flock, where is he who put in them the Holy Spirit?
+**63:12** Who lifted up Moses with his right hand; and the arm of his glory overcame the waters before his face, to make himself an everlasting name.
 **63:13** He led them through the depths, like a horse through the wilderness,
 **63:14** and like some beast of burden through the plain; and they did not toil. The spirit of the Lord came down, and led them. So you brought your people, to make for yourself a name of glory.
 **63:15** And now turn from the heavens, and see from your holy temple and from your glory! Where is your zeal and strength? Where is the great mercy of your compassion, with which you used to bear with us?
@@ -33,7 +33,7 @@
 - **63:8** "My sons are my people": Greek "Are they not my people? Children, they shall not be faithless".
 - **63:9** "The *Lord* himself": also Rahlfs; not in the Vatican type. "No messenger" (*hreshtak*): as in the Greek ("no ambassador and no angel, but he himself"); the Hebrew tradition reads "the angel of his face saved them". [10297] Some: "and took *them* up". In Zohrab's text "them" is not written.
 - **63:10** [10298] In others "the Lord himself gave them" is missing.
-- **63:11** "Where are Movses and his people": the Greek addition from the Hebrew is only "Moses and his people", under the asterisk in two copies; it is in the Lucianic Greek. No sign in Zohrab. The question is only in the Armenian (and, according to Holmes–Parsons, in the Georgian). "From the *land*": as in Rahlfs; the Vatican type, the Hebrew and the Syriac have "from the sea". [10299] Oskan: "the spirit *of the Lord*".
+- **63:11** "Where are Moses and his people": the Greek addition from the Hebrew is only "Moses and his people", under the asterisk in two copies; it is in the Lucianic Greek. No sign in Zohrab. The question is only in the Armenian (and, according to Holmes–Parsons, in the Georgian). "From the *land*": as in Rahlfs; the Vatican type, the Hebrew and the Syriac have "from the sea". [10299] Oskan: "the spirit *of the Lord*".
 - **63:12** [10300] Some: "and *by* the arm of his glory".
 - **63:13** [10301] A small difference of form.
 - **63:14** "And they did not toil" stands here also in the Lucianic Greek; Rahlfs has it at the end of verse 13. [10302] Many: "a spirit came down *from* the Lord", with the Greek.

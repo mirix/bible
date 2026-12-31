@@ -18,7 +18,7 @@
 
 **24:8** Be careful of yourself with the affliction of leprosy; be careful to do according to all the law that the priests, the Levites, tell you; as I commanded you, to be careful to do.
 
-**24:9** Remember what the Lord your God did with Mariam on the way, at your going out of Egypt.
+**24:9** Remember what the Lord your God did with Miriam on the way, at your going out of Egypt.
 
 **24:10** And if your fellow owes you a debt, whatever it is, you shall not enter his house to take any pledge;
 

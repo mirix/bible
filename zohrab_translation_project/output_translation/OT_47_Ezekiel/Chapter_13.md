@@ -4,24 +4,24 @@
 
 **13:1** And the word of the Lord came to me, and says:
 **13:2** Son of man, prophesy against the prophets of Israel who prophesy there, and you shall say to the prophets who prophesy out of their own hearts: you shall prophesy, and shall say to them: Hear the oracles of the Lord.
-**13:3** So says Adovnay the Lord: Woe to those who prophesy out of their own hearts, who go after their own spirits, and do not see at all!
+**13:3** Thus says Adonai the Lord: Woe to those who prophesy out of their own hearts, who go after their own spirits, and do not see at all!
 **13:4** Like foxes in ruins were your prophets, Israel.
 **13:5** And they did not stand in firmness; and they gathered flocks upon the house of Israel, and those who spoke in the name of the Lord were not made firm;
-**13:6** who saw falsehood, and told vain divination; who said: So says the Lord; and I the Lord did not send them; and they began to raise up words.
-**13:7** Did you not see false visions, and tell vain divinations, and say: So says the Lord; and I the Lord did not speak?
-**13:8** Therefore say: So says Adovnay the Lord: Because your words are false, and your divinations vain, therefore I am against you, says Adovnay the Lord.
-**13:9** And I will stretch out my hand upon the prophets who saw falsehoods and spoke vain things. In the instruction of my people they shall not stand, and in the writings of the house of Israel they shall not be written, and into the land of Israel they shall not enter; and they shall know that I am Adovnay the Lord.
+**13:6** who saw falsehood, and told vain divination; who said: Thus says the Lord; and I the Lord did not send them; and they began to raise up words.
+**13:7** Did you not see false visions, and tell vain divinations, and say: Thus says the Lord; and I the Lord did not speak?
+**13:8** Therefore say: Thus says Adonai the Lord: Because your words are false, and your divinations vain, therefore I am against you, says Adonai the Lord.
+**13:9** And I will stretch out my hand upon the prophets who saw falsehoods and spoke vain things. In the instruction of my people they shall not stand, and in the writings of the house of Israel they shall not be written, and into the land of Israel they shall not enter; and they shall know that I am Adonai the Lord.
 **13:10** Because they led my people astray, and said: Peace, peace; and there was no peace; and he himself was building a wall, and they were plastering it, that it might fall:
 **13:11** say to those who were plastering that this is folly, for it is about to fall. Rain shall come and shall flood, and I will put hurling-stones into their joinings, and they shall be thrown down; a wind shall rise, and shall overturn.
 **13:12** And behold, the wall was thrown down; and they shall no more say to you: Where is your plaster that you plastered?
-**13:13** For so says Adovnay the Lord: I will let loose winds that carry away, in my fury, and rain shall come to flood, in my wrath; and the hurling-rocks I will bring in rage upon it, to the end.
+**13:13** For thus says Adonai the Lord: I will let loose winds that carry away, in my fury, and rain shall come to flood, in my wrath; and the hurling-rocks I will bring in rage upon it, to the end.
 **13:14** And I will raze the wall that you were plastering, and it shall be thrown down; and I will cast it to the earth, and its foundations shall be uncovered; and it shall fall, and shall come to an end with reproof. And you shall know that I am the Lord.
 **13:15** And I will accomplish my fury upon the wall and upon its plasterers, and it shall be thrown down. And I will say to you: There is no wall anywhere, nor its plasterers,
-**13:16** the prophets of Israel who prophesied over Jerusalem, and saw peace for it, and there was no peace, says Adovnay the Lord.
+**13:16** the prophets of Israel who prophesied over Jerusalem, and saw peace for it, and there was no peace, says Adonai the Lord.
 **13:17** And you, son of man, set your face firmly against the daughters of your people, who prophesied out of their own hearts; prophesy against them,
-**13:18** and you shall say: So says Adovnay the Lord: Woe to those who sew and stitch cushions under every elbow of the hand, and make head-coverings for the head of every stature, to pervert souls! For the souls of my people were perverted; and they stupefied souls,
+**13:18** and you shall say: Thus says Adonai the Lord: Woe to those who sew and stitch cushions under every elbow of the hand, and make head-coverings for the head of every stature, to pervert souls! For the souls of my people were perverted; and they stupefied souls,
 **13:19** and slandered me before my people for one handful of barley and for one piece of bread, to kill souls that were not worthy of death, and to save alive souls that ought not to live, when you spoke in the ears of the people, which delights in the voice of vanity.
-**13:20** Therefore so says the Lord, the Lord: Behold, I am against your cushions, at which you gathered souls, and I will tear them from your arms; and I will send away to scattering the souls that you perverted.
+**13:20** Therefore thus says the Lord, the Lord: Behold, I am against your cushions, at which you gathered souls, and I will tear them from your arms; and I will send away to scattering the souls that you perverted.
 **13:21** And I will tear your head-coverings, and will save my people out of your hands, and they shall no more be in your hands for gathering. And you shall know that I am the Lord.
 **13:22** Because you turned aside the heart of the righteous man by unrighteousness, and I had not perverted him; and strengthened the hands of the lawless man, not to turn back at all from his lawlessness, and from his evil ways, and live:
 **13:23** therefore you shall see falsehoods no more, and divinations you shall divine no more; and I will save my people out of your hands; and you shall know that I am the Lord.
@@ -33,9 +33,9 @@
 - **13:4** Some copies: "were ruins", or "the ruined places were" [12458]; the form hardly gives sense.
 - **13:5** "And they gathered flocks upon the house of Israel": so the oldest Greek. The Greek 22, 23, 36, 48, 88 and others, and six Armenian copies, have "and they did not gather". The Hebrew and the Syriac speak of a fence. "In the name of the Lord": the Greek has "in the day of the Lord". Some copies: "did not stand firm" [12459].
 - **13:6** Some copies: "and they saw falsehood" [12460]. "And I the Lord did not send": so many Greek copies, with "I".
-- **13:7** "And say: So says the Lord; and I the Lord did not speak": in most Greek copies (in XII, 88 and Alex. under the asterisk) and in the Syriac; not in Rahlfs. Some copies: "you told", another tense [12461].
+- **13:7** "And say: Thus says the Lord; and I the Lord did not speak": in most Greek copies (in XII, 88 and Alex. under the asterisk) and in the Syriac; not in Rahlfs. Some copies: "you told", another tense [12461].
 - **13:8** Some copies have "therefore say" with another pointing word [12462].
-- **13:9** "In the instruction" (*khratu*); some copies have *khramu*, "in the breach of my people they shall not be" [12463], a scribe's change of one letter. "Adovnay": in 23, 36, 42, 48, 26 and others, and in the Syriac.
+- **13:9** "In the instruction" (*khratu*); some copies have *khramu*, "in the breach of my people they shall not be" [12463], a scribe's change of one letter. "Adonai": in 23, 36, 42, 48, 26 and others, and in the Syriac.
 - **13:10** Some copies: "they led the people astray"; the base manuscript has another form of "himself" [12464].
 - **13:11** "This is folly": the Greek has the word (*aphrosynē*) in XII and 88; it is another rendering of the Hebrew word for "whitewash". Not in Rahlfs or the Syriac. "Say": so some Armenian copies and the Greek; Zohrab's text has "he says" (*asē* for *asa*) [12465]. The same note gives another form of "joinings".
 - **13:12** "They shall no more say": the oldest Greek has "they shall not say"; many Greek copies leave out "not", and so some Armenian copies: "and they shall say to you" [12466]. The Syriac has "and it shall be said to you".

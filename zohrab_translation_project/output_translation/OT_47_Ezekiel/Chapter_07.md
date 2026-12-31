@@ -3,10 +3,10 @@
 ## Translation
 
 **7:1** And the word of the Lord came to me, and says:
-**7:2** And you, son of man, say: So says Adovnay the Lord: To the land of the Israelites an end has come; the end has come upon the four sides of the land.
+**7:2** And you, son of man, say: Thus says Adonai the Lord: To the land of the Israelites an end has come; the end has come upon the four sides of the land.
 **7:3** Behold, the end has come upon you. And I will send upon you, and will require vengeance of you according to your ways, and will repay you according to all your loathsome things.
 **7:4** And my eye shall not spare you, and I will not have mercy; for according to your goings I will repay you, and your loathsome things shall be in the midst of you; and you shall know that I am the Lord.
-**7:5** For so says the Lord, the Lord: An evil, behold, one evil has come;
+**7:5** For thus says the Lord, the Lord: An evil, behold, one evil has come;
 **7:6** the end has arrived; it has awakened against you.
 **7:7** Behold, the tangle has come upon you who dwell in the land. The time has come, the day has drawn near; and not with tumult, and not with birth-pangs.
 **7:8** But now from near at hand I will pour out my wrath upon you, and will fulfil my fury in you, and will judge you according to your ways, and will put upon you all the abominations of your worships.
@@ -24,11 +24,11 @@
 **7:20** The choicest of their ornaments they turned to arrogance, and made of them the images of their loathsome worships; therefore I will make it an uncleanness to them,
 **7:21** and will deliver them into the hands of strangers to plunder them, and to the evildoers of the earth for spoil; and they shall defile them.
 **7:22** And I will turn away my face from them, and from the various ornaments that you made for your own selves, and they shall defile them. And they shall defile my visitation, and shall enter into them without distinction, and shall defile them,
-**7:23** and shall make a confusion; for the land was filled with the judgements of their bloods, and the cities were full of lawlessness.
+**7:23** and shall make a confusion; for the land was filled with the judgments of their bloods, and the cities were full of lawlessness.
 **7:24** And I will bring the evil ones of the nations, and they shall inherit their houses; and I will overthrow the pride of their might, and their holy things shall be defiled.
 **7:25** Atonement shall come, and one shall seek peace, and shall not find it.
 **7:26** There shall be woe upon woe, and ill news upon ill news. Visions shall be sought from the prophets, and easing laws from the priest, and counsels from the elders, and they shall not be found.
-**7:27** The king shall mourn, and the prince shall put on ruin, and the hands of the people of the land shall grow slack. According to their ways I will do to them, and according to their judgements I will take vengeance on them; and they shall know that I am the Lord.
+**7:27** The king shall mourn, and the prince shall put on ruin, and the hands of the people of the land shall grow slack. According to their ways I will do to them, and according to their judgments I will take vengeance on them; and they shall know that I am the Lord.
 
 ## Textual & Philological Apparatus
 - **7:3–9** The Armenian has the order of the Hebrew, of the Syriac, and of the Greek 22, 23, 36, 48, 51 and 231. In Rahlfs, and in most Greek copies, verses 7–9 stand before 3–4, so that the verse numbers differ.
@@ -51,7 +51,7 @@
 - **7:20** "Therefore I will make it": so many Greek copies; Rahlfs has "I have given".
 - **7:21** Many copies: "and I will deliver it into the hands of strangers" [12389].
 - **7:22** "And from the various ornaments that you made for your own selves, and they shall defile them": in no Greek or Syriac copy. Holmes and Parsons cite it from eight Armenian copies. Some copies lack it; many: "and they shall enter into them", another form [12390]. It reads like a note on verse 20 that came into the text.
-- **7:23** "With the judgements of their bloods": so the Greek XII, 88 and the Complutensian ("judgement of bloods"), and the Syriac; Rahlfs has "full of peoples".
+- **7:23** "With the judgments of their bloods": so the Greek XII, 88 and the Complutensian ("judgment of bloods"), and the Syriac; Rahlfs has "full of peoples".
 - **7:24** The first half is in most Greek copies (XII and the Alexandrian text under the asterisk) and in the Syriac; not in Rahlfs. Some copies: "the evils of the nations … of their might" [12391].
 - **7:26** "Easing laws" (*diwričʻkʻ*): the Greek and the Syriac have "and the law shall perish from the priest". The word is strange here and has no witness. "And they shall not be found" has none either.
 - **7:27** "The king shall mourn": in most Greek copies (the Alexandrian text under the asterisk) and in the Syriac; not in Rahlfs.

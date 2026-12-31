@@ -4,7 +4,7 @@
 
 **30:1** And Moses spoke with the sons of Israel, as the Lord commanded Moses.
 
-**30:2** And Moses spoke with the rulers of the sons of Israel, and says, This is the word that the Lord ordered.
+**30:2** And Moses spoke with the rulers of the sons of Israel, and says: This is the word that the Lord ordered.
 
 **30:3** Any man, a man, if he vows a vow to the Lord, or swears an oath with a bond, or binds himself to anything concerning his soul, he shall not make his word void; but everything that goes out from his mouth he shall do.
 

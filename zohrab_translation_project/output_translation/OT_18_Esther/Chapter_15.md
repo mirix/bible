@@ -2,21 +2,21 @@
 
 ## Translation
 
-### The end of the message of Murt'k'ē, and Esther's answer
+### The end of the message of Mordecai, and Esther's answer
 
 *(Follows 4:8.)*
 
 **15:1** [4:8] And he said to him, charging her that she should go in and ask of the king, and entreat for the people.
 
-**15:2** [4:8] "For you shall remember the days of your afflictions, how you were nourished in my hands; because Haman, the second to the king, has spoken about us, to death.
+**15:2** [4:8] For you shall remember the days of your afflictions, how you were nourished in my hands; because Haman, the second to the king, has spoken about us, to death.
 
-**15:3** [4:8] Now you shall entreat the Lord God with petitions, and speak," he says, "to the king for us, and save us from death."
+**15:3** [4:8] Now you shall entreat the Lord God with petitions, and speak, he says, to the king for us, and save us from death.
 
-**15:4** [4:9] And Aṙnat'ew went in, and spoke with her all these words.
+**15:4** [4:9] And Arnat'ew went in, and spoke with her all these words.
 
-**15:5** [4:10] And Esther says to Aṙnat'ew, "Go to Murt'k'ē and say,
+**15:5** [4:10] And Esther says to Arnat'ew: Go to Mordecai and say,
 
-**15:6** [4:11] that every nation of this kingdom knows that every man or woman who enters to the king into the inner chamber without his calling has no salvation; only he to whom the king stretches out the golden staff, he alone lives. And I have not been called to go in to the king, for these are thirty days."
+**15:6** [4:11] that every nation of this kingdom knows that every man or woman who enters to the king into the inner chamber without his calling has no salvation; only he to whom the king stretches out the golden staff, he alone lives. And I have not been called to go in to the king, for these are thirty days.
 
 *(Chapter 4:12 follows.)*
 
@@ -26,7 +26,7 @@
 
 **15:4** [5:1] And it came to pass on the third day, when she ceased from her prayers, she stripped off from herself the garment of mourning, and put on her purples, and she became very splendid.
 
-**15:5** [5:1a] And she called upon God her overseer, and the saviour of all; and she took her two beloved handmaids.
+**15:5** [5:1a] And she called upon God her overseer, and the Saviour of all; and she took her two beloved handmaids.
 
 **15:6** [5:1a] One held up the hem of her garment;
 
@@ -38,23 +38,23 @@
 
 **15:10** [5:1d] And he lifted up his face, which was reddened with glory, and looked. And the lady fell, and changed her colour, and became as one who faints; and she bowed upon the head of the handmaid who went before her.
 
-**15:11** [5:1e] And God turned the breath of the king to gentleness; and hastening, the king quickly came down with great fear from his throne, and took the lady upon his arms, and raised her up; and he entreated and comforted her with words of peace, and said to her,
+**15:11** [5:1e] And God turned the breath of the king to gentleness; and hastening, the king quickly came down with great fear from his throne, and took the lady upon his arms, and raised her up; and he entreated and comforted her with words of peace, and said to her:
 
-**15:12** [5:1f] "What is it with you, lady Esther? I am your brother; take heart.
+**15:12** [5:1f] What is it with you, lady Esther? I am your brother; take heart.
 
 **15:13** [5:1f] You shall not die, for my command and yours are together. Come near;
 
-**15:14** [5:2] and take the golden staff, and put it upon the neck of the lady." And he kissed her,
+**15:14** [5:2] and take the golden staff, and put it upon the neck of the lady. And he kissed her,
 
-**15:15** [5:2] and says, "Speak with me."
+**15:15** [5:2] and says: Speak with me.
 
-**15:16** [5:2a] And Esther says to him, "I saw you, lord, as an angel of God, and my heart was troubled from fear of your glory.
+**15:16** [5:2a] And Esther says to him: I saw you, lord, as an angel of God, and my heart was troubled from fear of your glory.
 
-**15:17** [5:2a] For you are wonderful, my lord, and your face is full of graces."
+**15:17** [5:2a] For you are wonderful, my lord, and your face is full of graces.
 
 **15:18** [5:2b] And while she was speaking with him, she fell once again, from fear of the king.
 
-**15:19** [5:2b–5:3] And the king was greatly troubled, and all his servants; and the king's attendants entreated the lady. And the king says, "What do you wish, Esther, and what are these entreaties of yours? Truly I say to you, if you ask as much as half of my kingdom, I will give it to you."
+**15:19** [5:2b–5:3] And the king was greatly troubled, and all his servants; and the king's attendants entreated the lady. And the king says: What do you wish, Esther, and what are these entreaties of yours? Truly I say to you, if you ask as much as half of my kingdom, I will give it to you.
 
 *(Chapter 5:4 follows.)*
 

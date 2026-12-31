@@ -2,9 +2,9 @@
 
 ## Translation
 
-**31:1** The Lord spoke with Moses, and says,
+**31:1** The Lord spoke with Moses, and says:
 
-**31:2** See, I have called by name Beseliel the son of Uri, the son of Hur, of the tribe of Judah.
+**31:2** Behold, I have called by name Bezalel the son of Uri, the son of Hur, of the tribe of Judah.
 
 **31:3** And I filled him with the divine Spirit of wisdom, and of understanding, and of knowledge of every work,
 
@@ -12,21 +12,21 @@
 
 **31:5** blue, and purple, and twisted scarlet, and the setting of stones for the fullness of the work, and carpentry of wood; to work in every work.
 
-**31:6** And I, see, I gave him, and Eliab the son of Akhisama of the tribe of Dan; and into the heart of every wise one I gave wisdom; and they shall make everything that I commanded you:
+**31:6** And I, behold, I gave him, and Eliab the son of Akhisama of the tribe of Dan; and into the heart of every wise one I gave wisdom; and they shall make everything that I commanded you:
 
 **31:7** the tent of testimony, and the ark of the covenants, and the propitiation that is upon it, and all the vessels of the tent, and the places of sacrifice,
 
 **31:8** and the table and all its furnishing, and the holy lampstand and all its furnishing, and the altar of incense,
 
-**31:9** and the altar of burnt offerings and all its furnishing, and the basin and its base,
+**31:9** and the altar of whole burnt offerings and all its furnishing, and the basin and its base,
 
 **31:10** and the garments of ministry, and the holy vestments of Aaron the priest, and the garments of his sons, to be priests to me,
 
 **31:11** and the oil of anointing, and the incense compounded for the holy place. And everything that I commanded you, you shall do.
 
-**31:12** The Lord spoke with Moses, and says,
+**31:12** The Lord spoke with Moses, and says:
 
-**31:13** And you, speak with the sons of Israel, and say, Take care to keep my sabbaths; for it is a sign with me and with you for your generations, that you may know that I am the Lord who makes you holy.
+**31:13** And you, speak with the sons of Israel, and say: Take care to keep my sabbaths; for it is a sign with me and with you for your generations, that you may know that I am the Lord who makes you holy.
 
 **31:14** And you shall keep the sabbaths; for it is holy to the Lord, and to you. He who defiles it shall die by death; everyone who does work on it, that person shall perish from the midst of his people.
 

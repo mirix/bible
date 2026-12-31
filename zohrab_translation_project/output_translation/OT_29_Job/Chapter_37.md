@@ -12,7 +12,7 @@
 
 **37:5** and the Mighty One shall thunder with his wonderful voice; ※ for he made great things that we did not know.
 
-**37:6** ※ He commands the snow, "Be on the earth", and the wintry rains according to their strength.
+**37:6** ※ He commands the snow: Be on the earth, and the wintry rains according to their strength.
 
 **37:7** By the hand of every man he sets a seal, that every man may know his own weakness.
 

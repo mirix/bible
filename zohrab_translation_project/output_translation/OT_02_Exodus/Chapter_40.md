@@ -2,7 +2,7 @@
 
 ## Translation
 
-**40:1** And the Lord spoke with Moses, and says,
+**40:1** And the Lord spoke with Moses, and says:
 
 **40:2** In the first month, at the new moon of the month, you shall set up the tent, the roof of testimony.
 
@@ -12,7 +12,7 @@
 
 **40:5** And you shall put the golden altar, to burn incense before the ark of testimony; and you shall draw the covering of the veil at the door of the tent of testimony.
 
-**40:6** And you shall put the altar of burnt offerings by the door of the tent, the roof of testimony. And you shall anoint the tent round about; and everything that is in it you shall make holy round about.
+**40:6** And you shall put the altar of whole burnt offerings by the door of the tent, the roof of testimony. And you shall anoint the tent round about; and everything that is in it you shall make holy round about.
 
 **40:7** And you shall put the basin between the tent of testimony and the altar, and put water there.
 
@@ -20,7 +20,7 @@
 
 **40:9** And you shall take the oil of anointing, and anoint the tent, and everything that is in it; and you shall make it holy, and all its furnishing; and they shall be holy things.
 
-**40:10** And you shall anoint the altar of burnt offerings, and all its furnishing;
+**40:10** And you shall anoint the altar of whole burnt offerings, and all its furnishing;
 
 **40:11** and you shall make the altar holy, and the altar shall be holy of holies. And you shall anoint the basin, and its bases, and make it holy.
 
@@ -54,7 +54,7 @@
 
 **40:26** and he drew the curtain of the door of the tent.
 
-**40:27** And he put the altar of burnt offerings by the door of the tent, the roof of testimony, and offered up upon it burnt offerings and sacrifices, as the Lord commanded Moses.
+**40:27** And he put the altar of whole burnt offerings by the door of the tent, the roof of testimony, and offered up upon it whole burnt offerings and sacrifices, as the Lord commanded Moses.
 
 **40:28** And he put the basin between the tent of testimony and the altar, and put water into it,
 
@@ -82,7 +82,7 @@
 - **40:6** "And you shall anoint the tent round about, and everything that is in it": this is the short Greek text of Rahlfs 40:8. So the Armenian has it here, and then the fuller Hebrew form in vv. 7–9: two forms joined.
 - **40:18** "And he put the **propitiation** upon the ark from above", with the Syriac and the Hebrew; not in Rahlfs.
 - **40:22** "**Facing the table**", with the Syriac and the Hebrew; not in Rahlfs.
-- **40:27** "And offered up upon it burnt offerings and sacrifices, as the Lord commanded Moses", with the Syriac and the Hebrew; not in Rahlfs.
+- **40:27** "And offered up upon it whole burnt offerings and sacrifices, as the Lord commanded Moses", with the Syriac and the Hebrew; not in Rahlfs.
 - **40:31** "And drew the curtain of the door of the court", with the Syriac and the Hebrew; not in Rahlfs.
 - **40:36** "The cloud **of the Lord**", with the Syriac and the Hebrew. "All the **sons** of Israel"; Zohrab [887]: others, "all the **house** of Israel", with the Syriac and the Hebrew.
 - **40:8** "You shall **anoint** the court"; the Syriac has "you shall **set** the court".

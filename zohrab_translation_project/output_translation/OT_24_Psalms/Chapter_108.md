@@ -40,7 +40,7 @@
 
 **108:19** They shall be to him like the garment that he puts on, like the belt that he always wears about his waist.
 
-**108:20** This shall be done to those who spoke evil of me before the Lord, and who spoke evil things about my soul.
+**108:20** This is the work of those who spoke evil of me before the Lord, and who spoke evil things about my soul.
 
 **108:21** But you, Lord, Lord, deal with me according to your name, for your mercy is sweet. Redeem me,
 
@@ -80,7 +80,7 @@
 - **108:16** "*His* memory": with the Upper Egyptian, R and A.
 - **108:18** "They *shall enter*": the Greek and the Syriac have "it entered".
 - **108:19** Some [7484]: "that he wears about *his* waist".
-- **108:20** Others [7485]: "this is *the work* of those who spoke evil", as the Greek and the Syriac. The change is of one letter. "*Before* the Lord": the Greek has "from the Lord".
+- **108:20** Others [7485]: "this is *the work* of those who spoke evil", as the Greek and the Syriac. The change is of one letter. "*Before* the Lord": the Greek has "from the Lord". The other copies are followed in the text; the base manuscript has "this shall be done to those".
 - **108:21** Some [7486]: "*and* redeem me". "*Mercy*" is missing after "with me", with two Latin psalters, the later Greek text, A and the Syriac. "*According to* your name": the Greek and the Syriac have "for your name's sake".
 - **108:23** "As I slipped away": the Greek has "as it bends down", of the shadow.
 - **108:24** "By oil": as the Greek (*di' elaion*); one Latin line has "for mercy", from the similar Greek word.

@@ -8,9 +8,9 @@
 
 **27:3** I am a strong city, a city besieged in vain. I will water it, for it shall be taken by night, and by day its wall shall fall.
 
-**27:4** For there was none who did not lay hands on it. Who shall set me to guard stubble of grain in a field? Because of this warrior I have rejected it from now on. Therefore the Lord did all things that he had ordained. "We are burned," it says;
+**27:4** For there was none who did not lay hands on it. Who shall set me to guard stubble of grain in a field? Because of this warrior I have rejected it from now on. Therefore the Lord did all things that he had ordained. We are burned, it says;
 
-**27:5** its dwellers shall cry out: "Let us make peace with him."
+**27:5** its dwellers shall cry out: Let us make peace with him.
 
 **27:6** The gathered sons of Jacob shall put forth new shoots; Israel shall blossom, and the inhabited world shall be filled with his fruit.
 
@@ -24,7 +24,7 @@
 
 **27:11** And after a long time no green herb shall be found in it, for it has dried up. You women who come hurrying from the spectacle, draw near! For it is not a people in which there is wisdom. Therefore let not God who made them pity them; let not him who formed them have mercy on them.
 
-**27:12** And it shall be on that day, the Lord shall make a barrier from the trench of the River as far as the parts of Ṙin Korura; but you, gather the sons of Israel one by one.
+**27:12** And it shall be on that day, the Lord shall make a barrier from the trench of the River as far as the parts of Rin Korura; but you, gather the sons of Israel one by one.
 
 **27:13** And it shall be on that day, they shall sound the great trumpet; and those scattered shall come from the land of the Assyrians, and those lost in the land of the Egyptians; and they shall worship the Lord upon the holy mountain in Jerusalem.
 

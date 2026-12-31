@@ -2,17 +2,17 @@
 
 ## Translation
 
-**9:1** [9:1–2a] And Tubi called Hraphayel and says to him: Brother Azaria,
+**9:1** [9:1–2a] And Tobias called Raphael and says to him: Brother Azariah,
 
-**9:3** [9:2b] take with you one servant and two camels, and go to Hragiws of the Medes, to Gabayel, and bring me the silver from there; and take him with you and bring him to the wedding;
+**9:3** [9:2b] take with you one servant and two camels, and go to Raga of the Medes, to Gabayel, and bring me the silver from there; and take him with you and bring him to the wedding;
 
-**9:4** [9:3] because Hraguel swore: I do not release you.
+**9:4** [9:3] because Raguel swore: I do not release you.
 
 **9:5** [9:4] Now my father is counting these days, and if we delay, he is in grief with great distress.
 
-**9:6** [9:5] And Hraphayel went, and rested at Gabayel's, and gave him the writing of the deed; and he brought him the bags together with the seals, and gave them to him.
+**9:6** [9:5] And Raphael went, and rested at Gabayel's, and gave him the writing of the deed; and he brought him the bags together with the seals, and gave them to him.
 
-**9:12** [9:6] And rising early in the morning, they went to the wedding. And Tubia was well pleased with his wife.
+**9:12** [9:6] And rising early in the morning, they went to the wedding. And Tobias was well pleased with his wife.
 
 ## Textual & Philological Apparatus
 

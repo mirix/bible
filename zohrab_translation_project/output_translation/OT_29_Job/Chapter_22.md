@@ -26,15 +26,15 @@
 
 **22:12** ※ Does not he who looks to the heights see? ※ Behold, he has brought low those who are clothed with pride.
 
-**22:13** And you said, "What did the Mighty One know? Or will he judge in the gloom?
+**22:13** And you said: What did the Mighty One know? Or will he judge in the gloom?
 
-**22:14** Cloud is his covering, and shall he not be seen? And shall he go about the circle of heaven?"
+**22:14** Cloud is his covering, and shall he not be seen? And shall he go about the circle of heaven?
 
 **22:15** Shall he not keep the everlasting paths, which righteous men have trodden,
 
 **22:16** who were snatched away before their time? A welling river are their foundations;
 
-**22:17** who said, "What will the Lord do to us, or what will the Almighty bring upon us?"
+**22:17** who said: What will the Lord do to us, or what will the Almighty bring upon us?
 
 **22:18** And he filled their houses with good; but the counsel of the ungodly is far from him.
 
@@ -58,7 +58,7 @@
 
 **22:28** He shall restore to you the dwelling of righteousness; and upon your ways there shall be light.
 
-**22:29** For you humbled yourself, and said, "I have been proud." And the one lowly of eyes he shall make to live;
+**22:29** For you humbled yourself, and said: I have been proud. And the one lowly of eyes he shall make to live;
 
 **22:30** and he shall deliver the blameless, and you shall be saved by the purity of your hands.
 

@@ -2,7 +2,7 @@
 
 ## Translation
 
-**34:1** And the Lord says to Moses, Hew for yourself two tablets of stone like the first tablets, and come up to me onto the mountain; and I will write on the tablets the words that were on the first tablets, which you broke.
+**34:1** And the Lord says to Moses: Hew for yourself two tablets of stone like the first tablets, and come up to me onto the mountain; and I will write on the tablets the words that were on the first tablets, which you broke.
 
 **34:2** Be ready for tomorrow, and you shall go up in the morning onto Mount Sinai, and wait for me there on the head of the mountain.
 
@@ -18,11 +18,11 @@
 
 **34:8** And Moses hastened, and bent low, and bowed down to the ground,
 
-**34:9** and says, If I have found grace before you, Lord, let the Lord go with us; for this people is stiff-necked; and you shall take away our lawlessnesses and our sins, and we shall be yours.
+**34:9** and says: If I have found grace before you, Lord, let the Lord go with us; for this people is stiff-necked; and you shall take away our lawlessnesses and our sins, and we shall be yours.
 
-**34:10** And the Lord says to Moses, See, I set a covenant with you before all your people; and I will do marvels that have not come to be in all the earth and in all nations; and all this people, in whose midst you are, shall see the works of the Lord; for wonderful are the things that I will do for you.
+**34:10** And the Lord says to Moses: Behold, I set a covenant with you before all your people; and I will do marvels that have not come to be in all the earth and in all nations; and all this people, in whose midst you are, shall see the works of the Lord; for wonderful are the things that I will do for you.
 
-**34:11** Take care of everything that I commanded you today. See, I drive out from your face the Amorite, and the Canaanite, and the Hittite, and the Perizzite, and the Hivite, and the Girgashite, and the Jebusite.
+**34:11** Take care of everything that I commanded you today. Behold, I drive out from your face the Amorite, and the Canaanite, and the Hittite, and the Perizzite, and the Hivite, and the Girgashite, and the Jebusite.
 
 **34:12** Take care for yourself, lest you set a covenant with the dwellers in the land into which you are going, among them; lest there be a stumbling block for you.
 
@@ -54,7 +54,7 @@
 
 **34:26** The first crops of your land you shall bring into the house of the Lord your God. Do not cook a lamb in its mother's milk.
 
-**34:27** And the Lord says to Moses, Write for yourself these words; for by this word I set a covenant with you, and with me, Israel.
+**34:27** And the Lord says to Moses: Write for yourself these words; for by this word I set a covenant with you, and with me, Israel.
 
 **34:28** And Moses was before the Lord forty days and forty nights; he ate no bread, and drank no water. And he wrote on the tablets the words of the covenant, the ten sayings.
 

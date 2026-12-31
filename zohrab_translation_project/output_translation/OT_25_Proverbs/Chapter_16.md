@@ -50,7 +50,7 @@
 
 **16:24** Good words are a honeycomb; and their sweetness is a healing of souls.
 
-**16:25** There are ways that seem to a man to be straight, and their end looks to the depth of hell.
+**16:25** There are ways that seem to a man to be straight, and their end looks to the depth of Hades.
 
 **16:26** A man in labours strives for his own soul, and drives off his own destruction; but the crooked one carries destruction in his own mouth.
 

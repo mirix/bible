@@ -12,7 +12,7 @@
 
 **4:5** See that I have taught you rights and judgments, as the Lord commanded me, to do so in the land into which you are to enter, to inherit it.
 
-**4:6** And you shall keep and do them; for that is your wisdom and understanding before all the nations, who shall hear all these rights, and say, Behold, a wise and understanding people is this great nation.
+**4:6** And you shall keep and do them; for that is your wisdom and understanding before all the nations, who shall hear all these rights, and say: Behold, a wise and understanding people is this great nation.
 
 **4:7** For what great nation is there that has God near to them, as the Lord our God is in everything for which we call to him?
 
@@ -20,7 +20,7 @@
 
 **4:9** Look to yourself, and guard your soul well; do not forget all these words that your eyes saw, and let them not be put away from your heart all the days of your life; and you shall make them known to your sons, and to the sons of your sons:
 
-**4:10** the day on which you stood at Horeb before the Lord your God, on the day of the assembly, when the Lord said to me, Assemble the people to me, and they shall hear my words, which I will teach them, to be afraid of me all the days that they are alive upon the earth; and they shall teach their sons.
+**4:10** the day on which you stood at Horeb before the Lord your God, on the day of the assembly, when the Lord said to me: Assemble the people to me, and they shall hear my words, which I will teach them, to be afraid of me all the days that they are alive upon the earth; and they shall teach their sons.
 
 **4:11** And you came near, and stood at the foot of the mountain; and the mountain was blazing with fire up to heaven; and there was darkness, and gloom, and mist.
 
@@ -86,17 +86,17 @@
 
 **4:42** for the killer to flee there, whoever kills his companion, and not knowingly, and did not hate him yesterday and the day before; let him take refuge in one of those cities, and live:
 
-**4:43** Bosor in the desert, in the plain, in the land of Reuben; and Ramoth in Galaad, of Gad; and Gaulon in Basan, of Manasse.
+**4:43** Bosor in the desert, in the plain, in the land of Reuben; and Ramoth in Gilead, of Gad; and Gaulon in Basan, of Manasseh.
 
 **4:44** And this is the law that Moses set before the sons of Israel.
 
 **4:45** And these are the testimonies and the rights and the judgments that Moses spoke with the sons of Israel when they went out from the land of the Egyptians,
 
-**4:46** on the far side of the Jordan, in the valley that is near the house of Phegor, in the land of Seon king of the Amorites, who dwelt in Esebon, whom Moses and the sons of Israel struck when they went out from the land of the Egyptians.
+**4:46** on the far side of the Jordan, in the valley that is near the house of Phegor, in the land of Sihon king of the Amorites, who dwelt in Heshbon, whom Moses and the sons of Israel struck when they went out from the land of the Egyptians.
 
 **4:47** And they inherited their land, and the land of Og king of Basan, of the two kings of the Amorites who were on the far side of the Jordan, toward the east,
 
-**4:48** from Aroer, which is by the edge of the valley of Arnon, as far as the mountain of Seon, which is by Hermon,
+**4:48** from Aroer, which is by the edge of the valley of Arnon, as far as the mountain of Sihon, which is Hermon,
 
 **4:49** all Arabia, which is on the far side of the Jordan toward the east, as far as the sea of the Arabians, under Asedoth of the Hewn rock.
 
@@ -115,7 +115,7 @@
 - **4:20** "Took **by the hand**": the LXX has "took", the Syriac "brought near".
 - **4:31** "God is merciful": the LXX and the Syriac add "**the Lord your God**". Zohrab [1693]: some, "which he **promised** to them".
 - **4:19** "**Adornment**" (*զարդ*) translates the LXX κόσμος; the Syriac has "hosts". "The Lord God": the LXX and the Syriac have "the Lord **your** God".
-- **4:48** "As far as", with the Syriac. "Which is **by** Hermon": Zohrab [1702], others, "which **is** Ahermon", with the LXX and the Syriac.
+- **4:48** "As far as", with the Syriac. "Which is **by** Hermon": Zohrab [1702], others, "which **is** Ahermon", with the LXX and the Syriac. The other copies are followed in the text; the base manuscript has "which is by Hermon".
 - **4:7** Zohrab [1680]: the margin, with many, "that has **in it** God near to them".
 - **4:2** Zohrab [1678]: the margin, with some, "the **commandments** of the Lord God".
 - **4:43** Zohrab [1699]: some, "in the **plain** land of Reuben", with the LXX.

@@ -2,73 +2,73 @@
 
 ## Translation
 
-**30:1** When Rachel saw that she had borne no son to Jacob, Rachel was jealous of her sister, and says to Jacob, Give me sons; and if not, I die.
+**30:1** When Rachel saw that she had borne no son to Jacob, Rachel was jealous of her sister, and says to Jacob: Give me sons; and if not, I die.
 
-**30:2** Jacob was angry with Rachel and says to her, Am I in place of God, who has kept from you the fruit of your belly?
+**30:2** Jacob was angry with Rachel and says to her: Am I in place of God, who has kept from you the fruit of your belly?
 
-**30:3** And Rachel says to Jacob, Then here is my maidservant Balla; go in to her, and she shall bear upon my knees, and I also shall make sons by her.
+**30:3** And Rachel says to Jacob: Then here is my maidservant Balla; go in to her, and she shall bear upon my knees, and I also shall make sons by her.
 
 **30:4** And she gave him Balla her maidservant for a wife. And Jacob went in to her.
 
 **30:5** And Balla, Rachel's handmaid, conceived and bore a son to Jacob.
 
-**30:6** And Rachel says, God has done me right, and heard my voice, and given me a son. Because of this she called his name Dan.
+**30:6** And Rachel says: God has done me right, and heard my voice, and given me a son. Because of this she called his name Dan.
 
 **30:7** And Balla, Rachel's handmaid, conceived again and bore a second son to Jacob.
 
-**30:8** And Rachel says, God has helped me, for I joined battle with my sister and overcame. And she called his name Nephthalim.
+**30:8** And Rachel says: God has helped me, for I joined battle with my sister and overcame. And she called his name Naphtali.
 
 **30:9** When Leah saw that she had stopped bearing, she took Zelpha her handmaid and gave her to Jacob for a wife.
 
 **30:10** Zelpha, Leah's handmaid, conceived and bore a son to Jacob.
 
-**30:11** And Leah says, My fortune has come to me. And she named his name Gad.
+**30:11** And Leah says: My fortune has come to me. And she named his name Gad.
 
 **30:12** Zelpha, Leah's handmaid, conceived and bore a second son to Jacob.
 
-**30:13** And Leah says, Blessed am I, for the women shall call me blessed. And she called his name Aser, greatness.
+**30:13** And Leah says: Blessed am I, for the women shall call me blessed. And she called his name Asher, greatness.
 
-**30:14** Reuben went in the days of wheat harvest, and found apples of mandrake in the field, and brought them to Leah his mother. Rachel says to Leah her sister, Give me some of your son's mandrakes.
+**30:14** Reuben went in the days of wheat harvest, and found apples of mandrake in the field, and brought them to Leah his mother. Rachel says to Leah her sister: Give me some of your son's mandrakes.
 
-**30:15** And Leah says, Is it not enough for you that you took my husband? Will you take my son's mandrakes also? And Rachel says, Not so; let him sleep with you this night in return for your son's mandrakes.
+**30:15** And Leah says: Is it not enough for you that you took my husband? Will you take my son's mandrakes also? And Rachel says: Not so; let him sleep with you this night in return for your son's mandrakes.
 
-**30:16** And when Jacob came in from the field at evening, Leah went out to meet him, and says, You shall come in to me today; for I have hired you in return for my son's mandrakes. And he slept with her that night.
+**30:16** And when Jacob came in from the field at evening, Leah went out to meet him, and says: You shall come in to me today; for I have hired you in return for my son's mandrakes. And he slept with her that night.
 
 **30:17** And God heard Leah. She conceived and bore Jacob a fifth son.
 
-**30:18** And Leah says, God has given me my wages, because I gave my maidservant to my husband. And she called his name Issachar, which is Wages.
+**30:18** And Leah says: God has given me my wages, because I gave my maidservant to my husband. And she called his name Issachar, which is Wages.
 
 **30:19** And Leah conceived once more, and bore a sixth son to Jacob.
 
-**30:20** And Leah says, God has gifted me a good gift; from now on my husband will love me, for I have borne him six sons. And she named his name Zebulun.
+**30:20** And Leah says: God has gifted me a good gift; from now on my husband will love me, for I have borne him six sons. And she named his name Zebulun.
 
 **30:21** And after this she bore a daughter, and called her name Dinah.
 
 **30:22** And God remembered Rachel; and God heard her and opened her womb.
 
-**30:23** And she conceived and bore a son to Jacob. And Rachel says, God has taken my reproach from me.
+**30:23** And she conceived and bore a son to Jacob. And Rachel says: God has taken my reproach from me.
 
-**30:24** And she called his name Joseph. She says, May God add to me yet another son.
+**30:24** And she called his name Joseph. She says: May God add to me yet another son.
 
-**30:25** And it came to be, when Rachel had borne Joseph, Jacob says to Laban, Send me away, that I may go to my place and to my land.
+**30:25** And it came to be, when Rachel had borne Joseph, Jacob says to Laban: Send me away, that I may go to my place and to my land.
 
 **30:26** And give me the wives, and my children, for whom I served you, that I may go; for you yourself know the service that I served you.
 
-**30:27** Laban says to him, If I have found grace before you: I took omens, that God has blessed me at your foot.
+**30:27** Laban says to him: If I have found grace before you: I took omens, that God has blessed me at your foot.
 
-**30:28** And Laban says, Make clear to me your wages from me, and I will give them.
+**30:28** And Laban says: Make clear to me your wages from me, and I will give them.
 
-**30:29** Jacob says to him, You know how I have served you, and how many your flocks were with me.
+**30:29** Jacob says to him: You know how I have served you, and how many your flocks were with me.
 
 **30:30** It was only a little before me, and it has increased to a multitude; and the Lord God has blessed you at my foot. And now, when shall I make a house for myself?
 
-**30:31** And Laban says to him, What shall I give you? And Jacob says to him, Give me nothing, but do only this thing for me. I will again pasture your flocks and keep them.
+**30:31** And Laban says to him: What shall I give you? And Jacob says to him: Give me nothing, but do only this thing for me. I will again pasture your flocks and keep them.
 
 **30:32** And let all your flocks pass before you today; and separate from one another every speckled and grey sheep, and every dun one of the pasture among the lambs. And everything speckled among the lambs, and white among the goats, shall be the wages.
 
 **30:33** And my righteousness shall appear on the day of tomorrow, that these are my wages before you. Everything that is not mottled and spotted among the goats, and grey-mottled among the lambs, shall be counted to me among things stolen.
 
-**30:34** And Laban says to him, Let it be according to your word.
+**30:34** And Laban says to him: Let it be according to your word.
 
 **30:35** And on that day he separated the blue-grey and spotted he-goats, and all the blue-grey and spotted goats, and all the white among them, and all the dun among the lambs, and gave them into the hand of his sons.
 

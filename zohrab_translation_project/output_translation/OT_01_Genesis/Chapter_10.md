@@ -8,7 +8,7 @@
 
 **10:3** And the sons of Gamer: Askanaz, and Riphath, and Torgom.
 
-**10:4** And the sons of Javan: Elisa and Tharsis, the Kitians and the Rhodians.
+**10:4** And the sons of Javan: Elisa and Tarshish, the Kitians and the Rhodians.
 
 **10:5** And from these were parted the islands of the nations in their land, each according to tongue, in their nations and in their clans.
 
@@ -18,7 +18,7 @@
 
 **10:8** And Cush begot Nimrod; he began to be a giant upon the earth.
 
-**10:9** And he was a giant, a hunter before the Lord God; because of this they say, Like Nimrod, a giant before the Lord God.
+**10:9** And he was a giant, a hunter before the Lord God; because of this they say: Like Nimrod, a giant before the Lord God.
 
 **10:10** And the beginning of his kingdom was Babylon, and Oreg, and Akad, and Kalane, in the land of Shinar.
 
@@ -32,7 +32,7 @@
 
 **10:15** And Canaan begot Sidon his firstborn, and the Hittite,
 
-**10:16** and the Jebusite, and the Amorite, and the Gergesite,
+**10:16** and the Jebusite, and the Amorite, and the Girgashite,
 
 **10:17** and the Hivite, and the Arukite, and the Aminite,
 

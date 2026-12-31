@@ -4,11 +4,11 @@
 |---|---|---|
 | դառնացող | embittering | "embittering house" |
 | Ոգի / Հոգի | Spirit | |
-| քրովբէք, քերովբէք; քերոբ | k'erovbēs; k'erob | |
+| քրովբէք, քերովբէք; քերոբ | cherubim; cherub | |
 | գազանք / կենդանիք | beasts / living creatures | |
 | գարշելիք / պղծութիւնք | loathsome things / abominations, defilement | |
 | անօրէնութիւն, անիրաւութիւն, ամպարշտութիւն, յանցանք | lawlessness, iniquity, impiety, transgressions | |
-| իրաւունք, հրամանք | judgements, commands | |
+| իրաւունք, հրամանք | judgments, commands | |
 | տանջանք, վրէժք | torments, vengeances | |
 | սինլքորք | the few who are left | |
 | սիղեխք, հոմանիք, կապէնք, վարձք | paramours, lovers, hire, payments | ch. 16 and 23 |
@@ -29,7 +29,7 @@
 - **Building words (ch. 40–43):** *kozak* chamber, *kamar* arch, *konkʻ* porch, *miǰocʻ* space, *dahličkʻ* halls, *patšgam* gallery, *aṙancʻkʻ* spaces apart, *xoršk'* recesses, *anǰrpet* division, *pʻołocʻkʻ* passages, *xoyakk'* capitals, *uluk* hand's breadth, *tʻzaw* span, *kʻawutʻiwn* place of atonement, *bun* trunk (Greek *ariēl*), *tačar* temple, *tun* house, *sełan* altar or table.
 - **Measures:** *griw*, *ardu*, *kʻoṙ*, *kapič* (grain); *kʻsēst*, *sapʻor* "jar" (liquids); *dang*, *sikł*, *mnas* (weights).
 - **Names of God:** "Adovnay / Adonay the Lord", "the Lord, the Lord", "the Lord, the Lord God", as they stand in each place. "The Lord, the Lord" is also the Syriac, but many Greek copies have it: not *Arm1*.
-- **Names:** K'ovbar / K'obar, Gełgeł, Yezonia, P'ałtia, Banea, Sap'an, T'amuz, Buzi, Yovak'im, Noy, Yovb, Daniēl; Ooła, Oołiba, P'akud, Suē, Kuē; Amovn, Kedem, T'eman, Dagovn, Nageb, Rabovt'; Makdovł, Suhen, Pat'urēs, Tayan, Sasis / Sayis, Tap'nas; Ełam, Mosok', T'obēl, Edov / Idovma; Govg, Magovg, Ṙovsmesovk', T'ovbel, Gomer, T'orgom; Dawit', Sadovk; Ełładay, Emat', Berovt', Sabarsima, Awnan, Engadea, Engadis. The twelve tribes have their usual English names.
+- **Names:** K'ovbar / K'obar, Geghgegh, Yezonia, Pelatiah, Benaiah, Shaphan, T'amuz, Buzi, Jehoiachin, Noah, Job, Daniel; Oholah, Oholibah, P'akud, Sue, Kue; Ammon, Kedem, Teman, Dagon, Nageb, Rabovt'; Migdol, Suhen, Pat'ures, Tayan, Sasis / Sayis, Tahpanhes; Elam, Mosok', T'obel, Edom / Idovma; Gog, Magovg, Rovsmesovk', T'ovbel, Gomer, T'orgom; David, Zadok; Eghghaday, Hamath, Berovt', Sabarsima, Awnan, Engadea, Engadis. The twelve tribes have their usual English names.
 - **The Greek text:** Rahlfs is mostly the short text. Zohrab very often has the longer text, with most Greek copies and the Syriac. Many of these words stand under Origen's asterisk in the Greek 88 or XII, so they come from the Hebrew through the Greek.
 - **Origen's asterisk** is printed on Zohrab's page only at 23:32.
 - **Probably *Arm1*** (wording of the Syriac, in no Greek copy of Holmes–Parsons): 1:7; 33:24; 33:25; 35:6. Agreement with the Syriac noted also at 23:21, 23:34, 25:17, 29:4, 34:17 and 48:35.

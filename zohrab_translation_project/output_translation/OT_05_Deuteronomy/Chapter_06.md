@@ -26,7 +26,7 @@
 
 **6:12** and you shall eat, and be filled.
 
-**6:13** Be careful of yourself, lest you forget the Lord your God, who brought you out of the land of the Egyptians, out of the house of slavery. Of the Lord your God you shall be afraid, and him only you shall serve; and to him you shall cleave, and by his name you shall swear.
+**6:13** Be careful of yourself, lest you forget the Lord your God, who brought you out of the land of the Egyptians, out of the house of slavery. Of the Lord your God you shall be afraid, and him you shall serve; and to him you shall cleave, and by his name you shall swear.
 
 **6:14** Do not go after foreign gods, and after the gods of the nations that are round about you;
 
@@ -40,9 +40,9 @@
 
 **6:19** to chase all the enemies from before your face, as he also spoke.
 
-**6:20** And it shall be, when tomorrow your son asks you, and says, What are the testimonies and the rights and the judgments that the Lord our God commanded us?
+**6:20** And it shall be, when tomorrow your son asks you, and says: What are the testimonies and the rights and the judgments that the Lord our God commanded us?
 
-**6:21** You shall say to your son, We were servants of Pharaoh in Egypt; and the Lord God brought us out from there with a mighty hand and with a high arm.
+**6:21** You shall say to your son: We were servants of Pharaoh in Egypt; and the Lord God brought us out from there with a mighty hand and with a high arm.
 
 **6:22** And the Lord gave signs and wonders, very great and very grievous, in the land of the Egyptians, on Pharaoh and on his house, before us;
 
@@ -54,7 +54,7 @@
 
 ## Textual & Philological Apparatus
 
-- **6:13** "And him **only** you shall serve": "only" is not in Rahlfs or the Syriac. It is the form in which the verse is quoted in the Gospels (Matthew 4:10; Luke 4:8). Zohrab [1729]: others lack "only", as Rahlfs and the Syriac do.
+- **6:13** "And him **only** you shall serve": "only" is not in Rahlfs or the Syriac. It is the form in which the verse is quoted in the Gospels (Matthew 4:10; Luke 4:8). Zohrab [1729]: others lack "only", as Rahlfs and the Syriac do. The other copies are followed in the text; the base manuscript has "him only". The others, with Rahlfs and the Syriac, lack "only".
 - **6:3** "These are the rights and the judgments… land of the Egyptians" stands in Rahlfs at the beginning of 6:4; the Syriac lacks it. "That **Moses** commanded": Rahlfs has "that **the Lord** commanded". "**Promised** to give you": the LXX and the Syriac have "spoke"; so some copies in Zohrab [1724].
 - **6:4** "The Lord our God, the Lord is one", with the LXX and the Syriac.
 - **6:5** "With all your **power**", with the LXX; the Syriac has "with all your **possessions**".

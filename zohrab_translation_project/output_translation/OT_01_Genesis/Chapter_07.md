@@ -2,7 +2,7 @@
 
 ## Translation
 
-**7:1** And the Lord God says to Noah, Enter, you and all your house, into the ark; for you I have seen righteous before me in this generation ※.
+**7:1** And the Lord God says to Noah: Enter, you and all your house, into the ark; for you I have seen righteous before me in this generation ※.
 
 **7:2** And of all clean cattle bring in with you seven by seven, male and female; and of all cattle that are not clean, two by two, male and female.
 

@@ -26,7 +26,7 @@
 
 **17:12** While the expectation is weak within, it counts for much the ignorance of what brings on the causes of the torment.
 
-**17:13** And they, through the fierce and terrible night, which had come upon them from the unapproachable darkness of hell, slept the same sleep.
+**17:13** And they, through the fierce and terrible night, which had come upon them from the unapproachable darkness of Hades, slept the same sleep.
 
 **17:14** Now they were stricken by the signs of phantoms, and now they fainted by the betrayal of their souls; for suddenly and unawares the dread was poured thick upon them.
 
@@ -55,7 +55,7 @@
 - **17:9** [9013] Some: "by the *diseases* of insects, and by the hissings of reptiles ... to look *back* at the air". Oskan: "and escape from nowhere". "Strange thing": the reading *teratōdes*, as in a corrector of Sinaiticus, Venetus, 613, 766 and the Syriac; Rahlfs *tarachōdes*, "disturbing".
 - **17:11** [9014] Some have "help" in the plural.
 - **17:12** "The ignorance": the Armenian letters can also be read "of fears".
-- **17:13** [9015] Some: "and they, the terrible night, having come upon them from the unapproachable darkness of the *work* of hell, the same". The page has *gortsoyn verahaselots'*, "of the work, having come upon"; the digital text of the note has *gortsots'n verahaṙelots'*. "Unapproachable" (*adytōn*): 336, with the Armenian and perhaps the Latin; Rahlfs *adynatou*, "powerless".
+- **17:13** [9015] Some: "and they, the terrible night, having come upon them from the unapproachable darkness of the *work* of Hades, the same". The page has *gortsoyn verahaselots'*, "of the work, having come upon"; the digital text of the note has *gortsots'n verahaṙelots'*. "Unapproachable" (*adytōn*): 336, with the Armenian and perhaps the Latin; Rahlfs *adynatou*, "powerless".
 - **17:14** [9016] One copy: "the dread *brought in* upon them".
 - **17:15** [9017] Some: "then *however* it was, there he fell, shut in a prison without iron".
 - **17:16** [9018] Some: "or else".

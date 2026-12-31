@@ -8,7 +8,7 @@
 
 **87:3** Let my prayers come before you, Lord; let your ear bend down to my requests.
 
-**87:4** For my soul was filled with torments, and my life came near to hell,
+**87:4** For my soul was filled with torments, and my life came near to Hades,
 
 **87:5** and I was counted with those who go down into the pit. I became like a man without a helper,
 

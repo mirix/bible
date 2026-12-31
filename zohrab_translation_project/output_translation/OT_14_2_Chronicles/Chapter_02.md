@@ -8,9 +8,9 @@
 
 **2:2** And Solomon gathered seventy thousand men, bearers of burdens, and eighty thousand stone-cutters in the mountains; and their overseers were three thousand and six hundred.
 
-**2:3** And Solomon sent to K'iram king of Tyre, and says, As you did with my father David, and gave him cedar wood to build himself a house to dwell in,
+**2:3** And Solomon sent to Hiram king of Tyre, and says: As you did with my father David, and gave him cedar wood to build himself a house to dwell in,
 
-**2:4** so now, see, I his son am building a house to the name of the Lord my God, to hallow it to him, to burn incense before him, and what is set forth at all times, and to offer whole burnt offerings always, mornings and evening, and on the sabbaths, and at the new moons, and at the feasts of our God; for ever this is from Israel.
+**2:4** so now, behold, I his son am building a house to the name of the Lord my God, to hallow it to him, to burn incense before him, and what is set forth at all times, and to offer whole burnt offerings always, mornings and evening, and on the sabbaths, and at the new moons, and at the feasts of our God; for ever this is from Israel.
 
 **2:5** And this house that I am building is great, for our God is great above all the gods.
 
@@ -24,11 +24,11 @@
 
 **2:10** And to the workers who cut the wood I have given bread for food, wages for your servants: twenty thousand kor of wheat, and twenty thousand kor of barley, and twenty thousand measures of wine, and of oil twenty thousand measures.
 
-**2:11** And K'iram king of Tyre spoke in writing, and sent to Solomon: Because the Lord loved his people, he gave you to be king over them.
+**2:11** And Hiram king of Tyre spoke in writing, and sent to Solomon: Because the Lord loved his people, he gave you to be king over them.
 
-**2:12** And K'iram says, Blessed is the Lord God of Israel, who made the heavens and the earth, who gave King David a wise son, knowing understanding and wisdom, who shall build the house of the Lord, and the house of his kingship.
+**2:12** And Hiram says: Blessed is the Lord God of Israel, who made the heavens and the earth, who gave King David a wise son, knowing understanding and wisdom, who shall build the house of the Lord, and the house of his kingship.
 
-**2:13** And now, see, I have sent you a wise man who knows understanding, K'iram my servant.
+**2:13** And now, behold, I have sent you a wise man who knows understanding, Hiram my servant.
 
 **2:14** His mother is of the daughters of Dan, and his father is a man of Tyre. He knows how to work gold and silver, and bronze, and iron, and stones, and wood, and to weave purple, and blue, and fine linen, and scarlet, and to carve carvings, and to understand every device that you give him, with your wise men, and with the wise men of David my lord, your father.
 
@@ -51,7 +51,7 @@
 - **2:8** "**No one knows how to cut … as your servants do**": only the Armenian; the Greek "I know that your servants know how to cut". Compare 3 Kingdoms 5:6. "Your servants **shall go** with my servants": the Lucianic manuscripts, and the Armenian, draw the verb here from 2:9.
 - **2:10** "And of **oil** twenty thousand measures": with A, N, others and the corrector of Vaticanus; the first hand of Vaticanus lacks the oil.
 - **2:12** "**King** David": with A, N and most.
-- **2:13** "K'iram **my servant**" (*paida*): with A, N and nearly all Greek manuscripts, and the corrector of Vaticanus. Rahlfs "K'iram **my father**" (*patera*), with the first hand of Vaticanus and three others; the Hebrew has "Huram-**abi**". The Syriac has only the name. The Armenian keeps the common Greek reading.
+- **2:13** "Hiram **my servant**" (*paida*): with A, N and nearly all Greek manuscripts, and the corrector of Vaticanus. Rahlfs "Hiram **my father**" (*patera*), with the first hand of Vaticanus and three others; the Hebrew has "Huram-**abi**". The Syriac has only the name. The Armenian keeps the common Greek reading.
 - **2:16** "You shall **gather** it" (*synaxeis*): with A and c₂; Rahlfs "you shall **bring** it".
 - **2:17** "Sojourners **in Jerusalem**": only the Armenian; the Greek and the Syriac "in the land of Israel". Two Greek manuscripts have "in the land of Jerusalem". "**And** six hundred": with A, N and others.
 - **2:18** "Foremen over **them**": the Greek "over the people".

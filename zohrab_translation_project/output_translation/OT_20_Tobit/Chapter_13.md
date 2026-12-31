@@ -2,9 +2,9 @@
 
 ## Translation
 
-**13:1** And Tubit wrote prayers for rejoicing, and says: Blessed is God who lives for ever, and his kingdom;
+**13:1** And Tobit wrote prayers for rejoicing, and says: Blessed is God who lives for ever, and his kingdom;
 
-**13:2** for he strikes and has mercy, he brings down to the pit and brings up; and there is no one who flees from his hands.
+**13:2** for he strikes and has mercy, he brings down to Hades and brings up; and there is no one who flees from his hands.
 
 **13:3** Confess him, sons of Israel, before the nations;
 

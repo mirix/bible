@@ -3,15 +3,15 @@
 ## Translation
 
 **64:1** If you open the heavens, trembling from you shall seize the mountains,
-**64:2** and they shall melt like wax before fire; and fire shall burn up your adversaries, and your name shall be shown to those who oppose you, and from your face the nations shall be thrown into turmoil.
+**64:2** and they shall melt like wax before fire; and fire shall burn up your adversaries, and your name shall be shown to those who oppose you, and from your face the heathen shall be thrown into turmoil.
 **64:3** When you do glorious things, trembling from you shall seize the mountains.
 **64:4** From of old we have not heard, and our eyes have not seen, a God besides you, and your works, which you will do for those who wait for your mercy.
-**64:5** For it shall go to meet those who do what is right, and they shall remember your ways. Now see, you were angry, and we sinned; because of this we strayed.
+**64:5** For it shall go to meet those who do what is right, and they shall remember your ways. Now behold, you were angry, and we sinned; because of this we strayed.
 **64:6** And we all became like unclean things; all our righteousness like the clothes of a woman in her courses. And we were all shaken off like a leaf, because of our lawless acts; winds drove us away.
 **64:7** And there is no one who calls on your name, and no one who remembers to make you his refuge. For you turned your face away from us, and handed us over because of our sins.
 **64:8** And now, Lord, you are our Father. We are clay, and you our Former; and we are all the works of your hands.
 **64:9** Do not be angry with us, Lord, beyond measure, and do not remember our sins in time. And now look, Lord! For all your people,
-**64:10** and the city of your holiness, Sion, became a ruin; Jerusalem became like a wilderness.
+**64:10** and the city of your holiness, Zion, became a ruin; Jerusalem became like a wilderness.
 **64:11** The house of our holiness was given over to a curse, and the glory that our fathers blessed was burnt with fire, and all our glorious things fell down.
 **64:12** And over all these things did you hold back, Lord, and keep silent? And you brought us low beyond measure.
 

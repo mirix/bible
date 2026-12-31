@@ -2,15 +2,15 @@
 
 ## Translation
 
-**6:1** And it seemed pleasing before Dareh, and he set over the kingdom a hundred and twenty nobles, to be in all his kingdom;
+**6:1** And it seemed pleasing before Darius, and he set over the kingdom a hundred and twenty nobles, to be in all his kingdom;
 **6:2** and over them three givers of commands, and one of them was Daniel; to give commands to those nobles, that the king might have no toil.
 **6:3** And Daniel was above them, for an abundant spirit was in him;
 **6:4** and the king set him over all his kingdom. And the givers of commands and the nobles were jealous, and sought causes against Daniel; and they found no cause at all, or transgression, or pretext against him, for he was faithful.
 **6:5** And the givers of commands say: We do not find a cause against Daniel from anywhere, except in the laws of his God.
-**6:6** Then the givers of commands and the nobles stood before the king, and say to him: Dareh, king, live for ever!
+**6:6** Then the givers of commands and the nobles stood before the king, and say to him: Darius, king, live for ever!
 **6:7** All those who are in your kingdom have taken counsel, generals and nobles, commanders and governors, to establish by royal decree and to make firm a covenant: that if anyone asks a petition of any god, or of man, for thirty days, except of you, O king, he shall fall into the pit of lions.
 **6:8** Now establish the covenant, O king, and write a writing, that the order of the Medes and Persians may not be annulled.
-**6:9** Then Dareh the king gave command to write the order.
+**6:9** Then Darius the king gave command to write the order.
 **6:10** And Daniel, when he knew that the order was set, went into his house; and the windows were open for him in his upper rooms, facing Jerusalem; and three times a day he knelt, and stood in prayer, and gave thanks before his God, as he had done before.
 **6:11** Then those men watched, and found Daniel standing in prayer and beseeching his God.
 **6:12** They came near, and say to the king: King, did you not set a covenant, that every man who asks a petition of any god, or of man, for thirty days, except of you, O king, shall fall into the pit of lions? And the king says: The word is true; and the order of the Medes and of the Persians it is not lawful to change.
@@ -26,10 +26,10 @@
 **6:22** My God sent his angel, and stopped the mouths of these lions, and they did not destroy me; for before him uprightness was found in me; and before you also, O king, I have done no harm.
 **6:23** Then the king was gladdened in his soul, and gave an order to bring Daniel out of the pit. Daniel was brought out of the pit, and no hurt at all was found in him, for he believed in his God.
 **6:24** And the king gave an order, and they brought the men who had slandered Daniel; and they were thrown into the pit of the lions, they and their sons, and their wives; and they had not yet reached the floor of the pit when the lions had mastery of them, and ground all their bones small.
-**6:25** Then Dareh the king wrote to all nations, and peoples, and tongues, that dwelt in all the earth: Peace be multiplied to you!
+**6:25** Then Darius the king wrote to all nations, and peoples, and tongues, that dwelt in all the earth: Peace be multiplied to you!
 **6:26** From my face this order has been set through every dominion of my kingdom, that they fear and tremble before the face of the God of Daniel; for he is the living God, and stands for ever; and his kingdom is not destroyed, and his dominion is to the end.
 **6:27** He is a helper, and he saves, and does signs in heaven and on earth; he who saved Daniel from the mouth of the lions.
-**6:28** And it went well with Daniel in the kingdom of Dareh, and of Kiuros the Persian.
+**6:28** And it went well with Daniel in the kingdom of Darius, and of Cyrus the Persian.
 
 ## Textual & Philological Apparatus
 - **Numbering:** one lower than in Rahlfs and in the Syriac (6:1 here is 6:2 there).
@@ -51,6 +51,6 @@
 - **6:25** [12176] One copy: "you *who dwell*".
 - **6:26** [12177] Some: a small difference of form.
 - **6:27** "Signs": the Greek and the Syriac "signs *and wonders*"; the two words are missing in most Armenian copies. "From the *mouth* of the lions": with many Greek copies; Rahlfs "from the hand".
-- **6:28** "Of Dareh, and of Kiuros": the Greek and the Syriac repeat "in the kingdom". [12178] Some: a different form of the verb; "in these *and of Kiuros the Persian* is missing".
+- **6:28** "Of Darius, and of Cyrus": the Greek and the Syriac repeat "in the kingdom". [12178] Some: a different form of the verb; "in these *and of Cyrus the Persian* is missing".
 - **Greek apparatus:** Holmes–Parsons 4, PDF 480–484.
 - **Scan:** p. 606 read. The digital text agrees with it.

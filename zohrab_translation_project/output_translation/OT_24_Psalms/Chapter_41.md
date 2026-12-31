@@ -12,7 +12,7 @@
 
 **41:5** As I remembered this, my soul was wretched in me; I took courage, that I will go in under the wonderful roof of the house of God, with a voice of exultation of praise, and with a voice of feasting.
 
-**41:6** Now why are you sad, my soul, or why do you trouble me? Hope in God, give praise to him; the saviour of my face is God.
+**41:6** Now why are you sad, my soul, or why do you trouble me? Hope in God, give praise to him; the Saviour of my face is God.
 
 **41:7** My soul was greatly troubled; because of this I remembered you from the land of the Jordan, from Hermon, from the Little Mountain.
 
@@ -24,7 +24,7 @@
 
 **41:11** While they broke my bones, my enemies reproached me, saying to me every day: Where is your God?
 
-**41:12** Now why are you sad, my soul, or why do you trouble me? Hope in God, give praise to him; the saviour of my face is God.
+**41:12** Now why are you sad, my soul, or why do you trouble me? Hope in God, give praise to him; the Saviour of my face is God.
 
 *Lines: 13.*
 

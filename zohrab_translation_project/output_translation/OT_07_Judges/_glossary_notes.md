@@ -11,7 +11,7 @@
 - "Says" for the historic present. "On me, Lord!" for *en emoi, Kyrie* (6:13, 15).
 
 ## Names
-Samegar, Jabin, Asovr, Sisara, Deborah, Barak son of Abineem, Kades, Nephthalim, Zabulon, Aser, Ephrem, Manasseh, Thabor, Kison, Jael, Haber the Kenite, Gideon son of Joash, Ephra, Esri, Abiezer, Jeroboal, Oreb and Zeb, Zebee and Salmana, Socchoth, Phanuel, Midian, Amalek, Galaad, Abimelech, Baal Berith, Joatham, Garizin, Gaal son of Abed, Zebul, Hamor, Thebes, Cusarsathem, Godoniel, Eglom, Avod son of Gera, Thola, Jair, Kamon, Jephthah, Masepha, Tob, Kamovs, Sehon, Esebon, Arbok, Sephena, Elon, Abdon son of Ellek, Manoe, Saraa, Esthaul, Samphson, Thamnatha, Ascalon, Etem, Elkeu, Dalila, Ovrek, Dagon, Mica, Laisa, Cariatharim, Rob, Gethson, Selo, Jebus, Gabaa, Rama, Bersabee, Phenees, Baal Thama, Nua, Remon, Jabis of Galaad, Sikim, Eghebona.
+Samegar, Jabin, Hazor, Sisera, Deborah, Barak son of Abineem, Kadesh, Naphtali, Zebulun, Asher, Ephraim, Manasseh, Thabor, Kison, Jael, Haber the Kenite, Gideon son of Joash, Ephra, Esri, Abiezer, Jerubbaal, Oreb and Zeeb, Zebah and Zalmunna, Succoth, Phanuel, Midian, Amalek, Gilead, Abimelech, Baal Berith, Jotham, Garizin, Gaal son of Abed, Zebul, Hamor, Thebes, Cusarsathem, Godoniel, Eglon, Avod son of Gera, Thola, Jair, Kamon, Jephthah, Mizpah, Tob, Kamovs, Sihon, Heshbon, Arbok, Sephena, Elon, Abdon son of Ellek, Manoe, Zorah, Esthaul, Samson, Timnah, Ascalon, Etem, Elkeu, Dalila, Ovrek, Dagon, Micah, Laisa, Cariatharim, Rob, Gershon, Shiloh, Jebus, Gabaa, Ramah, Beersheba, Phinehas, Baal Thama, Nua, Rimmon, Jabesh of Gilead, Shechem, Eghebona.
 
 ## Verse numbers
 17:14 = the first sentence of 18:1; 21:24 includes 21:25. The rest is noted in each chapter.

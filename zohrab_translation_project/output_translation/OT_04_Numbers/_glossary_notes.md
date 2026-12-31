@@ -31,7 +31,7 @@
 "Says" is kept as a historic present. "The Lord", "God" and "the Lord God" follow the Armenian exactly.
 
 ## Names
-Joshua son of Nave (Ause); Caleb son of Jephone; Mariam; Salpaad; Balaam son of Beor; Balak son of Sepphor; Phogor; Seon; Og king of Basan; Esebon; Jazer; Kades; Hor; Nabau; Raboth of Moab; Nabad (Zohrab's form for the LXX Nadab); Phinehas; Gethson, Kahath, Merari; Aser, Nephthalim.
+Joshua son of Nave (Ause); Caleb son of Jephunneh; Miriam; Salpaad; Balaam son of Beor; Balak son of Zippor; Phogor; Sihon; Og king of Basan; Heshbon; Jazer; Kadesh; Hor; Nebo; Raboth of Moab; Nabad (Zohrab's form for the LXX Nadab); Phinehas; Gershon, Kohath, Merari; Asher, Naphtali.
 
 ## Main findings
 - **Numbers of the muster:** the tribe figures in ch. 26 do not add up to the total (582,030 against 601,730); table in Chapter 26. Also 1:33, 1:41, 3:28, 3:34 (with the Syriac), 4:36 (with the Syriac).

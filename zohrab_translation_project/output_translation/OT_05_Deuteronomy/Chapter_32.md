@@ -30,7 +30,7 @@
 
 **32:14** butter of cows and milk of ewes, with the fat of lambs, of rams, of the sons of bulls, and of he-goats, with the kidney fat of wheat; and the blood of the grape they drank as wine.
 
-**32:15** Jacob ate and was filled; he grew sleek, and the beloved kicked; he grew fat, he grew thick, and he grew broad; and he left the Lord God his Maker, and revolted from God his saviour.
+**32:15** Jacob ate and was filled; he grew sleek, and the beloved kicked; he grew fat, he grew thick, and he grew broad; and he left the Lord God his Maker, and revolted from God his Saviour.
 
 **32:16** They angered me with foreign things, and with their abominations they embittered me.
 
@@ -40,11 +40,11 @@
 
 **32:19** The Lord saw, and was jealous, and was wrathful, because of the anger of his sons and daughters;
 
-**32:20** and he said, I will turn my face away from them, and show them what shall be at the end of days; for they are a crooked generation, sons in whom there is no faith.
+**32:20** and he said: I will turn my face away from them, and show them what shall be at the end of days; for they are a crooked generation, sons in whom there is no faith.
 
 **32:21** They made me jealous with no-gods, and angered me with their idols; and I will make them jealous with a no-nation, and with a mindless people I will anger them.
 
-**32:22** For a fire has blazed up from my anger; it shall burn to the lowest hell; it shall eat the earth and its yield; it shall set ablaze the foundations of the mountains.
+**32:22** For a fire has blazed up from my anger; it shall burn to the lowest Hades; it shall eat the earth and its yield; it shall set ablaze the foundations of the mountains.
 
 **32:23** I will heap up evils upon them, and use up my arrows upon them.
 
@@ -52,9 +52,9 @@
 
 **32:25** From outside the sword shall make them childless, and from the storerooms, fear; the young man with the maiden, and the suckling with the settled old man.
 
-**32:26** I said, I will scatter them; I will make the memory of them cease from among men;
+**32:26** I said: I will scatter them; I will make the memory of them cease from among men;
 
-**32:27** if not for the anger of the enemies, lest they live long, and lest the adversaries be exalted, and say, Our hand is high, and it was not the Lord who did all this.
+**32:27** if not for the anger of the enemies, lest they live long, and lest the adversaries be exalted, and say: Our hand is high, and it was not the Lord who did all this.
 
 **32:28** For they are a nation that has lost counsel, and there is no wisdom in them;
 
@@ -74,17 +74,17 @@
 
 **32:36** For the Lord shall judge his people, and be comforted over his servants; for he saw them loosened, and failing, and given over into captivity.
 
-**32:37** And the Lord said, Where are their gods in whom they had trusted,
+**32:37** And the Lord said: Where are their gods in whom they had trusted,
 
 **32:38** the fat of whose slaughterings you ate, and drank the wine of their offerings? Let them rise up and help you, and be your support.
 
 **32:39** See, see, that I am, and there is no other besides me. I kill, and I make alive; I strike, and I heal; and there is no one who shall take out of my hands.
 
-**32:40** For I will lift up my hands to heaven, and swear by my right hand, and say, Alive am I for ever.
+**32:40** For I will lift up my hands to heaven, and swear by my right hand, and say: Alive am I for ever.
 
 **32:41** For I will sharpen my sword like the lightning, and my hand shall take hold of judgments; and I will repay vengeance to my enemies, and to those who hate me I will repay.
 
-**32:42** I will make my arrows drunk with blood, and my sword shall eat flesh, with the blood of the wounded of the captivity, from the heads of the rulers of the enemies. Be glad, heavens, together with him, and let all the sons of God bow down to him.
+**32:42** I will make my arrows drunk with blood, and my sword shall eat flesh, with the blood of the wounded and of the captivity, from the heads of the rulers of the enemies. Be glad, heavens, together with him, and let all the sons of God bow down to him.
 
 **32:43** Be glad, nations, with his people, and let all the angels of God strengthen him; for vengeance is sought for the blood of his sons, and he shall seek vengeance, and repay judgments to the enemies, and repay those who hate; and the Lord shall make clean the land of his people. And Moses wrote this song of praise on that day, and taught it to the sons of Israel.
 
@@ -92,24 +92,24 @@
 
 **32:45** And Moses finished speaking with all Israel,
 
-**32:46** and says to them, Take heed with your hearts to all these words, by which I set a testimony with you today; which you shall command your sons, to keep and to do all the words of these laws.
+**32:46** and says to them: Take heed with your hearts to all these words, by which I set a testimony with you today; which you shall command your sons, to keep and to do all the words of these laws.
 
 **32:47** For it is not some empty word for you; for this is your life, and because of this word you shall have long days upon the land into which you cross the Jordan to inherit it.
 
-**32:48** And the Lord spoke with Moses on the same day, and says,
+**32:48** And the Lord spoke with Moses on the same day, and says:
 
-**32:49** Go up to Mount Nabari, to Mount Nabau, which is in the land of Moab facing Jericho, and see the land that I will give to the sons of Israel as a possession.
+**32:49** Go up to Mount Nabari, to Mount Nebo, which is in the land of Moab facing Jericho, and see the land that I will give to the sons of Israel as a possession.
 
 **32:50** And die there on the mountain on which you go up, and be added to your people, in the way that Aaron your brother died on Mount Hor, and was added to his people;
 
-**32:51** because you disobeyed my word among the sons of Israel, at the waters of Contention in Kades, in the wilderness in Sin; for you did not make me holy among the sons of Israel.
+**32:51** because you disobeyed my word among the sons of Israel, at the waters of Contention in Kadesh, in the wilderness in Sin; for you did not make me holy among the sons of Israel.
 
 **32:52** You shall see the land facing you, and there you shall not enter.
 
 ## Textual & Philological Apparatus
 
 - **32:8** "According to the number of the **sons of God**": the Greek file has "**angels** of God", the Syriac, like the Masoretic Hebrew, "sons of **Israel**". Zohrab reports no variant. In the large Cambridge Septuagint (Brooke and McLean, 1911, p. 661) **the Armenian is the only witness cited for "sons of God"**; nearly all the Greek manuscripts have "angels of God", and "sons of Israel" is the reading of Aquila. The order in time: a Greek papyrus of the 1st c. BCE (Fouad 266) has "sons of God"; Aquila has "sons of Israel" in the 2nd c. CE; Justin (*Dialogue* 131, about 155–160) says that the Jews of his day read "Israel" and the Seventy "angels of God". "Sons of God" explains both of the others: one replaces the phrase with "angels", the other with "Israel". "Israel" is therefore an early change, not a medieval one, and here the Syriac stands with the later form. The Armenian reading was in print in 1805, before any of the modern finds. A Dead Sea scroll (4QDeut<sup>j</sup>) also has "sons of God"; it is mentioned for comparison only, and the conclusion does not rest on it.
-- **32:42–43** The Armenian has the long ending of the song with the LXX: the heavens, the sons of God, the nations and the angels. The Syriac is short, as in the later Hebrew: "praise his people, nations". "Let the angels **strengthen him**" follows the LXX. The Armenian counts the first line of this ending as v. 42.
+- **32:42–43** The Armenian has the long ending of the song with the LXX: the heavens, the sons of God, the nations and the angels. The Syriac is short, as in the later Hebrew: "praise his people, nations". "Let the angels **strengthen him**" follows the LXX. The Armenian counts the first line of this ending as v. 42. The other copies are followed in the text; the base manuscript has "of the wounded of the captivity".
 - **32:13** "He **suckled** them with honey", with the Syriac and many Greek manuscripts (*ethēlasen*); Rahlfs has "**they sucked** honey".
 - **32:27** "Lest the adversaries **be exalted**", with the Syriac; the LXX has "lest the adversaries **attack together**".
 - **32:17** "**Your** fathers", with the Syriac; Rahlfs has "their fathers".

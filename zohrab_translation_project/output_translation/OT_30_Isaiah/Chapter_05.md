@@ -16,11 +16,11 @@ The beloved had a vineyard on a corner, in a place of richness.
 
 **5:6** And I will leave my vineyard, and it shall not be pruned, and it shall not be dug; and thorns shall grow in it as in a fallow field. And I will give command to my clouds not to rain upon my vineyard.
 
-**5:7** For the vineyard of the Lord of hosts is the house of Israel, and the man of Judah is a beloved new plant. I waited for it to do justice, and it did injustice, and not righteousness, but a cry.
+**5:7** For the vineyard of the Lord of powers is the house of Israel, and the man of Judah is a beloved new plant. I waited for it to do justice, and it did injustice, and not righteousness, but a cry.
 
 **5:8** Woe to those who join house to house, and bring field near to field, to take away what is their neighbour's! Will you dwell alone upon the earth?
 
-**5:9** See, all this was heard in the ears of the Lord of hosts. For though there be many houses, yet they shall turn to ruin; and though they be great and fair, there shall be no one to dwell in them.
+**5:9** Behold, all this was heard in the ears of the Lord of powers. For though there be many houses, yet they shall turn to ruin; and though they be great and fair, there shall be no one to dwell in them.
 
 **5:10** For where ten yoke of oxen work, there shall be one jar; and he who sows six artabas shall gather three measures.
 
@@ -30,17 +30,17 @@ The beloved had a vineyard on a corner, in a place of richness.
 
 **5:13** Therefore my people was delivered into captivity, because they did not know the Lord; and many became their corpses, for hunger of bread and thirst of water.
 
-**5:14** And hell made its soul wide, and opened its mouth, so as not to cease; and the glorious and the great and the rich and their evildoers shall go down, and he who made merry in her.
+**5:14** And Hades made its soul wide, and opened its mouth, so as not to cease; and the glorious and the great and the rich and their evildoers shall go down, and he who made merry in her.
 
 **5:15** And man shall be brought low, and a man shall be dishonoured; and haughty eyes shall be brought low.
 
-**5:16** And the Lord of hosts shall be exalted in justice, and the Holy One shall be glorified in righteousness.
+**5:16** And the Lord of powers shall be exalted in justice, and the Holy One shall be glorified in righteousness.
 
 **5:17** And those who were plundered shall graze like bulls; and lambs shall eat the waste places of those left behind.
 
 **5:18** Woe to those who draw their sins as with a long cord, and their acts of lawlessness as with the strap of a heifer's yoke!
 
-**5:19** who say, "Let what he is to do come near quickly, that we may see; and let the counsel of the Holy One of Israel come, that we may know."
+**5:19** who say: Let what he is to do come near quickly, that we may see; and let the counsel of the Holy One of Israel come, that we may know.
 
 **5:20** Woe to those who call evil good, and good evil; who make light darkness, and darkness light; who make bitter sweet, and sweet bitter!
 
@@ -50,9 +50,9 @@ The beloved had a vineyard on a corner, in a place of richness.
 
 **5:23** who justify the ungodly for bribes, and steal the right from the righteous!
 
-**5:24** Therefore, as a reed is kindled by sparks of fire, so they shall burn in a blazing flame; and their root shall be like chaff, and their flower shall go up like dust; for they did not want the law of the Lord of hosts, but even provoked the words of the Holy One of Israel.
+**5:24** Therefore, as a reed is kindled by sparks of fire, so they shall burn in a blazing flame; and their root shall be like chaff, and their flower shall go up like dust; for they did not want the law of the Lord of powers, but even provoked the words of the Holy One of Israel.
 
-**5:25** And the Lord of hosts was angry with wrath against his people, and laid his hand upon them, and struck them down. He was angry against the mountains, and their corpses became like dung along the roads. For all this his wrath did not turn away, but his hand is still raised.
+**5:25** And the Lord of powers was angry with wrath against his people, and laid his hand upon them, and struck them down. He was angry against the mountains, and their corpses became like dung along the roads. For all this his wrath did not turn away, but his hand is still raised.
 
 **5:26** Therefore he shall lift up a sign among the far nations, and shall bring them from the ends of the earth; and behold, quickly and swiftly they shall run, and lightly they shall arrive.
 

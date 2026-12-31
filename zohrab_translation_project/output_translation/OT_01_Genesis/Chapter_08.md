@@ -30,7 +30,7 @@
 
 **8:14** And in the seventh month, which was day twenty-seven of the month, the earth was dry.
 
-**8:15** And the Lord God spoke with Noah and says,
+**8:15** And the Lord God spoke with Noah and says:
 
 **8:16** Go out of that ark, you and your wife, and your sons, and your sons' wives with you.
 
@@ -40,9 +40,9 @@
 
 **8:19** And every beast, and every creeping thing that moves, and every bird from the earth, according to their kind, went out of the ark.
 
-**8:20** And Noah built an altar to God. And he took of all the clean cattle and of all the clean birds, and brought up a burnt offering upon the altar.
+**8:20** And Noah built an altar to God. And he took of all the clean cattle and of all the clean birds, and brought up a whole burnt offering upon the altar.
 
-**8:21** And the Lord God smelled a smell of sweet fragrance. And the Lord God said, taking it to mind, I will not go on to curse the earth any more because of the works of men; for the mind of men is fixed upon the care of evil from its childhood. So I will not go on to strike all living flesh any more, as I did.
+**8:21** And the Lord God smelled a smell of sweet fragrance. And the Lord God said, taking it to mind: I will not go on to curse the earth any more because of the works of men; for the mind of men is fixed upon the care of evil from its childhood. So I will not go on to strike all living flesh any more, as I did.
 
 **8:22** From now on, all the days of the earth, seed and harvest, cold and heat, summer and spring, by day and by night, shall not cease.
 

@@ -2,12 +2,12 @@
 
 ## Translation
 
-**8:1** In the third year of the kingdom of Bałtasar the king, a vision appeared to me. I, Daniel, after the former vision,
-**8:2** was in Šawš, in the palace, which is in the land of Elam; and I was standing beside Ubał.
-**8:3** I lifted up my eyes and saw, and behold, a ram stood opposite Ubał; and its horns were high, and one was higher than the other; and the one that was high came up later.
+**8:1** In the third year of the kingdom of Baltasar the king, a vision appeared to me. I, Daniel, after the former vision,
+**8:2** was in Shawsh, in the palace, which is in the land of Elam; and I was standing beside Ubagh.
+**8:3** I lifted up my eyes and saw, and behold, a ram stood opposite Ubagh; and its horns were high, and one was higher than the other; and the one that was high came up later.
 **8:4** I saw the ram contending against the sea, and against the north, and against the south; and no beasts stood before it, and there was none that escaped from its hands; and it did according to its will, and grew great;
 **8:5** and I gave heed. And behold, a he-goat was coming from the west over the face of the earth, and did not touch the earth; and the goat had one horn in the midst of its eyes.
-**8:6** And it reached the horned ram, which I had seen standing opposite Ubał; and it rushed upon it with the power of its strength.
+**8:6** And it reached the horned ram, which I had seen standing opposite Ubagh; and it rushed upon it with the power of its strength.
 **8:7** And I saw it come up to the ram. It was enraged, and struck the ram, and shattered both its horns; and the ram had no power to hold against its face. It threw it to the ground, and trampled it with its feet; and there was no one who would rescue the ram from the hands of the goat.
 **8:8** And the he-goat grew great with exceeding greatness; and when it had grown strong its great horn was shattered; and four other horns came up under it, toward the four winds of heaven.
 **8:9** And from one of them came out one mighty horn; and it grew very great toward the north;
@@ -17,7 +17,7 @@
 **8:13** And I heard one holy one who was speaking; and a holy one said to P'elmoni, who was speaking: Until when shall that vision stand: the sacrifices taken away, and the sin of desolation given, and the holy place and the power trampled?
 **8:14** And he says to him: Until evening and morning, a thousand two hundred and sixty-eight days; and the holy place shall be made holy.
 **8:15** And it came to pass, when I, Daniel, had seen the vision and was seeking to understand, that behold, there stood before me as it were the look of a man.
-**8:16** And I heard the voice of a man from the midst of Ubał, and he called, and says: Gabriēl, make that man understand the vision.
+**8:16** And I heard the voice of a man from the midst of Ubagh, and he called, and says: Gabriel, make that man understand the vision.
 **8:17** And he came and stood where I was standing; and at his coming I lost my senses, and fell upon my face. And he says to me: Take it to mind, son of man; for that vision is still for the times of the end.
 **8:18** And while he was speaking with me, I lost my senses, and fell upon my face to the ground; and he took hold of me, and set me on my feet,
 **8:19** and says to me: Behold, I will show you what is to come to pass at the end upon the earth; for the end is still at its times.
@@ -32,7 +32,7 @@
 
 ## Textual & Philological Apparatus
 - **Division:** margin letter 10 stands in verse 1, at "I, Daniel".
-- **8:2** "Šawš": the Greek *Sousois*. The Greek and the Syriac add "and I saw in a vision"; the text printed by Holmes–Parsons lacks it, as the Armenian. "Ubał" keeps the Greek *Oubal*; the Syriac "the gate (*abul*) of Ulai". [12199] Some: "in the palace of *Šoš*".
+- **8:2** "Shawsh": the Greek *Sousois*. The Greek and the Syriac add "and I saw in a vision"; the text printed by Holmes–Parsons lacks it, as the Armenian. "Ubagh" keeps the Greek *Oubal*; the Syriac "the gate (*abul*) of Ulai". [12199] Some: "in the palace of *Šoš*".
 - **8:3** [12200] One copy: "a ram *was coming*, opposite".
 - **8:4** "*Contending against* the sea" (*ogorēr*): the Greek "butting toward the sea". [12201] In the base manuscript: "*he sees* the ram".
 - **8:5** "From the *west*": as the Syriac; the Greek word can mean the south-west. "*One* horn": the Greek and the Syriac "a *conspicuous* horn". The Greek has "*all* the earth". [12202] Some: "I gave heed *to it*"; some: "I *was taking it to mind*".

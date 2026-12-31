@@ -10,7 +10,7 @@
 
 **[Section 18]**
 
-**8:4** "You I beg, O men, and I give out my voice to the sons of men.
+**8:4** You I beg, O men, and I give out my voice to the sons of men.
 
 **8:5** Understand cunning, you innocent; and you uninstructed, set it in your hearts.
 
@@ -78,7 +78,7 @@ If I tell you the things that come to be daily, and remind you of those that are
 
 **8:35** For my goings-out are goings-out of life; and my will is made ready from the Lord.
 
-**8:36** But those who sin against me are ungodly against their own souls; and those who hated me love death."
+**8:36** But those who sin against me are ungodly against their own souls; and those who hated me love death.
 
 ## Textual & Philological Apparatus
 

@@ -2,9 +2,9 @@
 
 ## Translation
 
-**3:1** And the Lord says to me again; he says: "Go, and love a woman who loves evil and is an adulteress; as God loved the sons of Israel, and they looked to foreign gods, and loved raisin cakes."
+**3:1** And the Lord says to me again; he says: Go, and love a woman who loves evil and is an adulteress; as God loved the sons of Israel, and they looked to foreign gods, and loved raisin cakes.
 **3:2** And I hired her for fifteen pieces of silver, and one cor of barley, and one measure of wine;
-**3:3** and I say to her: "For many days you shall sit for me; and you shall whore no more, and shall no more belong to another man."
+**3:3** and I say to her: For many days you shall sit for me; and you shall whore no more, and shall no more belong to another man.
 **3:4** For many days the sons of Israel shall sit without a king, and without a ruler, and without offerings, and without an altar, and without priesthood, and without manifestations.
 **3:5** And after this the sons of Israel shall return, and seek the Lord their God, and David their king; and they shall be strong in the Lord and in his good things in the last days.
 

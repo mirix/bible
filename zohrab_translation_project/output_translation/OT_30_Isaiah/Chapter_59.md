@@ -21,8 +21,8 @@
 **59:17** And he put on righteousness like armour, and set salvation on his head like a helmet, and threw about him a garment and a robe of vengeance, to pay the repayment,
 **59:18** and disgrace to his adversaries; ※and to the islands he shall pay the repayment.
 **59:19** And they shall fear in the west from the name of the Lord, and in the east from his glorious name. For anger shall come from the Lord like a violent river; it shall arrive with fury.
-**59:20** "A saviour shall come from Sion, and shall turn away the ungodly acts of Jacob," says the Lord.
-**59:21** "And this is the covenant for them from me," says the Lord: "My spirit that is in you, and the words that I gave in your mouth, shall not fail from your mouth, and from the mouth of your offspring, and from the mouth of the offspring of your offspring," says the Lord, "from now and for ever."
+**59:20** A Saviour shall come from Zion, and shall turn away the ungodly acts of Jacob, says the Lord.
+**59:21** And this is the covenant for them from me, says the Lord: My spirit that is in you, and the words that I gave in your mouth, shall not fail from your mouth, and from the mouth of your offspring, and from the mouth of the offspring of your offspring, says the Lord, from now and for ever.
 
 ## Textual & Philological Apparatus
 - **59:1** [10255] Some begin differently.
@@ -41,6 +41,6 @@
 - **59:17** [10265] Many: "on *the* head", as in the Greek.
 - **59:18** **Asterisk.** ※ stands in the line before "and to the islands he shall pay the repayment". The Greek has these words (*tais nesois apodoma apotisei*) under ※ in two copies (23, 233) and in the hexaplaric one, from the Hebrew; Rahlfs does not have them.
 - **59:19** "*His* glorious name": the Lucianic Greek.
-- **59:20** "*From* Sion": some Greek copies and Fathers, and Romans 11:26; Rahlfs "for the sake of Sion", Hebrew and Syriac "to Sion". "Says the Lord": from the Hebrew, in the Lucianic Greek, and under the asterisk in the hexaplaric copy. No sign in Zohrab. [10266] Some: "*and* … shall come", with the Greek.
+- **59:20** "*From* Zion": some Greek copies and Fathers, and Romans 11:26; Rahlfs "for the sake of Zion", Hebrew and Syriac "to Zion". "Says the Lord": from the Hebrew, in the Lucianic Greek, and under the asterisk in the hexaplaric copy. No sign in Zohrab. [10266] Some: "*and* … shall come", with the Greek.
 - **59:21** "And from the mouth of the offspring of your offspring": from the Hebrew, in the Lucianic Greek, and under the asterisk in the hexaplaric copy. No sign in Zohrab. [10267] The base manuscript had an empty space after "says", marked with a sign, to have "the Lord" put in, as in other copies. Some: "they shall not fail". Oskan has another case.
 - **Scan:** p. 522 (both columns) read. The digital text agrees with it.

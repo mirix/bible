@@ -12,7 +12,7 @@
 
 **2:4** and if you seek her as choice silver, and search her out as treasures,
 
-**2:5** then you shall grasp the fear of the Lord, and find the goodness of God.
+**2:5** then you shall grasp the fear of the Lord, and find the knowledge of God.
 
 **2:6** For the Lord gives wisdom, and from his face are knowledge and understanding.
 
@@ -38,7 +38,7 @@
 
 **2:17** of those who have left the learning of childhood,
 
-**2:18** and have forgotten the divine covenant. For he set his house near to death, and his paths close to hell with the earth-born.
+**2:18** and have forgotten the divine covenant. For he set his house near to death, and his paths close to Hades with the earth-born.
 
 **2:19** All who go with them shall not return, but shall come rather to regret; and they shall not reach straight ways, and shall not attain to the years of life.
 
@@ -52,7 +52,7 @@
 
 - **2:2** [7810] Some: "you shall hand them on".
 - **2:3** [7811] Some: "you give your voice" (*zdzayn* for *zandzn*). This is the Greek and the Syriac; the text reading differs by one letter and is probably a copyist's slip. Rahlfs' third clause, "and seek perception with a great voice", is missing in the Armenian, in the Syriac and in Holmes–Parsons' Greek base text; the Greek copy printed under the name Alexandrinus marks it with an obelus.
-- **2:5** [7812] Margin, in agreement with many copies in the text: "and find the knowledge of God", the reading of the Greek and the Syriac.
+- **2:5** [7812] Margin, in agreement with many copies in the text: "and find the knowledge of God", the reading of the Greek and the Syriac. The margin and many copies are followed in the text; the base manuscript has "the goodness of God".
 - **2:7** [7813] Some: "and he treasures up".
 - **2:8** [7814] Some: "to keep the ways of righteousness".
 - **2:11** "Counsels of good things": the Greek has "good counsel".

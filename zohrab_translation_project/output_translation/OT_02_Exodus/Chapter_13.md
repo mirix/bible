@@ -2,11 +2,11 @@
 
 ## Translation
 
-**13:1** The Lord spoke with Moses, and says,
+**13:1** The Lord spoke with Moses, and says:
 
 **13:2** Make holy to me every firstborn, first-begotten, that opens every womb among the sons of Israel, from man to beast; for it is mine.
 
-**13:3** And Moses says to the people, Remember this day on which you went out of Egypt, out of the house of slavery; for with a mighty hand the Lord brought you out from here; and you shall not eat leaven.
+**13:3** And Moses says to the people: Remember this day on which you went out of Egypt, out of the house of slavery; for with a mighty hand the Lord brought you out from here; and you shall not eat leaven.
 
 **13:4** For on this day you went out, in this month of the early fruits.
 
@@ -16,7 +16,7 @@
 
 **13:7** You shall eat unleavened bread; for seven days nothing leavened shall appear with you, and there shall be no leaven in all your borders.
 
-**13:8** And you shall tell your son on that day, and say, For this the Lord God did it for me, when I was going out of Egypt.
+**13:8** And you shall tell your son on that day, and say: For this the Lord God did it for me, when I was going out of Egypt.
 
 **13:9** And it shall be to you a sign on your hand, and a memorial before your eyes, that the laws of the Lord may be in your mouth; for with a mighty hand the Lord brought you out of Egypt.
 
@@ -28,19 +28,19 @@
 
 **13:13** And everything that opens the womb of an ass you shall exchange for a sheep; and if you do not exchange it, you shall redeem it. Every firstborn of your sons you shall redeem.
 
-**13:14** And if your son asks you after this and says, What is that? you shall say to him, With a mighty hand the Lord brought us out of the land of the Egyptians, out of the house of slavery.
+**13:14** And if your son asks you after this and says: What is that? you shall say to him: With a mighty hand the Lord brought us out of the land of the Egyptians, out of the house of slavery.
 
 **13:15** When Pharaoh hardened himself not to send us away, the Lord slaughtered every firstborn in the land of the Egyptians, from the firstborn of man to the firstborn of beasts. For this I offer to the Lord every male that opens the womb; and every firstborn of my sons I will redeem.
 
 **13:16** And it shall be a sign on your hand, and unmoving before your eyes; for with a mighty hand the Lord brought us out of the land of the Egyptians.
 
-**13:17** And when Pharaoh sent the people away, God did not lead them through the land of the Philistines, by the short road; for God said, Lest the people regret it when it sees war, and turn back to Egypt.
+**13:17** And when Pharaoh sent the people away, God did not lead them through the land of the Philistines, by the short road; for God said: Lest the people regret it when it sees war, and turn back to Egypt.
 
 **13:18** And God led the people round by the road of the desert, by the Red Sea. And in the fifth generation the sons of Israel went up out of the land of the Egyptians.
 
-**13:19** And Moses took the bones of Joseph with him; for Joseph had made the sons of Israel swear, and said, If with visiting the Lord visits you, bring my bones up from here with you.
+**13:19** And Moses took the bones of Joseph with him; for Joseph had made the sons of Israel swear, and said: If with visiting the Lord visits you, bring my bones up from here with you.
 
-**13:20** And the sons of Israel set out from Sokkhoth, encamped at Othom, by the desert.
+**13:20** And the sons of Israel set out from Succoth and encamped at Othom, by the desert.
 
 **13:21** And God was leading them, by day with a pillar of cloud, to show them the road; and by night with a pillar of fire, to be a light-giver to them in their going, by night and by day.
 

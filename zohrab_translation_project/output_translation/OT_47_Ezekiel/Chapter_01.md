@@ -2,21 +2,21 @@
 
 ## Translation
 
-**1:1** And it came to pass in the thirtieth year, in the fourth month, which was the fifth day of the month; and I was in the midst of the captivity by the bank of the river K'ovbar; and the heavens were opened, and I saw a vision of God,
-**1:2** which was the fifth day of the month: that year was the fifth of the captivity of Yovak'im the king.
-**1:3** And the word of the Lord came to Ezekiel the priest, son of Buzi, in the land of the Chaldeans, by the river K'ovbar. And there the hand of the Lord came upon me.
+**1:1** And it came to pass in the thirtieth year, in the fourth month, which was the fifth day of the month; and I was in the midst of the captivity by the bank of the river Chebar; and the heavens were opened, and I saw a vision of God,
+**1:2** which was the fifth day of the month: that year was the fifth of the captivity of Jehoiachin the king.
+**1:3** And the word of the Lord came to Ezekiel the priest, son of Buzi, in the land of the Chaldeans, by the river Chebar. And there the hand of the Lord came upon me.
 **1:4** And I saw, and behold, a wind that lifts up was coming from the north, and a great cloud at its side, and light around it, and fire was flashing out of it; and in the midst of it as the look of many-coloured stones, and rays in it.
 **1:5** And in the midst of it the likeness of four living creatures; and this was the look of them: the likeness of a man upon them.
 **1:6** And four faces to one, and four wings to each one of them.
 **1:7** And their legs were straight legs; and their feet were winged, and their hoofs were as the hoofs of calves; and sparks were shaken off from them as from flashing bronze. And their wings were swift.
 **1:8** And the hand of a man was beneath their wings, on their four sides; and their faces
-**1:9** and the wings of the four were wing to wing with one another, mingled. And in going they did not turn their faces back again; each went straight before its face.
+**1:9** and the wings of the four were wing to wing with one another. And in going they did not turn their faces back again; each went straight before its face.
 **1:10** And the likeness of their faces: the likeness of a man; and the likeness of a lion, on the right of the four; and the likeness of an ox, and the likeness of an eagle, on the left of the four.
 **1:11** This was their likeness. And their wings were spread out above, of the four; of each, two and two were mingled with one another, and two and two covered their bodies above.
 **1:12** And each went straight before its face; to whatever side the wind made for, they went, and did not turn back again in their goings.
 **1:13** And in the midst of the beasts was a look as of sparks of burning fire, and as the look of torches mingling in the midst of the beasts, and light of fire; and out of the fire lightnings broke.
 **1:14** And the beasts ran swiftly, and lightly turned, in the likeness of the sun.
-**1:15** And I looked, and behold, one wheel on the earth, close after the four beasts. And the likeness of the wheels, and the making of them, was as the look of the stones of T'aršiš.
+**1:15** And I looked, and behold, one wheel on the earth, close after the four beasts. And the likeness of the wheels, and the making of them, was as the look of the stones of Tarshish.
 **1:16** And the likeness of the four, and the look of them, and their workmanship, was as though a wheel were turning in the midst of a wheel.
 **1:17** On their four sides they went, and did not turn back again behind them.
 **1:18** And they were high. I was looking at them, and I saw that the backs of them were full of eyes, around the four.
@@ -32,14 +32,14 @@
 **1:28** as the look of the bow that is drawn in the clouds on days of rain. And so was the awesome look of the light around him.
 
 ## Textual & Philological Apparatus
-- **Title:** above the chapter stands "Vision of Ezekiel the priest, son of Buzi, which he saw in the land of the Chaldeans, by the river K'ovbar." Many copies lack this title, and have only "Vision of Ezekiel the prophet" [12302].
+- **Title:** above the chapter stands "Vision of Ezekiel the priest, son of Buzi, which he saw in the land of the Chaldeans, by the river Chebar." Many copies lack this title, and have only "Vision of Ezekiel the prophet" [12302].
 - **1:1** "In the midst of the captivity", literally "in the midst of the captivity by the bank". Many copies set the words in another order [12303]. "A vision of God" is singular, with many Greek copies (22, 36, 48, 51 and others); Rahlfs has "visions".
-- **1:2** The best form of the king's name is doubtful. Zohrab prints "Yovak'im"; many copies have "Yovakim"; one has "of Yek'onia the king" [12304], the king who was in fact carried off (4 Kingdoms 24). The Syriac has "Yoyachin king of Judah". The Greek has "Ioakim".
+- **1:2** The best form of the king's name is doubtful. Zohrab prints "Jehoiachin"; many copies have "Joakim"; one has "of Jeconiah the king" [12304], the king who was in fact carried off (4 Kingdoms 24). The Syriac has "Yoyachin king of Judah". The Greek has "Ioakim".
 - **1:3** "And there": the word "there" stands in the Greek copies 23, 62 and 88, in 88 (and in the margin of XII) under Origen's asterisk; the Syriac has it too. Some copies: "the hand of the Lord came upon me", in the plainer order [12305].
 - **1:4** "At its side": many copies have "at the side to it", and one "a great cloud in it" [12306], which is the Greek. Holmes and Parsons cite "at its side" from two Armenian copies only. "Many-coloured stones" is the Armenian for the Greek *ēlektron*, amber or an alloy of gold and silver. The Greek adds "in the midst of the fire".
 - **1:5** The margin and many copies have "four beasts" [12307], the word used from verse 13 on.
 - **1:7** "And their hoofs were as the hoofs of calves": Rahlfs has nothing like it. The Greek 62 and 88 add "as the footprint of a calf's foot", in 88 under the asterisk. But the Armenian has the hoof twice, just as the Syriac has: "and the hoofs of their feet as the hoofs of calves". Probably *Arm1*.
-- **1:9** "The wings of the four were wing to wing with one another": lacking in Rahlfs; most Greek copies have "and the wings of the four, joined one to the other", in 88 under the asterisk. The Syriac has it too. "Mingled" is lacking in many copies; others have "were joining wings" [12308].
+- **1:9** "The wings of the four were wing to wing with one another": lacking in Rahlfs; most Greek copies have "and the wings of the four, joined one to the other", in 88 under the asterisk. The Syriac has it too. "Mingled" is lacking in many copies; others have "were joining wings" [12308]. Many copies are followed in the text; the base manuscript has "mingled".
 - **1:10** "On the left of the four" is said of ox and eagle together, as in the Syriac. The Greek has the left hand only for the ox.
 - **1:11** "This was their likeness" stands for "and their faces" (*prosōpa*) of many Greek copies and of the Syriac. Some copies: "and this was the likeness of them, their wings spread out" [12309].
 - **1:12** "In their goings": also in the Greek XII, 22, 36, 48, 51, 62, 88 and 231. Many copies: "did not turn in their going" [12310].

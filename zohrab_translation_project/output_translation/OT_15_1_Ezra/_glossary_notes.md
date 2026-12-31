@@ -9,16 +9,16 @@ The book is the Greek Esdras A (3 Esdras of the Latin Bibles).
 - Verse numbers follow the Latin and run ahead of Rahlfs in chapters 2, 5, 6 and 8.
 
 ## Names
-Artashes (Artaxerxes), Zorobabel, Yesu son of Yovsedek, Samanasar (Sanabassar), Mit'ridat, Sisin and Sat'rabuzan, Ange (Haggai), Zak'aria, Ezra, Yek'onia, Ghodeon, the river T'era, Attarates. "Assyrians/Canaanites and Phoenicians" = Coele-Syria and Phoenicia.
+Artashes (Artaxerxes), Zerubbabel, Joshua son of Jozadak, Shalmaneser (Sanabassar), Mit'ridat, Sisin and Sat'rabuzan, Ange (Haggai), Zechariah, Ezra, Jeconiah, Ghodeon, the river T'era, Attarates. "Assyrians/Canaanites and Phoenicians" = Coele-Syria and Phoenicia.
 
 ## Renderings
 "commander" (*ishkhan*), "deputies" (*teghakal*), "governors of provinces" (*gawarrapet*), "expounder of the laws" (*patmich'*, Greek "reader"), "scribe" (*grich'*), "singers of psalms", "doorkeepers", "servants of the priests" (*hierodouloi*), "house of his idols", "the long robe" (*pchghnawor*), "those of other nations" (*aylazgi*), "the Manifestation and the Truth" (Urim and Thummim).
 
 ## Textual results
 - **No certain *Arm1* reading.**
-- **Armenian alone:** 1:29 Eddawus; closing paragraph after 1:58 (Cyrus reigned thirty years); 4:52 "sevenths and tenths"; 5:5 Yovakim = Zorobabel; 5:16 Gerdagha 632; 5:44 "by their order" (others "ability"); 5:73 twelve years; 6:18 Samanasar; 7:5 twentieth of Adar; 8:33 "captured" (base "written"); 8:36 350; 8:50 twenty; 8:66 ninety rams (so Josephus); 8:94 "lawlessnesses" for "hope"; 9:37 fifth month (many copies seventh).
+- **Armenian alone:** 1:29 Eddawus; closing paragraph after 1:58 (Cyrus reigned thirty years); 4:52 "sevenths and tenths"; 5:5 Jehoiakim = Zerubbabel; 5:16 Gerdagha 632; 5:44 "by their order" (others "ability"); 5:73 twelve years; 6:18 Shalmaneser; 7:5 twentieth of Adar; 8:33 "captured" (base "written"); 8:36 350; 8:50 twenty; 8:66 ninety rams (so Josephus); 8:94 "lawlessnesses" for "hope"; 9:37 fifth month (many copies seventh).
 - **Greek misread:** 6:24 "openly" for "perpetual"; 8:42 "Esp'at" for "the last"; 9:52 "the writing" for "portions".
-- **Greek "elders" as "priests" or "chief priests":** 6:5, 6:8, 6:27.
+- **Greek "elders" as "priests" or "high priests":** 6:5, 6:8, 6:27.
 - 6:16 is in no manuscript of Zohrab, only in Oskan.
 - 7:10 the date of the Passover is missing in many copies.
 

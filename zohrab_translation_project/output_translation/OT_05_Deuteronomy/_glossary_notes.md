@@ -29,7 +29,7 @@
 Fixed phrases: "with a mighty hand and with a high arm"; "from before your face"; "I take heaven and earth as witnesses"; "Look to yourself"; "Be careful of yourself"; "do not lose courage"; "a land that gushes with milk and honey". "Says" stays a historic present. "The Lord our / your God" follows the Armenian exactly.
 
 ## Names
-As in Numbers, with Seon king of Esebon, Og king of Basan, Garizin, Gebal, Chenereth, Phasga, Asedoth, Phogor, Belphegor, Nabau (Nabari), Araboth / Raboth, Sodom, Gomor, Adama, Seboim, Segor, Pharan. Tribes: Simeon, Issachar, Zebulun, Nephthalim, Aser, Ephraim, Manasseh.
+As in Numbers, with Sihon king of Heshbon, Og king of Basan, Garizin, Gebal, Chenereth, Phasga, Asedoth, Phogor, Belphegor, Nebo (Nabari), Araboth / Raboth, Sodom, Gomor, Adama, Seboim, Zoar, Pharan. Tribes: Simeon, Issachar, Zebulun, Naphtali, Asher, Ephraim, Manasseh.
 
 ## Main findings
 - ***Arm1* candidates (Syriac-like wording):** **34:7** ("his cheeks did not wrinkle"), 3:11, 19:5, 23:12.

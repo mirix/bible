@@ -4,23 +4,23 @@
 
 **31:1** And Moses finished speaking all these words to all the sons of Israel.
 
-**31:2** And he says to them, A hundred and twenty years old am I today, and I can no longer go out and go in; for the Lord said to me, You shall not cross this Jordan.
+**31:2** And he says to them: A hundred and twenty years old am I today, and I can no longer go out and go in; for the Lord said to me: You shall not cross this Jordan.
 
 **31:3** The Lord your God goes before your face; he shall destroy those nations from before your face, and you shall inherit them; and Joshua goes before your face, as the Lord spoke.
 
-**31:4** And the Lord shall do to them as he did to Seon and to Og, the two kings of the Amorites who were beyond the Jordan, and to their land,
+**31:4** And the Lord shall do to them as he did to Sihon and to Og, the two kings of the Amorites who were beyond the Jordan, and to their land,
 
 **31:5** as we destroyed them. And the Lord shall deliver them up before you, and you shall do to them as I commanded you.
 
 **31:6** Be brave and grow strong; do not be afraid, and do not lose courage, and do not be terrified before their face; for the Lord your God is himself the one who shall go ahead with you, in your midst; he shall not leave you, and he shall not cast you down.
 
-**31:7** And Moses called Joshua, and says to him before all Israel, Be brave and grow strong; for you are going to enter before the face of this people into the land that the Lord swore to your fathers to give them; and you shall make them inherit it.
+**31:7** And Moses called Joshua, and says to him before all Israel: Be brave and grow strong; for you are going to enter before the face of this people into the land that the Lord swore to your fathers to give them; and you shall make them inherit it.
 
 **31:8** And the Lord, who is going to go with you, shall not leave you, and shall not cast you down; do not be afraid, and do not lose courage.
 
 **31:9** And Moses wrote all the words of these laws in a book, and gave it to the priests, the sons of Levi, who carried the ark of the covenant of the Lord, and to the elders of the sons of Israel.
 
-**31:10** And Moses commanded them on that day, and says, After seven years, at the time of the year of release, at the feast of the pitching of booths,
+**31:10** And Moses commanded them on that day, and says: After seven years, at the time of the year of release, at the feast of the pitching of booths,
 
 **31:11** when all Israel gathers to appear before the Lord your God, in the place that the Lord shall choose, you shall read this law before Israel, in their ears,
 
@@ -28,13 +28,13 @@
 
 **31:13** And their sons who do not know shall hear, and learn to be afraid of the Lord our God, all the days that they live upon the land into which you are going to cross the Jordan to inherit it.
 
-**31:14** And the Lord says to Moses, See, the days of your death have come near; call Joshua, and stand before the door of the tent of testimony, and I will give him orders. And Moses and Joshua went into the tent of testimony, and stood at the door of the tent of testimony.
+**31:14** And the Lord says to Moses: Behold, the days of your death have come near; call Joshua, and stand before the door of the tent of testimony, and I will give him orders. And Moses and Joshua went into the tent of testimony, and stood at the door of the tent of testimony.
 
 **31:15** And the Lord came down in a pillar of cloud, and stood by the door of the tent of testimony; and the pillar of cloud stood by the door of the tent.
 
-**31:16** And the Lord says to Moses, See, you shall sleep with your fathers; and this people shall rise and whore after the foreign gods of the land into which it enters, among them; and they shall leave me, and break up my covenant that I covenanted with them.
+**31:16** And the Lord says to Moses: Behold, you shall sleep with your fathers; and this people shall rise and whore after the foreign gods of the land into which it enters, among them; and they shall leave me, and break up my covenant that I covenanted with them.
 
-**31:17** And I will be angry with them in wrath on that day, and abandon them, and turn my face away from them; and they shall be food for enemies, and many evils and distresses shall find them; and they shall say on that day, Because the Lord our God is not with us, these evils found us.
+**31:17** And I will be angry with them in wrath on that day, and abandon them, and turn my face away from them; and they shall be food for enemies, and many evils and distresses shall find them; and they shall say on that day: Because the Lord our God is not with us, these evils found us.
 
 **31:18** And I will surely turn my face away from them on that day, because of all the evils that they did, for they turned to foreign gods.
 
@@ -46,11 +46,11 @@
 
 **31:22** And Moses wrote this song of praise on that day, and taught it to the sons of Israel.
 
-**31:23** And Moses commanded Joshua son of Nave, and says, Be brave and grow strong; for you are going to bring the sons of Israel into the land that the Lord promised to give them, and he shall be with you.
+**31:23** And Moses commanded Joshua son of Nave, and says: Be brave and grow strong; for you are going to bring the sons of Israel into the land that the Lord promised to give them, and he shall be with you.
 
 **31:24** And when Moses had finished writing all the words of these laws in a book, to the very end,
 
-**31:25** he commanded the Levites who carried the ark of the covenant of the Lord; he says,
+**31:25** he commanded the Levites who carried the ark of the covenant of the Lord; he says:
 
 **31:26** Take the book of those laws, and put it at the side of the ark of the covenant of the Lord our God; and it shall be there with you as a testimony.
 

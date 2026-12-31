@@ -47,8 +47,8 @@
 **40:43** And they shall have carved rims of a hand's breadth on the inside round about; and over the table a roof, to give cover from rain and from drought.
 **40:44** And he brought me into the inner court; and behold, two galleries on the inside of the court, one to the south of the gate that looked to the north, and it led out to the south; and one to the north of the gate that looked to the south, and it led out to the north.
 **40:45** And he says to me: This gallery, which looks to the south side, shall be for the priests who keep the watches of the house.
-**40:46** And the gallery that looks to the north shall be for the priests who keep the watch of the altar; these are the sons of Sadovk, who draw near from among the Levites to serve the Lord.
-**40:47** And he measured the court, in length a hundred cubits, and in breadth a hundred cubits, its four sides, and to the altar, facing the temple.
+**40:46** And the gallery that looks to the north shall be for the priests who keep the watch of the altar; these are the sons of Zadok, who draw near from among the Levites to serve the Lord.
+**40:47** And he measured the court, in length a hundred cubits, and in breadth a hundred cubits, its four sides, and the altar, facing the temple.
 **40:48** And he brought me to the porch of the temple, and measured the breadth of the porch, on one side five cubits, and on the other side five cubits; and the breadth of the entrance, fourteen cubits; and the capitals of the shoulders of the door of the porch, on this side and on that side, three cubits each.
 **40:49** And the height of the porch, twenty cubits; and its breadth, eleven cubits; and by ten steps they went up to it; and there were two pillars, here and there.
 
@@ -88,7 +88,7 @@
 - **40:43** Some copies: "they shall *make* carved rims … over the *tables*" [12960]. The roof over the tables is in the Greek; the Hebrew and the Syriac have instead "and upon the tables the flesh of the offering".
 - **40:44** Some copies have another form of "galleries", and "the *other* to the north" [12961]. "To the north of the gate that looked to the south, and it led out to the north": the Greek has "at the back of the gate towards the south, and looking to the north"; the Syriac "the gate of the east".
 - **40:45** Some copies have small differences of form [12962].
-- **40:47** Many copies: "and *the altar* facing the temple" [12963], with the Greek and the Syriac.
+- **40:47** Many copies: "and *the altar* facing the temple" [12963], with the Greek and the Syriac. Many copies are followed in the text; the base manuscript has "to the altar".
 - **40:49** Many copies have a small difference of form [12964]. "The *height* of the porch": the Greek and the Syriac have "the length". "*Eleven* cubits": the Greek 49, 62, 88, 90 and 106; also the Hebrew and the Syriac; Rahlfs has "twelve".
 - **Greek apparatus:** Holmes–Parsons 4, PDF 412–417.
 - **Scan:** pp. 639–640 read. The digital text agrees with them.

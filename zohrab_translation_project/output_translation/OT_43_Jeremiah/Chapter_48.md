@@ -2,29 +2,29 @@
 
 ## Translation
 
-**48:1** *Over Moab.* Thus says the Lord of powers, the God of Israel: Woe over Nabav, for it has perished; it was put to shame, Kariat'em was taken; Masogamb was put to shame, it was delivered over to defeat.
-**48:2** And there shall no more be the boasts of Moab in Yesebon; he planned evils over her: Come, let us strike her out from being a nation. And by being silent she shall be silent; fire shall go after you.
+**48:1** *Over Moab.* Thus says the Lord of powers, the God of Israel: Woe over Nebo, for it has perished; it was put to shame, Kariat'em was taken; Masogamb was put to shame, it was delivered over to defeat.
+**48:2** And there shall no more be the boasts of Moab in Heshbon; he planned evils over her: Come, let us strike her out from being a nation. And by being silent she shall be silent; fire shall go after you.
 **48:3** For there is the lament of those who lament from Orovnaim: a great destruction and breaking.
 **48:4** Moab is broken. Bring the ill tidings to Zogovr;
-**48:5** for Ałovt' is filled with weeping; he shall go up weeping by the way of Orovnayim. I have heard the anguish and the lament of the breaking.
+**48:5** for Aghovt' is filled with weeping; he shall go up weeping by the way of Orovnayim. I have heard the anguish and the lament of the breaking.
 **48:6** Flee, and save your souls; and you shall be like a wild ass in the desert.
-**48:7** Because you had hoped in your strongholds, afflictions shall come, and you shall be seized; and K'amovs shall go out into captivity, his priests and his commanders together.
+**48:7** Because you had hoped in your strongholds, afflictions shall come, and you shall be seized; and Chemosh shall go out into captivity, his priests and his commanders together.
 **48:8** Destruction shall come upon all the cities, and not one city shall be saved; and the inhabitant shall perish, and the lowland shall be destroyed. Thus says the Lord:
 **48:9** Give a sign to Moab, for by burning she shall be burned, and all her cities shall become a desert, for want of inhabitants.
 **48:10** Cursed be he who does the work of the Lord slothfully, and cursed be he who holds back his sword from her blood.
 **48:11** Moab was at rest from his childhood, and had hoped in his glory; and he was not emptied from vessel to vessel, and did not go into captivity. Therefore his taste stood in him, and his smell did not fail.
 **48:12** Therefore behold, days are coming, says the Lord, and I will send to him those who tilt, and they shall tilt him, and shall crush his vessels, and shall shatter his jars.
-**48:13** And Moab shall be ashamed of K'amovs, as the house of Israel was ashamed of Bethel, their hope.
+**48:13** And Moab shall be ashamed of Chemosh, as the house of Israel was ashamed of Bethel, their hope.
 **48:14** How do you say: We are strong, and men mighty in war?
 **48:15** Moab has perished, and his city; and the choicest of his young men have fallen in slaughter, says the King, whose name is the Lord of powers.
 **48:16** The day of Moab is near to come, and his evils are very swift.
 **48:17** Shake him round about, all you who know his name; say: How has the beautiful staff been crushed, the rod of greatness!
 **48:18** Come down from glory, and sit in the wet, you who are settled there, daughter of Debovn; for Moab has perished: the corrupter of your fortresses has come.
-**48:19** Stand at the crossing of the roads, and look, you who sit in Arovēr; and ask those who flee and those who are saved, and say: What has been done?
-**48:20** Moab was put to shame, for he was crushed. Shriek and cry, and bring the ill tidings to Aṙnovn, that Moab has perished.
-**48:21** And judgements have come upon the land of Miovr, on K'ilovn, and Yasa, and on Movp'at',
-**48:22** and on Debon, and on Nabav, and on the house of Gerzat'em,
-**48:23** and on Karat'em, and on the house of Gamovł, and on the house of Maovn,
+**48:19** Stand at the crossing of the roads, and look, you who sit in Arover; and ask those who flee and those who are saved, and say: What has been done?
+**48:20** Moab was put to shame, for he was crushed. Shriek and cry, and bring the ill tidings to Arnovn, that Moab has perished.
+**48:21** And judgments have come upon the land of Miovr, on K'ilovn, and Yasa, and on Movp'at',
+**48:22** and on Debon, and on Nebo, and on the house of Gerzat'em,
+**48:23** and on Karat'em, and on the house of Gamovgh, and on the house of Maovn,
 **48:24** and on Kariaovt', and on Bosor, and on all the cities of the land of Moab, those far off and those near.
 **48:25** The horn of Moab is crushed, and his daring is crushed, says the Lord.
 **48:26** Make him drunk, for he boasted himself over the Lord. Moab shall strike hand upon hand, and he himself shall be a jest.
@@ -35,7 +35,7 @@
 **48:31** Therefore raise a shriek over Moab; lament from all the sides of Moab, over the men shorn, plucked and blackened.
 **48:32** And it shall murmur like the weeping of Yazer. We will weep for you, vineyard of Sabema. Your branches stretched over the sea; the cities of Yazer reached upon your fruits, and upon your vintage destruction has come.
 **48:33** Joy and gladness have wasted away from Carmel and from the land of the Moabites. There was wine in your winepresses; in the morning they did not tread, and in the evening they did not raise the voice of those who tread the press.
-**48:34** From the cry of Yesebon as far as Yelela, and as far as Yassa, their cities gave their voice, from Segovr as far as Yerovnayim, and lament from Sales; for the water of Eberim too shall come to a scorching heat.
+**48:34** From the cry of Heshbon as far as Yelela, and as far as Yassa, their cities gave their voice, from Zoar as far as Yerovnayim, and lament from Sales; for the water of Eberim too shall come to a scorching heat.
 **48:35** And I will destroy Moab, says the Lord, who went up to the altars and burned incense to foreign gods.
 **48:36** Therefore my heart shall cry out over Moab like a trumpet; my heart, over the men shorn by the walls, like the sound of a trumpet. Therefore what he gained has perished from among men.
 **48:37** All heads in every place shall be shaved, and all beards shall be shorn, and all hands shall beat in mourning, and every body shall be clothed in sackcloth.
@@ -46,14 +46,14 @@
 **48:42** And Moab shall perish from being a multitude, for he boasted himself over the Lord.
 **48:43** Pit, and fear, and snare are upon you, who are dwelling in Moab.
 **48:44** And he who flees from the face of the fear shall fall into the pit; and he who comes up out of the pit shall be seized in the snare; for I will bring all this upon Moab in the year in which I make a visitation to him, says the Lord.
-**48:45** And those who fled from the snare came to the roofs of Yesebon; for a fire went out from Yesebon, and a flame from the city of Sehon, and it ate the commanders of Moab, and searched out the sons of Amovn.
-**48:46** Woe to you, Moab! You have destroyed the people of K'amovs; for his sons and his daughters were taken into captivity.
-**48:47** And I will turn back the captivity of Moab in the last days, says the Lord. As far as this place are the judgements of Moab.
+**48:45** And those who fled from the snare came to the roofs of Heshbon; for a fire went out from Heshbon, and a flame from the city of Sihon, and it ate the commanders of Moab, and searched out the sons of Ammon.
+**48:46** Woe to you, Moab! You have destroyed the people of Chemosh; for his sons and his daughters were taken into captivity.
+**48:47** And I will turn back the captivity of Moab in the last days, says the Lord. As far as this place are the judgments of Moab.
 
 ## Textual & Philological Apparatus
 - **Division:** no letter stands beside this chapter.
 - **Numbering:** Zohrab's chapter 48 is Rahlfs 31. Rahlfs ends at verse 44, as the older Greek did.
-- **Names:** Kariat'em and Karat'em are Kiriathaim; Yesebon is Heshbon; Zogovr, or Segovr, is Zoar; Orovnaim, or Yerovnayim, is Horonaim; K'amovs is Chemosh; Debovn is Dibon; Aṙnovn is Arnon; Miovr is the Plain (*mishor*); Yelela is Elealeh; Eberim is Nimrim.
+- **Names:** Kariat'em and Karat'em are Kiriathaim; Yesebon is Heshbon; Zogovr, or Segovr, is Zoar; Orovnaim, or Yerovnayim, is Horonaim; K'amovs is Chemosh; Debovn is Dibon; Arnovn is Arnon; Miovr is the Plain (*mishor*); Yelela is Elealeh; Eberim is Nimrim.
 - **48:1** "*Of powers, the God of Israel*", "*it was put to shame*": from the Hebrew, with the Lucianic copies (asterisk in MS 88 for the second), and the Syriac. "*Masogamb*": the Hebrew *hammisgab*, "the stronghold", taken as a name, as in some Greek copies (Masogab, MS 88; Masigam, MS 26); Rahlfs "Amath". [11664] Some: "over *Nabaz*", and "Masogab".
 - **48:2** "*Boasts*": from the Hebrew, with the Lucianic copies; Rahlfs "healing of Moab, exultation in Heshbon". "*Come*": from the Hebrew, with nearly all Greek copies. "*Fire* shall go after you": Greek, Hebrew and Syriac "a *sword*"; the two Armenian words differ in one letter (հուր, սուր), and this is an Armenian slip.
 - **48:4** "To *Zogovr*": Greek Zogora; the Hebrew "her little ones". [11665] Some: "to *Segovr*", or "to *Zogar*".
@@ -94,6 +94,6 @@
 - **48:42** [11692] Some: "and Moab *has perished*".
 - **48:43** The Hebrew has the order fear, pit, snare; the Greek snare, fear, pit.
 - **48:44** "*Says the Lord*": from the Hebrew, with the Lucianic copies, and the Syriac. [11693] Some: "he who flees", without "and".
-- **48:45–47** From the Hebrew, with the Lucianic copies and MSS 86 and 88 (asterisk in several of them); not in Rahlfs. The Syriac has these verses, but not the first clause, "those who fled from the snare came to the roofs of Yesebon". "*It ate the commanders*": the Lucianic form; the Hebrew "the temples of Moab". [11694] Some: "searched out the sons of *Saovn*", the better reading, as the Hebrew and the Greek copies; and a small difference of form.
+- **48:45–47** From the Hebrew, with the Lucianic copies and MSS 86 and 88 (asterisk in several of them); not in Rahlfs. The Syriac has these verses, but not the first clause, "those who fled from the snare came to the roofs of Heshbon". "*It ate the commanders*": the Lucianic form; the Hebrew "the temples of Moab". [11694] Some: "searched out the sons of *Saovn*", the better reading, as the Hebrew and the Greek copies; and a small difference of form.
 - **48:47** [11695] Some: "the captivity of *Jacob*". The base manuscript has "in the last *day*".
 - **Scan:** pp. 585 and 586 read. The digital text agrees with them.

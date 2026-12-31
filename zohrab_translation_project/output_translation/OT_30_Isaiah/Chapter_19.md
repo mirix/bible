@@ -8,7 +8,7 @@
 
 **19:3** And the spirits of the Egyptians shall be troubled within themselves, and I will scatter their counsel; and they shall inquire of their gods, and of their images, and of those who call from the ground, and of the wizards.
 
-**19:4** And I will give the Egyptians into the hands of men, hard-hearted masters; and hard-hearted kings shall rule over them. Thus says the Lord Sabaovt'.
+**19:4** And I will give the Egyptians into the hands of men, hard-hearted masters; and hard-hearted kings shall rule over them. Thus says the Lord Sabaoth.
 
 **19:5** And the Egyptians shall drink the pools by the seashore; for the river shall dwindle and dry up.
 
@@ -22,9 +22,9 @@
 
 **19:10** And all the craftsmen shall be full of sadness, and all their makers of garments shall be sad, and their hearts shall ache.
 
-**19:11** And the rulers of Tayan, the wise counsellors of the king, shall become foolish, and their counsels shall be foolish. How do you say to the king, "We are sons of wise men, and sons of the kings who were from the beginning"?
+**19:11** And the rulers of Tayan, the wise counsellors of the king, shall become foolish, and their counsels shall be foolish. How do you say to the king: We are sons of wise men, and sons of the kings who were from the beginning?
 
-**19:12** Now where are your wise men? Let them tell you and say what counsel the Lord of hosts has taken against Egypt!
+**19:12** Now where are your wise men? Let them tell you and say what counsel the Lord of powers has taken against Egypt!
 
 **19:13** The rulers of Tayan became foolish, and the rulers of the Memphites were exalted; and they shall lead the Egyptians astray, by their tribes.
 
@@ -32,11 +32,11 @@
 
 **19:15** And there shall no more be a work for the Egyptians, neither behind nor before, neither at the beginning nor at the end.
 
-**19:16** On that day the Egyptians shall be like women, trembling and terrified from the face of the hand of the Lord of hosts, which he himself shall lay upon them.
+**19:16** On that day the Egyptians shall be like women, trembling and terrified from the face of the hand of the Lord of powers, which he himself shall lay upon them.
 
-**19:17** And the land of the Jews shall be a terror to the Egyptians; and everyone who names the name of the land to them, they shall be terrified, because of the counsel that the Lord of hosts has taken against it.
+**19:17** And the land of the Jews shall be a terror to the Egyptians; and everyone who names the name of the land to them, they shall be terrified, because of the counsel that the Lord of powers has taken against it.
 
-**19:18** On that day there shall be five cities in the land of the Egyptians that speak the Canaanite tongue, and swear by the name of the Lord of hosts. One city shall be called the City Asedek.
+**19:18** On that day there shall be five cities in the land of the Egyptians that speak the Canaanite tongue, and swear by the name of the Lord of powers. One city shall be called the City Asedek.
 
 **19:19** On that day there shall be an altar of the Lord in the land of the Egyptians, and a pillar set up to the Lord at its borders;
 
@@ -50,7 +50,7 @@
 
 **19:24** On that day Israel shall be the third in the midst of the Egyptians and in the midst of the Assyrians, blessed in the land
 
-**19:25** that the Lord of hosts blessed, saying: Blessed shall be my people that is in Egypt, and that is among the Assyrians, and my inheritance Israel.
+**19:25** that the Lord of powers blessed, saying: Blessed shall be my people that is in Egypt, and that is among the Assyrians, and my inheritance Israel.
 
 ## Textual & Philological Apparatus
 

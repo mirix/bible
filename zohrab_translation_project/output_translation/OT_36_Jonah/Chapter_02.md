@@ -4,9 +4,9 @@
 
 **2:1** And the Lord gave command to a great whale to swallow Jonah; and Jonah was in the belly of the whale three days and three nights.
 **2:2** And Jonah stood in prayer to the Lord God in the belly of the whale,
-**2:3** and says: In my affliction I cried to the Lord my God, and he heard me, out of the belly of hell, my cry. Hear my voice, Lord!
+**2:3** and says: In my affliction I cried to the Lord my God, and he heard me, out of the belly of Hades, my cry. Hear my voice, Lord!
 **2:4** You cast me into the depths of the heart of the sea, and rivers closed around me. All your tossings and your waves passed over me;
-**2:5** and I said: "I have been driven away from your eyes." Now shall it be that I look once more upon your holy temple?
+**2:5** and I said: I have been driven away from your eyes. Now shall it be that I look once more upon your holy temple?
 **2:6** Waters were poured around me, up to the soul; boundless deeps closed around me. My head went down
 **2:7** into the clefts of the mountains. I went down to an earth whose own bars are bolts for ever. Let my life come up out of corruption!
 **2:8** To you, Lord my God, I called when my soul was failing; I remembered the Lord. And let my prayers come to your holy temple!

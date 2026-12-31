@@ -4,10 +4,10 @@
 
 **20:1** For the kingdom of heaven is like a man, a householder, who went out in the morning to hire labourers for his vineyard.
 **20:2** And he set the wages of the labourers for the day at a dahekan, and sent them into his vineyard.
-**20:3** And he went out at the third hour, saw others standing idle in the squares;
+**20:3** And he went out at the third hour and saw others standing idle in the squares;
 **20:4** he says to them also: Go you also into my vineyard, and whatever is right I will give you.
 **20:5** They also went. And again he went out at the sixth hour, and at the ninth hour did so.
-**20:6** And at the eleventh hour he went out, found others standing [idle]; he says to them: Why do you stand here all the day idle?
+**20:6** And at the eleventh hour he went out and found others standing idle; he says to them: Why do you stand here all the day idle?
 **20:7** They say to him: Because no one hired us. He says to them: Go you also into the vineyard, and whatever is right you shall receive.
 **20:8** And when evening came, the lord of the vineyard says to his steward: Call the labourers, and give them their wages, beginning from the last until the first.
 **20:9** When those of the eleventh hour came, they received a dahekan each.
@@ -23,8 +23,8 @@
 **20:19** and shall deliver him to the heathen, to mock, and to strike, and to lift up on the cross; and on the third day he shall rise.
 **20:20** Then the mother of the sons of Zebedee came near to him with her sons, bowed down, and asked something of him.
 **20:21** And he says to her: What do you wish? She says to him: Say that these my two sons shall sit, one at your right hand, and one at the left, in your kingdom.
-**20:22** Jesus answered, and says: You do not know what you ask. Can you drink the cup that I am to drink, [or be baptized with the baptism with which I am to be baptized]? They say to him: We are able.
-**20:23** Jesus says to them: My cup you shall drink, [and with the baptism with which I am baptized you shall be baptized;] but to seat at my right hand and at my left is not mine to give, but to whom it has been given by my Father.
+**20:22** Jesus answered, and says: You do not know what you ask. Can you drink the cup that I am to drink, or be baptized with the baptism with which I am to be baptized? They say to him: We are able.
+**20:23** Jesus says to them: My cup you shall drink, and with the baptism with which I am baptized you shall be baptized; but to seat at my right hand and at my left is not mine to give, but to whom it has been given by my Father.
 **20:24** And when the ten heard it, they were angry with the two brothers.
 **20:25** Jesus called them to him, and says: You know that the rulers of the nations are lords over them, and the great ones have authority over them.
 **20:26** Let it not be so among you; but he who wishes to be great among you, let him be your servant;
@@ -44,7 +44,7 @@
 - **20:5** Many copies have another word for "so" [365].
 - **20:6** "*Idle*", the first time: the Byzantine text and the Peshitta; not in SBLGNT, C or S. Some copies: "*and* says to them", with small differences of form [366].
 - **20:7** "*And whatever is right you shall receive*": the Byzantine text and the Peshitta; not in SBLGNT or S. It is not a late addition, since C has "and what is right I will give you". Some copies have a small difference of form [367].
-- **20:9** Many copies lack "they received ... each" in part [368].
+- **20:9** Many copies lack "and" before "they received ... each" [368].
 - **20:11** Some of the newer copies have another spelling [369].
 - **20:12** The Greek and C make this a statement; the Armenian has the sign of a question.
 - **20:14** Oskan has a small difference of form; many copies: "as *also* to you" [370].

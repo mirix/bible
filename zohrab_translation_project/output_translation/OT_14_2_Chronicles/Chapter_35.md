@@ -2,67 +2,67 @@
 
 ## Translation
 
-**35:1** And Josiah made the *pasek'* of the Lord his God; and they slaughtered the *pasek'* on the fourteenth day of the first month.
+**35:1** And Josiah made the Passover of the Lord his God; and they slaughtered the Passover on the fourteenth day of the first month.
 
 **35:2** And he set the priests over their watches, and strengthened them for the works of the house of the Lord.
 
-**35:3** And he says to the Levites and to the powerful men in all Israel to consecrate themselves to the Lord. And they put the ark of holiness in the house that Solomon son of David, king of Israel, built. And the king says, It is not for you to carry on your shoulders, not anything; now serve the Lord your God, and his people Israel.
+**35:3** And he says to the Levites and to the powerful men in all Israel to consecrate themselves to the Lord. And they put the ark of holiness in the house that Solomon son of David, king of Israel, built. And the king says: It is not for you to carry on your shoulders, not anything; now serve the Lord your God, and his people Israel.
 
 **35:4** And be ready according to the houses of your clans, and according to your daily service, according to the writing of David king of Israel, and by the hand of King Solomon his son.
 
 **35:5** And stand in the temple according to the division of the houses of your clans, before your brothers and the sons of your people, and the portion of a house to the tribe of the Levites;
 
-**35:6** and sacrifice the *pasek'*, and prepare the holy things for your brothers, to do according to the word of the Lord that was by the hand of Moses.
+**35:6** and sacrifice the Passover, and prepare the holy things for your brothers, to do according to the word of the Lord that was by the hand of Moses.
 
-**35:7** And Josiah began to give to the sons of the people rams, and ewe-lambs, and he-goats from the young of the goats, everything for the *pasek'*; and all that was found was thirty thousand in number, and three thousand bullocks; these were from the king's possessions.
+**35:7** And Josiah began to give to the sons of the people rams, and ewe-lambs, and he-goats from the young of the goats, everything for the Passover; and all that was found was thirty thousand in number, and three thousand bullocks; these were from the king's possessions.
 
-**35:8** And his commanders began to give to the people, and to the priests, and to the Levites; and K'eghkias, and Zak'arias, and Yeiel gave; and the commanders of the house of God gave to the priests for the *pasek'* rams, and ewe-lambs, and he-goats, two thousand and six hundred, and three hundred bullocks.
+**35:8** And his commanders began to give to the people, and to the priests, and to the Levites; and Hilkiah, and Zechariah, and Jeiel gave; and the commanders of the house of God gave to the priests for the Passover rams, and ewe-lambs, and he-goats, two thousand and six hundred, and three hundred bullocks.
 
-**35:9** And K'onenias, and Baneas, and Sameas, and Nat'anayel his brother, and Asabias, and Yeiel, and Yovzabad, the commanders of the Levites, began to give to the Levites for the *pasek'* five thousand rams and five hundred bullocks.
+**35:9** And K'onenias, and Benaiah, and Sameas, and Nathanael his brother, and Asabias, and Jeiel, and Yovzabad, the commanders of the Levites, began to give to the Levites for the Passover five thousand rams and five hundred bullocks.
 
 **35:10** And the service was set right; and the priests stood in their order, and the Levites in their divisions, according to the king's commandment.
 
-**35:11** And they slaughtered the *pasek'*, and the priests poured out the blood from their hands, and the Levites cut them up.
+**35:11** And they slaughtered the Passover, and the priests poured out the blood from their hands, and the Levites cut them up.
 
 **35:12** And they prepared the whole burnt offerings to give to them, to each one according to the division, for the houses of the clans of the sons of the people, to offer to the Lord, as is written in the book of the Law of Moses; and so too in the mornings.
 
-**35:13** And they roasted the *pasek'* with fire according to the rule; and they boiled the holy things in cauldrons and pots. And it went well; and they ran to all the sons of the people.
+**35:13** And they roasted the Passover with fire according to the rule; and they boiled the holy things in cauldrons and pots. And it went well; and they ran to all the sons of the people.
 
 **35:14** And this was after they had prepared for them and for the priests; for the priests were offering the fat and the whole burnt offerings until the night, and the Levites prepared for themselves and for their brothers the sons of Aaron.
 
-**35:15** And the singers of psalms, the sons of Asap', were in their order according to the commandment of David; and Asap', and Eman, and Idit'un, the king's prophets; and the commanders, and the doorkeepers of gate and gate; and they had no way to move from the service of the holiness, for their brothers the Levites prepared for them.
+**35:15** And the singers of psalms, the sons of Asaph, were in their order according to the commandment of David; and Asaph, and Eman, and Jeduthun, the king's prophets; and the commanders, and the doorkeepers of gate and gate; and they had no way to move from the service of the holiness, for their brothers the Levites prepared for them.
 
-**35:16** And all the service of the Lord was set right and prepared on that day, to make the *pasek'* and to offer the whole burnt offerings upon the altar of the Lord, according to the commandment of King Josiah.
+**35:16** And all the service of the Lord was set right and prepared on that day, to make the Passover and to offer the whole burnt offerings upon the altar of the Lord, according to the commandment of King Josiah.
 
-**35:17** And the sons of Israel who were found there made the *pasek'* at that time, and the feast of unleavened bread for seven days.
+**35:17** And the sons of Israel who were found there made the Passover at that time, and the feast of unleavened bread for seven days.
 
-**35:18** And never was there a *pasek'* like it in Israel, from the days of Samuel the prophet; and all the kings of Israel did not make a *pasek'* as Josiah made it. And the priests, and the Levites, and all Judah and Israel that was found there, and the inhabitants of Jerusalem,
+**35:18** And never was there a Passover like it in Israel, from the days of Samuel the prophet; and all the kings of Israel did not make a Passover as Josiah made it. And the priests, and the Levites, and all Judah and Israel that was found there, and the inhabitants of Jerusalem,
 
 **35:19** made it to the Lord in the eighteenth year of the reign of Josiah.
 
-**35:19a** And the sorcerers, and the seers, and the diviners, and the idols, and the witches that were in the land of Judah and in Jerusalem he took away, and King Josiah burned them with fire, that he might establish the words of the Law that are written in the book that K'eghkia the priest found in the house of the Lord.
+**35:19a** And the sorcerers, and the seers, and the diviners, and the idols, and the witches that were in the land of Judah and in Jerusalem he took away, and King Josiah burned them with fire, that he might establish the words of the Law that are written in the book that Hilkiah the priest found in the house of the Lord.
 
 **35:19b** There was none like him before him, who turned to the Lord God with his whole heart, and with his whole soul, and with all his strength, according to all the laws of Moses; and after him no one arose like him.
 
-**35:19c** Yet the Lord did not turn back from the anger of his great wrath, with which the Lord was angered in wrath against Judah, for all the angers with which Manase had made him angry.
+**35:19c** Yet the Lord did not turn back from the anger of his great wrath, with which the Lord was angered in wrath against Judah, for all the angers with which Manasseh had made him angry.
 
-**35:19d** And the Lord said, Judah too will I thrust away from my face, as I thrust away Israel; and I will put away the city that I chose, Jerusalem, and the house of which I said, My name shall be there.
+**35:19d** And the Lord said: Judah too will I thrust away from my face, as I thrust away Israel; and I will put away the city that I chose, Jerusalem, and the house of which I said: My name shall be there.
 
-**35:20** And P'arawon Nek'awov king of Egypt went up against the king of Assyria, by the river Euphrates; and King Josiah went against him.
+**35:20** And Pharaoh Necho king of Egypt went up against the king of Assyria, by the river Euphrates; and King Josiah went against him.
 
-**35:21** And he sent messengers to him, and says, What is there between me and you, king of Judah? I have not come against you today to make war; and God told me to hurry. Beware of the God who is with me, lest he destroy you.
+**35:21** And he sent messengers to him, and says: What is there between me and you, king of Judah? I have not come against you today to make war; and God told me to hurry. Beware of the God who is with me, lest he destroy you.
 
-**35:22** And Josiah did not turn his face away from him, but strengthened himself to fight with him; and he did not listen to the words of Nek'awov, which were from the mouth of the Lord, and he came to fight in the plain of Makeddov.
+**35:22** And Josiah did not turn his face away from him, but strengthened himself to fight with him; and he did not listen to the words of Necho, which were from the mouth of the Lord, and he came to fight in the plain of Megiddo.
 
-**35:23** And the archers struck King Josiah; and the king says to his servants, Take me away from here, for I am in great distress.
+**35:23** And the archers struck King Josiah; and the king says to his servants: Take me away from here, for I am in great distress.
 
 **35:24** And his servants took him out of his chariot, and put him in the second chariot that was his, and brought him to Jerusalem. And he died, and was buried with his fathers; and all Judah and Jerusalem took up mourning over Josiah.
 
-**35:25** And Jeremiah spoke a lament over Josiah, and all the commanders, men and women, spoke the lament over Josiah to this day; and they gave it as if by command in the midst of Israel; and see, they are written in the words of the laments.
+**35:25** And Jeremiah spoke a lament over Josiah, and all the commanders, men and women, spoke the lament over Josiah to this day; and they gave it as if by command in the midst of Israel; and behold, they are written in the words of the laments.
 
 **35:26** And the words of Josiah and his hope were written in the Law of the Lord.
 
-**35:27** And his remaining words, the first and the last, see, they are written in the books of the kings of Israel and Judah.
+**35:27** And his remaining words, the first and the last, behold, they are written in the books of the kings of Israel and Judah.
 
 ## Textual & Philological Apparatus
 

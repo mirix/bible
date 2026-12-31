@@ -10,12 +10,12 @@
 **4:6** you were sold to the nations, and not for destruction; because you angered God, you were given over to adversaries,
 **4:7** since you provoked your Creator; you sacrificed to demons, and not to God.
 **4:8** You forgot him who fed you, God, for ever; you grieved also her who nursed you, Jerusalem.
-**4:9** For she saw the anger come upon you from God, and she says: Hear, sojourners of Sion, for the Lord has brought upon me great mourning.
+**4:9** For she saw the anger come upon you from God, and she says: Hear, sojourners of Zion, for the Lord has brought upon me great mourning.
 **4:10** I saw the captivity of my sons and my daughters, which the Eternal brought upon them.
 **4:11** I nourished them with gladness, and I sent them forth with weeping and mourning.
 **4:12** Let no one trample on me, a widow, left alone by many. I was made empty because of the many sins of my sons; for they turned aside from the laws of God,
 **4:13** and did not know what he holds right, and did not go in the ways of the commandments of God, nor step upon the paths of the training of his righteousness.
-**4:14** Let the sojourners of Sion come, and let them remember the captivity of my sons and daughters, which the Eternal brought upon them.
+**4:14** Let the sojourners of Zion come, and let them remember the captivity of my sons and daughters, which the Eternal brought upon them.
 **4:15** He brought upon them a far-off nation, a nation shameless and of another tongue,
 **4:16** who had no regard for the old man, and no mercy on the child. They carried off the beloved of me, a widow, and of daughters they emptied her who was left.
 **4:17** And I, since I was not able to help you ...
@@ -25,12 +25,12 @@
 **4:21** Take courage, children; cry out to God, and he shall deliver you from the violence of the hands of enemies.
 **4:22** For I hoped in the Eternal for your salvation; and gladness has come to me from the Holy One, over the mercy that shall come to you soon from the Eternal, your Saviour.
 **4:23** For I sent you forth with mourning and weeping, and God shall give you back to me with rejoicing and gladness for ever.
-**4:24** For as now the sojourners of Sion have seen your captivity, so shall they see soon your salvation from God, which shall come upon you with great glory and with brightness from the Eternal.
+**4:24** For as now the sojourners of Zion have seen your captivity, so shall they see soon your salvation from God, which shall come upon you with great glory and with brightness from the Eternal.
 **4:25** Children, be long-suffering over the anger that has come to you from God. Your enemy has pursued you; and you shall see his destruction soon, and shall go up upon his neck.
 **4:26** My delicate ones went rough ways; they were driven like a flock snatched away by enemies.
 **4:27** Take courage, children, and cry out to God, for there shall be remembrance of you from him who leads you.
 **4:28** For as your minds went astray from God, become tenfold in turning back and seeking him;
-**4:29** for he who brought evils upon you shall bring upon you the everlasting gladness, together with your delight.
+**4:29** for he who brought evils upon you shall bring upon you the everlasting gladness, together with your salvation.
 **4:30** Take courage, Jerusalem; he who named you shall comfort you.
 **4:31** Wretched is he who tormented you, and those who rejoiced at your fall.
 **4:32** Wretched are the cities that your children served, and wretched is she who received your sons.
@@ -61,7 +61,7 @@
 - **4:25** "His *neck*": the Greek "*their* necks"; "his" with the Lucianic copies.
 - **4:26** [11861] Many: a small difference of form.
 - **4:27** "From him who *leads*": the Greek "from him who brought [this] on".
-- **4:29** "Together with your *delight*" (*p'ap'kut'eamb*): [11862] Some: "your *salvation*" (*p'rkut'eamb*), as the Greek and the Syriac. The two words are close in writing; "delight" is a slip.
+- **4:29** "Together with your *delight*" (*p'ap'kut'eamb*): [11862] Some: "your *salvation*" (*p'rkut'eamb*), as the Greek and the Syriac. The two words are close in writing; "delight" is a slip. Some copies are followed in the text; the base manuscript has "your delight".
 - **4:30** [11863] Some: "he who named you *to comfort* you".
 - **4:31** [11864] Some: "Wretched *are those who* tormented", as the Greek.
 - **4:32** "*She who received*": Babylon; the English "she" follows the Greek.

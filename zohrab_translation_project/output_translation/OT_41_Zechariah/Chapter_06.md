@@ -5,14 +5,14 @@
 **6:1** Again I lifted up my eyes, and saw, and behold, four chariots were coming out from between two mountains; and the mountains were mountains of bronze.
 **6:2** In the first chariot were red horses, and in the second chariot black horses,
 **6:3** and in the third chariot white horses, and in the fourth chariot horses of many-coloured spots.
-**6:4** I gave answer, and say to the angel who was speaking with me: "What are these, lord?"
-**6:5** The angel who was speaking with me gave answer, and says: "Those are the four winds of heaven, which go out to stand before the Lord of all the earth."
+**6:4** I gave answer, and say to the angel who was speaking with me: What are these, lord?
+**6:5** The angel who was speaking with me gave answer, and says: Those are the four winds of heaven, which go out to stand before the Lord of all the earth.
 **6:6** The chariot in which the black horses were: they were going out to the land of the north, and the white were going out after them, and the spotted were going out to the land of the south;
-**6:7** and they were looking to go round all the earth. And he says: "Go, and go round the earth!" And they went round the earth.
-**6:8** And he cried out, and says to me: "Behold, those who go out to the land of the north have given rest to my anger in the land of the north."
+**6:7** and they were looking to go round all the earth. And he says: Go, and go round the earth! And they went round the earth.
+**6:8** And he cried out, and says to me: Behold, those who go out to the land of the north have given rest to my anger in the land of the north.
 **6:9** And the word of the Lord came to me, and says:
 **6:10** Take for me from the captivity there, from the princes, and from its useful men, and from those who know it; and on that day you shall go into the house of Josiah, the son of Zephaniah, who has come from Babylon.
-**6:11** And you shall take gold and silver, and make a crown, and set it on the head of Yesu of Yovsedek, the high priest;
+**6:11** And you shall take gold and silver, and make a crown, and set it on the head of Joshua of Jozadak, the high priest;
 **6:12** and you shall say to him: Thus says the Lord Almighty: Behold a man, and the Rising is his name; and from beneath him he shall rise, and shall build the house of the Lord.
 **6:13** And he shall receive valour; he shall sit and rule upon his throne; and the priest shall be at his right hand, and a counsel of peace shall be between the two.
 **6:14** And the crown shall be for those who wait, and for its useful men, and for those who know it, and for the grace of the son of Zephaniah, and for the songs of the house of the Lord.

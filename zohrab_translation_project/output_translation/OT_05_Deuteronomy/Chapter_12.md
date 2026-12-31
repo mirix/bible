@@ -12,7 +12,7 @@
 
 **12:5** But the place that the Lord your God shall choose, in one of your tribes, to name his name, and to call it there, you shall seek, and you shall go in there;
 
-**12:6** and you shall offer your burnt offerings, and your sacrifices, and your tithes, and your fruits, and your vows, and your free gifts, and your confessions, and the firstborn of your cattle and sheep.
+**12:6** and you shall offer your whole burnt offerings, and your sacrifices, and your tithes, and your fruits, and your vows, and your free gifts, and your confessions, and the firstborn of your cattle and sheep.
 
 **12:7** And you shall eat before the Lord your God, and be glad over everything to which you put your hands, you and your houses, as the Lord your God blessed you.
 
@@ -22,13 +22,13 @@
 
 **12:10** And you shall cross the Jordan, and dwell in the land that the Lord our God will give you to inherit; and he will give you rest from all your enemies who are round about you; and you shall dwell in safety.
 
-**12:11** And there shall be the place that the Lord our God shall choose, to call his name upon it; there you shall offer everything that I command you today: your burnt offerings, and your sacrifices, and your tithes, and the fruits of your hands, and your presents, and all the choice ones of your offerings that you vow to your God.
+**12:11** And there shall be the place that the Lord our God shall choose, to call his name upon it; there you shall offer everything that I command you today: your whole burnt offerings, and your sacrifices, and your tithes, and the fruits of your hands, and your presents, and all the choice ones of your offerings that you vow to your God.
 
-**12:12** And you shall be glad before the Lord our God, you, and your sons, and your daughters, and your servants, and your handmaids, and the Levite who is at your gates; for they have no portion and no inheritance with you.
+**12:12** And you shall be glad before the Lord our God, you, and your sons, and your daughters, and your servants, and your maidservants, and the Levite who is at your gates; for they have no portion and no inheritance with you.
 
-**12:13** Be careful of yourself, lest you offer your burnt offerings in every place that you see;
+**12:13** Be careful of yourself, lest you offer your whole burnt offerings in every place that you see;
 
-**12:14** but in the place that the Lord your God shall choose for himself, in one of your cities, there you shall offer your burnt offerings, and there you shall do everything that I command you today.
+**12:14** but in the place that the Lord your God shall choose for himself, in one of your cities, there you shall offer your whole burnt offerings, and there you shall do everything that I command you today.
 
 **12:15** But also, by all your desire, you may slaughter and eat meat, by the blessing of the Lord your God, which he gave you in all the cities; the unclean one who is among you and the clean one together shall eat it, like the gazelle and the deer.
 
@@ -36,11 +36,11 @@
 
 **12:17** You shall not be so bold as to eat in your cities the tithes of your grain, and of your wine, and of your oil, the firstborn of your cattle and of the sheep, and any vow that you vow, and your confessions, and the fruits of your hands;
 
-**12:18** but before the Lord your God you shall eat it, in the place that the Lord God shall choose for himself, you, and your son, and your daughter, your servant and your handmaid, and the incomer who is in your cities; and you shall be glad before the Lord your God over everything to which you put your hand.
+**12:18** but before the Lord your God you shall eat it, in the place that the Lord God shall choose for himself, you, and your son, and your daughter, your servant and your maidservant, and the incomer who is in your cities; and you shall be glad before the Lord your God over everything to which you put your hand.
 
 **12:19** Be careful of yourself, lest you leave out the Levite, all your time, as long as you live upon the land.
 
-**12:20** And if the Lord your God makes your borders wide, as he promised you, and you say, I will eat meat; if your soul desires to eat meat, by all the desire of your soul you may eat meat.
+**12:20** And if the Lord your God makes your borders wide, as he promised you, and you say: I will eat meat; if your soul desires to eat meat, by all the desire of your soul you may eat meat.
 
 **12:21** But if the place is far from you that the Lord your God shall choose, to name his name upon it, you may slaughter of your cattle and of your sheep, of those that God gives you, as I commanded you; you may eat in your cities by the desire of your soul.
 
@@ -54,13 +54,13 @@
 
 **12:26** But your holy things, which come to be yours, and your vows that you vow, you shall take, and come to the place that the Lord your God shall choose for himself, to call his name upon it;
 
-**12:27** and you shall make your burnt offerings; the flesh you shall offer up upon the altar of the Lord your God, and the blood of the sacrifices you shall pour out by the base of the altar of the Lord your God; and the flesh you shall eat.
+**12:27** and you shall make your whole burnt offerings; the flesh you shall offer up upon the altar of the Lord your God, and the blood of the sacrifices you shall pour out by the base of the altar of the Lord your God; and the flesh you shall eat.
 
 **12:28** Be careful, and hear, and do all the words that I command you; that it may be good for you, and for your sons for ever; and you shall do the good and the pleasing before the Lord your God.
 
 **12:29** And if the Lord your God destroys the nations from before your face, where you are going to enter to inherit their land, and you inherit them, and dwell in their land,
 
-**12:30** be careful of yourself, lest you seek to go after them, after they are destroyed from before your face. Do not inquire about their gods, and say, How do these nations do for their gods, that I also may do for the Lord?
+**12:30** be careful of yourself, lest you seek to go after them, after they are destroyed from before your face. Do not inquire about their gods, and say: How do these nations do for their gods, that I also may do for the Lord?
 
 **12:31** You shall not do so to the Lord your God; for the loathsome things that the Lord hated they did for their gods; for their sons and their daughters they burn with fire to their gods.
 

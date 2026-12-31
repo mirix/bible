@@ -4,29 +4,29 @@
 
 **5:1** And there was a great cry among the people, and their wives, a man against his brother;
 
-**5:2** and they say, For the sake of our sons and our daughters, for whom food is lacking, let us go and buy, and live.
+**5:2** and they say: For the sake of our sons and our daughters, for whom food is lacking, let us go and buy, and live.
 
-**5:3** And some said, Let us put our fields and vineyards in pledge, and take wheat and eat.
+**5:3** And some said: Let us put our fields and vineyards in pledge, and take wheat and eat.
 
-**5:4** And there were some who said, We have given our possessions, and taken gold and silver, and given it for the king's taxes.
+**5:4** And there were some who said: We have given our possessions, and taken gold and silver, and given it for the king's taxes.
 
 **5:5** And now, as is the flesh of our brothers, so is our flesh, and as their sons, our sons; and now why have we given our sons into servitude, and our daughters have been led away by force, and there is no power in our hands by which we may rescue them?
 
 **5:6** And I was very sad when I heard the cry, and their words.
 
-**5:7** And I took counsel in my mind; and I quarrelled with the honourable men and with their commanders, and say to them, Is it you who demand the taxes from your brothers? And I commanded them to make a great gathering,
+**5:7** And I took counsel in my mind; and I quarrelled with the honourable men and with their commanders, and say to them: Is it you who demand the taxes from your brothers? And I commanded them to make a great gathering,
 
-**5:8** and I say to them, We shall rescue our brothers the Jews who were sold to the heathen, whom we did not know; and have you sold them? And they were silent, and could give no answer.
+**5:8** and I say to them: We shall rescue our brothers the Jews who were sold to the heathen, whom we did not know; and have you sold them? And they were silent, and could give no answer.
 
-**5:9** And I said to them, This work of yours that you do is not good, for you do not fear God; and because of this we have not yet escaped from the reproach of the heathen, and of our enemies.
+**5:9** And I said to them: This work of yours that you do is not good, for you do not fear God; and because of this we have not yet escaped from the reproach of the heathen, and of our enemies.
 
-**5:10** And I say to my brothers and to my kinsmen, Both I and you, let us give silver and produce as the ransom that these tax-collectors demand,
+**5:10** And I say to my brothers and to my kinsmen: Both I and you, let us give silver and produce as the ransom that these tax-collectors demand,
 
 **5:11** and let us today turn back their fields, vineyards and olive trees and plantings; and with our silver let them buy wheat, wine and oil, and bring it to them.
 
-**5:12** And the commanders and the other great men say, Let us turn it back again, and ask nothing of them; and so let us do, as you have commanded. And I called the priests, and made them swear upon this word;
+**5:12** And the commanders and the other great men say: Let us turn it back again, and ask nothing of them; and so let us do, as you have commanded. And I called the priests, and made them swear upon this word;
 
-**5:13** and I shook my garment strongly, and say, So may God shake out every man who does not fulfil these words, from his life and from his places; let him be as one emptied and shaken out from his life. And all the people of that assembly said, Amen. And they blessed the Lord; and all the people did and fulfilled these words.
+**5:13** and I shook my garment strongly, and say: So may God shake out every man who does not fulfil these words, from his life and from his places; let him be as one emptied and shaken out from his life. And all the people of that assembly said: Amen. And they blessed the Lord; and all the people did and fulfilled these words.
 
 **5:14** And from that day on, since I charged that they should have no commanders of Judah, from the twentieth year as far as the thirty-second year of Artashes the king, twelve years, I and my brothers were the commanders. We did not eat and drink by force, for nothing.
 

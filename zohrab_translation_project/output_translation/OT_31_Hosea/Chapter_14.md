@@ -4,8 +4,8 @@
 
 **14:1** Samaria shall be ruined, for she turned against her God. They shall fall by the sword; and they shall strike her infants against the rock, and her women with child shall burst.
 **14:2** Return, Israel, to the Lord your God; for you have grown weak in your lawless acts!
-**14:3** Take words with you, and turn to the Lord your God, and say to him: "You are able to forgive our sins, that you may not receive injustice, but may receive good things. And we will repay the fruit of our lips; and your hearts shall delight in goodness.
-**14:4** The Assyrian does not save us, and we will not mount on horses; and we will no more say 'our god' of the works of our hands; for he who is in you shall have mercy on orphans."
+**14:3** Take words with you, and turn to the Lord your God, and say to him: You are able to forgive our sins, that you may not receive injustice, but may receive good things. And we will repay the fruit of our lips; and your hearts shall delight in goodness.
+**14:4** The Assyrian does not save us, and we will not mount on horses; and we will no more say "our god" of the works of our hands; for he who is in you shall have mercy on orphans.
 **14:5** I will heal their dwellings, and will love them wholly; for my wrath has turned away from them.
 **14:6** And he shall be like the dew of Israel, and shall bloom like the lily, and shall send out his root like Lebanon;
 **14:7** his branches shall spread, and they shall be like an olive tree laden with fruit; and his smell shall breathe like frankincense.

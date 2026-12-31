@@ -36,7 +36,7 @@
 
 **30:17** Make your face appear to your servant; deliver me, Lord, according to your mercy.
 
-**30:18** Lord, let me not be put to shame, for I called to you. Let the ungodly be ashamed and go down into hell,
+**30:18** Lord, let me not be put to shame, for I called to you. Let the ungodly be ashamed and go down into Hades,
 
 **30:19** and let the guileful lips become dumb, which were speaking injustice against the righteous, in their arrogance and despising.
 

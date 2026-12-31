@@ -2,7 +2,7 @@
 
 ## Translation
 
-**5:1** And Moses called all Israel, and says to them, Hear, Israel, the rights and the judgments that I speak in your ears on this day; and you shall learn them, and be careful to do them.
+**5:1** And Moses called all Israel, and says to them: Hear, Israel, the rights and the judgments that I speak in your ears on this day; and you shall learn them, and be careful to do them.
 
 **5:2** The Lord our God covenanted with you a covenant at Horeb.
 
@@ -10,7 +10,7 @@
 
 **5:4** Face to face the Lord spoke with you on the mountain, from the midst of the fire;
 
-**5:5** and I stood between the Lord and you at that time, to tell you the words of the Lord; for you were terrified before the face of the fire, and did not go up the mountain. He says,
+**5:5** and I stood between the Lord and you at that time, to tell you the words of the Lord; for you were terrified before the face of the fire, and did not go up the mountain. He says:
 
 **5:6** I am the Lord your God, who brought you out of the land of the Egyptians, out of the house of slavery.
 
@@ -28,11 +28,11 @@
 
 **5:13** Six days you shall work, and do all your work;
 
-**5:14** on the seventh day is the sabbath of the Lord your God; you shall not work on it any of your work, you, and your son, and your daughter, and your servant, and your handmaid, your ox, and your ass, and every beast of yours, and the incomer who is within your gates; that your servant and your handmaid may rest, as you also.
+**5:14** on the seventh day is the sabbath of the Lord your God; you shall not work on it any of your work, you, and your son, and your daughter, and your servant, and your maidservant, your ox, and your ass, and every beast of yours, and the incomer who is within your gates; that your servant and your maidservant may rest, as you also.
 
 **5:15** And you shall remember that you were a servant in the land of the Egyptians, and the Lord your God brought you out from there with a mighty hand and with a high arm; because of this the Lord your God commanded you to keep the day of the sabbath, and to make it holy.
 
-**5:16** Honour your father and your mother, as the Lord your God honoured you; that it may be good for you, and you may be long-lived upon the land that the Lord your God will give you.
+**5:16** Honour your father and your mother, as the Lord your God commanded you; that it may be good for you, and you may be long-lived upon the land that the Lord your God will give you.
 
 **5:17** You shall not commit adultery.
 
@@ -42,11 +42,11 @@
 
 **5:20** You shall not witness false witness against your companion.
 
-**5:21** You shall not desire your companion's wife; and you shall not desire your companion's house, nor his field, nor his servant, nor his handmaid, nor his ox, nor his ass, nor any beast of his, nor anything that may be your companion's.
+**5:21** You shall not desire your companion's wife; and you shall not desire your companion's house, nor his field, nor his servant, nor his maidservant, nor his ox, nor his ass, nor any beast of his, nor anything that may be your companion's.
 
 **5:22** These words the Lord spoke with your people on the mountain, from the midst of the fire, where there was darkness and gloom and mist, with a great voice; and he added no more. And he wrote them upon the two tables of stone, and gave them to me.
 
-**5:23** And it came to pass, when you heard the voice from the midst of the fire, and the mountain was ablaze with fire, the rulers of your tribes and your council of elders came near to me, and said,
+**5:23** And it came to pass, when you heard the voice from the midst of the fire, and the mountain was ablaze with fire, the rulers of your tribes and your council of elders came near to me, and said:
 
 **5:24** Behold, the Lord God has shown us his glory and his greatness, and we have heard his voice from the midst of the fire. On this day we have seen that God may speak with man, and he shall live.
 
@@ -56,11 +56,11 @@
 
 **5:27** You go near, and hear whatever the Lord our God says; and you shall speak with us everything that the Lord our God speaks with you; and we will hear, and do.
 
-**5:28** And the Lord heard the voice of your words, as you spoke with me; and the Lord says to me, I have heard the voice of the words of the people, which they spoke with you; all that they spoke is right.
+**5:28** And the Lord heard the voice of your words, as you spoke with me; and the Lord says to me: I have heard the voice of the words of the people, which they spoke with you; all that they spoke is right.
 
 **5:29** O that it were granted that their hearts were so in them, to be afraid of me, and to keep my commandments all the days, that it might be good for them and for their sons for ever!
 
-**5:30** Now go, say to them, Turn back to your houses.
+**5:30** Now go, say to them: Turn back to your houses.
 
 **5:31** And you, stand here by me, and I will speak with you the commandments, and the rights, and the judgments that you shall teach them; and they shall do them in the land that I will give them for an inheritance.
 
@@ -70,7 +70,7 @@
 
 ## Textual & Philological Apparatus
 
-- **5:16** "As the Lord your God **honoured** you" (*պատուեաց զքեզ*) is the reading of the printed page. The LXX and the Syriac have "**commanded** you". Zohrab [1712]: others, "commanded you" (*պատուիրեաց քեզ*); one copy has "commanded" with the grammar of "honoured" (*պատուիրեաց զքեզ*). The two verbs differ in Armenian by two letters, so "honoured" is probably a copyist's slip inside Armenian. It stands in Zohrab's base text, and is kept here. The digital text wrongly prints the reading of the one copy.
+- **5:16** "As the Lord your God **honoured** you" (*պատուեաց զքեզ*) is the reading of the printed page. The LXX and the Syriac have "**commanded** you". Zohrab [1712]: others, "commanded you" (*պատուիրեաց քեզ*); one copy has "commanded" with the grammar of "honoured" (*պատուիրեաց զքեզ*). The two verbs differ in Armenian by two letters, so "honoured" is probably a copyist's slip inside Armenian. It stands in Zohrab's base text, and is kept here. The digital text wrongly prints the reading of the one copy. The other copies are followed in the text; the base manuscript has "honoured you".
 - **5:10** "To a thousand **generations**", with the Syriac ("to thousands of generations"); Rahlfs has "to thousands". Zohrab [1709]: some, "a thousand **years**".
 - **5:17–18** Adultery stands before killing, as in Rahlfs; the Syriac has killing first. Zohrab's margin numbers the commandments: one at v. 6, two at v. 7, three at v. 11, four at v. 12, five at v. 16, six and seven at vv. 17–18, eight and nine at vv. 19–20, ten at v. 21. The digital text wrongly numbers adultery 7 and killing 6.
 - **5:2** "The Lord **our** God", with the Syriac; Rahlfs has "your God". The Syriac has "with **us**" at the end, and also "with our fathers… with us" in v. 3. Zohrab [1704]: some, "with **thee**".

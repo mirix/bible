@@ -2,31 +2,31 @@
 
 ## Translation
 
-**3:1** And it came to pass after this, that king Artashēs glorified Haman, with Dat'ub, together with his companions; and he raised him to the first throne, above all his beloved ones.
+**3:1** And it came to pass after this, that king Artashes glorified Haman, with Dat'ub, together with his companions; and he raised him to the first throne, above all his beloved ones.
 
-**3:2** And all, whoever were in the king's house, bowed to the ground to him; for so the king had commanded to do. But Murt'k'ē did not bow to the ground to him.
+**3:2** And all, whoever were in the king's house, bowed to the ground to him; for so the king had commanded to do. But Mordecai did not bow to the ground to him.
 
-**3:3** And the king's great men spoke with Murt'k'ē and say, "Murt'k'ē, why do you not bow to the ground to Haman, according to the king's command?"
+**3:3** And the king's great men spoke with Mordecai and say: Mordecai, why do you not bow to the ground to Haman, according to the king's command?
 
-**3:4** For every day they spoke with him, and he did not listen to them; and they accused Murt'k'ē before Haman. And Murt'k'ē did not obey the king's commands, because he was a Jew.
+**3:4** For every day they spoke with him, and he did not listen to them; and they accused Mordecai before Haman. And Mordecai did not obey the king's commands, because he was a Jew.
 
-**3:5** And when Aman knew that he did not bow to the ground to him, he was very angry,
+**3:5** And when Haman knew that he did not bow to the ground to him, he was very angry,
 
-**3:6** and took counsel to destroy the Jews who were under the reign of Artashēs the king. And they made a trial of reckoning,
+**3:6** and took counsel to destroy the Jews who were under the reign of Artashes the king. And they made a trial of reckoning,
 
-**3:7** in the twelfth year of the reign of Artashēs; and he cast the lot, day by day and month by month, how he might destroy the nation of Murt'k'ē in one day. And the lot fell on the fourteenth of the month Adar.
+**3:7** in the twelfth year of the reign of Artashes; and he cast the lot, day by day and month by month, how he might destroy the nation of Mordecai in one day. And the lot fell on the fourteenth of the month Adar.
 
-**3:8** And he spoke with the king and says, "There is a nation scattered among the heathen and in all your kingdom, who are lawless and more crafty than all nations, and do not obey the king's laws; and it is no profit to the king if you let them be.
+**3:8** And he spoke with the king and says: There is a nation scattered among the heathen and in all your kingdom, who are lawless and more crafty than all nations, and do not obey the king's laws; and it is no profit to the king if you let them be.
 
-**3:9** Now, if it be the king's will, you shall give command to destroy them; and I will assign to the king's treasury ten thousand talents of silver."
+**3:9** Now, if it be the king's will, you shall give command to destroy them; and I will assign to the king's treasury ten thousand talents of silver.
 
-**3:10** And the king took off his ring and gave it into the hands of Aman, to write about the Jews, and to seal, for their destruction.
+**3:10** And the king took off his ring and gave it into the hands of Haman, to write about the Jews, and to seal, for their destruction.
 
-**3:11** And the king says to Aman, "Keep your silver with you; and that nation, do with it as you wish."
+**3:11** And the king says to Haman: Keep your silver with you; and that nation, do with it as you wish.
 
-**3:12** And they called the king's scribes in the first month, on the thirteenth day; and they wrote as Haman commanded them, to the generals, to the rulers in all the provinces, from India to the Ethiopians, a hundred and twenty-seven provinces; and to the rulers of the nations a writing, each in his own tongue, by the command of Artashēs.
+**3:12** And they called the king's scribes in the first month, on the thirteenth day; and they wrote as Haman commanded them, to the generals, to the rulers in all the provinces, from India to the Ethiopians, a hundred and twenty-seven provinces; and to the rulers of the nations a writing, each in his own tongue, by the command of Artashes.
 
-**3:13** And the edicts were sent by the hand of messengers through all the dominion of Artashēs, to destroy the nation of the Jews in one day, in the twelfth month, which is Adar, and to plunder all their goods and possessions.
+**3:13** And the edicts were sent by the hand of messengers through all the dominion of Artashes, to destroy the nation of the Jews in one day, in the twelfth month, which is Adar, and to plunder all their goods and possessions.
 
 **3:14** [3:13a] And the command of the edict was thus:
 

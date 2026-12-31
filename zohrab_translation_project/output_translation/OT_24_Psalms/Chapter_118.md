@@ -100,7 +100,7 @@
 
 **118:49** Remember the word of your servant, in which you also made me hope.
 
-**118:50** This shall comfort me in my lowliness, for your words made me live.
+**118:50** This shall comfort me in my lowliness, for your word made me live.
 
 **118:51** The proud did injustice to me exceedingly, but I did not turn aside from your laws.
 
@@ -387,7 +387,7 @@
 - **118:47** Some [7548], and in the next verse too: "which I *also* loved". "Greatly" is missing, with the Gallican psalter and the Syriac.
 - **118:48** Some [7549]: another spelling of "lifted".
 - **118:49** One manuscript [7550]: "remember *your* word to your servant", as the Greek and the Syriac.
-- **118:50** Many [7551]: "your *word* made me live", as the Greek and the Syriac.
+- **118:50** Many [7551]: "your *word* made me live", as the Greek and the Syriac. Many copies are followed in the text; the base manuscript has "your words".
 - **118:53** "*And* those who left": the Greek and the Syriac have "who left".
 - **118:54** "Worthy of praise": the Greek has "songs", the Syriac "a song".
 - **118:56** "*A way into life*": the Greek has only "this came to me". The copy 55 adds "a way to salvation".

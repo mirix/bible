@@ -4,7 +4,7 @@
 
 **23:1** And it came to pass after many days, after the Lord had given Israel rest from all their enemies round about, and Joshua had grown old and was advanced in days,
 
-**23:2** Joshua called together all the sons of Israel, and their councils of elders, and their princes, and their judges, and their scribes, and says to them, I have grown old and am advanced in days;
+**23:2** Joshua called together all the sons of Israel, and their councils of elders, and their princes, and their judges, and their scribes, and says to them: I have grown old and am advanced in days;
 
 **23:3** and you yourselves see all that the Lord our God has done to all the nations that he removed from your faces; for the Lord God himself gave battle on your side.
 

@@ -24,7 +24,7 @@
 
 **30:11** And Aaron shall make propitiation on its horns once in the year; from the blood that is for sins, of holiness and propitiation, once in the year he shall make it holy for their generations; for it is holy of holies of the Lord.
 
-**30:12** And the Lord spoke with Moses, and says, If you take the number of the sons of Israel at their muster, they shall give each a ransom for his life to the Lord, at their muster; and there shall be no death among them at their muster.
+**30:12** And the Lord spoke with Moses, and says: If you take the number of the sons of Israel at their muster, they shall give each a ransom for his life to the Lord, at their muster; and there shall be no death among them at their muster.
 
 **30:13** And this is what they shall give who pass in the muster: half of the double drachma, which is according to the holy double drachma. The double drachma is twenty *dang*; and half of the double drachma shall be the due of the Lord.
 
@@ -34,19 +34,19 @@
 
 **30:16** than the half of the double drachma, in giving the due of the Lord from the sons of Israel, to make propitiation for your lives. And you shall take the silver of the due from the sons of Israel, and give it for the work of the tent of testimony; and it shall be for the sons of Israel a memorial before the Lord, to make propitiation for their lives.
 
-**30:17** The Lord spoke with Moses, and says,
+**30:17** The Lord spoke with Moses, and says:
 
 **30:18** Make a basin of bronze, and its base of bronze, for washing in it. And you shall put it between the tent of testimony and the altar, and put water into it.
 
 **30:19** And Aaron and his sons shall wash from it their hands and feet.
 
-**30:20** When they go into the tent of testimony, they shall wash with water, and shall not die; or when they draw near to the altar to minister, and to offer up the burnt offerings of the Lord, they shall wash their hands and feet,
+**30:20** When they go into the tent of testimony, they shall wash with water, and shall not die; or when they draw near to the altar to minister, and to offer up the whole burnt offerings of the Lord, they shall wash their hands and feet,
 
-**30:21** that they may not die. And it shall be for them an everlasting law, for him and for his sons after him.
+**30:21** that they may not die. And it shall be for them an everlasting law, for him and for his generations after him.
 
 **30:22** The Lord spoke with Moses,
 
-**30:23** and says, And you, take for yourself sweet incenses: choice flower of myrrh, five hundred shekels; and sweet cinnamon, the half of that, two hundred and fifty; and sweet cane, two hundred and fifty;
+**30:23** and says: And you, take for yourself sweet incenses: choice flower of myrrh, five hundred shekels; and sweet cinnamon, the half of that, two hundred and fifty; and sweet cane, two hundred and fifty;
 
 **30:24** and iris, five hundred shekels according to the holy one; and olive oil, one *hin*.
 
@@ -56,19 +56,19 @@
 
 **30:27** and the table and all its furnishing, and the lampstand and all its furnishing, and the altar of incense,
 
-**30:28** and the altar of burnt offerings and all its furnishing, and the basin and its floor.
+**30:28** and the altar of whole burnt offerings and all its furnishing, and the basin and its floor.
 
 **30:29** And you shall make them holy, and they shall be holy of holies; everyone who draws near to them shall be made holy.
 
 **30:30** And Aaron and his sons you shall anoint, and make them holy to me for a priesthood.
 
-**30:31** And you shall speak with the sons of Israel, and say, This shall be for you oil for the anointing of the holy ointment, for your generations.
+**30:31** And you shall speak with the sons of Israel, and say: This shall be for you oil for the anointing of the holy ointment, for your generations.
 
 **30:32** On the body of a man it shall not be anointed; and after that compounding you shall not make for yourselves any such; for it is holy, and it shall be for a holy thing for you.
 
 **30:33** Whoever makes such, and whoever gives of it to one of another nation, shall perish from his people.
 
-**30:34** And the Lord says to Moses, Take for yourself sweet incenses: stacte, and onycha, and sweet galbanum, and clear frankincense; they shall be equal to equal.
+**30:34** And the Lord says to Moses: Take for yourself sweet incenses: stacte, and onycha, and sweet galbanum, and clear frankincense; they shall be equal to equal.
 
 **30:35** And you shall make it cooked incense, compounded by the work of perfumers, pure work for holiness.
 
@@ -89,7 +89,7 @@
 - **30:5** "**Poles for the loops**": the LXX has "loops for the poles". The Armenian has turned them round.
 - **30:13** *Dang* (*դանգ*) is a small coin; the LXX has "obols" and the Syriac *zuz*. "Muster" (*հանդէս*) for the LXX "visitation".
 - **30:24** "One *hin*": Zohrab [776]: one manuscript, "one **jar**". The text form *հիմեն* is strange.
-- **30:21** "His **sons** after him"; Zohrab [774]: others, "his generations", with the LXX.
+- **30:21** "His **sons** after him"; Zohrab [774]: others, "his generations", with the LXX. The other copies are followed in the text; the base manuscript has "his sons".
 - **30:34** "**Clear** frankincense": *երեւելի*, "visible", renders the LXX "transparent".
 - **Verse numbers.** Zohrab 30:6–11 = Rahlfs 30:5–10; his 30:12 = their 30:11–12. The division falls in mid-sentence at 30:16, 30:21 and 30:23, as on the page.
 - **30:1** Zohrab [769]; **30:2** [770]; **30:3** [771]; **30:11** [772]; **30:16** [773]; **30:23** [775]; **30:28** [777]; **30:36** [778]; **30:38** [779]: differences of form.

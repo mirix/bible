@@ -19,12 +19,12 @@
 **2:15** that what was said by the Lord through the prophet might be fulfilled, which says: Out of Egypt I called my son.
 **2:16** Then Herod, when he saw that he had been deceived by the magi, was exceedingly angry; and he sent and slaughtered all the children who were in Bethlehem and in all its borders, from two years old and under, according to the time that he had learned exactly from the magi.
 **2:17** Then was fulfilled what was said through Jeremiah the prophet, which says:
-**2:18** A voice gave out grief in Ṙama, wailing and weeping and much mourning: Rachel was weeping for her sons, and did not wish to be comforted, because they were not.
+**2:18** A voice gave out grief in Ramah, wailing and weeping and much mourning: Rachel was weeping for her sons, and did not wish to be comforted, because they were not.
 **2:19** And at the end of Herod, behold, an angel of the Lord appeared in a vision to Joseph in Egypt,
 **2:20** and said: Arise, take the child and his mother, and go into the land of Israel; for those who were seeking the life of the child have died.
 **2:21** And he arose, took the child and his mother, and came into the land of Israel.
-**2:22** And when he heard that Ark'ełaos was king of Judea in place of Herod his father, he feared to go there; and having received a command in a vision, he went into the regions of the Galileans.
-**2:23** And he came and dwelt in the city that was called Nazareth, that the word of the prophet might be fulfilled: He shall be called a Nazovrean.
+**2:22** And when he heard that Archelaus was king of Judea in place of Herod his father, he feared to go there; and having received a command in a vision, he went into the regions of the Galileans.
+**2:23** And he came and dwelt in the city that was called Nazareth, that the word of the prophet might be fulfilled: He shall be called a Nazarene.
 
 ## Textual & Philological Apparatus
 - **2:1** The letter A (1) in the margin marks a chapter of the old list. Some copies: *Bedłeem* [23].

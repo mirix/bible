@@ -6,10 +6,10 @@ Printed pp. 315–322. Notes [5194]–[5316]. Greek: Rahlfs, and the large Cambr
 Zohrab prints the Greek order with Latin chapter numbers: 11:2–12; 12; 1; 2; 3; 13:1–8; 4:1–8; 15:1–6; 4:12–17; 13:8–18; 14; 15:4–19; 5:4–14; 6; 7; 8:1–12; 16; 8:13–17; 9; 10; 11:1. One file is kept for each Latin chapter. The numbers 13:8 and 15:4–6 occur twice. Not on the page: 2:19, 4:6, 4:9–11, 5:1–3, 9:5, 9:30 (2:19, 4:9–11 and 5:1–3 stand under other numbers).
 
 ## Names (spelled as each verse has them)
-- Artashēs (Artaxerxes); Esther; Murdk'ē, Murt'k'ē, Murdk'ews, Murt'k'ēos, Murdk'i (Mordecai); Haman, Aman; Ast'inē, Ast'anē (Vashti).
-- Sisis, Susēn, Sisan, Susis, Shushan (Susa); Yayir, Samea / Semea, Kisea; Aminadab; Ovga, Ovgay (Hegai); Aṙnat'ew (Hathach; also a counsellor in 1:14); Omik'ews (Memucan); Dabit'ea and T'aṙa; Bugat'an; Zovsarra (Zeresh).
+- Artashes (Artaxerxes); Esther; Murdk'ē, Murt'k'ē, Mordecai's, Murt'k'ēos, Murdk'i (Mordecai); Haman, Aman; Ast'ine, Ast'ane (Vashti).
+- Sisis, Susen, Sisan, Susis, Shushan (Susa); Jair, Samea / Semea, Kisea; Aminadab; Ovga, Ovgay (Hegai); Arnat'ew (Hathach; also a counsellor in 1:14); Omik'ews (Memucan); Dabit'ea and T'ara; Bugat'an; Zovsarra (Zeresh).
 - Amadovt'ea, "of the Amadovt'eans" (Hammedatha); Bovkean, "son of Bergea" (Greek Bougaios); Macedonian.
-- P'toghomē, Kgheopatra, Dovsit'ēos, Lysimachus (11:1).
+- P'toghome, Kgheopatra, Dositheus, Lysimachus (11:1).
 
 ## Terms
 - *tikin* "lady" for "queen"; *tiknants' tikin* "lady of ladies", the Armenian royal title.
@@ -24,7 +24,7 @@ Zohrab prints the Greek order with Latin chapter numbers: 11:2–12; 12; 1; 2; 3
 - The usual Greek form, with the additions. It follows Vaticanus and the majority where the copies corrected to the Hebrew differ (7:3 "word", 10:1 without "taxes", no 4:6, 9:5, 9:30).
 - **Esther's prayer (14:5)** has the list "I have heard from the books of my fathers", which the Cambridge edition shows only in the Old Latin. It must come from a lost Greek text; the Armenian joined it to the ordinary sentence. This is the most important reading of the book.
 - Single agreements with the second Greek form or the Old Latin: 1:8 without "not" (in the notes), 5:4 "you and Haman", 6:4 the morning, 6:8 "royal robe", 6:11 "a herald", 6:13 without "you will fall", 9:26 "watches", 11:2 "Adar", 14:13 "before the king".
-- With the copies corrected to the Hebrew: 1:1 "as far as Ethiopia", 4:13 "I alone shall be saved", 6:12 "with his head covered". 1:21 "Murdk'ews" has the same mistake as f and k.
+- With the copies corrected to the Hebrew: 1:1 "as far as Ethiopia", 4:13 "I alone shall be saved", 6:12 "with his head covered". 1:21 "Mordecai's" has the same mistake as f and k.
 - With the Ethiopic: 5:8 "for you"; 13:15 "have risen up against us".
 - No reading needs the Syriac, which lacks all the additions; nothing here is called *Arm1*.
 - Free rendering in the two letters (13:1–7, 16), where the translator did not always follow the Greek.

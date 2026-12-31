@@ -4,7 +4,7 @@
 
 **2:1** And the heavens and the earth were completed, and all their adornment.
 
-**2:2** And God completed on the sixth day all his works that he had made. And he rested on the seventh day from all his works that he had made.
+**2:2** And God completed on the sixth day his works that he had made. And he rested on the seventh day from all his works that he had made.
 
 **2:3** And God blessed the seventh day and made it holy, for on it he rested from all his works that God had begun to make.
 
@@ -32,11 +32,11 @@
 
 **2:15** And the Lord God took the man whom he had made, and set him in the garden of delight, to work it and to keep it.
 
-**2:16** And the Lord God commanded Adam and says, Of all the trees that are in the garden eating you shall eat;
+**2:16** And the Lord God commanded Adam and says: Of all the trees that are in the garden eating you shall eat;
 
 **2:17** but of the tree of the knowledge of good and evil you shall not eat; for in whatever day you eat of it, by death you shall die.
 
-**2:18** And the Lord God said, It is not good for the man to be alone; let us make for him a helper corresponding to him.
+**2:18** And the Lord God said: It is not good for the man to be alone; let us make for him a helper corresponding to him.
 
 **2:19** And the Lord God further formed all the beasts of the field and all the birds of the heavens, and brought them to Adam to see what he would call them. And whatever Adam named every living breath, that is its name.
 
@@ -46,7 +46,7 @@
 
 **2:22** And the Lord God built the rib that he took from Adam into a woman, and brought her to Adam.
 
-**2:23** And Adam says, This now is bone of my bones and flesh of my flesh. She shall be called woman, for she was taken from her man.
+**2:23** And Adam says: This now is bone of my bones and flesh of my flesh. She shall be called woman, for she was taken from her man.
 
 **2:24** Because of this a man shall leave his father and his mother, and shall go after his wife;
 
@@ -54,7 +54,7 @@
 
 ## Textual & Philological Apparatus
 
-- **2:2** "On the sixth day", with both the LXX and the Syriac. The Masoretic Hebrew has "on the seventh". Zohrab [10]: other copies lack "all" (in "sixth, all his works").
+- **2:2** "On the sixth day", with both the LXX and the Syriac. The Masoretic Hebrew has "on the seventh". Zohrab [10]: other copies lack "all" (in "sixth, all his works"). The other copies are followed in the text; the base manuscript has "all his works".
 - **2:3** Zohrab [11]: a difference of case only.
 - **2:4** The LXX "when it came to be" has no equivalent in the main text. Zohrab [12]: the margin of his base manuscript explains "in the day in which" as "when it came to be". "God", with the LXX; the Syriac has "the Lord God".
 - **2:5, 2:7** ※ "Lord": Origen's asterisk stands before the name in both verses. Rahlfs has only "God", and the Syriac has "the Lord God". The sign shows that the word came through a Greek text supplemented from the Hebrew, so this is not *Arm1* evidence. Zohrab [13]: some copies differ in the case of the name.

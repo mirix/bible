@@ -2,11 +2,11 @@
 
 ## Translation
 
-**31:1** The Lord spoke with Moses, and says,
+**31:1** The Lord spoke with Moses, and says:
 
-**31:2** Take the vengeance of the sons of Israel on the Madianites; and then you shall be added to your people.
+**31:2** Take the vengeance of the sons of Israel on the Midianites; and then you shall be added to your people.
 
-**31:3** And Moses spoke with the people, and says, Arm men from among you, to draw up for battle before the Lord against Madian, to repay to Madian the vengeance that is from the Lord.
+**31:3** And Moses spoke with the people, and says: Arm men from among you, to draw up for battle before the Lord against Midian, to repay to Midian the vengeance that is from the Lord.
 
 **31:4** A thousand men from a tribe, from all the tribes of Israel, send to give war.
 
@@ -14,11 +14,11 @@
 
 **31:6** And Moses sent them out, a thousand men from a tribe, with their force; and Phinehas son of Eleazar, son of Aaron the priest; and the vessels of holiness and the trumpets of signal were in their hands.
 
-**31:7** And they drew up for battle against the Madianites, as the Lord commanded Moses; and they slew every male.
+**31:7** And they drew up for battle against the Midianites, as the Lord commanded Moses; and they slew every male.
 
-**31:8** And the kings of the Madianites they slew, together with their wounded: Evin, and Sur, and Rokom, and Ur, and Robok, five kings of Madian; and Balaam son of Beor they killed with the sword, together with their wounded.
+**31:8** And the kings of the Midianites they slew, together with their wounded: Evin, and Sur, and Rokom, and Ur, and Robok, five kings of Midian; and Balaam son of Beor they killed with the sword, together with their wounded.
 
-**31:9** And the women of Madian, and their households, and their cattle, and all their possessions, and their forces, they took as plunder.
+**31:9** And the women of Midian, and their households, and their cattle, and all their possessions, and their forces, they took as plunder.
 
 **31:10** And all their cities, with their houses, and their villages, they burned with fire.
 
@@ -30,7 +30,7 @@
 
 **31:14** And Moses was angry with the overseers of the army, the captains of thousands and the captains of hundreds, who had come from the battle line of the war.
 
-**31:15** And Moses says to them, Why did you let every female live?
+**31:15** And Moses says to them: Why did you let every female live?
 
 **31:16** For it was they who, by the words of Balaam, were to the sons of Israel a cause of straying, and of despising the word of the Lord, because of Phogor; and there was a plague among the people of the Lord.
 
@@ -38,11 +38,11 @@
 
 **31:18** And all the household of women who have not known the manhood of a male, let live.
 
-**31:19** And you, dwell outside the camp for seven days; everyone who has killed, and has touched a wounded man, shall be cleansed on the third day and on the seventh day, you and your captives.
+**31:19** And you, encamp outside the camp for seven days; everyone who has killed, and has touched a wounded man, shall be cleansed on the third day and on the seventh day, you and your captives.
 
 **31:20** And every garment, and every vessel of skin, and every work made of hair, and every implement made of wood, you shall cleanse.
 
-**31:21** And Eleazar the priest says to the men of the army, who had come from the battle line of the war, These are the rights of the law that the Lord commanded Moses.
+**31:21** And Eleazar the priest says to the men of the army, who had come from the battle line of the war: These are the rights of the law that the Lord commanded Moses.
 
 **31:22** Except gold, and silver, and copper, and iron, and lead, and tin,
 
@@ -50,7 +50,7 @@
 
 **31:24** You shall wash your garments on the seventh day, and you shall be clean; and then you shall enter the camp.
 
-**31:25** And the Lord spoke with Moses, and says,
+**31:25** And the Lord spoke with Moses, and says:
 
 **31:26** Take the number of the plunder of the captives, from man to beast, you, and Eleazar the priest, and the rulers of the patriarchs of the people;
 
@@ -98,7 +98,7 @@
 
 **31:48** And all those who were set over the thousands of the army, the captains of thousands and the captains of hundreds, came to Moses,
 
-**31:49** and say to Moses, Your servants have taken the number of the men of war who are with us, and not even one of them was lost.
+**31:49** and say to Moses: Your servants have taken the number of the men of war who are with us, and not even one of them was lost.
 
 **31:50** And we have brought, to offer as a gift to the Lord, each man with whom gold was found, a necklace, or bracelets, and a ring, and an armlet, and a plaited neck-chain, to make propitiation for us before the Lord.
 
@@ -123,7 +123,7 @@
 - **31:23** "Shall be **washed** with water": the LXX has "shall pass through water", the Syriac "dip it in water".
 - **31:28** "From **all** the men of war": the LXX and the Syriac lack "all".
 - **31:41** "The dedicated gift of **God**", with the LXX; the Syriac has "of the Lord".
-- **31:19** Zohrab [1529]: others, "**encamp** outside the camp", with the LXX and the Syriac.
+- **31:19** Zohrab [1529]: others, "**encamp** outside the camp", with the LXX and the Syriac. The other copies are followed in the text; the base manuscript has "dwell".
 - **31:20** Zohrab [1530]: some, "every **implement** made of hair".
 - **31:52** Zohrab [1539]: Oskan and one copy have slightly different openings.
 - **31:1** Zohrab [1521]; **31:2** [1522]; **31:6** [1524]; **31:7** [1525]; **31:9** [1526]; **31:18** [1528]; **31:23** [1531]; **31:28** [1532]; **31:30** [1533]; **31:35** [1534]; **31:36** [1535]; **31:51** [1538]: differences of form.

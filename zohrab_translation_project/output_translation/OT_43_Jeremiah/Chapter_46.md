@@ -3,7 +3,7 @@
 ## Translation
 
 **46:1** *Over Egypt.* The word of the Lord that came to Jeremiah the prophet over all the nations of the Egyptians,
-**46:2** and over the forces of Pharaoh Nek'avov, king of the Egyptians, who was by the river Euphrates in K'ark'amis, whom Nabuk'odonosor, king of the Babylonians, struck in the fourth year of Yovakim son of Josiah, king of Judea.
+**46:2** and over the forces of Pharaoh Necho, king of the Egyptians, who was by the river Euphrates in K'ark'amis, whom Nebuchadnezzar, king of the Babylonians, struck in the fourth year of Jehoiakim son of Josiah, king of Judea.
 **46:3** Take up arms and shields; draw near to war.
 **46:4** Make ready the horses; mount, you men in armour; put on the helmet; take the spears before you; put on your coats of mail.
 **46:5** But what is this? Behold, they are as men in terror, and they move back again, for their mighty men were struck; they took to flight, and those hemmed in round about shall not turn back from them, says the Lord.
@@ -12,10 +12,10 @@
 **46:8** The waters of the Egyptians: like a river it comes up, and like a river its waters are troubled; and it says: I will go up and cover the land; I will destroy cities and their inhabitants.
 **46:9** Mount the horses, make ready the chariots; go out, warriors of the Ethiopians, and Libyans furnished with arms; and Lydians, go up, draw the bows.
 **46:10** For that day of the Lord our God is a day of vengeance, to take vengeance on his enemies; and the sword shall eat and be filled, and shall be drunk with their blood; for it is a sacrifice of the Lord of powers from the land of the north, over the river Euphrates.
-**46:11** Go up to Gałaad, and take the medicine of resin for the virgin daughter of the Egyptians. In vain have you multiplied your healings, and there is no help for you from anywhere.
+**46:11** Go up to Gilead, and take the medicine of resin for the virgin daughter of the Egyptians. In vain have you multiplied your healings, and there is no help for you from anywhere.
 **46:12** The nations heard your ill tidings, and the earth was filled with your cry; for warrior against warrior grew weak, and both fell together.
-**46:13** The word that the Lord spoke by the hand of Jeremiah the prophet, when Nabuk'odonosor, king of the Babylonians, was coming to strike the land of the Egyptians.
-**46:14** Bring ill tidings into Egypt, and sound them in Makdoł, and give command in Memphis, make it known in Tap'nas: Rise and make ready, for the sword has eaten your branches.
+**46:13** The word that the Lord spoke by the hand of Jeremiah the prophet, when Nebuchadnezzar, king of the Babylonians, was coming to strike the land of the Egyptians.
+**46:14** Bring ill tidings into Egypt, and sound them in Migdol, and give command in Memphis, make it known in Tahpanhes: Rise and make ready, for the sword has eaten your branches.
 **46:15** Your choice bull turned to flight; he did not stand, for the Lord made him faint.
 **46:16** And the multitude grew weak, and they fell each beside his fellow, and said: Rise, and let us turn back, each to our people, and each to his own country, from the face of the Greek sword.
 **46:17** Call the name of Pharaoh, king of the Egyptians, Saovn, and Ebir, and Moved.
@@ -26,10 +26,10 @@
 **46:22** Her voice is like a serpent's that hisses, for they shall go through the sand; with axes they shall come upon her like hewers of wood.
 **46:23** Strike down her forests, says the Lord God, whose measure no one can take; for they shall be more than the locust, and there is no number of them.
 **46:24** The daughter of the Egyptians was put to shame; she was delivered into the hands of the forces of the north.
-**46:25** Says the Lord of powers, the God of Israel: Behold, I will require vengeance from Amovn her son, from Pharaoh, and from the Egyptians, and from their gods, and from her kings, and from Pharaoh, and from those who hoped in him.
-**46:26** And I will deliver them into the hands of those who seek their souls, and into the hands of Nabuk'odonosor, king of the Babylonians, and into the hands of his servants. And after that it shall be dwelt in as at first, says the Lord.
+**46:25** Says the Lord of powers, the God of Israel: Behold, I will require vengeance from Amon her son, from Pharaoh, and from the Egyptians, and from their gods, and from her kings, and from Pharaoh, and from those who hoped in him.
+**46:26** And I will deliver them into the hands of those who seek their souls, and into the hands of Nebuchadnezzar, king of the Babylonians, and into the hands of his servants. And after that it shall be dwelt in as at first, says the Lord.
 **46:27** But you, do not be afraid, my servant Jacob; and do not be in terror, Israel; for behold, I deliver you from afar, and your seed from their captivity; and Jacob shall turn back, and shall be at rest, and shall sleep, and there shall be no one to vex him.
-**46:28** And you, do not be afraid, my servant Jacob, says the Lord, for I am with you. For I will make an end of all the nations among which I scattered you, but of you I will not make an end; and I will correct you with judgement, and by acquitting I will not acquit you.
+**46:28** And you, do not be afraid, my servant Jacob, says the Lord, for I am with you. For I will make an end of all the nations among which I scattered you, but of you I will not make an end; and I will correct you with judgment, and by acquitting I will not acquit you.
 
 ## Textual & Philological Apparatus
 - **Division:** the letter 42 stands beside verse 1.
@@ -42,10 +42,10 @@
 - **46:8** "*And like a river its waters are troubled*", "*cities and*": from the Hebrew, with the Lucianic copies (asterisk in MS 88), and the Syriac; Rahlfs only "I will destroy those who dwell in it". [11641] Oskan: "the *water* of the Egyptians".
 - **46:9** [11642] Some: "*mounted* on horses … *and* go out to war".
 - **46:10** [11643] Some: "*and* over the river".
-- **46:11** "Go up *to* Gałaad": as the Hebrew and the Syriac, with MSS 51 and 106; Rahlfs "go up, Galaad". [11644] Some: a small difference of form.
+- **46:11** "Go up *to* Gilead": as the Hebrew and the Syriac, with MSS 51 and 106; Rahlfs "go up, Galaad". [11644] Some: a small difference of form.
 - **46:12** "Your *ill tidings*": Greek "your voice"; the Hebrew and the Syriac "your shame". [11645] Some: a small difference of form.
 - **46:13** "*The prophet*": from the Hebrew, with the Lucianic copies, and the Syriac. [11646] Many, and Oskan: small differences of form.
-- **46:14** "*Bring ill tidings into Egypt, and sound them*", "*Tap'nas*": from the Hebrew, with the Lucianic copies and MS 88 (asterisk for the first), and the Syriac. "Your *branches*": Greek "your yew tree"; the Hebrew and the Syriac "round about you". [11647] Oskan: "your *idols*", a difference of one letter in the Armenian.
+- **46:14** "*Bring ill tidings into Egypt, and sound them*", "*Tahpanhes*": from the Hebrew, with the Lucianic copies and MS 88 (asterisk for the first), and the Syriac. "Your *branches*": Greek "your yew tree"; the Hebrew and the Syriac "round about you". [11647] Oskan: "your *idols*", a difference of one letter in the Armenian.
 - **46:15** Rahlfs has "Why did Apis flee?" before "your choice calf"; the Armenian leaves out the name of the god, which some Greek copies have changed or lost. The Hebrew "Why are your mighty ones swept away?"
 - **46:16** "The Greek *sword*": as the Greek, which heard "Ionian" in the Hebrew "the sword of the oppressor". [11648] Some: "the multitudes grew weak", and "the Greek *hunt*", two letters of the Armenian word changed about.
 - **46:17** "*Saovn, and Ebir, and Moved*": the Greek writes the Hebrew words as names, Saōn-esbi-emōēd; the Hebrew "a noise, he has let the appointed time pass". "Nechao" is missing, as in the Hebrew and the Lucianic copies. [11649] Some: "Saovn, and *Eber Emovd*".

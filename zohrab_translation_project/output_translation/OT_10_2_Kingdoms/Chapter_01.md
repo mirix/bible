@@ -2,23 +2,23 @@
 
 ## Translation
 
-**1:1** And it came to be, after the death of Saul, that David turned back from striking Amaghek; and David stayed in Sikelak two days.
+**1:1** And it came to be, after the death of Saul, that David turned back from striking Amalek; and David stayed in Ziklag two days.
 
 **1:2** And it came to be, after the second day, and behold a man arrived from the camp of Saul's force, and his garments were torn, and earth was on his head. And it came to be, when he came in to David, he fell to the ground and bowed down to him.
 
-**1:3** And David says to him, From where do you come? And he says to him, From the camp of Israel I have escaped.
+**1:3** And David says to him: From where do you come? And he says to him: From the camp of Israel I have escaped.
 
-**1:4** And David says to him, What tale is it? Tell me. And he says, The people fled from the war, and many of the people fell and died; and Saul and Jonathan died.
+**1:4** And David says to him: What tale is it? Tell me. And he says: The people fled from the war, and many of the people fell and died; and Saul and Jonathan died.
 
-**1:5** And David says to the young man who told him, How do you know that Saul died, and Jonathan his son?
+**1:5** And David says to the young man who told him: How do you know that Saul died, and Jonathan his son?
 
-**1:6** And the young man who told him says, By chance I chanced on Mount Geghbua; and behold, Saul was leaning on his spear; and behold, chariots and champions of the horsemen massed against him.
+**1:6** And the young man who told him says: By chance I chanced on Mount Gilboa; and behold, Saul was leaning on his spear; and behold, chariots and champions of the horsemen massed against him.
 
-**1:7** And he looked behind him and saw me, and called me. And I say, Here I am.
+**1:7** And he looked behind him and saw me, and called me. And I say: Here I am.
 
-**1:8** And he says to me, Who are you? And I say, I am an Amaghekite.
+**1:8** And he says to me: Who are you? And I say: I am an Amalekite.
 
-**1:9** And he says to me, Rise over me and kill me; for a terrible darkness has seized me, while yet all my breath is in me.
+**1:9** And he says to me: Rise over me and kill me; for a terrible darkness has seized me, while yet all my breath is in me.
 
 **1:10** And I rose over him and killed him, for I knew that he would not survive after his fall. And I took the crown from his head, and the bracelets from his arm, and brought them here to my lord.
 
@@ -26,13 +26,13 @@
 
 **1:12** And they beat their breasts, and fasted, and wept until the evening, over Saul, and over Jonathan his son, and over the people of Judah, and over the house of Israel; for they were struck by the sword.
 
-**1:13** And David says to the young man who told him, From where are you? And he says, I am the son of a sojourner man, an Amaghekite.
+**1:13** And David says to the young man who told him: From where are you? And he says: I am the son of a sojourner man, an Amalekite.
 
-**1:14** David says to him, And how did you not fear to stretch out your hand to destroy the Lord's anointed?
+**1:14** David says to him: And how did you not fear to stretch out your hand to destroy the Lord's anointed?
 
-**1:15** And David called one of the servants and says, Go near, fall upon him. And he struck him, and he died.
+**1:15** And David called one of the servants and says: Go near, fall upon him. And he struck him, and he died.
 
-**1:16** And David says to him, Your blood be on your head; for your mouth spoke against you and said, I killed the Lord's anointed.
+**1:16** And David says to him: Your blood be on your head; for your mouth spoke against you and said: I killed the Lord's anointed.
 
 **1:17** And David lamented this lament over Saul and over Jonathan his son.
 
@@ -40,9 +40,9 @@
 
 **1:19** Set up a pillar, Israel, upon the hills, on your heights, of the wounded. How the mighty have fallen!
 
-**1:20** Do not tell it in Geth, and do not give that good news in the outgoings of Askaghon; lest ever the daughters of the foreigners be glad, nor the daughters of the uncircumcised exult.
+**1:20** Do not tell it in Gath, and do not give that good news in the outgoings of Ascalon; lest ever the daughters of the foreigners be glad, nor the daughters of the uncircumcised exult.
 
-**1:21** Mountains of Geghbua, let no dew come down on you, and let no rain come upon you, fields of fruits; for there the shield of the mighty was spoiled; the targe of Saul was not anointed with oil.
+**1:21** Mountains of Gilboa, let no dew come down on you, and let no rain come upon you, fields of fruits; for there the shield of the mighty was spoiled; the targe of Saul was not anointed with oil.
 
 **1:22** From the blood of the wounded, and from the fat of the mighty, the bow of Jonathan did not turn back empty; and the sword of Saul was not gathered in idle.
 

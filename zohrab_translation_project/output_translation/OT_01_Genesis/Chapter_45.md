@@ -2,13 +2,13 @@
 
 ## Translation
 
-**45:1** And Joseph could not hold out before all who were standing around him, but says, Put everyone out from me. And there was no one any longer there with him, when he made himself known to his brothers.
+**45:1** And Joseph could not hold out before all who were standing around him, but says: Put everyone out from me. And there was no one any longer there with him, when he made himself known to his brothers.
 
 **45:2** And he raised his voice with weeping, until the Egyptians heard; and it became known in Pharaoh's house.
 
-**45:3** Joseph says to his brothers, I am Joseph. Is my father indeed still living? And his brothers could not give him an answer, for they were troubled at his face.
+**45:3** Joseph says to his brothers: I am Joseph. Is my father indeed still living? And his brothers could not give him an answer, for they were troubled at his face.
 
-**45:4** Joseph says to his brothers, Come near to me. And they went near. And he says, I am Joseph your brother, whom you sold into Egypt.
+**45:4** Joseph says to his brothers: Come near to me. And they went near. And he says: I am Joseph your brother, whom you sold into Egypt.
 
 **45:5** But do not be at all grieved, and let it not seem hard to you that you sold me here; for God sent me before you for salvation.
 
@@ -18,13 +18,13 @@
 
 **45:8** And now, it is not that you sent me here, but God. And he made me a father to Pharaoh, and lord of all his house, and ruler of all this land of the Egyptians.
 
-**45:9** Now hasten, go up to my father, and say to him, So says your son Joseph: God has made me lord of all this land of the Egyptians; now come, come down to me, and do not delay.
+**45:9** Now hasten, go up to my father, and say to him: Thus says your son Joseph: God has made me lord of all this land of the Egyptians; now come, come down to me, and do not delay.
 
 **45:10** And you shall dwell in this land of Goshen, in Arabia; and you shall be near to me, you and your sons, and the sons of your sons, and your sheep, and your cattle, and whatever is yours.
 
 **45:11** And I will nourish you here, for there are yet five years more of famine, so that you do not perish, you and your sons, and all your possessions.
 
-**45:12** See, your eyes see, and the eyes of my brother Benjamin see, that my mouth speaks with you.
+**45:12** Behold, your eyes see, and the eyes of my brother Benjamin see, that my mouth speaks with you.
 
 **45:13** Now tell my father all my glory that is in Egypt, and whatever you see; and hasten, bring my father down here.
 
@@ -32,9 +32,9 @@
 
 **45:15** And he kissed all his brothers, and wept upon them. After that his brothers spoke with him.
 
-**45:16** And the news sounded in Pharaoh's house, and they say, Joseph's brothers have come. Pharaoh was glad, and his servants.
+**45:16** And the news sounded in Pharaoh's house, and they say: Joseph's brothers have come. Pharaoh was glad, and his servants.
 
-**45:17** Pharaoh says to Joseph, Say to your brothers, Do this: fill your loads, and go to the land of the Canaanites.
+**45:17** Pharaoh says to Joseph: Say to your brothers: Do this: fill your loads, and go to the land of the Canaanites.
 
 **45:18** And take your father and your possessions, and come to me; and I will give you of all the good things of the Egyptians, and you shall eat the marrow of this land.
 
@@ -48,15 +48,15 @@
 
 **45:23** And to his father he gave the same to be taken: and ten donkeys' loads of all the good things of the Egyptians, and ten mules laden with provisions ※, and food for his father for the road.
 
-**45:24** And he sent his brothers away, and they went. And he says to them, Do not be angry at all on the road.
+**45:24** And he sent his brothers away, and they went. And he says to them: Do not be angry at all on the road.
 
 **45:25** They went up out of Egypt, and came to the land of the Canaanites, to Jacob their father.
 
-**45:26** And they told him, and say, Your son Joseph is living, and he is ruler of all the land of the Egyptians. And Jacob was astonished in his mind, for he did not believe them.
+**45:26** And they told him, and say: Your son Joseph is living, and he is ruler of all the land of the Egyptians. And Jacob was astonished in his mind, for he did not believe them.
 
 **45:27** And they spoke with him everything that Joseph had said. And when he saw the wagons that Joseph had sent to take him, the spirit of Jacob their father was rekindled.
 
-**45:28** And Israel says, It is a great thing for me, if my son Joseph is indeed still living. I will go and see him before I have died.
+**45:28** And Israel says: It is a great thing for me, if my son Joseph is indeed still living. I will go and see him before I have died.
 
 ## Textual & Philological Apparatus
 

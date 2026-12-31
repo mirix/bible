@@ -27,7 +27,7 @@
 | բազուկք | arms | armed power, ch. 11 |
 | քուրմ / մեհեան | idol-priest / idol-temple | Bel |
 
-- **Names:** Šušan, K'ełkia, Yovakim, Nabuk'odonosor ("king of the Babylonians"), Azp'anēs, Amełasad, Bałtasar (both the king and Daniel's other name), Sedrak', Misak', Abednagov, Anania, Azaria, Misayel, Ariovk', Deera, Dareh, Aršawir, Kiuros, Gabriēl, Mik'ayēl, P'elmoni, Ubał, Šawš, Op'az, Sabim / Sabayim / Sabay, Ep'agnon, Astiagēs, Bēl, Ambakum.
+- **Names:** Shushan, Hilkiah, Joakim, Nebuchadnezzar ("king of the Babylonians"), Azp'anes, Ameghasad, Baltasar (both the king and Daniel's other name), Shadrach, Meshach, Abednego, Hananiah, Azariah, Mishael, Arioch, Deera, Darius, Arshawir, Cyrus, Gabriel, Michael, P'elmoni, Ubagh, Shawsh, Op'az, Sabim / Sabayim / Sabay, Ep'agnon, Astiages, Bel, Ambakum.
 - **Place and order:** introduction, Susanna (chapter 13, read first), chapters 1–12, Bel (chapter 14). The Greek behind the book is Theodotion, with many readings of the Lucianic and other later copies.
 - **Numbering:** Zohrab 3:98–100 = Greek 4:1–3; his chapter 4 is Rahlfs minus 3; 5:31 = Rahlfs 6:1; his chapter 6 is Rahlfs minus 1; 14:65 = Bel 1, and 14:1–6 = Bel 2–7; after that the borders of the verses differ.
 - **Headings of visions:** third before 1:21, fourth at 3:1, fifth before 3:98, sixth at chapter 10. **Margin letters:** 1 Susanna, 2 = 1:1, 3 = 2:1, 4 = 2:24, 5 = 3:1, 6 = 3:98, 7 = 5:1, 8 = 5:31, 9 = 7:2, 10 = 8:1, 11 = 10:1, 12 = 14:2.

@@ -2,17 +2,17 @@
 
 ## Translation
 
-**18:1** And Jethro the priest of Madiam, Moses' father-in-law, heard all that the Lord had done with Moses, and for Israel his people; that the Lord had brought Israel out of Egypt.
+**18:1** And Jethro the priest of Midian, Moses' father-in-law, heard all that the Lord had done with Moses, and for Israel his people; that the Lord had brought Israel out of Egypt.
 
-**18:2** And Jethro, Moses' father-in-law, took Sepphora, Moses' wife, after he had sent her away,
+**18:2** And Jethro, Moses' father-in-law, took Zipporah, Moses' wife, after he had sent her away,
 
-**18:3** and her two sons; the name of one of whom was Gersam; he says, I was a sojourner in a strange land;
+**18:3** and her two sons; the name of one of whom was Gershom; he says: I was a sojourner in a strange land;
 
-**18:4** and the name of the second Eliazar; he says, The God of my father is my helper, and he saved me from the hands of Pharaoh.
+**18:4** and the name of the second Eleazar; he says: The God of my father is my helper, and he saved me from the hands of Pharaoh.
 
 **18:5** And Jethro, Moses' father-in-law, and his sons and his wife came to Moses into the desert, where he was dwelling at the mountain of God.
 
-**18:6** It was made known to Moses, and they say, See, your father-in-law Jethro is coming to you, and your wife, and your two sons with him.
+**18:6** It was made known to Moses, and they say: Behold, your father-in-law Jethro is coming to you, and your wife, and your two sons with him.
 
 **18:7** Moses went out to meet his father-in-law, and bowed down to him, and kissed him; and they gave greeting to one another in peace. And he took them into the tent.
 
@@ -20,21 +20,21 @@
 
 **18:9** And Jethro wondered at all the good that the Lord had done for them, and that he saved them from the hands of the Egyptians, and from the hands of Pharaoh.
 
-**18:10** And Jethro says, Blessed is the Lord, who saved them from the hands of the Egyptians, and from the hands of Pharaoh; blessed is the Lord, that he redeemed the people from under the hand of the Egyptians.
+**18:10** And Jethro says: Blessed is the Lord, who saved them from the hands of the Egyptians, and from the hands of Pharaoh; blessed is the Lord, that he redeemed the people from under the hand of the Egyptians.
 
 **18:11** Now I know that the Lord is greater than all gods; because of this, that they were tyrannizing over them.
 
-**18:12** And Jethro, Moses' father-in-law, took burnt offerings and sacrifices for God. And Moses and Aaron and all the elders of Israel went to eat bread with Moses' father-in-law before the Lord.
+**18:12** And Jethro, Moses' father-in-law, took whole burnt offerings and sacrifices for God. And Moses and Aaron and all the elders of Israel went to eat bread with Moses' father-in-law before the Lord.
 
 **18:13** And it came to be on the morrow, Moses sat to judge the people; and all the people stood round about Moses, from dawn until evening.
 
-**18:14** And Jethro, seeing everything that he was doing for the people, says, What is that thing that you do for the people? Why do you sit alone, and all the people stands round about you from morning until evening?
+**18:14** And Jethro, seeing everything that he was doing for the people, says: What is that thing that you do for the people? Why do you sit alone, and all the people stands round about you from morning until evening?
 
-**18:15** And Moses says to his father-in-law, Because the people comes to me, to seek judgment from God.
+**18:15** And Moses says to his father-in-law: Because the people comes to me, to seek judgment from God.
 
 **18:16** When there is some dispute among them, they come to me; and I decide between one and another, and make known to them the command of God and his laws.
 
-**18:17** And Moses' father-in-law says to him, The thing that you do is not right.
+**18:17** And Moses' father-in-law says to him: The thing that you do is not right.
 
 **18:18** With unbearable torment you will be tormented, you and all the people that is with you. That thing is heavy for you; you cannot do it alone.
 

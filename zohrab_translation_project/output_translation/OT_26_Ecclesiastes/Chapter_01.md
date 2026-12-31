@@ -22,7 +22,7 @@
 
 **1:9** What is that which has been? The same which shall be. And what is that which has been made? The same which is to be made.
 
-**1:10** And there is nothing at all that is of the moment under the sun; for whatever anyone may speak, and say, "See, this is new," it has already been long ago, from the ages that have been before us.
+**1:10** And there is nothing at all that is of the moment under the sun; for whatever anyone may speak, and say: Behold, this is new, it has already been long ago, from the ages that have been before us.
 
 **1:11** There is no memory of the first, nor yet of the last that are to be; there is no memory of them with those that are to be at the end.
 
@@ -32,11 +32,11 @@
 
 **1:13** and I gave my heart to seek and to consider with wisdom concerning all things that have come to be under the sun. For an evil occupation God gave to the sons of men, to be occupied under the sun.
 
-**1:14** I saw all the things made that are made under the sun; and see, everything is vanity and an inclination of the spirit.
+**1:14** I saw all the things made that are made under the sun; and behold, everything is vanity and an inclination of the spirit.
 
 **1:15** What is crooked cannot be set in order; and what is lacking cannot come into number.
 
-**1:16** I spoke in my heart: "I have become great above all those who were before me in Jerusalem." And I gave my heart to know wisdom and knowledge; and I increased in wisdom above all those who were before me in Jerusalem.
+**1:16** I spoke in my heart: I have become great above all those who were before me in Jerusalem. And I gave my heart to know wisdom and knowledge; and I increased in wisdom above all those who were before me in Jerusalem.
 
 **1:17** And my heart saw much wisdom and knowledge; proverbs and wisdom I knew; for still this too is an inclination of the spirit.
 

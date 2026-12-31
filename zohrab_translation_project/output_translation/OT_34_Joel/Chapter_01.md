@@ -2,11 +2,11 @@
 
 ## Translation
 
-**1:1** The oracle of the Lord which came to Joel son of Bat'uel, Yaweli, in the days of Ezekia.
+**1:1** The oracle of the Lord which came to Joel son of Bat'uel, Yaweli, in the days of Hezekiah.
 **1:2** Hear this, you elders, and give ear, all you inhabitants of the land! Has any such thing happened in your days, or in the days of your fathers?
 **1:3** Tell this to your sons, and your sons to their sons, and their sons to another generation!
 **1:4** The locust ate what the caterpillar left, and the young locust ate what the locust left, and the blight ate what the young locust left.
-**1:5** Sober up from the wine, you drunkards, and weep, and come to your senses, all you who drink wine to drunkenness! For joy and gladness are taken away from your mouth.
+**1:5** Sober up from the wine, you drunkards, and weep, and mourn, all you who drink wine to drunkenness! For joy and gladness are taken away from your mouth.
 **1:6** For a nation has come up upon my land, mighty and without number: its teeth are the teeth of a lion, and its fangs those of a lion's whelp.
 **1:7** It has made my vine a ruin, and my fig trees a breaking; it searched through and through, and cast it down, and whitened its branches.
 **1:8** Lament to me, like a bride girded with sackcloth over the husband of her marriage!
@@ -25,9 +25,9 @@
 
 ## Textual & Philological Apparatus
 - **Division:** the letter 1 stands beside verse 2.
-- **1:1** "Yaweli" is obscure; it is not in the Greek or the Syriac. [10607] In many the words "in the days of Ezekia" are missing; Zohrab says that only his base manuscript also adds "Yaweli, in the days". Oskan: "to Joel *son of* Bat'uil".
+- **1:1** "Yaweli" is obscure; it is not in the Greek or the Syriac. [10607] In many the words "in the days of Hezekiah" are missing; Zohrab says that only his base manuscript also adds "Yaweli, in the days". Oskan: "to Joel *son of* Bat'uil".
 - **1:4** "Blight" (*erewil*): Greek *erysibe*, "mildew, blight"; the Syriac "cricket". The kinds of locust are uncertain.
-- **1:5** "Come to your senses" (*zgats'arouk'*): Greek "lament". [10608] Some: "*mourn*" (*sgats'arouk'*), probably the older reading.
+- **1:5** "Come to your senses" (*zgats'arouk'*): Greek "lament". [10608] Some: "*mourn*" (*sgats'arouk'*), probably the older reading. Some copies are followed in the text; the base manuscript has "come to your senses".
 - **1:7** "It searched": without "it", with Codex Alexandrinus and other Greek copies. "Cast *it* down": the "it" is also in the Syro-Hexapla, the Coptic and the Arabic.
 - **1:8** "The husband of her marriage": Greek "her husband of virginity". [10609] Some: "like one who has *put on sackcloth*", without "bride".
 - **1:11** "*Lament*, husbandmen, with your possessions": Greek "the husbandmen are dried up; lament, possessions". Two Greek copies come near the Armenian: "lament, husbandmen of the possessions".

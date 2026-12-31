@@ -2,13 +2,13 @@
 
 ## Translation
 
-**34:1** And the Lord spoke with Moses, and says,
+**34:1** And the Lord spoke with Moses, and says:
 
-**34:2** Command the sons of Israel, and you shall say to them, You are entering the land of the Canaanites, and that shall be yours for an inheritance, the land of Canaan with its borders.
+**34:2** Command the sons of Israel, and you shall say to them: You are entering the land of the Canaanites, and that shall be yours for an inheritance, the land of Canaan with its borders.
 
 **34:3** And your side toward the south shall be from the desert of Sin as far as near Edom; and the borders that are toward the south shall be yours from the part of the Salt Sea, from the east side.
 
-**34:4** And your borders shall go round from the south by the summit of Akrabin, and pass to Enak; and its goings out shall be by the south side of Kades Barnea; and they shall go out to the village of Arad, and pass to Asemon.
+**34:4** And your borders shall go round from the south by the summit of Akrabin, and pass to Enak; and its goings out shall be by the south side of Kadesh Barnea; and they shall go out to the village of Arad, and pass to Asemon.
 
 **34:5** And the borders shall go round from Asemon, the valley of the Egyptians; and its goings out shall be by the sea.
 
@@ -16,7 +16,7 @@
 
 **34:7** And these shall be your borders on the north side: from the great sea you shall measure for yourselves mountain by mountain;
 
-**34:8** and from that mountain you shall measure the same as far as the entrance of Emath; and its goings out shall be the borders of Aradak.
+**34:8** and from that mountain you shall measure the same as far as the entrance of Hamath; and its goings out shall be the borders of Aradak.
 
 **34:9** And it shall go out by the borders of Ephron; and its goings out shall be Asirnaid. Those shall be your borders on the north.
 
@@ -26,19 +26,19 @@
 
 **34:12** and the borders shall go down as far as the Jordan; and its goings out shall be the Salt Sea. All that land shall be yours, and its borders round about.
 
-**34:13** And Moses commanded the sons of Israel, and says, This is the land that you shall inherit by lot, as the Lord gave command to give it to the nine tribes, and to half the tribe of Manasseh.
+**34:13** And Moses commanded the sons of Israel, and says: This is the land that you shall inherit by lot, as the Lord gave command to give it to the nine tribes, and to half the tribe of Manasseh.
 
 **34:14** For the tribe of the sons of Reuben, and the tribe of the sons of Gad, took, by the houses of their patriarchs,
 
 **34:15** and half of the tribe of Manasseh, their lots on the far side of the Jordan, opposite Jericho, from the south toward the east side.
 
-**34:16** And the Lord spoke with Moses, and says,
+**34:16** And the Lord spoke with Moses, and says:
 
 **34:17** These are the names of the men who shall give you the land to inherit: Eleazar the priest, and Joshua son of Nave;
 
 **34:18** and one ruler from each tribe you shall take, to give you the land to inherit.
 
-**34:19** And these are the names of the men. Of the tribe of Judah, Caleb son of Jephone.
+**34:19** And these are the names of the men. Of the tribe of Judah, Caleb son of Jephunneh.
 
 **34:20** Of the tribe of Simeon, Salamiel son of Emiud.
 
@@ -54,9 +54,9 @@
 
 **34:26** Of the tribe of the sons of Issachar, a ruler, Phaltiel son of Ozi.
 
-**34:27** Of the tribe of the sons of Aser, a ruler, Achior son of Selom.
+**34:27** Of the tribe of the sons of Asher, a ruler, Achior son of Shelah.
 
-**34:28** Of the tribe of Nephthalim, a ruler, Phadael son of Meud.
+**34:28** Of the tribe of Naphtali, a ruler, Phadael son of Meud.
 
 **34:29** These are they to whom the Lord gave command to divide the land of the Canaanites to the sons of Israel.
 

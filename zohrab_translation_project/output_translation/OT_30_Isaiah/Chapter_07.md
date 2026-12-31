@@ -2,31 +2,31 @@
 
 ## Translation
 
-**7:1** And it came to pass in the days of Ak'az son of Yovat'am, son of Ozia, king of Judea, that Rasim king of Aram, and P'akee son of Rovmela, king of Israel, went up against Jerusalem to make war upon it; and they could not besiege it.
+**7:1** And it came to pass in the days of Ahaz son of Jotham, son of Uzziah, king of Judea, that Rezin king of Aram, and Pekah son of Remaliah, king of Israel, went up against Jerusalem to make war upon it; and they could not besiege it.
 
-**7:2** It was told to the house of David, saying, "Aram has joined with Ephraim." And his soul was terrified, and the soul of his people, as when a tree in the forest is shaken by the wind.
+**7:2** It was told to the house of David, saying: Aram has joined with Ephraim. And his soul was terrified, and the soul of his people, as when a tree in the forest is shaken by the wind.
 
-**7:3** And the Lord says to Isaiah, "Go out to meet Ak'az, you and Yasub your son who is left, over against the pool of the upper way of the fuller's field;
+**7:3** And the Lord says to Isaiah: Go out to meet Ahaz, you and Yasub your son who is left, over against the pool of the upper way of the fuller's field;
 
-**7:4** and you shall say to him, Take heed, be still, and do not fear; and let not your soul be terrified by two pieces of wood, these smoking firebrands. For when the wrath of my anger comes, I will heal again. And the son of Aram and the son of Rovmela,
+**7:4** and you shall say to him: Take heed, be still, and do not fear; and let not your soul be terrified by two pieces of wood, these smoking firebrands. For when the wrath of my anger comes, I will heal again. And the son of Aram and the son of Remaliah,
 
-**7:5** because they took evil counsel, ※ Ephraim and the son of Rovmela, against you, and say,
+**7:5** because they took evil counsel, ※ Ephraim and the son of Remaliah, against you, and say:
 
-**7:6** 'Let us go up into Judea, let us speak with them, let us turn them over to us; and let us set up as king over them the son of Tabel',
+**7:6** Let us go up into Judea, let us speak with them, let us turn them over to us; and let us set up as king over them the son of Tabel,
 
-**7:7** thus says the Lord of hosts: That counsel shall not stand, and it shall not be.
+**7:7** thus says the Lord of powers: That counsel shall not stand, and it shall not be.
 
-**7:8** But the head of Aram is Damascus, and the head of Damascus is Rasim; and yet sixty-five years, and the kingdom of Ephraim shall cease from being a people.
+**7:8** But the head of Aram is Damascus, and the head of Damascus is Rezin; and yet sixty-five years, and the kingdom of Ephraim shall cease from being a people.
 
-**7:9** And the head of Ephraim is Somoron, and the head of Somoron the son of Rovmela. And if you do not believe, neither shall you understand."
+**7:9** And the head of Ephraim is Somoron, and the head of Somoron the son of Remaliah. And if you do not believe, neither shall you understand.
 
-**7:10** And the Lord spoke again with Ak'az, and says,
+**7:10** And the Lord spoke again with Ahaz, and says:
 
-**7:11** "Ask for yourself a sign from the Lord your God, in the depth or in the height."
+**7:11** Ask for yourself a sign from the Lord your God, in the depth or in the height.
 
-**7:12** And Ak'az says, "I will not ask, and I will not tempt the Lord."
+**7:12** And Ahaz says: I will not ask, and I will not tempt the Lord.
 
-**7:13** And he says, "Now hear, house of David: Does it seem a light thing to you to bring weariness upon men? And how do you bring weariness upon the Lord?
+**7:13** And he says: Now hear, house of David: Does it seem a light thing to you to bring weariness upon men? And how do you bring weariness upon the Lord?
 
 **7:14** Therefore the Lord himself shall give you a sign. Behold, the virgin shall conceive, and shall bear a son, and they shall call his name Emmanuel.
 
@@ -50,14 +50,14 @@
 
 **7:24** With arrows and with bows men shall enter there; for all the land shall be fallow and thorn-bearing;
 
-**7:25** and every mountain that is ploughed shall be cut with furrows; and fear shall not come there; for from being fallow and thorny it shall be for the pasture of the lamb and for the trampling of the ox."
+**7:25** and every mountain that is ploughed shall be cut with furrows; and fear shall not come there; for from being fallow and thorny it shall be for the pasture of the lamb and for the trampling of the ox.
 
 ## Textual & Philological Apparatus
 
 - **Division:** Թ (9) stands at verse 1.
 - **7:2** [9653] Oskan: "a tree in the forest is moved by the wind", without "one".
-- **7:5** The asterisk is in place: "Ephraim and the son of Rovmela" is added from the Hebrew. So the manuscript 48 also has it under the asterisk, and the other Lucianic copies without a sign (Holmes–Parsons). As a result the son of Rovmela is named twice.
-- **7:8** [9654] Oskan: "sixty-*seven* years". Some: "and *then* the kingdom shall cease". "And the head of Damascus is Rasim": from the Hebrew; under the asterisk in 48; not in Rahlfs.
+- **7:5** The asterisk is in place: "Ephraim and the son of Remaliah" is added from the Hebrew. So the manuscript 48 also has it under the asterisk, and the other Lucianic copies without a sign (Holmes–Parsons). As a result the son of Remaliah is named twice.
+- **7:8** [9654] Oskan: "sixty-*seven* years". Some: "and *then* the kingdom shall cease". "And the head of Damascus is Rezin": from the Hebrew; under the asterisk in 48; not in Rahlfs.
 - **7:9** [9655] Oskan: "of Ephraim, Samaria".
 - **7:14** [9656] Some: "Behold, *a* virgin shall conceive". "They shall call" agrees with a few Greek copies and many Fathers (and with Matthew 1:23); Rahlfs has "you shall call".
 - **7:16** [9657] Some: "Because of *this*".
