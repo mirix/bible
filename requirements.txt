@@ -1,0 +1,6 @@
+# Python 3.12. tools/load.py, check.py, distil.py need nothing beyond Python itself.
+numpy
+pillow
+fonttools
+brotli
+pymupdf
