@@ -4,6 +4,7 @@ The card link in the books leads to the README, because the link of the payment 
 import os, subprocess, shutil
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); QR = f"{ROOT}/images/support"
 REPO = "https://github.com/mirix/bible"; ISSUES = f"{REPO}/issues"; GIVE = f"{REPO}#support-this-work"
+POLAR = "https://buy.polar.sh/polar_cl_K1N6i4JSTTlIQ6jf1YBbYTvcrdX4hGwOmFtkK2FLK2g"   # only in the README
 FILES = [("The Holy Bible", "The_Holy_Bible"), ("Illustrated Edition", "The_Holy_Bible_Illustrated")]
 raw = lambda name, ext: f"{REPO}/raw/main/books/{name}.{ext}"
 TITLE = "Support This Work"
@@ -23,11 +24,12 @@ def check():
     for f, name, _, a in WAYS:
         assert os.path.exists(f"{QR}/{f}.png"), f"no QR code for {name}"
         assert f == "card" or a in t, f"the README has another address for {name}"
+    assert t.count(POLAR) == 2 and os.path.exists(f"{QR}/polar.png"), "the README has another card link"
     assert "\n## Support this work\n" in t, "the card link of the books leads to this heading of the README"
 
 if __name__ == "__main__":
     os.makedirs(QR, exist_ok=True)
-    for f, name, _, a in WAYS:
+    for f, name, _, a in WAYS + [("polar", "Polar", "", POLAR)]:
         subprocess.run(["qrencode", "-l", "M", "-m", "4", "-s", "10", "-o", f"{QR}/{f}.png", a], check=True)
         if shutil.which("zbarimg"):
             r = subprocess.run(["zbarimg", "-q", "--raw", f"{QR}/{f}.png"], capture_output=True, text=True).stdout.strip(); assert r == a, (name, r)
