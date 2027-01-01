@@ -1,0 +1,40 @@
+@font-face{font-family:"BibleText";src:url(fonts/EBGaramondText-Regular.woff2)}
+@font-face{font-family:"BibleText";font-style:italic;src:url(fonts/EBGaramondText-Italic.woff2)}
+@font-face{font-family:"BibleText";font-weight:bold;src:url(fonts/EBGaramondText-Bold.woff2)}
+@font-face{font-family:"BibleTitle";src:url(fonts/Cormorant-Medium.woff2)}
+@font-face{font-family:"BibleTitle";font-weight:bold;src:url(fonts/Cormorant-SemiBold.woff2)}
+@font-face{font-family:"BibleTitle";font-style:italic;src:url(fonts/Cormorant-MediumItalic.woff2)}
+@font-face{font-family:"BibleSans";src:url(fonts/AlegreyaSans-Regular.woff2)}
+@font-face{font-family:"BibleSans";font-style:italic;src:url(fonts/AlegreyaSans-Italic.woff2)}
+@font-face{font-family:"BibleSans";font-weight:bold;src:url(fonts/AlegreyaSans-Bold.woff2)}
+body{font-family:"BibleText",Garamond,Georgia,serif;line-height:1.38;background-color:#f9f3e5;color:#211a14;margin:0 4%;widows:2;orphans:2}
+p{margin:0;text-indent:1em;text-align:justify;hyphens:auto;-webkit-hyphens:auto;-epub-hyphens:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:"BibleTitle","BibleText",serif;font-weight:normal;text-align:center;page-break-after:avoid;break-after:avoid;hyphens:none;-webkit-hyphens:none}
+h1{font-size:2em;line-height:1.15;letter-spacing:.06em;text-transform:uppercase;margin:1.6em 0 1em}
+h1 .sub{font-size:.55em;font-style:italic;text-transform:none;letter-spacing:0}
+h2{color:#7c2018;font-weight:bold;font-size:1.45em;line-height:1.2;margin:1em 0 .2em}
+h2.num{font-size:1.9em;margin:.9em 0 .15em}
+h3{font-size:1.2em;font-weight:bold;margin:1em 0 .4em}
+.v{font-size:.68em;font-weight:bold;color:#7c2018;font-variant-numeric:lining-nums;vertical-align:.12em}
+p.it{text-indent:0;margin-top:.3em;page-break-after:avoid;break-after:avoid}
+p.jump{font-family:"BibleTitle",serif;font-weight:bold;text-align:center;text-indent:0;line-height:1.9;margin:0 0 1.5em;hyphens:none;-webkit-hyphens:none}
+p.jump a{color:#7c2018;padding:0 .3em}
+.coverpage{margin:0;background-color:#4a1818}.cover{text-align:center;margin:0}.cover img{max-width:100%;max-height:100vh}
+.title,.part{text-align:center}.title p{text-align:center;text-indent:0;margin:1.6em 0;hyphens:none;-webkit-hyphens:none}
+.title h1{font-size:2.6em;margin-top:2em}.title .subt{font-family:"BibleTitle",serif;font-style:italic;font-size:1.35em}
+.part h1{margin-top:35%}
+.imprint{margin-top:2em}
+.imprint p{text-indent:0;text-align:left;margin:0 0 1em;font-size:.9em;hyphens:none;-webkit-hyphens:none}
+nav ol{list-style:none;padding:0;margin:0}nav li{margin:.25em 0}nav li.pt{margin-top:1.3em}
+nav li.pt>a{font-family:"BibleTitle",serif;font-weight:bold;color:#7c2018;font-size:1.25em}
+nav li.pt ol{margin-left:1em}
+.postface{font-family:"BibleSans","Gill Sans",sans-serif;line-height:1.45}
+.postface p{text-indent:0;margin:.6em 0;text-align:left}.postface h2{text-align:left}.postface h3{text-align:left;font-family:"BibleSans",sans-serif;font-size:1em}
+.postface li{margin:.3em 0}
+figure{margin:1.1em auto;text-align:center;page-break-inside:avoid;break-inside:avoid}
+figure img{max-width:100%;max-height:82vh}
+figure.small img{max-height:42vh;max-width:60%}
+figcaption{font-family:"BibleTitle","BibleText",serif;font-style:italic;font-size:1.12em;line-height:1.25;margin-top:.35em}
+figcaption .by{font-family:"BibleSans",sans-serif;font-style:normal;font-size:.68em;color:#7c2018}
+.loi p{font-size:.9em}

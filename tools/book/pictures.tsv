@@ -1,0 +1,117 @@
+# Pictures of the illustrated edition, in the order of the book (read by tools/book/pictures.py).
+# id	kind	book	place	crop (left top right bottom, parts of 1)	title	manuscript	folio	file (in images/)	licence on Wikimedia Commons	photograph (Commons, Walters, or Durnovo and the page)	name of the original file
+D34	front	-	-	.132 .118 .893 .76	The Temple of the Gospels	etch		D34_the-temple-of-the-gospels.jpg		Durnovo 31	Durnovo_1961_Armenian_Miniatures.pdf#34
+1026	part	OT	-	.143 .063 .905 .872	The Creation of the World	malnazar		1026_the-creation-of-the-world.jpg	Public domain	Commons	Malnazar - The Creation of the World - Google Art Project (a8f1785e).jpg
+1009	open	01_Genesis	-		The Opening of Genesis	malnazar		1009_the-opening-of-genesis.jpg	Public domain	Commons	Malnazar - Decorated Incipit Page - Google Art Project (6845291) (be1ff2de).jpg
+747	plate	01_Genesis	3:6		Adam and Eve at the Tree	debry		747_adam-and-eve-at-the-tree.jpg	Public domain	Commons	ِAdam and Eve in Paradis, 1643-1646 (3fd52cde).jpg
+823	col	01_Genesis	3:24	.345 .125 .96 .59	The Gate of the Garden	w547	fol. 54v	823_the-gate-of-the-garden.jpg	CC0	Commons	Hymnal, Expulsion of Adam and Eve from Paradise, Walters Manuscript W.547, fol. 54v (5d551584).jpg
+13	plate	01_Genesis	7:9		Noah and the Ark	debry		13_noah-and-the-ark.jpg	Public domain	Commons	Armenian icon 32, The ark of Noah, 1643-1646 (39f15f6c).jpg
+731	plate	01_Genesis	18:2		The Three Guests of Abraham	debry		731_the-three-guests-of-abraham.jpg	Public domain	Commons	The holy trinity visiting Abraham, 1643 (0f7f6cbe).jpg
+718	plate	01_Genesis	22:6		Abraham and Isaac	debry		718_abraham-and-isaac.jpg	Public domain	Commons	Sacrifice of Isaac, 1643-1646 (0e4963f9).jpg
+721	plate	01_Genesis	28:12		Jacob’s Ladder	debry		721_jacobs-ladder.jpg	Public domain	Commons	Saint Joseph's dream, 1643-1646 (2f9b49c9).jpg
+21	plate	02_Exodus	14:27		The Crossing of the Sea	roslin1266		21_the-crossing-of-the-sea.jpg	Public domain	Commons	Crossing the Red Sea, Roslin, 1266 (77dea28a).jpg
+12	plate	02_Exodus	15:19		The Sea Closes over the Egyptians	debry		12_the-sea-closes-over-the-egyptians.jpg	Public domain	Commons	Armenian icon 30 (ee86f918).jpg
+756	col	06_Joshua	6:13	0 .02 1 .915	The Ark and the Trumpets	const1686	fol. 89v	756_the-ark-and-the-trumpets.jpg		Commons	Ark of the Covenant, Horn Players, Bible, Constantinople, Etchmiadzin, 1686, illuminated by Icone-maker Markos, Maghakia of Constantinople, Matenadaran N 349, 089b (543070aa).jpg
+1014	open	09_1_Kingdoms	-	.07 .04 .98 .965	Hannah before Eli	malnazar		1014_hannah-before-eli.jpg	Public domain	Commons	Malnazar - Hannah before Eli the High Priest - Google Art Project (68fbf7ad).jpg
+1006	open	09_1_Kingdoms	-		The Opening of 1 Kingdoms	malnazar		1006_the-opening-of-1-kingdoms.jpg	Public domain	Commons	Malnazar - Decorated Incipit Page - Google Art Project (6840397) (55b8e7f0).jpg
+1002	open	24_Psalms	-	.035 .065 .9 .875	David in Prayer	malnazar		1002_david-in-prayer.jpg	Public domain	Commons	Malnazar - David in Prayer - Google Art Project (9445c64a).jpg
+1008	open	24_Psalms	-		The Opening of the Psalms	malnazar		1008_the-opening-of-the-psalms.jpg	Public domain	Commons	Malnazar - Decorated Incipit Page - Google Art Project (6841411) (7c0bba34).jpg
+1025	open	25_Proverbs	-	.195 .075 .915 .875	Solomon Writing	malnazar		1025_solomon-writing.jpg	Public domain	Commons	Malnazar - Solomon Writing - Google Art Project (b1faa4ae).jpg
+1010	open	25_Proverbs	-		The Opening of Proverbs	malnazar		1010_the-opening-of-proverbs.jpg	Public domain	Commons	Malnazar - Decorated Incipit Page - Google Art Project (6846503) (97c0c96f).jpg
+1551	col	30_Isaiah	1:1	.13 .05 .97 .465	The Prophet Isaiah	roslin	fol. 5v	1551_the-prophet-isaiah.jpg	CC0	Commons	T'oros Roslin Gospels, Canon Table with Isaiah, Walters Manuscript W.539, fol. 5v (7e152b68).jpg
+734	plate	30_Isaiah	11:1		The Root of Jesse	jesse		734_the-root-of-jesse.jpg	Public domain	Commons	Tree of Jesse in Armenian miniature (3f27f933).jpg
+1557	col	43_Jeremiah	1:1	.06 .05 .91 .465	The Prophet Jeremiah	roslin	fol. 6r	1557_the-prophet-jeremiah.jpg	CC0	Commons	T'oros Roslin Gospels, Canon table with Jeremiah, Walters Manuscript W.539, fol. 6r (ad16ab60).jpg
+1044	plate	46_Daniel	3:49		The Three in the Furnace	roslin1266	fol. 14v	1044_the-three-in-the-furnace.jpg	Public domain	Commons	Roslin5 (5c82c7e8).jpg
+739	plate	47_Ezekiel	2:9		The Vision of Ezekiel	minas		739_the-vision-of-ezekiel.jpg	Public domain	Commons	Vision of Ezekiel, Minas Gospel, 1455 (3e7754c2).jpg
+D138	col	36_Jonah	2:1	.112 .088 .873 .78	Jonah Is Swallowed	lect1286		D138_jonah-is-swallowed.jpg		Durnovo 135	Durnovo_1961_Armenian_Miniatures.pdf#138
+D137	col	36_Jonah	2:11	.116 .088 .87 .778	Jonah Is Cast Up	lect1286		D137_jonah-is-cast-up.jpg		Durnovo 134	Durnovo_1961_Armenian_Miniatures.pdf#137
+837	col	36_Jonah	4:6		Jonah under the Gourd	w547	fol. 47r	837_jonah-under-the-gourd.jpg	CC0	Commons	Hymnal, Jonah outside the city of Nineveh, Walters Manuscript W.547, fol. 47r (cropped) (1d71295b).jpg
+1553	col	41_Zechariah	1:2	.05 .05 .89 .465	The Prophet Zechariah	roslin	fol. 10r	1553_the-prophet-zechariah.jpg	CC0	Commons	T'oros Roslin Gospels, Canon Table with Zechariah, Walters Manuscript W.539, fol. 10r (5bbfe518).jpg
+855	small	42_Malachi	3:1	.70 .585 .915 .865	John, the Winged Messenger	w547	fol. 169r	855_john-the-winged-messenger.jpg	CC0	Commons	Hymnal, St. John the Baptist, winged, Walters Manuscript W.547, fol. 169r (7869b7ff).jpg
+1073	part	NT	-	.02 .015 .985 .98	Christ on the Throne	etch		1073_christ-on-the-throne.jpg	Public domain	Commons	Christ on throne from Etchmiadzin gospel 989 (850c5303).jpg
+1022	open	48_Matthew	-		The Evangelist Matthew	malnazar		1022_the-evangelist-matthew.jpg	Public domain	Commons	Malnazar - Saint Matthew - Google Art Project cropped (aa5f6136).jpg
+1003	open	48_Matthew	-		The Opening of Matthew	malnazar		1003_the-opening-of-matthew.jpg	Public domain	Commons	Malnazar - Decorated Incipit Page - Google Art Project (4485064) (bab32ee3).jpg
+1525	plate	48_Matthew	1:17		The Ancestors of Christ	roslin	fol. 15r	1525_the-ancestors-of-christ.jpg	Public domain	Commons	T'oros Roslin - Ancestors of Christ - Google Art Project (35761b94).jpg
+1535	col	48_Matthew	1:20	.08 .09 .94 .88	The Dream of Joseph	roslin	fol. 17r	1535_the-dream-of-joseph.jpg	Public domain	Commons	T'oros Roslin - Joseph's Dream - Walters W53917R - Detail A (613f297e).jpg
+D40	plate	48_Matthew	2:11	.13 .125 .858 .765	The Magi	etchold		D40_the-magi.jpg		Durnovo 37	Durnovo_1961_Armenian_Miniatures.pdf#40
+1540	col	48_Matthew	2:12	0.2 0.2023 0.92 0.815	The Magi Ride Home	roslin	fol. 19r	1540_the-magi-ride-home.jpg	Public domain	Commons	T'oros Roslin - Return of the Magi - Walters W53919R - Detail A (7f5bb794).jpg
+1867	col	48_Matthew	2:14	.305 .17 .93 .73	The Flight to Egypt	w546	fol. 6v	1867_the-flight-to-egypt.jpg	CC0	Commons	Gospels of Georg Alexief, Flight into Egypt, Walters Manuscript W.546, fol. 6v (c337179f).jpg
+1601	plate	48_Matthew	3:16	.1 .13 .795 .83	The Baptism	roslin	fol. 23r	1601_the-baptism.jpg	CC0	Commons	T'oros Roslin Gospels, The Baptism of Christ, Walters Manuscript W.539, fol. 23r (bf1fa5b6).jpg
+939	col	48_Matthew	4:8	0 .015 .995 1	The Temptation	gagik	fol. 244	939_the-temptation.jpg	Public domain	Commons	Temptation of Christ, fol. 244, King Gagik Gospels (Matenadaran, Ms. 2556) (7fa71f54).jpg
+940	col	48_Matthew	5:2	0.06 0.6784 0.935 0.99	The Teaching on the Mountain	gagik	fol. 21v	940_the-teaching-on-the-mountain.jpg	Public domain	Commons	The Sermon on the Mount (fol. 21v) King Gagik Gospels (Matenadaran, Ms. 2556) (7f95d6d6).jpg
+1564	col	48_Matthew	8:3	.11 .607 .91 .885	The Cleansing of the Leper	roslin	fol. 38r	1564_the-cleansing-of-the-leper.jpg	CC0	Commons	T'oros Roslin Gospels, Cleansing of the leper, Walters Manuscript W.539, fol. 38r (d287715d).jpg
+1575	col	48_Matthew	8:15	.555 .2 .93 .425	The Mother-in-Law of Peter	roslin	fol. 39v	1575_the-mother-in-law-of-peter.jpg	CC0	Commons	T'oros Roslin Gospels, Healing of Christ's mother-in-law; she then ministers to the disciples, Walters Manuscript W.539, fol. 39v (48f3e949).jpg
+1614	col	48_Matthew	8:28	0.0585 0.462 0.965 0.88	The Land of the Gergesenes	roslin	fol. 41v	1614_the-land-of-the-gergesenes.jpg	CC0	Commons	T'oros Roslin Gospels, The healing of the Gadarene demoniacs, Walters Manuscript W.539, fol. 41v (b6b6e0c9).jpg
+1619	col	48_Matthew	9:25	.54 .54 .955 .87	The Ruler’s Daughter	roslin	fol. 44v	1619_the-rulers-daughter.jpg	CC0	Commons	T'oros Roslin Gospels, The raising of the daughter of Jairus, Walters Manuscript W.539, fol. 44v (fc4c6071).jpg
+1578	col	48_Matthew	14:12	.04 .435 .835 .815	Herod’s Feast; the Burial of John	roslin	fol. 66r	1578_herods-feast-the-burial-of-john.jpg	CC0	Commons	T'oros Roslin Gospels, Herod's banquet, and the burial of John the Baptist, Walters Manuscript W.539, fol. 66r (42c84559).jpg
+1612	col	48_Matthew	14:20	0.04 0.584 0.9 0.875	The Feeding of the Five Thousand	roslin	fol. 67r	1612_the-feeding-of-the-five-thousand.jpg	CC0	Commons	T'oros Roslin Gospels, The feeding of the five thousand, Walters Manuscript W.539, fol. 67r (bf116659).jpg
+1580	col	48_Matthew	14:31	.03 .46 .96 .845	Jesus Walks on the Sea	roslin	fol. 68r	1580_jesus-walks-on-the-sea.jpg	CC0	Commons	T'oros Roslin Gospels, Jesus walks on the sea, Walters Manuscript W.539, fol. 68r (633fde4a).jpg
+1579	col	48_Matthew	19:14	.235 .58 .915 .84	Jesus and the Children	roslin	fol. 83v	1579_jesus-and-the-children.jpg	CC0	Commons	T'oros Roslin Gospels, Jesus blesses the children, Walters Manuscript W.539, fol. 83v (23096a80).jpg
+1609	small	48_Matthew	20:30	.09 .155 .265 .545	The Blind Men of Jericho	roslin	fol. 88v	1609_the-blind-men-of-jericho.jpg	CC0	Commons	T'oros Roslin Gospels, The blind men of Jericho, Walters Manuscript W.539, fol. 88v (ecc5013a).jpg
+D84	plate	48_Matthew	21:9	.122 .095 .886 .835	The Entry into Jerusalem	haghpat	fol. 16	D84_the-entry-into-jerusalem.jpg		Durnovo 81	Durnovo_1961_Armenian_Miniatures.pdf#84
+1624	col	48_Matthew	24:30	.04 .045 .83 .32	The Sign of the Son of Man	roslin	fol. 104r	1624_the-sign-of-the-son-of-man.jpg	CC0	Commons	T'oros Roslin Gospels, The sign of the Son of Man appearing in Heaven, Walters Manuscript W.539, fol. 104r (4897f050).jpg
+1626	small	48_Matthew	25:1	.095 .495 .295 .795	The Ten Virgins	roslin	fol. 106v	1626_the-ten-virgins.jpg	CC0	Commons	T'oros Roslin Gospels, The wise and foolish virgins, Walters Manuscript W.539, fol. 106v (8baa6cca).jpg
+1607	plate	48_Matthew	25:31	.115 .06 .965 .825	The Last Judgement	roslin	fol. 109v	1607_the-last-judgement.jpg	CC0	Commons	T'oros Roslin Gospels, The Last Judgment, Walters Manuscript W.539, fol. 109v (2581f49d).jpg
+D96	col	48_Matthew	26:26	.125 .103 .89 .783	The Last Supper	targ		D96_the-last-supper.jpg		Durnovo 93	Durnovo_1961_Armenian_Miniatures.pdf#96
+1602	col	48_Matthew	26:47	0.13 0.5954 0.975 0.85	The Betrayal	roslin	fol. 116v	1602_the-betrayal.jpg	CC0	Commons	T'oros Roslin Gospels, The Betrayal of Christ, Walters Manuscript W.539, fol. 116v (6514bae9).jpg
+740	small	48_Matthew	26:74	.7 .28 .98 .85	And the cock crowed	roslin	fol. 119r	740_and-the-cock-crowed.jpg	Public domain	Commons	Walters Ms. W.539, T'oros Roslin Gospels (9fc8445f).jpg
+1603	plate	48_Matthew	27:35	.1 .08 .805 .83	The Crucifixion	roslin	fol. 124r	1603_the-crucifixion.jpg	CC0	Commons	T'oros Roslin Gospels, The Crucifixion, Walters Manuscript W.539, fol. 124r (79d5c1e5).jpg
+1604	col	48_Matthew	27:59	.085 .1 .79 .785	The Descent from the Cross	roslin	fol. 125r	1604_the-descent-from-the-cross.jpg	CC0	Commons	T'oros Roslin Gospels, The Descent from the Cross and Entombment, Walters Manuscript W.539, fol. 125r (230bd44e).jpg
+1615	col	48_Matthew	28:5	.025 .43 .46 .915	The Women at the Tomb	roslin	fol. 128r	1615_the-women-at-the-tomb.jpg	CC0	Commons	T'oros Roslin Gospels, The holy women at the sepulchre, Walters Manuscript W.539, fol. 128r (7d215159).jpg
+1020	open	49_Mark	-		The Evangelist Mark	malnazar		1020_the-evangelist-mark.jpg	Public domain	Commons	Malnazar - Saint Mark - Google Art Project-cropped (330b29f9).jpg
+1007	open	49_Mark	-		The Opening of Mark	malnazar		1007_the-opening-of-mark.jpg	Public domain	Commons	Malnazar - Decorated Incipit Page - Google Art Project (6840472) (30aca39f).jpg
+1546	small	49_Mark	1:13	.575 .235 .965 .485	Angels Serve Him	roslin	fol. 132v	1546_angels-serve-him.jpg	CC0	Commons	T'oros Roslin Gospels, Angels minister to Christ, Walters Manuscript W.539, fol. 132v (df08a2c3).jpg
+1618	small	49_Mark	2:12	.09 .645 .46 .875	The Paralytic Takes up His Bed	roslin	fol. 137r	1618_the-paralytic-takes-up-his-bed.jpg	CC0	Commons	T'oros Roslin Gospels, The paralytic healed, Walters Manuscript W.539, fol. 137r (59a9f8e0).jpg
+1577	small	49_Mark	5:27	0.59 0.6402 0.935 0.895	The Hem of His Garment	roslin	fol. 148v	1577_the-hem-of-his-garment.jpg	CC0	Commons	T'oros Roslin Gospels, Healing of the woman with the issue of blood, Walters Manuscript W.539, fol. 148v (b14a96f0).jpg
+704	col	49_Mark	6:48		Jesus and Peter on the Water	uranc		704_jesus-and-peter-on-the-water.jpg	Public domain	Commons	Jesus walking on water. Daniel of Uranc, 1433 (9549ccfc).jpg
+1627	plate	49_Mark	9:3	.075 .11 .78 .795	The Transfiguration	roslin	fol. 163r	1627_the-transfiguration.jpg	CC0	Commons	T'oros Roslin Gospels, Transfiguration, Walters Manuscript W.539, fol. 163r (d163d03f).jpg
+927	col	49_Mark	10:21		Jesus and the Rich Man	gagik	fol. 330	927_jesus-and-the-rich-man.jpg	Public domain	Commons	Christ and the Rich Young Man. Gospel of King Gagik-Abas. Folio 330 (Matenadaran, MS 2556) (fb821b73).jpg
+1572	plate	49_Mark	11:8	.09 .12 .81 .835	Garments and Branches on the Road	roslin	fol. 174r	1572_garments-and-branches-on-the-road.jpg	CC0	Commons	T'oros Roslin Gospels, Entry into Jerusalem, Walters Manuscript W.539, fol. 174r (773d7bbe).jpg
+1549	small	49_Mark	14:52	.06 .535 .455 .785	The Youth Who Fled	roslin	fol. 191r	1549_the-youth-who-fled.jpg	CC0	Commons	T'oros Roslin Gospels, Apostle fleeing, Walters Manuscript W.539, fol. 191r (ebdbbf3f).jpg
+1586	col	49_Mark	15:17	0.09 0.523 0.805 0.83	The Mocking	roslin	fol. 195r	1586_the-mocking.jpg	CC0	Commons	T'oros Roslin Gospels, Mocking of Christ, Walters Manuscript W.539, fol. 195r (6467636e).jpg
+730	col	49_Mark	16:5		The Women and the Angel	g1463		730_the-women-and-the-angel.jpg	Public domain	Commons	The Three Marys at the Tomb. Daniel of Uranc، 1463 (9aaea5ae).jpg
+1018	open	50_Luke	-		The Evangelist Luke	malnazar		1018_the-evangelist-luke.jpg	Public domain	Commons	Malnazar - Saint Luke - Google Art Project cropped (554f4522).jpg
+1013	open	50_Luke	-		The Opening of Luke	malnazar		1013_the-opening-of-luke.jpg	Public domain	Commons	Malnazar - Decorated Incipit Page - Google Art Project (aQGbKADJehNElA) (deaeb9b4).jpg
+D38	col	50_Luke	1:13	.145 .083 .866 .823	The Angel and Zechariah	etchold		D38_the-angel-and-zechariah.jpg		Durnovo 35	Durnovo_1961_Armenian_Miniatures.pdf#38
+1125	plate	50_Luke	1:28	.01 .01 .985 .985	The Annunciation	g13		1125_the-annunciation.jpg	Public domain	Commons	Annunciation from 13th century Armenian Gospel (115fc083).jpg
+D156	col	50_Luke	1:40	0.18 0.1305 0.81 0.835	Mary and Elizabeth	crimea1332		D156_mary-and-elizabeth.jpg		Durnovo 153	Durnovo_1961_Armenian_Miniatures.pdf#156
+1583	col	50_Luke	2:4	.42 .59 .915 .865	The Road to Bethlehem	roslin	fol. 208r	1583_the-road-to-bethlehem.jpg	CC0	Commons	T'oros Roslin Gospels, Journey to Bethlehem, Walters Manuscript W.539, fol. 208r (f49ad5cf).jpg
+1537	col	50_Luke	2:7	.205 .37 .935 .815	The Birth	roslin	fol. 208v	1537_the-birth.jpg	Public domain	Commons	T'oros Roslin - Nativity - Walters W539208V - Open Reverse (a54243ef).jpg
+1628	small	50_Luke	2:24	.065 .12 .275 .29	Turtle-doves and Pigeons	roslin	fol. 210v	1628_turtle-doves-and-pigeons.jpg	CC0	Commons	T'oros Roslin Gospels, Turtledoves and pigeons, Walters Manuscript W.539, fol. 210v (1ed38d4c).jpg
+1538	plate	50_Luke	2:28	.04 .1 .76 .79	The Child in the Temple	roslin	fol. 211r	1538_the-child-in-the-temple.jpg	Public domain	Commons	T'oros Roslin - Presentation in the Temple - Walters W539211R - Open Obverse (cf66d998).jpg
+1526	col	50_Luke	2:46	0.22 0.4914 0.965 0.885	Among the Teachers	roslin	fol. 213v	1526_among-the-teachers.jpg	Public domain	Commons	T'oros Roslin - Christ Among the Doctors - Walters W539213V - Full Page (7feb16c7).jpg
+1585	col	50_Luke	5:6	0.06 0.616 0.945 0.945	The Great Catch of Fish	roslin	fol. 223v	1585_the-great-catch-of-fish.jpg	CC0	Commons	T'oros Roslin Gospels, Miracle of the draught of fishes, Walters Manuscript W.539, fol. 223v (a6f8af28).jpg
+1616	small	50_Luke	15:4	.765 .575 .91 .67	The Lost Sheep	roslin	fol. 274r	1616_the-lost-sheep.jpg	CC0	Commons	T'oros Roslin Gospels, The lost sheep, Walters Manuscript W.539, fol. 274r (0d664f04).jpg
+1833	col	50_Luke	16:23	.24 .11 .87 .845	Lazarus and the Rich Man	w543	fol. 12v	1833_lazarus-and-the-rich-man.jpg	CC0	Commons	Gospels, Parable of Lazarus and the Rich Man (or Dives and Lazarus), Walters Manuscript W.543, fol. 12v (8bd7aaee).jpg
+1690	small	50_Luke	18:13	.75 .175 .94 .59	The Pharisee and the Tax-gatherer	w540	fol. 179r	1690_the-pharisee-and-the-tax-gatherer.jpg	CC0	Commons	Gospel Book, Publican and the Pharisee, Walters Manuscript W.540, fol. 179r (3ae786c9).jpg
+817	col	50_Luke	22:43	.045 .345 .66 .68	The Prayer on the Mount of Olives	w547	fol. 76r	817_the-prayer-on-the-mount-of-olives.jpg	CC0	Commons	Hymnal, Christ in the Garden of Gethsemane, Walters Manuscript W.547, fol. 76r (f76dbcc5).jpg
+D98	col	50_Luke	23:33	.175 .08 .812 .822	The Crucifixion	smbat		D98_the-crucifixion.jpg		Durnovo 95	Durnovo_1961_Armenian_Miniatures.pdf#98
+1863	col	50_Luke	23:53	.07 .185 .7 .745	The Entombment	w546	fol. 17r	1863_the-entombment.jpg	CC0	Commons	Gospels of Georg Alexief, Entombment, Walters Manuscript W.546, fol. 17r (98d5a5d8).jpg
+1550	plate	50_Luke	24:51	.21 .045 .955 .815	The Ascension	roslin	fol. 316v	1550_the-ascension.jpg	CC0	Commons	T'oros Roslin Gospels, Ascension, Walters Manuscript W.539, fol. 316v (ad6e0cf6).jpg
+1016	open	51_John	-		The Evangelist John and Prochoros	malnazar		1016_the-evangelist-john-and-prochoros.jpg	Public domain	Commons	Malnazar - Saint John the Evangelist - Google Art Project cropped (0e5e2dea).jpg
+1004	open	51_John	-		The Opening of John	malnazar		1004_the-opening-of-john.jpg	Public domain	Commons	Malnazar - Decorated Incipit Page - Google Art Project (6832816) (d3298127).jpg
+1606	small	51_John	1:29	.525 .73 .665 .83	The Lamb of God	roslin	fol. 321r	1606_the-lamb-of-god.jpg	CC0	Commons	T'oros Roslin Gospels, The Lamb of God, Walters Manuscript W.539, fol. 321r (5fa3922a).jpg
+1831	col	51_John	2:7	.235 .105 .885 .855	The Wedding at Cana	w543	fol. 7v	1831_the-wedding-at-cana.jpg	CC0	Commons	Gospels, Marriage Feast at Cana, Walters Manuscript W.543, fol. 7v (7d15b2d7).jpg
+1861	col	51_John	2:15	.115 .205 .65 .69	The Cleansing of the Temple	w546	fol. 23r	1861_the-cleansing-of-the-temple.jpg	CC0	Commons	Gospels of Georg Alexief, Cleansing of the Temple, Walters Manuscript W.546, fol. 23r (a9ec9999).jpg
+1560	col	51_John	4:7	.2 .47 .925 .85	The Woman of Samaria	roslin	fol. 331v	1560_the-woman-of-samaria.jpg	CC0	Commons	T'oros Roslin Gospels, Christ and the woman from Samaria, Walters Manuscript W.539, fol. 331v (349fdec2).jpg
+36	col	51_John	6:11		The Loaves and the Fishes	uranc		36_the-loaves-and-the-fishes.jpg	Public domain	Commons	Feeding the multitude, Daniel of Uranc, 1433 (757cce13).jpg
+1608	col	51_John	9:19	.09 .555 .755 .88	The Man Born Blind	roslin	fol. 358r	1608_the-man-born-blind.jpg	CC0	Commons	T'oros Roslin Gospels, The Pharisees question the man born blind and his parents, Walters Manuscript W.539, fol. 358r (dff8353a).jpg
+732	plate	51_John	11:44		The Raising of Lazarus	mughni		732_the-raising-of-lazarus.jpg	Public domain	Commons	The raisung of Lazarus, Mulna (11th Century) (4bafff13).jpg
+1561	col	51_John	12:3	.1 .465 .815 .79	The Supper at Bethany	roslin	fol. 369r	1561_the-supper-at-bethany.jpg	CC0	Commons	T'oros Roslin Gospels, Christ anointed at the house of Lazarus, Walters Manuscript W.539, fol. 369r (a7614f63).jpg
+1890	col	51_John	13:5	.035 .175 .685 .74	The Washing of the Feet	w546	fol. 13r	1890_the-washing-of-the-feet.jpg	CC0	Commons	Gospels of Georg Alexief, Washing of the feet, Walters Manuscript W.546, fol. 13r (f876b1d9).jpg
+22	plate	51_John	19:40		The Burial	g1463		22_the-burial.jpg	Public domain	Commons	Descent from the Cross, Daniel of Uranc، 1463 (56f955c4).jpg
+822	col	51_John	20:27	.335 .11 .925 .505	Thomas	w547	fol. 125v	822_thomas.jpg	CC0	Commons	Hymnal, Doubting of St. Thomas, Walters Manuscript W.547, fol. 125v (4f0d4d90).jpg
+W793	plate	52_Acts	2:3	.05 .035 .9 .785	Pentecost	roslin	fol. 379r	W793_pentecost.jpg		Walters	W539.pdf#793
+859	col	52_Acts	7:58	.33 .13 .935 .5	The Stoning of Stephen	w547	fol. 37v	859_the-stoning-of-stephen.jpg	CC0	Commons	Hymnal, Stoning of St. Stephen, Protomartyr, Walters Manuscript W.547, fol. 37v (b6219478).jpg
+1024	plate	52_Acts	13:7		Paul and Sergius Paulus	malnazar		1024_paul-and-sergius-paulus.jpg	Public domain	Commons	Malnazar - Saint Paul and Sergius, Roman Proconsul in Cyprus - Google Art Project (cropped) (2cf5bad5).jpg
+839	col	53_James	1:2	.34 .24 .96 .585	King David and James	w547	fol. 34v	839_king-david-and-james.jpg	CC0	Commons	Hymnal, King David and St. James, Walters Manuscript W.547, fol. 34v (33713954).jpg
+863	col	54_1_Peter	1:2	.325 .49 .935 .76	Peter and Paul	w547	fol. 38v	863_peter-and-paul.jpg	CC0	Commons	Hymnal, Sts. Peter and Paul, Walters Manuscript W.547, fol. 38v (ffc3b987).jpg
+1889	col	55_2_Peter	1:18	.295 .17 .915 .735	On the Holy Mountain	w546	fol. 10v	1889_on-the-holy-mountain.jpg	CC0	Commons	Gospels of Georg Alexief, The Transfiguration, Walters Manuscript W.546, fol. 10v (32c8f77b).jpg
+861	col	56_1_John	1:2	.072 .343 .678 .657	James and John	w547	fol. 40r	861_james-and-john.jpg	CC0	Commons	Hymnal, Sts. John and James, Sons of Thunder, Walters Manuscript W.547, fol. 40r (ff7953ba).jpg
+1011	open	60_Romans	-		The Opening of Romans	malnazar		1011_the-opening-of-romans.jpg	Public domain	Commons	Malnazar - Decorated Incipit Page - Google Art Project (6855231) (99438b3c).jpg
+848	col	61_1_Corinthians	15:52	.035 .23 .655 .525	The Dead Shall Rise	w547	fol. 260r	848_the-dead-shall-rise.jpg	CC0	Commons	Hymnal, Resurrection of the Dead, Walters Manuscript W.547, fol. 260r (6be446f1).jpg
+D30	col	69_Hebrews	11:17	.085 .09 .87 .825	The Offering of Isaac	etch		D30_the-offering-of-isaac.jpg		Durnovo 27	Durnovo_1961_Armenian_Miniatures.pdf#30
+703	part	AP	-	.13 .08 .9 .85	The Cross in Glory	bodl		703_the-cross-in-glory.jpg	Public domain	Commons	Illuminated Armenian Gospel with Eusebian canons, 1609, miniature by Mesrop Khzanetsi, Oxford, Bodleian Library, Arm. d.13, v.22 (4b333b85).jpg
+716	open	78_Rest_of_John	-	0 .02 1 1	John and Prochoros	g1224		716_john-and-prochoros.jpg	Public domain	Commons	Prochorus and St John Miniature, 1224 (3232b19c).jpg
+6	plate	79_Revelation	5:8		The Throne and the Lamb	g1368		6_the-throne-and-the-lamb.jpg	Public domain	Commons	Apocalypse of John, 1368 (3cf4dfc9).jpg
+711	plate	79_Revelation	21:2		The New Jerusalem	julfa1645		711_the-new-jerusalem.jpg	Public domain	Commons	New Jerusalem, 1645 (9398726f).jpg
