@@ -41,7 +41,7 @@ import pymupdf
 d = pymupdf.open(PDF); toc = [(t, p) for l, t, p in d.get_toc() if l <= 2]
 if ill:   # take the captions out, in a copy
     n = 0; pics = 0
-    for g in d:
+    for g in d.pages(0, [p for _, t, p in d.get_toc() if t == build.support.TITLE][0] - 1):   # not the QR codes of the last page
         info = [x for x in g.get_image_info() if x["width"] > 150 and abs(x["bbox"][2] - x["bbox"][0] - g.rect.width) > 5]; pics += len(info)
         if not info: continue
         hit = [s for b in g.get_text("dict", flags=0)["blocks"] for l in b.get("lines", []) for s in l["spans"] if "AlegreyaSans" in s["font"] or ("Cormorant" in s["font"] and "Italic" in s["font"])]

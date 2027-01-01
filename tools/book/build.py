@@ -16,7 +16,7 @@ SRC, OUT, FONTS = f"{ROOT}/scriptures", f"{ROOT}/books", f"{HERE}/fonts"
 WORK = f"{ROOT}/build"
 sys.path.insert(0, os.path.dirname(HERE))
 from books import BOOKS
-import pictures
+import pictures, support
 
 TITLE, SUB = "The Holy Bible", "The Pre-Imperial and Pre-Masoretic Armenian Bible"
 EDITOR, MAIL = "Adalamar Maganmann Noviocomgabala", "Adalamar.Maganmann@proton.me"
@@ -232,14 +232,16 @@ def run_tex(job, runs=1):
     for run in range(runs):
         old = open(f"{WORK}/{job}.aux").read() if os.path.exists(f"{WORK}/{job}.aux") else ""
         r = subprocess.run([find_tex(), "-interaction=nonstopmode", "-halt-on-error", f"{job}.tex"], cwd=WORK, env=ENV, capture_output=True, text=True, errors="replace")
-        if r.returncode: sys.exit(r.stdout[-2500:])
+        if r.returncode:
+            if os.path.exists(f"{WORK}/{job}.aux"): os.remove(f"{WORK}/{job}.aux")   # a run that was interrupted leaves half a file, which would stop every later run
+            sys.exit(r.stdout[-2500:])
         if open(f"{WORK}/{job}.aux").read() == old: break
     return run + 1
 
 def write_tex(job, body, toc="", post="", imprint=IMPRINT, plain=False, solve=False, ill=False, **more):
     imp = "\n\n".join(re.sub(r"(https?://[^\s\\]+)", r"\\url{\1}", tex(t)) for _, t in imprint); flag = lambda n, x: f"\\{n}true" if x else f"\\{n}false"
     defs = dict(TITLE=TITLE, SUB=SUB, EDITOR=EDITOR, SOURCE=SOURCE, PLACE=PLACE, YEAR=YEAR, LURL=LURL, FONTS=FONTS + "/", DATE=DATE, PLAIN=flag("plain", plain or solve), ILL=flag("ill", ill or solve),
-                SOLVE=flag("solve", solve), IMPRINT=imp, TOC=toc, BODY=body, POSTFACE=post, EDITION="", COVER="", FRONTIS="\\thispagestyle{empty}\\null\\clearpage", ILLLINE="", GAP="17", LIST="")
+                SOLVE=flag("solve", solve), IMPRINT=imp, TOC=toc, BODY=body, POSTFACE=post, EDITION="", COVER="", FRONTIS="\\thispagestyle{empty}\\null\\clearpage", ILLLINE="", GAP="17", LIST="", SUPPORT="")
     if ill: defs.update(EDITION=": Illustrated Edition", GAP="12", ILLLINE="\\vskip9mm{\\fontsize{14}{18}\\selectfont\\itshape Illustrated with miniatures\\\\from Armenian manuscripts\\par}",
         COVER="\\begingroup\\color{gold}\\null\\vfill\\noindent\\hskip-2mm\\makebox[\\textwidth][c]{\\Disp\\bfseries\\addfontfeatures{LetterSpace=12}\\fontsize{28}{30}\\selectfont THE HOLY BIBLE}\\vspace*{-4mm}\\par\\endgroup")
     defs.update(more); t = open(f"{HERE}/bible.tex", encoding="utf-8").read()
@@ -275,7 +277,7 @@ def pdf(only=None, plain=False, ill=False):
             part = b["part"]; L.append("\\renewcommand\\PartPic{" + "".join(tex_plate(p, "PlateBox") for p in P.get(part, [])) + "}" + f"\\Part{{{PARTS[part]}}}{{{part}}}"); toc.append(f"\\TocPart{{{PARTS[part]}}}{{{part}}}\\begin{{multicols}}{{2}}")
         L.append(tex_book(b, at.get(b["id"], {}), P.get(b["id"], [])) if ill else tex_book(b, {})); s = f"~\\textit{{({tex(b['sub'])})}}" if b["sub"] else ""
         toc.append(f"\\TocLine{{{tex(b['title'])}{s}}}{{{b['id']}}}")
-    toc.append("\\end{multicols}\\TocLast{Postface}{postface}" + ("\\vskip-7mm\\TocLast{List of Illustrations}{illustrations}" if ill else ""))
+    toc.append("\\end{multicols}\\TocLast{Postface}{postface}" + ("\\vskip-7mm\\TocLast{List of Illustrations}{illustrations}" if ill else "") + f"\\vskip-7mm\\TocLast{{{support.TITLE}}}{{support}}")
     pics, P = P, []
     for k, t in postface():
         if k == "h1": P.append(f"\\PostTitle{{{tex(t)}}}")
@@ -292,6 +294,12 @@ def pdf(only=None, plain=False, ill=False):
             if g != last: Q.append(f"\\ListBook{{{tex(g)}}}"); last = g
             Q.append(f"\\ListItem{{{p['id']}}}{{{tex(p['title'])}}}{{{tex(pictures.credit(p))}}}")
         more = dict(imprint=ILL_IMPRINT, LIST="\n".join(Q + ["\\end{multicols}"]), FRONTIS=tex_plate(pics["-"][0], "PlatePage"))
+    support.check(); u = lambda a: a.replace("#", "\\#").replace("_", "\\_"); S = support
+    for w in S.WAYS: shutil.copy(f"{S.QR}/{w[0]}.png", f"{WORK}/qr_{w[0]}.png")
+    files = "\\par\n".join(f"\\textit{{{t}}}: " + " · ".join(f"\\href{{{u(S.raw(n, e))}}}{{\\Lk{{{w}}}}}" for e, w in (("pdf", "PDF"), ("epub", "ePub"))) for t, n in S.FILES)
+    ways = "\n".join(f"\\Way{{qr_{f}.png}}{{{n}}}{{{net}}}{{" + (f"\\href{{{u(a)}}}{{{u(a[8:])}}}" if f == "card" else a) + "}" for f, n, net, a in S.WAYS)
+    more["SUPPORT"] = (f"\\SupportPage{{{S.TITLE}}}{{{S.FREE}\\par {files}\\par \\href{{{S.REPO}}}{{\\Lk{{{S.REPO[8:]}}}}}}}"
+                       f"{{{S.SUGGEST} \\href{{mailto:{MAIL}}}{{\\Lk{{{MAIL}}}}}.}}{{{S.DONATE}}}{{{ways}}}{{{S.NETWORK}}}").replace("Issues tab", f"\\href{{{S.ISSUES}}}{{\\Lk{{Issues}}}} tab")
     write_tex(job, "\n".join(L), "\n".join(toc), "\n".join(P), plain=plain, ill=ill, **more)
     run = run_tex(job, 4) - 1
     log = open(f"{WORK}/{job}.log", errors="replace").read()
@@ -382,6 +390,12 @@ def epub(ill=False):
             Q.append(f'<p><a href="{f}.xhtml#pl{p["id"]}"><i>{xh(p["title"])}</i></a><br/>{xh(pictures.credit(p))}</p>')
         F["illustrations.xhtml"] = page("List of Illustrations", '<section epub:type="loi">' + "\n".join(Q) + "</section>", "backmatter", "postface loi")
         order.append("illustrations"); nav.append('<li class="pt"><a href="illustrations.xhtml">List of Illustrations</a></li>'); ncx.append(np("List of Illustrations", "illustrations.xhtml"))
+    S = support; S.check(); lk = lambda a, t: f'<a class="lk" href="{html.escape(a)}">{t}</a>'
+    F["support.xhtml"] = page(S.TITLE, f'<section class="support"><h1>{S.TITLE}</h1><p>{S.FREE}</p>' + "".join(f'<p class="c"><i>{t}</i>: {lk(S.raw(x, "pdf"), "PDF")} · {lk(S.raw(x, "epub"), "ePub")}</p>' for t, x in S.FILES) +
+        f'<p class="c">{lk(S.REPO, S.REPO[8:])}</p><h2>Suggestions</h2><p>{S.SUGGEST.replace("Issues", lk(S.ISSUES, "Issues"))} {lk("mailto:" + MAIL, MAIL)}.</p><h2>Donations</h2><p>{S.DONATE}</p>' +
+        "".join(f'<div class="way"><p class="c"><b>{t}</b><br/>{net}</p><p class="c"><img src="qr/{f}.png" alt="QR code: {t}"/></p><p class="c ad">{lk(a, a[8:]) if f == "card" else a}</p></div>' for f, t, net, a in S.WAYS) +
+        f"<p>{S.NETWORK}</p></section>", "backmatter", "postface")
+    order.append("support"); nav.append(f'<li class="pt"><a href="support.xhtml">{S.TITLE}</a></li>'); ncx.append(np(S.TITLE, "support.xhtml"))
     F["nav.xhtml"] = page("Contents", '<nav epub:type="toc" id="toc"><h1>Contents</h1><ol>' + "\n".join(nav) + '</ol></nav>\n<nav epub:type="landmarks" hidden="hidden"><ol>'
                           '<li><a epub:type="cover" href="cover.xhtml">Cover</a></li><li><a epub:type="toc" href="nav.xhtml">Contents</a></li>'
                           f'<li><a epub:type="bodymatter" href="part_{bs[0]["part"]}.xhtml">Start</a></li></ol></nav>', "frontmatter")
@@ -392,6 +406,7 @@ def epub(ill=False):
     used = "".join(map(chr, range(32, 0x250))) + "ʻʼḀ" + "".join(sorted(set("".join(F.values()))))
     data = {"cover.jpg": open(cover, "rb").read()}
     for p in sum(pics.values(), []): data[f"pic/{p['id']}.jpg"] = open(f"{WORK}/pic/{p['id']}_e.jpg", "rb").read()
+    for w in support.WAYS: data[f"qr/{w[0]}.png"] = open(f"{support.QR}/{w[0]}.png", "rb").read()
     for x in fonts:   # only the letters the book needs
         o = f"{WORK}/{x[:-4]}.woff2"
         subprocess.run([os.path.dirname(sys.executable) + "/pyftsubset", f"{FONTS}/{x}", f"--text={used}", "--layout-features=*", "--flavor=woff2", f"--output-file={o}"], check=True)
@@ -399,7 +414,8 @@ def epub(ill=False):
     man = "".join(f'<item id="{f}" href="{f}.xhtml" media-type="application/xhtml+xml"{" properties=" + chr(34) + "nav" + chr(34) if f == "nav" else ""}/>' for f in order)
     man += "".join(f'<item id="{os.path.basename(x)[:-6]}" href="{x}" media-type="font/woff2"/>' for x in data if x.endswith("woff2"))
     man += "".join(f'<item id="pic_{os.path.basename(x)[:-4]}" href="{x}" media-type="image/jpeg"/>' for x in data if x.startswith("pic/"))
-    mode = '<meta property="schema:accessMode">visual</meta>' if ill else ""; only_img = "The pictures illustrate the text and have short descriptions; nothing in the text depends on them." if ill else "The only image is the cover."
+    man += "".join(f'<item id="qr_{os.path.basename(x)[:-4]}" href="{x}" media-type="image/png"/>' for x in data if x.startswith("qr/"))
+    mode = '<meta property="schema:accessMode">visual</meta>' if ill else ""; only_img = "The pictures illustrate the text and have short descriptions; nothing in the text depends on them." if ill else "The only images are the cover and the QR codes on the last page, whose content is also given in writing."
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     F["content.opf"] = f'''<?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="en-GB">
