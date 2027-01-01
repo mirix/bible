@@ -1,6 +1,6 @@
 # The Holy Bible, from the Classical Armenian
 
-<img src="images/cover_CPS_W.539.binding-9_Fp_DD.jpg" alt="Silver binding of the Gospels painted by Toros Roslin, 1262" width="260" align="right"/>
+<p align="center"><img src="images/cover_CPS_W.539.binding-9_Fp_DD.jpg" alt="Silver binding of the Gospels painted by Toros Roslin, 1262" width="260"/></p>
 
 A new English translation of the Armenian Bible of the 5th century, made from the edition of Yovhannes Zohrab (Venice, 1805), with the notes, sources and tools needed to check it, correct it, or translate it into another language.
 
