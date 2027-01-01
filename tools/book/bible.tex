@@ -117,6 +117,14 @@
 \setlist{leftmargin=1.35em,itemsep=2.5pt,topsep=1pt,parsep=0pt,partopsep=0pt,beginpenalty=10000}\setlist[itemize]{label={\color{rubric}\raisebox{.1ex}{\rotatebox{45}{\rule{.7mm}{.7mm}}}}}
 \setlist[enumerate]{label={\color{rubric}\arabic*.}}
 
+% --- last page: free downloads, suggestions, donations (support.py)
+\newcommand\Lk[1]{{\color{rubric}#1}}
+\newcommand\Way[4]{\par\vskip1.6mm\noindent\begin{minipage}[c]{22mm}\includegraphics[width=22mm]{#1}\end{minipage}\hskip5mm\begin{minipage}[c]{90mm}\parskip0pt\raggedright
+ {\Disp\bfseries\fontsize{13}{15}\selectfont#2\par}{\itshape#3\par}\vskip1mm{\addfontfeatures{Numbers=Lining,Ligatures=NoCommon}\fontsize{9.4}{12}\selectfont#4\par}\end{minipage}\par}
+\newcommand\SupportPage[6]{\clearpage\thispagestyle{opening}\phantomsection\label{support}\hypertarget{support}{}\bookmark[level=0,dest=support]{#1}\InsertMark{vs}{#1}%
+ {\centering\Disp\fontsize{22}{26}\selectfont\Caps{#1}\par\vskip2mm\Orn\par}\vskip1mm\raggedbottom
+ {\Sans\fontsize{9.6}{12.2}\selectfont\parskip=2pt #2\par\PostHead{Suggestions}#3\par\PostHead{Donations}#4\par#5\par\vskip3mm{\itshape#6\par}}}
+
 % --- contents
 \newcommand\TocPart[2]{\ifstrequal{#2}{NT}{\clearpage\thispagestyle{empty}\vspace*{6mm}}{}\vskip7mm{\centering\Disp\bfseries\color{rubric}\fontsize{14.5}{19}\selectfont\hyperlink{part.#2}{#1}\par}\nobreak\vskip1mm}
 \newcommand\TocLine[2]{\par\hbox to\hsize{\hyperlink{#2}{#1}\ {\color{hair}\leaders\hbox to 2mm{\hss.\hss}\hfil}\ \pageref{#2}}}
@@ -156,4 +164,5 @@
 @@POSTFACE@@
 \par\endgroup
 @@LIST@@
+@@SUPPORT@@
 \end{document}

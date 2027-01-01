@@ -38,3 +38,5 @@ figure.small img{max-height:42vh;max-width:60%}
 figcaption{font-family:"BibleTitle","BibleText",serif;font-style:italic;font-size:1.12em;line-height:1.25;margin-top:.35em}
 figcaption .by{font-family:"BibleSans",sans-serif;font-style:normal;font-size:.68em;color:#7c2018}
 .loi p{font-size:.9em}
+.lk{color:#7c2018}.support .c{text-align:center}.support .way{margin:1.4em 0;page-break-inside:avoid;break-inside:avoid}
+.support .way img{width:9em;max-width:60%}.support .ad{overflow-wrap:anywhere;word-break:break-all;font-variant-numeric:lining-nums;font-variant-ligatures:none}
