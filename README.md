@@ -7,8 +7,8 @@ A new English translation of the Armenian Bible of the 5th century, made from th
 ## Read it
 | | PDF | ePub |
 |---|---|---|
-| **The Holy Bible** | [PDF](books/The_Holy_Bible.pdf) | [ePub](books/The_Holy_Bible.epub) |
-| **Illustrated edition**, with 115 miniatures from Armenian manuscripts | [PDF](books/The_Holy_Bible_Illustrated.pdf) | [ePub](books/The_Holy_Bible_Illustrated.epub) |
+| **The Holy Bible** | [PDF](https://github.com/mirix/bible/raw/main/books/The_Holy_Bible.pdf) | [ePub](https://github.com/mirix/bible/raw/main/books/The_Holy_Bible.epub) |
+| **Illustrated edition**, with 115 miniatures from Armenian manuscripts | [PDF](https://github.com/mirix/bible/raw/main/books/The_Holy_Bible_Illustrated.pdf) | [ePub](https://github.com/mirix/bible/raw/main/books/The_Holy_Bible_Illustrated.epub) |
 
 Or here: [the text alone](scriptures/), book by book, and the [academic edition](translation/), where every chapter has its notes.
 
