@@ -18,7 +18,7 @@ All commands are run from the root of the project.
 `build/` holds working files and can be deleted at any time. The first run after that takes about a minute longer, because LuaTeX reads the typefaces again.
 
 ## The last page: downloads, suggestions, donations
-Text and addresses are in `tools/book/support.py`; the README has them too, and the build stops if the addresses differ. After a change of address run `python tools/book/support.py` (needs qrencode), which makes the QR codes in `images/support/` again. The card link in the books leads to the section "Support this work" of the README: keep that heading. The link to Polar stands only there; it must be a permanent *Checkout Link*, not the address of an open checkout, which expires after a day.
+Text and addresses are in `tools/book/support.py`; the README has them too, and the build stops if the addresses differ. After a change of address run `python tools/book/support.py` (needs qrencode), which makes the QR codes in `images/support/` again. The card link in the books leads to the section "Support this work" of the README: keep that heading. The link to Polar stands only there, with its own QR code (`POLAR` in `support.py`); it must be a permanent *Checkout Link*, not the address of an open checkout, which expires after a day.
 
 ## Pictures
 Each line of `tools/book/pictures.tsv` is one picture: where it stands, how it is cropped, its title, manuscript, file, licence, and the name of the original file. The words about each manuscript are in `tools/book/pictures.py`. Crops are given as parts of the whole picture, so a picture can be replaced by a larger copy without changing them.

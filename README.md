@@ -57,14 +57,10 @@ Corrections and suggestions are welcome, from every reader: in the [Issues](http
 
 Readers who wish to contribute may also make a voluntary donation. Donations are used to pay reviewers, to improve the present translation, and to provide translations into other languages.
 
-**By credit card:** pay what you wish for the book, from zero upwards, through [Polar](https://buy.polar.sh/polar_cl_K1N6i4JSTTlIQ6jf1YBbYTvcrdX4hGwOmFtkK2FLK2g)
-
-**In cryptocurrency:**
-
-| Bitcoin (BTC) | Tether (USDT) | USD Coin (USDC) |
-|:---:|:---:|:---:|
-| Bitcoin network | Tron network (TRC-20) | Polygon network |
-| <img src="images/support/btc.png" alt="QR code of the Bitcoin address" width="170"/> | <img src="images/support/usdt_trc20.png" alt="QR code of the USDT address" width="170"/> | <img src="images/support/usdc_polygon.png" alt="QR code of the USDC address" width="170"/> |
+| Credit card | Bitcoin (BTC) | Tether (USDT) | USD Coin (USDC) |
+|:---:|:---:|:---:|:---:|
+| [**Pay with Polar**](https://buy.polar.sh/polar_cl_K1N6i4JSTTlIQ6jf1YBbYTvcrdX4hGwOmFtkK2FLK2g) | Bitcoin network | Tron network (TRC-20) | Polygon network |
+| <a href="https://buy.polar.sh/polar_cl_K1N6i4JSTTlIQ6jf1YBbYTvcrdX4hGwOmFtkK2FLK2g"><img src="images/support/polar.png" alt="QR code of the Polar payment page" width="170"/></a> | <img src="images/support/btc.png" alt="QR code of the Bitcoin address" width="170"/> | <img src="images/support/usdt_trc20.png" alt="QR code of the USDT address" width="170"/> | <img src="images/support/usdc_polygon.png" alt="QR code of the USDC address" width="170"/> |
 
 ```text
 BTC   bc1q9dkwu4e99qw9rm3z0l07x24aq9r07xyyvl2hg2
@@ -72,7 +68,7 @@ USDT  TMGyDbHxNNEV7FVaEu2Kse8yTxQyuKGjxT
 USDC  0xFd9Cb99D48971F7b9e4fc48fE4165b2EA6CA0C2b
 ```
 
-Please send each currency only on the network named above it; on another network it may be lost.
+By card you pay what you wish for the book, from zero upwards. Please send each cryptocurrency only on the network named above it; on another network it may be lost.
 
 ## Licence
 The translation, its notes and the design of the books: [CC BY-SA 4.0](LICENSE-BOOK.md). The scripts: [GPL 3](LICENSE-CODE.md). The typefaces: SIL Open Font License (`tools/book/fonts/`). The sources and photographs keep the terms of their owners; see [docs/sources.md](docs/sources.md#terms). If you hold rights in any of them and object to its being here, please write to the address below.
